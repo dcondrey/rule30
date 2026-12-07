@@ -1,0 +1,378 @@
+n=6 c=2: words 9 sat 9 fresh 1 kill 1 nested 1 min(m-r) 0; below-max forward/oldest 0, forward/newest 0, reverse/oldest 0, reverse/newest 0, size/oldest 0, size/newest 0; fail-on-sat forward/oldest 0, forward/newest 0, reverse/oldest 0, reverse/newest 0, size/oldest 0, size/newest 0
+n=6 c=3: words 10 sat 10 fresh 0 kill 0 nested 0 min(m-r) 0; below-max forward/oldest 0, forward/newest 0, reverse/oldest 1, reverse/newest 0, size/oldest 0, size/newest 0; fail-on-sat forward/oldest 0, forward/newest 0, reverse/oldest 1, reverse/newest 0, size/oldest 0, size/newest 0
+   table row n=6: agrees referee (9, 9, 1, 1, 1, 10, 10, 0, 0, 0) document (9, 9, 1, 1, 1, 10, 10, 0, 0, 0)
+   first ('below-max', ('reverse', 'oldest'), 3): W=212221 c=3 run=2 forced=21 matching=2 fresh@None nested@None greedy forward/oldest 2, forward/newest 2, reverse/oldest 1, reverse/newest 2, size/oldest 2, size/newest 2
+      step 0: D_j=[0, 5] 2pos=[0]
+      step 1: D_j=[0, 3, 4, 5] 2pos=[0, 3, 4]
+   first ('fresh', 2): W=212122 c=2 run=2 forced=21 matching=2 fresh@1 nested@1 greedy forward/oldest 2, forward/newest 2, reverse/oldest 2, reverse/newest 2, size/oldest 2, size/newest 2
+   first ('kill', 2): W=212122 c=2 run=2 forced=21 matching=2 fresh@1 nested@1 greedy forward/oldest 2, forward/newest 2, reverse/oldest 2, reverse/newest 2, size/oldest 2, size/newest 2
+      step 0: D_j=[0, 1, 2, 3, 4, 5] 2pos=[0, 2, 4, 5]
+      step 1: D_j=[1, 2, 3] 2pos=[2]
+   first ('nested', 2): W=212122 c=2 run=2 forced=21 matching=2 fresh@1 nested@1 greedy forward/oldest 2, forward/newest 2, reverse/oldest 2, reverse/newest 2, size/oldest 2, size/newest 2
+   first ('order-fail', ('reverse', 'oldest'), 3): W=212221 c=3 run=2 forced=21 matching=2 fresh@None nested@None greedy forward/oldest 2, forward/newest 2, reverse/oldest 1, reverse/newest 2, size/oldest 2, size/newest 2
+n=7 c=2: words 14 sat 13 fresh 5 kill 4 nested 5 min(m-r) -1; below-max forward/oldest 0, forward/newest 2, reverse/oldest 1, reverse/newest 0, size/oldest 0, size/newest 2; fail-on-sat forward/oldest 0, forward/newest 2, reverse/oldest 1, reverse/newest 0, size/oldest 0, size/newest 2
+n=7 c=3: words 19 sat 17 fresh 11 kill 9 nested 10 min(m-r) -1; below-max forward/oldest 1, forward/newest 3, reverse/oldest 3, reverse/newest 0, size/oldest 0, size/newest 0; fail-on-sat forward/oldest 1, forward/newest 3, reverse/oldest 3, reverse/newest 0, size/oldest 0, size/newest 0
+   table row n=7: agrees referee (14, 13, 5, 4, 5, 19, 17, 11, 9, 10) document (14, 13, 5, 4, 5, 19, 17, 11, 9, 10)
+   first ('below-max', ('forward', 'newest'), 2): W=1222121 c=2 run=4 forced=2221 matching=4 fresh@3 nested@3 greedy forward/oldest 4, forward/newest 3, reverse/oldest 3, reverse/newest 4, size/oldest 4, size/newest 3
+      step 0: D_j=[1, 3, 4, 6] 2pos=[1, 3]
+      step 1: D_j=[2, 4, 6] 2pos=[2]
+      step 2: D_j=[2, 3, 4, 5, 6] 2pos=[2, 3, 5]
+      step 3: D_j=[4, 5, 6] 2pos=[5]
+   first ('below-max', ('forward', 'newest'), 3): W=1221212 c=3 run=4 forced=1221 matching=4 fresh@1 nested@1 greedy forward/oldest 4, forward/newest 3, reverse/oldest 4, reverse/newest 4, size/oldest 4, size/newest 4
+      step 0: D_j=[1, 2, 3, 4, 5, 6] 2pos=[1, 2, 4, 6]
+      step 1: D_j=[2, 3, 4, 5, 6] 2pos=[2, 4, 6]
+      step 2: D_j=[2, 3, 5, 6] 2pos=[2, 6]
+      step 3: D_j=[3, 4, 5, 6] 2pos=[4, 6]
+   first ('below-max', ('forward', 'oldest'), 3): W=2121212 c=3 run=4 forced=2222 matching=4 fresh@2 nested@2 greedy forward/oldest 3, forward/newest 3, reverse/oldest 3, reverse/newest 4, size/oldest 4, size/newest 4
+      step 0: D_j=[0, 1, 2, 3, 6] 2pos=[0, 2, 6]
+      step 1: D_j=[0, 1, 2, 3, 4, 5, 6] 2pos=[0, 2, 4, 6]
+      step 2: D_j=[2, 3, 5] 2pos=[2]
+      step 3: D_j=[2, 3, 4, 5, 6] 2pos=[2, 4, 6]
+   first ('below-max', ('reverse', 'oldest'), 2): W=1222121 c=2 run=4 forced=2221 matching=4 fresh@3 nested@3 greedy forward/oldest 4, forward/newest 3, reverse/oldest 3, reverse/newest 4, size/oldest 4, size/newest 3
+      step 0: D_j=[1, 3, 4, 6] 2pos=[1, 3]
+      step 1: D_j=[2, 4, 6] 2pos=[2]
+      step 2: D_j=[2, 3, 4, 5, 6] 2pos=[2, 3, 5]
+      step 3: D_j=[4, 5, 6] 2pos=[5]
+   first ('below-max', ('reverse', 'oldest'), 3): W=1212221 c=3 run=4 forced=2222 matching=4 fresh@2 nested@2 greedy forward/oldest 4, forward/newest 4, reverse/oldest 3, reverse/newest 4, size/oldest 4, size/newest 4
+      step 0: D_j=[1, 4, 6] 2pos=[1, 4]
+      step 1: D_j=[1, 3, 4, 5, 6] 2pos=[1, 3, 4, 5]
+      step 2: D_j=[1, 3, 4, 6] 2pos=[1, 3, 4]
+      step 3: D_j=[1, 3, 4, 5, 6] 2pos=[1, 3, 4, 5]
+   first ('below-max', ('size', 'newest'), 2): W=1222121 c=2 run=4 forced=2221 matching=4 fresh@3 nested@3 greedy forward/oldest 4, forward/newest 3, reverse/oldest 3, reverse/newest 4, size/oldest 4, size/newest 3
+      step 0: D_j=[1, 3, 4, 6] 2pos=[1, 3]
+      step 1: D_j=[2, 4, 6] 2pos=[2]
+      step 2: D_j=[2, 3, 4, 5, 6] 2pos=[2, 3, 5]
+      step 3: D_j=[4, 5, 6] 2pos=[5]
+   first ('fresh', 2): W=1212121 c=2 run=2 forced=21 matching=2 fresh@1 nested@1 greedy forward/oldest 2, forward/newest 2, reverse/oldest 2, reverse/newest 2, size/oldest 2, size/newest 2
+   first ('fresh', 3): W=1212221 c=3 run=4 forced=2222 matching=4 fresh@2 nested@2 greedy forward/oldest 4, forward/newest 4, reverse/oldest 3, reverse/newest 4, size/oldest 4, size/newest 4
+   first ('kill', 2): W=1212121 c=2 run=2 forced=21 matching=2 fresh@1 nested@1 greedy forward/oldest 2, forward/newest 2, reverse/oldest 2, reverse/newest 2, size/oldest 2, size/newest 2
+      step 0: D_j=[1, 3, 4, 5] 2pos=[1, 3, 5]
+      step 1: D_j=[1, 2, 4, 5, 6] 2pos=[1, 5]
+   first ('kill', 3): W=1212221 c=3 run=4 forced=2222 matching=4 fresh@2 nested@2 greedy forward/oldest 4, forward/newest 4, reverse/oldest 3, reverse/newest 4, size/oldest 4, size/newest 4
+      step 0: D_j=[1, 4, 6] 2pos=[1, 4]
+      step 1: D_j=[1, 3, 4, 5, 6] 2pos=[1, 3, 4, 5]
+      step 2: D_j=[1, 3, 4, 6] 2pos=[1, 3, 4]
+      step 3: D_j=[1, 3, 4, 5, 6] 2pos=[1, 3, 4, 5]
+   first ('nested', 2): W=1212121 c=2 run=2 forced=21 matching=2 fresh@1 nested@1 greedy forward/oldest 2, forward/newest 2, reverse/oldest 2, reverse/newest 2, size/oldest 2, size/newest 2
+   first ('nested', 3): W=1212221 c=3 run=4 forced=2222 matching=4 fresh@2 nested@2 greedy forward/oldest 4, forward/newest 4, reverse/oldest 3, reverse/newest 4, size/oldest 4, size/newest 4
+   first ('order-fail', ('forward', 'newest'), 2): W=1222121 c=2 run=4 forced=2221 matching=4 fresh@3 nested@3 greedy forward/oldest 4, forward/newest 3, reverse/oldest 3, reverse/newest 4, size/oldest 4, size/newest 3
+   first ('order-fail', ('forward', 'newest'), 3): W=1221212 c=3 run=4 forced=1221 matching=4 fresh@1 nested@1 greedy forward/oldest 4, forward/newest 3, reverse/oldest 4, reverse/newest 4, size/oldest 4, size/newest 4
+   first ('order-fail', ('forward', 'oldest'), 3): W=2121212 c=3 run=4 forced=2222 matching=4 fresh@2 nested@2 greedy forward/oldest 3, forward/newest 3, reverse/oldest 3, reverse/newest 4, size/oldest 4, size/newest 4
+   first ('order-fail', ('reverse', 'oldest'), 2): W=1222121 c=2 run=4 forced=2221 matching=4 fresh@3 nested@3 greedy forward/oldest 4, forward/newest 3, reverse/oldest 3, reverse/newest 4, size/oldest 4, size/newest 3
+   first ('order-fail', ('reverse', 'oldest'), 3): W=1212221 c=3 run=4 forced=2222 matching=4 fresh@2 nested@2 greedy forward/oldest 4, forward/newest 4, reverse/oldest 3, reverse/newest 4, size/oldest 4, size/newest 4
+   first ('order-fail', ('size', 'newest'), 2): W=1222121 c=2 run=4 forced=2221 matching=4 fresh@3 nested@3 greedy forward/oldest 4, forward/newest 3, reverse/oldest 3, reverse/newest 4, size/oldest 4, size/newest 3
+   first ('short', 2): W=2222121 c=2 run=4 forced=2221 matching=3 fresh@3 nested@3 greedy forward/oldest 3, forward/newest 3, reverse/oldest 3, reverse/newest 3, size/oldest 3, size/newest 3
+      step 0: D_j=[3, 4, 6] 2pos=[3]
+      step 1: D_j=[2, 4, 6] 2pos=[2]
+      step 2: D_j=[2, 3, 4, 5, 6] 2pos=[2, 3, 5]
+      step 3: D_j=[4, 5, 6] 2pos=[5]
+   first ('short', 3): W=1222221 c=3 run=4 forced=2222 matching=3 fresh@2 nested@2 greedy forward/oldest 3, forward/newest 3, reverse/oldest 3, reverse/newest 3, size/oldest 3, size/newest 3
+      step 0: D_j=[4, 5, 6] 2pos=[4, 5]
+      step 1: D_j=[3, 4, 5, 6] 2pos=[3, 4, 5]
+      step 2: D_j=[3, 4, 6] 2pos=[3, 4]
+      step 3: D_j=[3, 4, 5, 6] 2pos=[3, 4, 5]
+n=8 c=2: words 18 sat 18 fresh 12 kill 12 nested 10 min(m-r) 0; below-max forward/oldest 0, forward/newest 0, reverse/oldest 0, reverse/newest 0, size/oldest 0, size/newest 0; fail-on-sat forward/oldest 0, forward/newest 0, reverse/oldest 0, reverse/newest 0, size/oldest 0, size/newest 0
+n=8 c=3: words 21 sat 19 fresh 5 kill 3 nested 1 min(m-r) -1; below-max forward/oldest 0, forward/newest 0, reverse/oldest 0, reverse/newest 0, size/oldest 0, size/newest 0; fail-on-sat forward/oldest 0, forward/newest 0, reverse/oldest 0, reverse/newest 0, size/oldest 0, size/newest 0
+   table row n=8: agrees referee (18, 18, 12, 12, 10, 21, 19, 5, 3, 1) document (18, 18, 12, 12, 10, 21, 19, 5, 3, 1)
+   first ('fresh', 2): W=12122222 c=2 run=3 forced=121 matching=3 fresh@2 nested@None greedy forward/oldest 3, forward/newest 3, reverse/oldest 3, reverse/newest 3, size/oldest 3, size/newest 3
+   first ('fresh', 3): W=12212212 c=3 run=3 forced=121 matching=3 fresh@2 nested@None greedy forward/oldest 3, forward/newest 3, reverse/oldest 3, reverse/newest 3, size/oldest 3, size/newest 3
+   first ('kill', 2): W=12122222 c=2 run=3 forced=121 matching=3 fresh@2 nested@None greedy forward/oldest 3, forward/newest 3, reverse/oldest 3, reverse/newest 3, size/oldest 3, size/newest 3
+      step 0: D_j=[1, 3, 4, 5, 6] 2pos=[1, 3, 4, 5, 6]
+      step 1: D_j=[3, 5, 6, 7] 2pos=[3, 5, 6, 7]
+      step 2: D_j=[3, 4, 5, 6, 7] 2pos=[3, 4, 5, 6, 7]
+   first ('kill', 3): W=12212212 c=3 run=3 forced=121 matching=3 fresh@2 nested@None greedy forward/oldest 3, forward/newest 3, reverse/oldest 3, reverse/newest 3, size/oldest 3, size/newest 3
+      step 0: D_j=[1, 4, 5, 6, 7] 2pos=[1, 4, 5, 7]
+      step 1: D_j=[2, 3, 4, 6] 2pos=[2, 4]
+      step 2: D_j=[2, 4, 5, 6, 7] 2pos=[2, 4, 5, 7]
+   first ('nested', 2): W=12212122 c=2 run=2 forced=21 matching=2 fresh@1 nested@1 greedy forward/oldest 2, forward/newest 2, reverse/oldest 2, reverse/newest 2, size/oldest 2, size/newest 2
+   first ('nested', 3): W=21212212 c=3 run=3 forced=121 matching=3 fresh@1 nested@1 greedy forward/oldest 3, forward/newest 3, reverse/oldest 3, reverse/newest 3, size/oldest 3, size/newest 3
+   first ('short', 3): W=12222212 c=3 run=1 forced=1 matching=0 fresh@0 nested@None greedy forward/oldest 0, forward/newest 0, reverse/oldest 0, reverse/newest 0, size/oldest 0, size/newest 0
+      step 0: D_j=[6] 2pos=[]
+n=9 c=2: words 24 sat 24 fresh 0 kill 0 nested 0 min(m-r) 0; below-max forward/oldest 0, forward/newest 0, reverse/oldest 0, reverse/newest 0, size/oldest 0, size/newest 0; fail-on-sat forward/oldest 0, forward/newest 0, reverse/oldest 0, reverse/newest 0, size/oldest 0, size/newest 0
+n=9 c=3: words 41 sat 36 fresh 11 kill 6 nested 11 min(m-r) -3; below-max forward/oldest 2, forward/newest 6, reverse/oldest 4, reverse/newest 0, size/oldest 0, size/newest 0; fail-on-sat forward/oldest 0, forward/newest 1, reverse/oldest 3, reverse/newest 0, size/oldest 0, size/newest 0
+   table row n=9: agrees referee (24, 24, 0, 0, 0, 41, 36, 11, 6, 11) document (24, 24, 0, 0, 0, 41, 36, 11, 6, 11)
+   first ('below-max', ('forward', 'newest'), 3): W=121222122 c=3 run=8 forced=12212221 matching=6 fresh@3 nested@3 greedy forward/oldest 5, forward/newest 4, reverse/oldest 6, reverse/newest 6, size/oldest 6, size/newest 6
+      step 0: D_j=[1, 4, 5, 8] 2pos=[1, 4, 5, 8]
+      step 1: D_j=[1, 3, 5, 6] 2pos=[1, 3, 5]
+      step 2: D_j=[1, 3, 5, 6, 7, 8] 2pos=[1, 3, 5, 7, 8]
+      step 3: D_j=[3, 5, 7, 8] 2pos=[3, 5, 7, 8]
+      step 4: D_j=[3, 5, 6, 7, 8] 2pos=[3, 5, 7, 8]
+      step 5: D_j=[6, 7, 8] 2pos=[7, 8]
+      step 6: D_j=[5, 6, 7, 8] 2pos=[5, 7, 8]
+      step 7: D_j=[6, 7] 2pos=[7]
+   first ('below-max', ('forward', 'oldest'), 3): W=121222122 c=3 run=8 forced=12212221 matching=6 fresh@3 nested@3 greedy forward/oldest 5, forward/newest 4, reverse/oldest 6, reverse/newest 6, size/oldest 6, size/newest 6
+      step 0: D_j=[1, 4, 5, 8] 2pos=[1, 4, 5, 8]
+      step 1: D_j=[1, 3, 5, 6] 2pos=[1, 3, 5]
+      step 2: D_j=[1, 3, 5, 6, 7, 8] 2pos=[1, 3, 5, 7, 8]
+      step 3: D_j=[3, 5, 7, 8] 2pos=[3, 5, 7, 8]
+      step 4: D_j=[3, 5, 6, 7, 8] 2pos=[3, 5, 7, 8]
+      step 5: D_j=[6, 7, 8] 2pos=[7, 8]
+      step 6: D_j=[5, 6, 7, 8] 2pos=[5, 7, 8]
+      step 7: D_j=[6, 7] 2pos=[7]
+   first ('below-max', ('reverse', 'oldest'), 3): W=122212121 c=3 run=2 forced=21 matching=2 fresh@None nested@None greedy forward/oldest 2, forward/newest 2, reverse/oldest 1, reverse/newest 2, size/oldest 2, size/newest 2
+      step 0: D_j=[2, 4, 6, 8] 2pos=[2]
+      step 1: D_j=[2, 4, 6, 7, 8] 2pos=[2, 7]
+   first ('fresh', 3): W=121222122 c=3 run=8 forced=12212221 matching=6 fresh@3 nested@3 greedy forward/oldest 5, forward/newest 4, reverse/oldest 6, reverse/newest 6, size/oldest 6, size/newest 6
+   first ('kill', 3): W=122122122 c=3 run=2 forced=22 matching=2 fresh@1 nested@1 greedy forward/oldest 2, forward/newest 2, reverse/oldest 2, reverse/newest 2, size/oldest 2, size/newest 2
+      step 0: D_j=[2, 3, 4, 5, 6, 7, 8] 2pos=[2, 4, 5, 7, 8]
+      step 1: D_j=[2, 3, 4, 5, 6, 7, 8] 2pos=[2, 4, 5, 7, 8]
+   first ('nested', 3): W=121222122 c=3 run=8 forced=12212221 matching=6 fresh@3 nested@3 greedy forward/oldest 5, forward/newest 4, reverse/oldest 6, reverse/newest 6, size/oldest 6, size/newest 6
+   first ('order-fail', ('forward', 'newest'), 3): W=212122212 c=3 run=3 forced=121 matching=3 fresh@2 nested@2 greedy forward/oldest 3, forward/newest 2, reverse/oldest 3, reverse/newest 3, size/oldest 3, size/newest 3
+   first ('order-fail', ('reverse', 'oldest'), 3): W=122212121 c=3 run=2 forced=21 matching=2 fresh@None nested@None greedy forward/oldest 2, forward/newest 2, reverse/oldest 1, reverse/newest 2, size/oldest 2, size/newest 2
+   first ('short', 3): W=121222122 c=3 run=8 forced=12212221 matching=6 fresh@3 nested@3 greedy forward/oldest 5, forward/newest 4, reverse/oldest 6, reverse/newest 6, size/oldest 6, size/newest 6
+      step 0: D_j=[1, 4, 5, 8] 2pos=[1, 4, 5, 8]
+      step 1: D_j=[1, 3, 5, 6] 2pos=[1, 3, 5]
+      step 2: D_j=[1, 3, 5, 6, 7, 8] 2pos=[1, 3, 5, 7, 8]
+      step 3: D_j=[3, 5, 7, 8] 2pos=[3, 5, 7, 8]
+      step 4: D_j=[3, 5, 6, 7, 8] 2pos=[3, 5, 7, 8]
+      step 5: D_j=[6, 7, 8] 2pos=[7, 8]
+      step 6: D_j=[5, 6, 7, 8] 2pos=[5, 7, 8]
+      step 7: D_j=[6, 7] 2pos=[7]
+n=10 c=2: words 47 sat 47 fresh 8 kill 8 nested 8 min(m-r) 0; below-max forward/oldest 0, forward/newest 0, reverse/oldest 2, reverse/newest 0, size/oldest 0, size/newest 0; fail-on-sat forward/oldest 0, forward/newest 0, reverse/oldest 2, reverse/newest 0, size/oldest 0, size/newest 0
+n=10 c=3: words 64 sat 62 fresh 13 kill 11 nested 13 min(m-r) -1; below-max forward/oldest 0, forward/newest 4, reverse/oldest 0, reverse/newest 1, size/oldest 0, size/newest 1; fail-on-sat forward/oldest 0, forward/newest 2, reverse/oldest 0, reverse/newest 1, size/oldest 0, size/newest 1
+   table row n=10: agrees referee (47, 47, 8, 8, 8, 64, 62, 13, 11, 13) document (47, 47, 8, 8, 8, 64, 62, 13, 11, 13)
+   first ('below-max', ('forward', 'newest'), 3): W=1222212212 c=3 run=6 forced=212221 matching=5 fresh@1 nested@1 greedy forward/oldest 5, forward/newest 4, reverse/oldest 5, reverse/newest 5, size/oldest 5, size/newest 5
+      step 0: D_j=[1, 2, 3, 4, 5, 6, 7, 8, 9] 2pos=[1, 2, 3, 4, 6, 7, 9]
+      step 1: D_j=[4, 6, 7, 8, 9] 2pos=[4, 6, 7, 9]
+      step 2: D_j=[4, 5, 6, 7, 9] 2pos=[4, 6, 7, 9]
+      step 3: D_j=[5, 6, 7, 8, 9] 2pos=[6, 7, 9]
+      step 4: D_j=[4, 5, 6, 7, 8] 2pos=[4, 6, 7]
+      step 5: D_j=[5, 6, 8, 9] 2pos=[6, 9]
+   first ('below-max', ('reverse', 'newest'), 3): W=2121212212 c=3 run=6 forced=212221 matching=6 fresh@2 nested@3 greedy forward/oldest 6, forward/newest 4, reverse/oldest 6, reverse/newest 5, size/oldest 6, size/newest 5
+      step 0: D_j=[0, 1, 2, 4, 5, 7, 8] 2pos=[0, 2, 4, 7]
+      step 1: D_j=[6, 8, 9] 2pos=[6, 9]
+      step 2: D_j=[2, 4, 5, 6, 7, 8, 9] 2pos=[2, 4, 6, 7, 9]
+      step 3: D_j=[4, 5, 7, 8, 9] 2pos=[4, 7, 9]
+      step 4: D_j=[5, 6, 7, 8] 2pos=[6, 7]
+      step 5: D_j=[4, 5, 6, 8, 9] 2pos=[4, 6, 9]
+   first ('below-max', ('reverse', 'oldest'), 2): W=1222222121 c=2 run=4 forced=2221 matching=4 fresh@2 nested@2 greedy forward/oldest 4, forward/newest 4, reverse/oldest 3, reverse/newest 4, size/oldest 4, size/newest 4
+      step 0: D_j=[3, 4, 5, 7] 2pos=[3, 4, 5]
+      step 1: D_j=[3, 4, 5, 6, 7, 8, 9] 2pos=[3, 4, 5, 6, 8]
+      step 2: D_j=[4, 5, 6] 2pos=[4, 5, 6]
+      step 3: D_j=[4, 7, 8, 9] 2pos=[4, 8]
+   first ('below-max', ('size', 'newest'), 3): W=2121212212 c=3 run=6 forced=212221 matching=6 fresh@2 nested@3 greedy forward/oldest 6, forward/newest 4, reverse/oldest 6, reverse/newest 5, size/oldest 6, size/newest 5
+      step 0: D_j=[0, 1, 2, 4, 5, 7, 8] 2pos=[0, 2, 4, 7]
+      step 1: D_j=[6, 8, 9] 2pos=[6, 9]
+      step 2: D_j=[2, 4, 5, 6, 7, 8, 9] 2pos=[2, 4, 6, 7, 9]
+      step 3: D_j=[4, 5, 7, 8, 9] 2pos=[4, 7, 9]
+      step 4: D_j=[5, 6, 7, 8] 2pos=[6, 7]
+      step 5: D_j=[4, 5, 6, 8, 9] 2pos=[4, 6, 9]
+   first ('fresh', 2): W=1212212222 c=2 run=4 forced=1221 matching=4 fresh@1 nested@1 greedy forward/oldest 4, forward/newest 4, reverse/oldest 4, reverse/newest 4, size/oldest 4, size/newest 4
+   first ('fresh', 3): W=1212121212 c=3 run=3 forced=121 matching=3 fresh@1 nested@1 greedy forward/oldest 3, forward/newest 3, reverse/oldest 3, reverse/newest 3, size/oldest 3, size/newest 3
+   first ('kill', 2): W=1212212222 c=2 run=4 forced=1221 matching=4 fresh@1 nested@1 greedy forward/oldest 4, forward/newest 4, reverse/oldest 4, reverse/newest 4, size/oldest 4, size/newest 4
+      step 0: D_j=[1, 2, 3, 4, 6, 7, 8, 9] 2pos=[1, 3, 4, 6, 7, 8, 9]
+      step 1: D_j=[4, 5, 6, 7, 8] 2pos=[4, 6, 7, 8]
+      step 2: D_j=[3, 4, 5, 6, 7, 8] 2pos=[3, 4, 6, 7, 8]
+      step 3: D_j=[3, 6, 7, 8, 9] 2pos=[3, 6, 7, 8, 9]
+   first ('kill', 3): W=1212121212 c=3 run=3 forced=121 matching=3 fresh@1 nested@1 greedy forward/oldest 3, forward/newest 3, reverse/oldest 3, reverse/newest 3, size/oldest 3, size/newest 3
+      step 0: D_j=[1, 2, 3, 5, 6, 7, 8, 9] 2pos=[1, 3, 5, 7, 9]
+      step 1: D_j=[1, 3, 4, 5, 7, 8, 9] 2pos=[1, 3, 5, 7, 9]
+      step 2: D_j=[1, 2, 3, 4, 5, 6, 7] 2pos=[1, 3, 5, 7]
+   first ('nested', 2): W=1212212222 c=2 run=4 forced=1221 matching=4 fresh@1 nested@1 greedy forward/oldest 4, forward/newest 4, reverse/oldest 4, reverse/newest 4, size/oldest 4, size/newest 4
+   first ('nested', 3): W=1212121212 c=3 run=3 forced=121 matching=3 fresh@1 nested@1 greedy forward/oldest 3, forward/newest 3, reverse/oldest 3, reverse/newest 3, size/oldest 3, size/newest 3
+   first ('order-fail', ('forward', 'newest'), 3): W=2121212212 c=3 run=6 forced=212221 matching=6 fresh@2 nested@3 greedy forward/oldest 6, forward/newest 4, reverse/oldest 6, reverse/newest 5, size/oldest 6, size/newest 5
+   first ('order-fail', ('reverse', 'newest'), 3): W=2121212212 c=3 run=6 forced=212221 matching=6 fresh@2 nested@3 greedy forward/oldest 6, forward/newest 4, reverse/oldest 6, reverse/newest 5, size/oldest 6, size/newest 5
+   first ('order-fail', ('reverse', 'oldest'), 2): W=1222222121 c=2 run=4 forced=2221 matching=4 fresh@2 nested@2 greedy forward/oldest 4, forward/newest 4, reverse/oldest 3, reverse/newest 4, size/oldest 4, size/newest 4
+   first ('order-fail', ('size', 'newest'), 3): W=2121212212 c=3 run=6 forced=212221 matching=6 fresh@2 nested@3 greedy forward/oldest 6, forward/newest 4, reverse/oldest 6, reverse/newest 5, size/oldest 6, size/newest 5
+   first ('short', 3): W=1222212212 c=3 run=6 forced=212221 matching=5 fresh@1 nested@1 greedy forward/oldest 5, forward/newest 4, reverse/oldest 5, reverse/newest 5, size/oldest 5, size/newest 5
+      step 0: D_j=[1, 2, 3, 4, 5, 6, 7, 8, 9] 2pos=[1, 2, 3, 4, 6, 7, 9]
+      step 1: D_j=[4, 6, 7, 8, 9] 2pos=[4, 6, 7, 9]
+      step 2: D_j=[4, 5, 6, 7, 9] 2pos=[4, 6, 7, 9]
+      step 3: D_j=[5, 6, 7, 8, 9] 2pos=[6, 7, 9]
+      step 4: D_j=[4, 5, 6, 7, 8] 2pos=[4, 6, 7]
+      step 5: D_j=[5, 6, 8, 9] 2pos=[6, 9]
+n=11 c=2: words 98 sat 98 fresh 12 kill 12 nested 9 min(m-r) 0; below-max forward/oldest 0, forward/newest 0, reverse/oldest 0, reverse/newest 2, size/oldest 0, size/newest 0; fail-on-sat forward/oldest 0, forward/newest 0, reverse/oldest 0, reverse/newest 2, size/oldest 0, size/newest 0
+n=11 c=3: words 98 sat 98 fresh 29 kill 29 nested 19 min(m-r) 0; below-max forward/oldest 0, forward/newest 0, reverse/oldest 0, reverse/newest 0, size/oldest 0, size/newest 0; fail-on-sat forward/oldest 0, forward/newest 0, reverse/oldest 0, reverse/newest 0, size/oldest 0, size/newest 0
+   table row n=11: agrees referee (98, 98, 12, 12, 9, 98, 98, 29, 29, 19) document (98, 98, 12, 12, 9, 98, 98, 29, 29, 19)
+   first ('below-max', ('reverse', 'newest'), 2): W=12222222122 c=2 run=4 forced=2221 matching=4 fresh@2 nested@2 greedy forward/oldest 4, forward/newest 4, reverse/oldest 4, reverse/newest 3, size/oldest 4, size/newest 4
+      step 0: D_j=[7, 8, 9] 2pos=[7, 9]
+      step 1: D_j=[4, 5, 6, 7, 9, 10] 2pos=[4, 5, 6, 7, 9, 10]
+      step 2: D_j=[4, 5, 6, 7, 8, 10] 2pos=[4, 5, 6, 7, 10]
+      step 3: D_j=[6, 8, 9, 10] 2pos=[6, 9, 10]
+   first ('fresh', 2): W=12122121221 c=2 run=3 forced=222 matching=3 fresh@2 nested@2 greedy forward/oldest 3, forward/newest 3, reverse/oldest 3, reverse/newest 3, size/oldest 3, size/newest 3
+   first ('fresh', 3): W=12121212222 c=3 run=4 forced=2222 matching=4 fresh@3 nested@None greedy forward/oldest 4, forward/newest 4, reverse/oldest 4, reverse/newest 4, size/oldest 4, size/newest 4
+   first ('kill', 2): W=12122121221 c=2 run=3 forced=222 matching=3 fresh@2 nested@2 greedy forward/oldest 3, forward/newest 3, reverse/oldest 3, reverse/newest 3, size/oldest 3, size/newest 3
+      step 0: D_j=[1, 2, 3, 4, 5, 6, 7, 9, 10] 2pos=[1, 3, 4, 6, 9]
+      step 1: D_j=[3, 4, 5, 6, 7, 8, 9, 10] 2pos=[3, 4, 6, 8, 9]
+      step 2: D_j=[3, 6, 8, 9, 10] 2pos=[3, 6, 8, 9]
+   first ('kill', 3): W=12121212222 c=3 run=4 forced=2222 matching=4 fresh@3 nested@None greedy forward/oldest 4, forward/newest 4, reverse/oldest 4, reverse/newest 4, size/oldest 4, size/newest 4
+      step 0: D_j=[1, 2, 3, 4, 7, 10] 2pos=[1, 3, 7, 10]
+      step 1: D_j=[4, 6, 7, 8, 9] 2pos=[7, 8, 9]
+      step 2: D_j=[1, 2, 3, 4, 5, 6, 7, 8, 9] 2pos=[1, 3, 5, 7, 8, 9]
+      step 3: D_j=[3, 4, 5, 6, 7, 9, 10] 2pos=[3, 5, 7, 9, 10]
+   first ('nested', 2): W=12122121221 c=2 run=3 forced=222 matching=3 fresh@2 nested@2 greedy forward/oldest 3, forward/newest 3, reverse/oldest 3, reverse/newest 3, size/oldest 3, size/newest 3
+   first ('nested', 3): W=12122221212 c=3 run=2 forced=12 matching=2 fresh@1 nested@1 greedy forward/oldest 2, forward/newest 2, reverse/oldest 2, reverse/newest 2, size/oldest 2, size/newest 2
+   first ('order-fail', ('reverse', 'newest'), 2): W=12222222122 c=2 run=4 forced=2221 matching=4 fresh@2 nested@2 greedy forward/oldest 4, forward/newest 4, reverse/oldest 4, reverse/newest 3, size/oldest 4, size/newest 4
+n=12 c=2: words 140 sat 140 fresh 36 kill 36 nested 12 min(m-r) 0; below-max forward/oldest 0, forward/newest 0, reverse/oldest 0, reverse/newest 1, size/oldest 0, size/newest 0; fail-on-sat forward/oldest 0, forward/newest 0, reverse/oldest 0, reverse/newest 1, size/oldest 0, size/newest 0
+n=12 c=3: words 137 sat 137 fresh 25 kill 25 nested 22 min(m-r) 0; below-max forward/oldest 0, forward/newest 0, reverse/oldest 0, reverse/newest 0, size/oldest 0, size/newest 0; fail-on-sat forward/oldest 0, forward/newest 0, reverse/oldest 0, reverse/newest 0, size/oldest 0, size/newest 0
+   table row n=12: agrees referee (140, 140, 36, 36, 12, 137, 137, 25, 25, 22) document (140, 140, 36, 36, 12, 137, 137, 25, 25, 22)
+   first ('below-max', ('reverse', 'newest'), 2): W=122121212122 c=2 run=5 forced=22122 matching=5 fresh@2 nested@2 greedy forward/oldest 5, forward/newest 5, reverse/oldest 5, reverse/newest 4, size/oldest 5, size/newest 5
+      step 0: D_j=[3, 6, 7, 9, 10, 11] 2pos=[6, 10, 11]
+      step 1: D_j=[2, 3, 4, 5, 6, 8, 9, 10, 11] 2pos=[2, 4, 6, 8, 10, 11]
+      step 2: D_j=[2, 5, 6, 7, 8, 9, 10] 2pos=[2, 6, 8, 10]
+      step 3: D_j=[2, 3, 4, 5, 6, 10, 11] 2pos=[2, 4, 6, 10, 11]
+      step 4: D_j=[2, 3, 4, 6, 7, 8, 11] 2pos=[2, 4, 6, 8, 11]
+   first ('fresh', 2): W=121212121212 c=2 run=2 forced=22 matching=2 fresh@1 nested@1 greedy forward/oldest 2, forward/newest 2, reverse/oldest 2, reverse/newest 2, size/oldest 2, size/newest 2
+   first ('fresh', 3): W=121212212121 c=3 run=4 forced=2121 matching=4 fresh@2 nested@2 greedy forward/oldest 4, forward/newest 4, reverse/oldest 4, reverse/newest 4, size/oldest 4, size/newest 4
+   first ('kill', 2): W=121212121212 c=2 run=2 forced=22 matching=2 fresh@1 nested@1 greedy forward/oldest 2, forward/newest 2, reverse/oldest 2, reverse/newest 2, size/oldest 2, size/newest 2
+      step 0: D_j=[1, 2, 3, 5, 6, 7, 8, 10, 11] 2pos=[1, 3, 5, 7, 11]
+      step 1: D_j=[1, 2, 3, 4, 5, 8, 11] 2pos=[1, 3, 5, 11]
+   first ('kill', 3): W=121212212121 c=3 run=4 forced=2121 matching=4 fresh@2 nested@2 greedy forward/oldest 4, forward/newest 4, reverse/oldest 4, reverse/newest 4, size/oldest 4, size/newest 4
+      step 0: D_j=[1, 2, 4, 5, 7, 8, 9, 10] 2pos=[1, 5, 8, 10]
+      step 1: D_j=[1, 3, 4, 5, 6, 8, 9, 10, 11] 2pos=[1, 3, 5, 6, 8, 10]
+      step 2: D_j=[1, 3, 4, 5, 6, 7, 8, 9, 10] 2pos=[1, 3, 5, 6, 8, 10]
+      step 3: D_j=[3, 5, 7, 8, 9, 10, 11] 2pos=[3, 5, 8, 10]
+   first ('nested', 2): W=121212121212 c=2 run=2 forced=22 matching=2 fresh@1 nested@1 greedy forward/oldest 2, forward/newest 2, reverse/oldest 2, reverse/newest 2, size/oldest 2, size/newest 2
+   first ('nested', 3): W=121212212121 c=3 run=4 forced=2121 matching=4 fresh@2 nested@2 greedy forward/oldest 4, forward/newest 4, reverse/oldest 4, reverse/newest 4, size/oldest 4, size/newest 4
+   first ('order-fail', ('reverse', 'newest'), 2): W=122121212122 c=2 run=5 forced=22122 matching=5 fresh@2 nested@2 greedy forward/oldest 5, forward/newest 5, reverse/oldest 5, reverse/newest 4, size/oldest 5, size/newest 5
+n=13 c=2: words 209 sat 209 fresh 36 kill 36 nested 24 min(m-r) 0; below-max forward/oldest 0, forward/newest 0, reverse/oldest 0, reverse/newest 0, size/oldest 0, size/newest 0; fail-on-sat forward/oldest 0, forward/newest 0, reverse/oldest 0, reverse/newest 0, size/oldest 0, size/newest 0
+n=13 c=3: words 269 sat 269 fresh 42 kill 42 nested 21 min(m-r) 0; below-max forward/oldest 0, forward/newest 0, reverse/oldest 0, reverse/newest 0, size/oldest 0, size/newest 0; fail-on-sat forward/oldest 0, forward/newest 0, reverse/oldest 0, reverse/newest 0, size/oldest 0, size/newest 0
+   table row n=13: agrees referee (209, 209, 36, 36, 24, 269, 269, 42, 42, 21) document (209, 209, 36, 36, 24, 269, 269, 42, 42, 21)
+   first ('fresh', 2): W=1212121212212 c=2 run=3 forced=212 matching=3 fresh@2 nested@2 greedy forward/oldest 3, forward/newest 3, reverse/oldest 3, reverse/newest 3, size/oldest 3, size/newest 3
+   first ('fresh', 3): W=1212121212121 c=3 run=2 forced=22 matching=2 fresh@1 nested@1 greedy forward/oldest 2, forward/newest 2, reverse/oldest 2, reverse/newest 2, size/oldest 2, size/newest 2
+   first ('kill', 2): W=1212121212212 c=2 run=3 forced=212 matching=3 fresh@2 nested@2 greedy forward/oldest 3, forward/newest 3, reverse/oldest 3, reverse/newest 3, size/oldest 3, size/newest 3
+      step 0: D_j=[2, 3, 4, 5, 6, 7, 8, 9, 10, 11] 2pos=[3, 5, 7, 9, 10]
+      step 1: D_j=[1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12] 2pos=[1, 3, 5, 7, 9, 10, 12]
+      step 2: D_j=[4, 5, 6, 7, 8, 9, 10, 11, 12] 2pos=[5, 7, 9, 10, 12]
+   first ('kill', 3): W=1212121212121 c=3 run=2 forced=22 matching=2 fresh@1 nested@1 greedy forward/oldest 2, forward/newest 2, reverse/oldest 2, reverse/newest 2, size/oldest 2, size/newest 2
+      step 0: D_j=[1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12] 2pos=[1, 3, 5, 7, 9, 11]
+      step 1: D_j=[1, 2, 3, 4, 5, 6, 7, 8, 9, 11, 12] 2pos=[1, 3, 5, 7, 9, 11]
+   first ('nested', 2): W=1212121212212 c=2 run=3 forced=212 matching=3 fresh@2 nested@2 greedy forward/oldest 3, forward/newest 3, reverse/oldest 3, reverse/newest 3, size/oldest 3, size/newest 3
+   first ('nested', 3): W=1212121212121 c=3 run=2 forced=22 matching=2 fresh@1 nested@1 greedy forward/oldest 2, forward/newest 2, reverse/oldest 2, reverse/newest 2, size/oldest 2, size/newest 2
+n=14 c=2: words 371 sat 371 fresh 77 kill 77 nested 47 min(m-r) 0; below-max forward/oldest 0, forward/newest 6, reverse/oldest 0, reverse/newest 0, size/oldest 0, size/newest 0; fail-on-sat forward/oldest 0, forward/newest 6, reverse/oldest 0, reverse/newest 0, size/oldest 0, size/newest 0
+n=14 c=3: words 380 sat 380 fresh 84 kill 84 nested 57 min(m-r) 0; below-max forward/oldest 0, forward/newest 2, reverse/oldest 0, reverse/newest 0, size/oldest 0, size/newest 0; fail-on-sat forward/oldest 0, forward/newest 2, reverse/oldest 0, reverse/newest 0, size/oldest 0, size/newest 0
+   table row n=14: agrees referee (371, 371, 77, 77, 47, 380, 380, 84, 84, 57) document (371, 371, 77, 77, 47, 380, 380, 84, 84, 57)
+   first ('below-max', ('forward', 'newest'), 2): W=12212122122221 c=2 run=7 forced=2222222 matching=7 fresh@1 nested@1 greedy forward/oldest 7, forward/newest 6, reverse/oldest 7, reverse/newest 7, size/oldest 7, size/newest 7
+      step 0: D_j=[2, 3, 4, 5, 6, 7, 8, 9, 11, 12, 13] 2pos=[2, 4, 6, 7, 9, 11, 12]
+      step 1: D_j=[3, 4, 5, 6, 7, 8, 9, 11, 12, 13] 2pos=[4, 6, 7, 9, 11, 12]
+      step 2: D_j=[4, 6, 8, 10, 11, 12, 13] 2pos=[4, 6, 10, 11, 12]
+      step 3: D_j=[4, 5, 6, 7, 8, 11, 13] 2pos=[4, 6, 7, 11]
+      step 4: D_j=[4, 5, 6, 7, 8, 9, 10, 12] 2pos=[4, 6, 7, 9, 10, 12]
+      step 5: D_j=[4, 5, 6, 9, 10, 11, 12] 2pos=[4, 6, 9, 10, 11, 12]
+      step 6: D_j=[6, 7, 8, 10, 12, 13] 2pos=[6, 7, 10, 12]
+   first ('below-max', ('forward', 'newest'), 3): W=12121222222212 c=3 run=5 forced=22121 matching=5 fresh@1 nested@1 greedy forward/oldest 5, forward/newest 4, reverse/oldest 5, reverse/newest 5, size/oldest 5, size/newest 5
+      step 0: D_j=[2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 13] 2pos=[3, 5, 6, 7, 8, 9, 10, 11, 13]
+      step 1: D_j=[5, 6, 7, 9, 11, 12] 2pos=[5, 6, 7, 9, 11]
+      step 2: D_j=[3, 6, 8, 9, 10, 11] 2pos=[3, 6, 8, 9, 10, 11]
+      step 3: D_j=[6, 9, 11, 12, 13] 2pos=[6, 9, 11, 13]
+      step 4: D_j=[9, 10, 11, 12, 13] 2pos=[9, 10, 11, 13]
+   first ('fresh', 2): W=12121212121212 c=2 run=2 forced=12 matching=2 fresh@1 nested@1 greedy forward/oldest 2, forward/newest 2, reverse/oldest 2, reverse/newest 2, size/oldest 2, size/newest 2
+   first ('fresh', 3): W=12121212212122 c=3 run=2 forced=12 matching=2 fresh@1 nested@1 greedy forward/oldest 2, forward/newest 2, reverse/oldest 2, reverse/newest 2, size/oldest 2, size/newest 2
+   first ('kill', 2): W=12121212121212 c=2 run=2 forced=12 matching=2 fresh@1 nested@1 greedy forward/oldest 2, forward/newest 2, reverse/oldest 2, reverse/newest 2, size/oldest 2, size/newest 2
+      step 0: D_j=[1, 3, 4, 5, 6, 7, 8, 9, 11, 12, 13] 2pos=[1, 3, 5, 7, 9, 11, 13]
+      step 1: D_j=[1, 2, 3, 5, 6, 7, 10, 12, 13] 2pos=[1, 3, 5, 7, 13]
+   first ('kill', 3): W=12121212212122 c=3 run=2 forced=12 matching=2 fresh@1 nested@1 greedy forward/oldest 2, forward/newest 2, reverse/oldest 2, reverse/newest 2, size/oldest 2, size/newest 2
+      step 0: D_j=[1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 12, 13] 2pos=[1, 3, 5, 7, 8, 10, 12, 13]
+      step 1: D_j=[1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 12] 2pos=[1, 3, 5, 7, 8, 10, 12]
+   first ('nested', 2): W=12121212121212 c=2 run=2 forced=12 matching=2 fresh@1 nested@1 greedy forward/oldest 2, forward/newest 2, reverse/oldest 2, reverse/newest 2, size/oldest 2, size/newest 2
+   first ('nested', 3): W=12121212212122 c=3 run=2 forced=12 matching=2 fresh@1 nested@1 greedy forward/oldest 2, forward/newest 2, reverse/oldest 2, reverse/newest 2, size/oldest 2, size/newest 2
+   first ('order-fail', ('forward', 'newest'), 2): W=12212122122221 c=2 run=7 forced=2222222 matching=7 fresh@1 nested@1 greedy forward/oldest 7, forward/newest 6, reverse/oldest 7, reverse/newest 7, size/oldest 7, size/newest 7
+   first ('order-fail', ('forward', 'newest'), 3): W=12121222222212 c=3 run=5 forced=22121 matching=5 fresh@1 nested@1 greedy forward/oldest 5, forward/newest 4, reverse/oldest 5, reverse/newest 5, size/oldest 5, size/newest 5
+n=15 c=2: words 631 sat 631 fresh 94 kill 94 nested 55 min(m-r) 0; below-max forward/oldest 0, forward/newest 0, reverse/oldest 0, reverse/newest 0, size/oldest 0, size/newest 0; fail-on-sat forward/oldest 0, forward/newest 0, reverse/oldest 0, reverse/newest 0, size/oldest 0, size/newest 0
+n=15 c=3: words 653 sat 653 fresh 125 kill 125 nested 75 min(m-r) 0; below-max forward/oldest 0, forward/newest 0, reverse/oldest 0, reverse/newest 0, size/oldest 0, size/newest 0; fail-on-sat forward/oldest 0, forward/newest 0, reverse/oldest 0, reverse/newest 0, size/oldest 0, size/newest 0
+   first ('fresh', 2): W=121212121212221 c=2 run=3 forced=221 matching=3 fresh@1 nested@1 greedy forward/oldest 3, forward/newest 3, reverse/oldest 3, reverse/newest 3, size/oldest 3, size/newest 3
+   first ('fresh', 3): W=121212121221222 c=3 run=2 forced=22 matching=2 fresh@1 nested@1 greedy forward/oldest 2, forward/newest 2, reverse/oldest 2, reverse/newest 2, size/oldest 2, size/newest 2
+   first ('kill', 2): W=121212121212221 c=2 run=3 forced=221 matching=3 fresh@1 nested@1 greedy forward/oldest 3, forward/newest 3, reverse/oldest 3, reverse/newest 3, size/oldest 3, size/newest 3
+      step 0: D_j=[1, 3, 5, 7, 8, 9, 10, 11, 12, 13, 14] 2pos=[1, 3, 5, 7, 9, 11, 12, 13]
+      step 1: D_j=[1, 3, 4, 5, 6, 7, 12, 13, 14] 2pos=[1, 3, 5, 7, 12, 13]
+      step 2: D_j=[3, 4, 5, 6, 8, 10, 11, 12, 13, 14] 2pos=[3, 5, 11, 12, 13]
+   first ('kill', 3): W=121212121221222 c=3 run=2 forced=22 matching=2 fresh@1 nested@1 greedy forward/oldest 2, forward/newest 2, reverse/oldest 2, reverse/newest 2, size/oldest 2, size/newest 2
+      step 0: D_j=[1, 3, 4, 5, 9, 10, 11, 12, 13, 14] 2pos=[1, 3, 5, 9, 10, 12, 13, 14]
+      step 1: D_j=[1, 3, 6, 8, 9, 10, 11, 12, 13, 14] 2pos=[1, 3, 9, 10, 12, 13, 14]
+   first ('nested', 2): W=121212121212221 c=2 run=3 forced=221 matching=3 fresh@1 nested@1 greedy forward/oldest 3, forward/newest 3, reverse/oldest 3, reverse/newest 3, size/oldest 3, size/newest 3
+   first ('nested', 3): W=121212121221222 c=3 run=2 forced=22 matching=2 fresh@1 nested@1 greedy forward/oldest 2, forward/newest 2, reverse/oldest 2, reverse/newest 2, size/oldest 2, size/newest 2
+n=16 c=2: words 1008 sat 1008 fresh 204 kill 204 nested 137 min(m-r) 0; below-max forward/oldest 0, forward/newest 5, reverse/oldest 0, reverse/newest 0, size/oldest 0, size/newest 2; fail-on-sat forward/oldest 0, forward/newest 5, reverse/oldest 0, reverse/newest 0, size/oldest 0, size/newest 2
+n=16 c=3: words 1017 sat 1017 fresh 160 kill 160 nested 89 min(m-r) 0; below-max forward/oldest 0, forward/newest 0, reverse/oldest 0, reverse/newest 0, size/oldest 0, size/newest 0; fail-on-sat forward/oldest 0, forward/newest 0, reverse/oldest 0, reverse/newest 0, size/oldest 0, size/newest 0
+   first ('below-max', ('forward', 'newest'), 2): W=1212212122122122 c=2 run=10 forced=2221212222 matching=10 fresh@2 nested@4 greedy forward/oldest 10, forward/newest 7, reverse/oldest 10, reverse/newest 10, size/oldest 10, size/newest 9
+      step 0: D_j=[1, 2, 3, 4, 5, 6, 8, 10, 11, 12, 14, 15] 2pos=[1, 3, 4, 6, 8, 11, 12, 14, 15]
+      step 1: D_j=[3, 4, 5, 7, 8, 9, 10, 11, 13, 14, 15] 2pos=[3, 4, 8, 9, 11, 14, 15]
+      step 2: D_j=[4, 8, 9, 10, 12, 13, 15] 2pos=[4, 8, 9, 12, 15]
+      step 3: D_j=[6, 7, 8, 9, 11, 12, 14, 15] 2pos=[6, 8, 9, 11, 12, 14, 15]
+      step 4: D_j=[6, 7, 10, 11, 12, 14] 2pos=[6, 11, 12, 14]
+      step 5: D_j=[7, 8, 9, 10, 11, 12, 13, 14, 15] 2pos=[8, 9, 11, 12, 14, 15]
+      step 6: D_j=[6, 7, 8, 9, 10, 11, 12, 14, 15] 2pos=[6, 8, 9, 11, 12, 14, 15]
+      step 7: D_j=[6, 7, 8, 9, 10, 11, 12, 15] 2pos=[6, 8, 9, 11, 12, 15]
+      step 8: D_j=[9, 10, 14] 2pos=[9, 14]
+      step 9: D_j=[8, 9, 10, 13, 14, 15] 2pos=[8, 9, 14, 15]
+   first ('below-max', ('size', 'newest'), 2): W=1212212122122122 c=2 run=10 forced=2221212222 matching=10 fresh@2 nested@4 greedy forward/oldest 10, forward/newest 7, reverse/oldest 10, reverse/newest 10, size/oldest 10, size/newest 9
+      step 0: D_j=[1, 2, 3, 4, 5, 6, 8, 10, 11, 12, 14, 15] 2pos=[1, 3, 4, 6, 8, 11, 12, 14, 15]
+      step 1: D_j=[3, 4, 5, 7, 8, 9, 10, 11, 13, 14, 15] 2pos=[3, 4, 8, 9, 11, 14, 15]
+      step 2: D_j=[4, 8, 9, 10, 12, 13, 15] 2pos=[4, 8, 9, 12, 15]
+      step 3: D_j=[6, 7, 8, 9, 11, 12, 14, 15] 2pos=[6, 8, 9, 11, 12, 14, 15]
+      step 4: D_j=[6, 7, 10, 11, 12, 14] 2pos=[6, 11, 12, 14]
+      step 5: D_j=[7, 8, 9, 10, 11, 12, 13, 14, 15] 2pos=[8, 9, 11, 12, 14, 15]
+      step 6: D_j=[6, 7, 8, 9, 10, 11, 12, 14, 15] 2pos=[6, 8, 9, 11, 12, 14, 15]
+      step 7: D_j=[6, 7, 8, 9, 10, 11, 12, 15] 2pos=[6, 8, 9, 11, 12, 15]
+      step 8: D_j=[9, 10, 14] 2pos=[9, 14]
+      step 9: D_j=[8, 9, 10, 13, 14, 15] 2pos=[8, 9, 14, 15]
+   first ('fresh', 2): W=1212121212122222 c=2 run=5 forced=12121 matching=5 fresh@2 nested@3 greedy forward/oldest 5, forward/newest 5, reverse/oldest 5, reverse/newest 5, size/oldest 5, size/newest 5
+   first ('fresh', 3): W=1212121212121222 c=3 run=2 forced=22 matching=2 fresh@1 nested@1 greedy forward/oldest 2, forward/newest 2, reverse/oldest 2, reverse/newest 2, size/oldest 2, size/newest 2
+   first ('kill', 2): W=1212121212122222 c=2 run=5 forced=12121 matching=5 fresh@2 nested@3 greedy forward/oldest 5, forward/newest 5, reverse/oldest 5, reverse/newest 5, size/oldest 5, size/newest 5
+      step 0: D_j=[2, 4, 5, 6, 7, 8, 11, 12, 13, 15] 2pos=[5, 7, 11, 12, 13, 15]
+      step 1: D_j=[3, 4, 5, 8, 9, 10, 11, 12, 14, 15] 2pos=[3, 5, 9, 11, 12, 14, 15]
+      step 2: D_j=[3, 4, 5, 6, 7, 8, 9, 10, 11, 13, 14, 15] 2pos=[3, 5, 7, 9, 11, 13, 14, 15]
+      step 3: D_j=[3, 4, 7, 8, 9, 10, 11, 13] 2pos=[3, 7, 9, 11, 13]
+      step 4: D_j=[4, 5, 6, 7, 9, 10, 11, 12, 14, 15] 2pos=[5, 7, 9, 11, 12, 14, 15]
+   first ('kill', 3): W=1212121212121222 c=3 run=2 forced=22 matching=2 fresh@1 nested@1 greedy forward/oldest 2, forward/newest 2, reverse/oldest 2, reverse/newest 2, size/oldest 2, size/newest 2
+      step 0: D_j=[1, 2, 3, 5, 7, 8, 9, 10, 11, 12, 13, 14, 15] 2pos=[1, 3, 5, 7, 9, 11, 13, 14, 15]
+      step 1: D_j=[1, 2, 3, 4, 5, 6, 7, 8, 11, 12, 13, 14, 15] 2pos=[1, 3, 5, 7, 11, 13, 14, 15]
+   first ('nested', 2): W=1212121212122222 c=2 run=5 forced=12121 matching=5 fresh@2 nested@3 greedy forward/oldest 5, forward/newest 5, reverse/oldest 5, reverse/newest 5, size/oldest 5, size/newest 5
+   first ('nested', 3): W=1212121212121222 c=3 run=2 forced=22 matching=2 fresh@1 nested@1 greedy forward/oldest 2, forward/newest 2, reverse/oldest 2, reverse/newest 2, size/oldest 2, size/newest 2
+   first ('order-fail', ('forward', 'newest'), 2): W=1212212122122122 c=2 run=10 forced=2221212222 matching=10 fresh@2 nested@4 greedy forward/oldest 10, forward/newest 7, reverse/oldest 10, reverse/newest 10, size/oldest 10, size/newest 9
+   first ('order-fail', ('size', 'newest'), 2): W=1212212122122122 c=2 run=10 forced=2221212222 matching=10 fresh@2 nested@4 greedy forward/oldest 10, forward/newest 7, reverse/oldest 10, reverse/newest 10, size/oldest 10, size/newest 9
+n=17 c=2: words 1762 sat 1760 fresh 276 kill 274 nested 133 min(m-r) -2; below-max forward/oldest 2, forward/newest 7, reverse/oldest 0, reverse/newest 0, size/oldest 0, size/newest 1; fail-on-sat forward/oldest 0, forward/newest 5, reverse/oldest 0, reverse/newest 0, size/oldest 0, size/newest 0
+n=17 c=3: words 1530 sat 1530 fresh 239 kill 239 nested 100 min(m-r) 0; below-max forward/oldest 0, forward/newest 0, reverse/oldest 0, reverse/newest 0, size/oldest 0, size/newest 0; fail-on-sat forward/oldest 0, forward/newest 0, reverse/oldest 0, reverse/newest 0, size/oldest 0, size/newest 0
+   first ('below-max', ('forward', 'newest'), 2): W=12121221222212122 c=2 run=6 forced=122121 matching=6 fresh@2 nested@3 greedy forward/oldest 6, forward/newest 5, reverse/oldest 6, reverse/newest 6, size/oldest 6, size/newest 6
+      step 0: D_j=[3, 4, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15] 2pos=[3, 6, 8, 9, 10, 11, 13, 15]
+      step 1: D_j=[4, 5, 7, 9, 10, 11, 13, 14, 15, 16] 2pos=[5, 9, 10, 11, 13, 15, 16]
+      step 2: D_j=[3, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16] 2pos=[3, 6, 8, 9, 10, 11, 13, 15, 16]
+      step 3: D_j=[7, 8, 9, 11, 12, 13, 14, 16] 2pos=[8, 9, 11, 13, 16]
+      step 4: D_j=[12, 13, 15, 16] 2pos=[13, 15, 16]
+      step 5: D_j=[5, 6, 8, 9, 10, 12, 13, 14, 15, 16] 2pos=[5, 6, 8, 9, 10, 13, 15, 16]
+   first ('below-max', ('forward', 'oldest'), 2): W=12212121212121212 c=2 run=10 forced=2122122121 matching=8 fresh@2 nested@2 greedy forward/oldest 7, forward/newest 7, reverse/oldest 8, reverse/newest 8, size/oldest 8, size/newest 8
+      step 0: D_j=[5, 6, 7, 9, 10, 12, 13, 14, 15] 2pos=[6, 10, 12, 14]
+      step 1: D_j=[2, 4, 5, 6, 7, 8, 9, 12, 13, 14, 16] 2pos=[2, 4, 6, 8, 12, 14, 16]
+      step 2: D_j=[2, 4, 5, 6, 7, 8, 12, 13, 14, 15, 16] 2pos=[2, 4, 6, 8, 12, 14, 16]
+      step 3: D_j=[2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16] 2pos=[2, 4, 6, 8, 10, 12, 14, 16]
+      step 4: D_j=[2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16] 2pos=[2, 4, 6, 8, 10, 12, 14, 16]
+      step 5: D_j=[4, 5, 6, 7, 8, 9, 10, 11, 14, 15, 16] 2pos=[4, 6, 8, 10, 14, 16]
+      step 6: D_j=[4, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16] 2pos=[4, 6, 8, 10, 12, 14, 16]
+      step 7: D_j=[7, 8, 9, 10, 11, 13, 15] 2pos=[8, 10]
+      step 8: D_j=[6, 7, 8, 9, 10, 12, 14, 15] 2pos=[6, 8, 10, 12, 14]
+      step 9: D_j=[7, 8, 10, 11, 12, 13, 14, 15] 2pos=[8, 10, 12, 14]
+   first ('below-max', ('size', 'newest'), 2): W=22212121212121212 c=2 run=10 forced=2122122121 matching=9 fresh@2 nested@2 greedy forward/oldest 8, forward/newest 7, reverse/oldest 9, reverse/newest 9, size/oldest 9, size/newest 8
+      step 0: D_j=[1, 5, 6, 7, 9, 10, 12, 13, 14, 15] 2pos=[1, 6, 10, 12, 14]
+      step 1: D_j=[2, 4, 5, 6, 7, 8, 9, 12, 13, 14, 16] 2pos=[2, 4, 6, 8, 12, 14, 16]
+      step 2: D_j=[2, 4, 5, 6, 7, 8, 12, 13, 14, 15, 16] 2pos=[2, 4, 6, 8, 12, 14, 16]
+      step 3: D_j=[2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16] 2pos=[2, 4, 6, 8, 10, 12, 14, 16]
+      step 4: D_j=[2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16] 2pos=[2, 4, 6, 8, 10, 12, 14, 16]
+      step 5: D_j=[4, 5, 6, 7, 8, 9, 10, 11, 14, 15, 16] 2pos=[4, 6, 8, 10, 14, 16]
+      step 6: D_j=[4, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16] 2pos=[4, 6, 8, 10, 12, 14, 16]
+      step 7: D_j=[7, 8, 9, 10, 11, 13, 15] 2pos=[8, 10]
+      step 8: D_j=[6, 7, 8, 9, 10, 12, 14, 15] 2pos=[6, 8, 10, 12, 14]
+      step 9: D_j=[7, 8, 10, 11, 12, 13, 14, 15] 2pos=[8, 10, 12, 14]
+   first ('fresh', 2): W=12121212122121221 c=2 run=3 forced=222 matching=3 fresh@1 nested@1 greedy forward/oldest 3, forward/newest 3, reverse/oldest 3, reverse/newest 3, size/oldest 3, size/newest 3
+   first ('fresh', 3): W=12121212121212121 c=3 run=3 forced=212 matching=3 fresh@1 nested@1 greedy forward/oldest 3, forward/newest 3, reverse/oldest 3, reverse/newest 3, size/oldest 3, size/newest 3
+   first ('kill', 2): W=12121212122121221 c=2 run=3 forced=222 matching=3 fresh@1 nested@1 greedy forward/oldest 3, forward/newest 3, reverse/oldest 3, reverse/newest 3, size/oldest 3, size/newest 3
+      step 0: D_j=[1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16] 2pos=[1, 3, 5, 7, 9, 10, 12, 14, 15]
+      step 1: D_j=[3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 15, 16] 2pos=[3, 5, 7, 9, 10, 12, 15]
+      step 2: D_j=[3, 4, 5, 6, 7, 11, 13, 14, 15] 2pos=[3, 5, 7, 14, 15]
+   first ('kill', 3): W=12121212121212121 c=3 run=3 forced=212 matching=3 fresh@1 nested@1 greedy forward/oldest 3, forward/newest 3, reverse/oldest 3, reverse/newest 3, size/oldest 3, size/newest 3
+      step 0: D_j=[1, 2, 3, 4, 5, 6, 7, 8, 9, 11, 12, 13, 14, 15] 2pos=[1, 3, 5, 7, 9, 11, 13, 15]
+      step 1: D_j=[1, 4, 6, 7, 8, 10, 11, 13, 14, 15, 16] 2pos=[1, 7, 11, 13, 15]
+      step 2: D_j=[1, 2, 4, 5, 6, 7, 8, 10, 11, 13, 14, 15, 16] 2pos=[1, 5, 7, 11, 13, 15]
+   first ('nested', 2): W=12121212122121221 c=2 run=3 forced=222 matching=3 fresh@1 nested@1 greedy forward/oldest 3, forward/newest 3, reverse/oldest 3, reverse/newest 3, size/oldest 3, size/newest 3
+   first ('nested', 3): W=12121212121212121 c=3 run=3 forced=212 matching=3 fresh@1 nested@1 greedy forward/oldest 3, forward/newest 3, reverse/oldest 3, reverse/newest 3, size/oldest 3, size/newest 3
+   first ('order-fail', ('forward', 'newest'), 2): W=12121221222212122 c=2 run=6 forced=122121 matching=6 fresh@2 nested@3 greedy forward/oldest 6, forward/newest 5, reverse/oldest 6, reverse/newest 6, size/oldest 6, size/newest 6
+   first ('short', 2): W=12212121212121212 c=2 run=10 forced=2122122121 matching=8 fresh@2 nested@2 greedy forward/oldest 7, forward/newest 7, reverse/oldest 8, reverse/newest 8, size/oldest 8, size/newest 8
+      step 0: D_j=[5, 6, 7, 9, 10, 12, 13, 14, 15] 2pos=[6, 10, 12, 14]
+      step 1: D_j=[2, 4, 5, 6, 7, 8, 9, 12, 13, 14, 16] 2pos=[2, 4, 6, 8, 12, 14, 16]
+      step 2: D_j=[2, 4, 5, 6, 7, 8, 12, 13, 14, 15, 16] 2pos=[2, 4, 6, 8, 12, 14, 16]
+      step 3: D_j=[2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16] 2pos=[2, 4, 6, 8, 10, 12, 14, 16]
+      step 4: D_j=[2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16] 2pos=[2, 4, 6, 8, 10, 12, 14, 16]
+      step 5: D_j=[4, 5, 6, 7, 8, 9, 10, 11, 14, 15, 16] 2pos=[4, 6, 8, 10, 14, 16]
+      step 6: D_j=[4, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16] 2pos=[4, 6, 8, 10, 12, 14, 16]
+      step 7: D_j=[7, 8, 9, 10, 11, 13, 15] 2pos=[8, 10]
+      step 8: D_j=[6, 7, 8, 9, 10, 12, 14, 15] 2pos=[6, 8, 10, 12, 14]
+      step 9: D_j=[7, 8, 10, 11, 12, 13, 14, 15] 2pos=[8, 10, 12, 14]
+RESULT: ALL PASS

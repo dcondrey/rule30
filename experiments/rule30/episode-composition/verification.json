@@ -1,0 +1,150 @@
+{
+  "local_reverse_identities": 32,
+  "accepted_arbitrary_memory_reverse_scans": 87380,
+  "accepted_empty_reverse_scans": 4,
+  "spatial_split_scalar_checks": 145636,
+  "prescribed_tape_checks": 79502,
+  "temporal_composition_checks": 481394,
+  "endpoint_only_false_acceptances": 18811,
+  "endpoint_only_witness": {
+    "seed": "2",
+    "cut": 1,
+    "tape": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "guards": [
+      false,
+      false,
+      false,
+      true
+    ]
+  },
+  "exact_seed_census": 174762,
+  "successful_macros": 173478,
+  "phase_bound_episode_checks": 133546,
+  "census": [
+    {
+      "initial_length": 1,
+      "maximum_successful_macros": 2
+    },
+    {
+      "initial_length": 2,
+      "maximum_successful_macros": 1
+    },
+    {
+      "initial_length": 3,
+      "maximum_successful_macros": 3
+    },
+    {
+      "initial_length": 4,
+      "maximum_successful_macros": 3
+    },
+    {
+      "initial_length": 5,
+      "maximum_successful_macros": 7
+    },
+    {
+      "initial_length": 6,
+      "maximum_successful_macros": 7
+    },
+    {
+      "initial_length": 7,
+      "maximum_successful_macros": 10
+    },
+    {
+      "initial_length": 8,
+      "maximum_successful_macros": 9
+    },
+    {
+      "initial_length": 9,
+      "maximum_successful_macros": 13
+    }
+  ],
+  "reset_witness": {
+    "seed": "3000002",
+    "prior_tape": "001",
+    "prefix": "3210321",
+    "suffix": "032",
+    "actual": {
+      "scalar": 0,
+      "length": 1,
+      "onset_length": 10,
+      "reason": "death",
+      "prefix": "3031210",
+      "suffix": "0303"
+    },
+    "reset": {
+      "scalar": 0,
+      "length": 2,
+      "onset_length": 7,
+      "reason": "switch",
+      "prefix": "3210213",
+      "suffix": "03"
+    }
+  },
+  "equal_metadata_examples": [
+    {
+      "seed": "210123",
+      "post_first": "2132032",
+      "sector": 0,
+      "first_scalar": 1,
+      "next_episode": {
+        "scalar": 0,
+        "length": 1,
+        "onset_length": 7,
+        "reason": "switch",
+        "prefix": "2121030",
+        "suffix": "3"
+      }
+    },
+    {
+      "seed": "201200",
+      "post_first": "2102132",
+      "sector": 0,
+      "first_scalar": 1,
+      "next_episode": {
+        "scalar": 0,
+        "length": 2,
+        "onset_length": 7,
+        "reason": "death",
+        "prefix": "2121303",
+        "suffix": "03"
+      }
+    }
+  ],
+  "illustrated_itinerary": [
+    {
+      "scalar": 0,
+      "length": 2,
+      "onset_length": 7,
+      "reason": "switch",
+      "prefix": "3030303",
+      "suffix": "03"
+    },
+    {
+      "scalar": 1,
+      "length": 1,
+      "onset_length": 9,
+      "reason": "switch",
+      "prefix": "3210321",
+      "suffix": "032"
+    },
+    {
+      "scalar": 0,
+      "length": 1,
+      "onset_length": 10,
+      "reason": "death",
+      "prefix": "3031210",
+      "suffix": "0303"
+    }
+  ],
+  "source_sha256": {
+    "experiments/rule30/image-dfa/image_dfa.py": "ce1f09b2968b15ded0310d4266dfb809326804f0183064bdd298786083bfeecb",
+    "experiments/rule30/panel/cert33.py": "fc723bdceb17641934264d158c49952d89400e207312a11d9ab4007e63e4637f",
+    "experiments/rule30/episode-composition/episodes.py": "2b6c56a20dd1ea287f8ab64bc02be8ea45905cc6e7ed91954d44cbe72a62fb2e",
+    "experiments/rule30/episode-composition/verify.py": "c61aa2a26bab8fd36a3c0dae58be8c59a23ca85e3dcaa8937485f5e3ab7c1dc3"
+  }
+}

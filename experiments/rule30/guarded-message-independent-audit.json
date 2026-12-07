@@ -1,0 +1,1445 @@
+{
+  "schema": "rule30.guarded-message-independent-audit.v1",
+  "complete": true,
+  "scope": {
+    "bounded_exact_upper_certificates_verified": true,
+    "least_stepwise_envelope_proved": true,
+    "optimality_among_all_final_upper_bounds_claimed": false,
+    "fixed_depth_positivity_floor_proved": true,
+    "depth_uniform_positivity_floor_proved": false,
+    "unrestricted_repeat_rate_proved": false,
+    "period_two_excluded": false
+  },
+  "proof_obligations": {
+    "least_envelope": "min_j L_j u_j >= F iff every L_j u_j >= F, iff every u_j >= M_j F. Hence C(F)=min_j L_j M_j F is the pointwise least representable majorant.",
+    "stepwise_optimality": "C and T are monotone. Induction makes H_0=C(1_accept), H_(k+1)=C(T H_k) no larger than any sequence in this class satisfying those local domination inequalities.",
+    "shared_hidden_state": "Compute F(q)=SUM_x H(delta(q,x)) before maximizing over q in each projection fiber; forgotten coordinates are common to all four inputs.",
+    "all_guards_at_leaf": "The exact tape signature retains every chronological guard; bag coverage of every temporal pair makes C(1_accept)=1_accept.",
+    "positivity_floor": "If min H_t=m>0, monotonicity and T(1)=4 imply H_(t+s)>=4^s*m. The normalized sum at the two origins is at least m/4^t for every later original length.",
+    "exact_final_origin": "The last step may be contracted at the two actual origin states before closure: SUM_beta T(H_(r-2))(origin_beta) is a valid upper count and does not exceed the closed root.",
+    "exact_boundary_block": "More generally SUM_(beta,x_1,...,x_b) H_(r-1-b)(delta(...delta(origin_beta,x_1)...,x_b)) bounds the original count. Every path occurrence retains multiplicity. The verifier checks b<=3 using at most128 spatial prefix paths, with no full-original enumeration.",
+    "delayed_compression": "C T^b H <= (C T)^b H for every nonnegative H and b>=1; the grouping control exhibits strict inequality."
+  },
+  "grouping_counterexample": {
+    "depth": 3,
+    "guarded_tape": "000",
+    "bags": [
+      [
+        1
+      ],
+      [
+        2
+      ],
+      [
+        3
+      ]
+    ],
+    "sequential_column_cases": 512,
+    "records": [
+      {
+        "transfers": 1,
+        "exact_origin_sum": 0,
+        "greedy_origin_sum": 0,
+        "delayed_closure_origin_sum": 0,
+        "q0_greedy": 0,
+        "q0_delayed": 0
+      },
+      {
+        "transfers": 2,
+        "exact_origin_sum": 0,
+        "greedy_origin_sum": 0,
+        "delayed_closure_origin_sum": 0,
+        "q0_greedy": 1,
+        "q0_delayed": 0
+      },
+      {
+        "transfers": 3,
+        "exact_origin_sum": 0,
+        "greedy_origin_sum": 30,
+        "delayed_closure_origin_sum": 0,
+        "q0_greedy": 5,
+        "q0_delayed": 0
+      }
+    ],
+    "conclusion": "Greedy optimality is restricted to stepwise local majorization; delaying compression strictly improves this example."
+  },
+  "n8_r14_controls": [
+    {
+      "depth": 8,
+      "guarded_tape": "00001111",
+      "original_length": 14,
+      "retained_temporal_pairs": [
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ],
+        [
+          5
+        ],
+        [
+          6
+        ],
+        [
+          7
+        ],
+        [
+          8
+        ]
+      ],
+      "A0_retained_in_every_bag": true,
+      "steps": [
+        {
+          "spatial_transfers": 0,
+          "minimum": 0,
+          "maximum": 1,
+          "origin_sum": 0
+        },
+        {
+          "spatial_transfers": 1,
+          "minimum": 0,
+          "maximum": 2,
+          "origin_sum": 0
+        },
+        {
+          "spatial_transfers": 2,
+          "minimum": 0,
+          "maximum": 6,
+          "origin_sum": 0
+        },
+        {
+          "spatial_transfers": 3,
+          "minimum": 0,
+          "maximum": 20,
+          "origin_sum": 0
+        },
+        {
+          "spatial_transfers": 4,
+          "minimum": 0,
+          "maximum": 72,
+          "origin_sum": 0
+        },
+        {
+          "spatial_transfers": 5,
+          "minimum": 0,
+          "maximum": 268,
+          "origin_sum": 0
+        },
+        {
+          "spatial_transfers": 6,
+          "minimum": 0,
+          "maximum": 1038,
+          "origin_sum": 960
+        },
+        {
+          "spatial_transfers": 7,
+          "minimum": 0,
+          "maximum": 4080,
+          "origin_sum": 0
+        },
+        {
+          "spatial_transfers": 8,
+          "minimum": 15296,
+          "maximum": 16182,
+          "origin_sum": 30592
+        },
+        {
+          "spatial_transfers": 9,
+          "minimum": 61184,
+          "maximum": 64436,
+          "origin_sum": 122368
+        },
+        {
+          "spatial_transfers": 10,
+          "minimum": 254868,
+          "maximum": 257184,
+          "origin_sum": 509736
+        },
+        {
+          "spatial_transfers": 11,
+          "minimum": 1019472,
+          "maximum": 1027572,
+          "origin_sum": 2050918
+        },
+        {
+          "spatial_transfers": 12,
+          "minimum": 4101556,
+          "maximum": 4108026,
+          "origin_sum": 8203280
+        },
+        {
+          "spatial_transfers": 13,
+          "minimum": 16406392,
+          "maximum": 16427408,
+          "origin_sum": 32839186
+        }
+      ],
+      "root_after_final_closure": 32839186,
+      "root_with_exact_final_origin_contraction": 32822344,
+      "roots_with_exact_origin_boundary": {
+        "3": {
+          "upper_count": 32696448,
+          "compressed_spatial_transfers": 10,
+          "exact_boundary_paths_with_multiplicity": 128,
+          "distinct_boundary_states": 22
+        },
+        "2": {
+          "upper_count": 32768916,
+          "compressed_spatial_transfers": 11,
+          "exact_boundary_paths_with_multiplicity": 32,
+          "distinct_boundary_states": 10
+        },
+        "1": {
+          "upper_count": 32822344,
+          "compressed_spatial_transfers": 12,
+          "exact_boundary_paths_with_multiplicity": 8,
+          "distinct_boundary_states": 4
+        }
+      },
+      "first_positive_message": {
+        "transfers": 8,
+        "minimum": 15296,
+        "permanent_normalized_origin_floor": "239/1024"
+      }
+    },
+    {
+      "depth": 8,
+      "guarded_tape": "00001111",
+      "original_length": 14,
+      "retained_temporal_pairs": [
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          7,
+          8
+        ]
+      ],
+      "A0_retained_in_every_bag": true,
+      "steps": [
+        {
+          "spatial_transfers": 0,
+          "minimum": 0,
+          "maximum": 1,
+          "origin_sum": 0
+        },
+        {
+          "spatial_transfers": 1,
+          "minimum": 0,
+          "maximum": 2,
+          "origin_sum": 0
+        },
+        {
+          "spatial_transfers": 2,
+          "minimum": 0,
+          "maximum": 6,
+          "origin_sum": 0
+        },
+        {
+          "spatial_transfers": 3,
+          "minimum": 0,
+          "maximum": 14,
+          "origin_sum": 0
+        },
+        {
+          "spatial_transfers": 4,
+          "minimum": 0,
+          "maximum": 54,
+          "origin_sum": 0
+        },
+        {
+          "spatial_transfers": 5,
+          "minimum": 0,
+          "maximum": 134,
+          "origin_sum": 0
+        },
+        {
+          "spatial_transfers": 6,
+          "minimum": 0,
+          "maximum": 480,
+          "origin_sum": 0
+        },
+        {
+          "spatial_transfers": 7,
+          "minimum": 0,
+          "maximum": 1514,
+          "origin_sum": 0
+        },
+        {
+          "spatial_transfers": 8,
+          "minimum": 0,
+          "maximum": 5456,
+          "origin_sum": 0
+        },
+        {
+          "spatial_transfers": 9,
+          "minimum": 0,
+          "maximum": 17180,
+          "origin_sum": 0
+        },
+        {
+          "spatial_transfers": 10,
+          "minimum": 0,
+          "maximum": 64544,
+          "origin_sum": 45520
+        },
+        {
+          "spatial_transfers": 11,
+          "minimum": 0,
+          "maximum": 233194,
+          "origin_sum": 188640
+        },
+        {
+          "spatial_transfers": 12,
+          "minimum": 754560,
+          "maximum": 915758,
+          "origin_sum": 1551744
+        },
+        {
+          "spatial_transfers": 13,
+          "minimum": 3043890,
+          "maximum": 3455570,
+          "origin_sum": 6219076
+        }
+      ],
+      "root_after_final_closure": 6219076,
+      "root_with_exact_final_origin_contraction": 6185378,
+      "roots_with_exact_origin_boundary": {
+        "3": {
+          "upper_count": 2317242,
+          "compressed_spatial_transfers": 10,
+          "exact_boundary_paths_with_multiplicity": 128,
+          "distinct_boundary_states": 22
+        },
+        "2": {
+          "upper_count": 3833418,
+          "compressed_spatial_transfers": 11,
+          "exact_boundary_paths_with_multiplicity": 32,
+          "distinct_boundary_states": 10
+        },
+        "1": {
+          "upper_count": 6185378,
+          "compressed_spatial_transfers": 12,
+          "exact_boundary_paths_with_multiplicity": 8,
+          "distinct_boundary_states": 4
+        }
+      },
+      "first_positive_message": {
+        "transfers": 12,
+        "minimum": 754560,
+        "permanent_normalized_origin_floor": "5895/131072"
+      }
+    },
+    {
+      "depth": 8,
+      "guarded_tape": "00001111",
+      "original_length": 14,
+      "retained_temporal_pairs": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          2,
+          3,
+          4
+        ],
+        [
+          3,
+          4,
+          5
+        ],
+        [
+          4,
+          5,
+          6
+        ],
+        [
+          5,
+          6,
+          7
+        ],
+        [
+          6,
+          7,
+          8
+        ]
+      ],
+      "A0_retained_in_every_bag": true,
+      "steps": [
+        {
+          "spatial_transfers": 0,
+          "minimum": 0,
+          "maximum": 1,
+          "origin_sum": 0
+        },
+        {
+          "spatial_transfers": 1,
+          "minimum": 0,
+          "maximum": 2,
+          "origin_sum": 0
+        },
+        {
+          "spatial_transfers": 2,
+          "minimum": 0,
+          "maximum": 6,
+          "origin_sum": 0
+        },
+        {
+          "spatial_transfers": 3,
+          "minimum": 0,
+          "maximum": 14,
+          "origin_sum": 0
+        },
+        {
+          "spatial_transfers": 4,
+          "minimum": 0,
+          "maximum": 54,
+          "origin_sum": 0
+        },
+        {
+          "spatial_transfers": 5,
+          "minimum": 0,
+          "maximum": 134,
+          "origin_sum": 0
+        },
+        {
+          "spatial_transfers": 6,
+          "minimum": 0,
+          "maximum": 480,
+          "origin_sum": 0
+        },
+        {
+          "spatial_transfers": 7,
+          "minimum": 0,
+          "maximum": 1352,
+          "origin_sum": 0
+        },
+        {
+          "spatial_transfers": 8,
+          "minimum": 0,
+          "maximum": 4830,
+          "origin_sum": 0
+        },
+        {
+          "spatial_transfers": 9,
+          "minimum": 0,
+          "maximum": 13028,
+          "origin_sum": 0
+        },
+        {
+          "spatial_transfers": 10,
+          "minimum": 0,
+          "maximum": 47808,
+          "origin_sum": 0
+        },
+        {
+          "spatial_transfers": 11,
+          "minimum": 0,
+          "maximum": 135890,
+          "origin_sum": 0
+        },
+        {
+          "spatial_transfers": 12,
+          "minimum": 0,
+          "maximum": 503994,
+          "origin_sum": 141696
+        },
+        {
+          "spatial_transfers": 13,
+          "minimum": 0,
+          "maximum": 1528220,
+          "origin_sum": 1249176
+        }
+      ],
+      "root_after_final_closure": 1249176,
+      "root_with_exact_final_origin_contraction": 863808,
+      "roots_with_exact_origin_boundary": {
+        "3": {
+          "upper_count": 394128,
+          "compressed_spatial_transfers": 10,
+          "exact_boundary_paths_with_multiplicity": 128,
+          "distinct_boundary_states": 22
+        },
+        "2": {
+          "upper_count": 439704,
+          "compressed_spatial_transfers": 11,
+          "exact_boundary_paths_with_multiplicity": 32,
+          "distinct_boundary_states": 10
+        },
+        "1": {
+          "upper_count": 863808,
+          "compressed_spatial_transfers": 12,
+          "exact_boundary_paths_with_multiplicity": 8,
+          "distinct_boundary_states": 4
+        }
+      },
+      "first_positive_message": null
+    },
+    {
+      "depth": 8,
+      "guarded_tape": "00001111",
+      "original_length": 14,
+      "retained_temporal_pairs": [
+        [
+          1,
+          2,
+          3,
+          4
+        ],
+        [
+          2,
+          3,
+          4,
+          5
+        ],
+        [
+          3,
+          4,
+          5,
+          6
+        ],
+        [
+          4,
+          5,
+          6,
+          7
+        ],
+        [
+          5,
+          6,
+          7,
+          8
+        ]
+      ],
+      "A0_retained_in_every_bag": true,
+      "steps": [
+        {
+          "spatial_transfers": 0,
+          "minimum": 0,
+          "maximum": 1,
+          "origin_sum": 0
+        },
+        {
+          "spatial_transfers": 1,
+          "minimum": 0,
+          "maximum": 2,
+          "origin_sum": 0
+        },
+        {
+          "spatial_transfers": 2,
+          "minimum": 0,
+          "maximum": 6,
+          "origin_sum": 0
+        },
+        {
+          "spatial_transfers": 3,
+          "minimum": 0,
+          "maximum": 14,
+          "origin_sum": 0
+        },
+        {
+          "spatial_transfers": 4,
+          "minimum": 0,
+          "maximum": 54,
+          "origin_sum": 0
+        },
+        {
+          "spatial_transfers": 5,
+          "minimum": 0,
+          "maximum": 134,
+          "origin_sum": 0
+        },
+        {
+          "spatial_transfers": 6,
+          "minimum": 0,
+          "maximum": 480,
+          "origin_sum": 0
+        },
+        {
+          "spatial_transfers": 7,
+          "minimum": 0,
+          "maximum": 1352,
+          "origin_sum": 0
+        },
+        {
+          "spatial_transfers": 8,
+          "minimum": 0,
+          "maximum": 4830,
+          "origin_sum": 0
+        },
+        {
+          "spatial_transfers": 9,
+          "minimum": 0,
+          "maximum": 13028,
+          "origin_sum": 0
+        },
+        {
+          "spatial_transfers": 10,
+          "minimum": 0,
+          "maximum": 47808,
+          "origin_sum": 0
+        },
+        {
+          "spatial_transfers": 11,
+          "minimum": 0,
+          "maximum": 129734,
+          "origin_sum": 0
+        },
+        {
+          "spatial_transfers": 12,
+          "minimum": 0,
+          "maximum": 481422,
+          "origin_sum": 0
+        },
+        {
+          "spatial_transfers": 13,
+          "minimum": 0,
+          "maximum": 1346384,
+          "origin_sum": 216684
+        }
+      ],
+      "root_after_final_closure": 216684,
+      "root_with_exact_final_origin_contraction": 216684,
+      "roots_with_exact_origin_boundary": {
+        "3": {
+          "upper_count": 216684,
+          "compressed_spatial_transfers": 10,
+          "exact_boundary_paths_with_multiplicity": 128,
+          "distinct_boundary_states": 22
+        },
+        "2": {
+          "upper_count": 216684,
+          "compressed_spatial_transfers": 11,
+          "exact_boundary_paths_with_multiplicity": 32,
+          "distinct_boundary_states": 10
+        },
+        "1": {
+          "upper_count": 216684,
+          "compressed_spatial_transfers": 12,
+          "exact_boundary_paths_with_multiplicity": 8,
+          "distinct_boundary_states": 4
+        }
+      },
+      "first_positive_message": null
+    },
+    {
+      "depth": 8,
+      "guarded_tape": "00001111",
+      "original_length": 14,
+      "retained_temporal_pairs": [
+        [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        [
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        [
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        [
+          4,
+          5,
+          6,
+          7,
+          8
+        ]
+      ],
+      "A0_retained_in_every_bag": true,
+      "steps": [
+        {
+          "spatial_transfers": 0,
+          "minimum": 0,
+          "maximum": 1,
+          "origin_sum": 0
+        },
+        {
+          "spatial_transfers": 1,
+          "minimum": 0,
+          "maximum": 2,
+          "origin_sum": 0
+        },
+        {
+          "spatial_transfers": 2,
+          "minimum": 0,
+          "maximum": 6,
+          "origin_sum": 0
+        },
+        {
+          "spatial_transfers": 3,
+          "minimum": 0,
+          "maximum": 14,
+          "origin_sum": 0
+        },
+        {
+          "spatial_transfers": 4,
+          "minimum": 0,
+          "maximum": 54,
+          "origin_sum": 0
+        },
+        {
+          "spatial_transfers": 5,
+          "minimum": 0,
+          "maximum": 134,
+          "origin_sum": 0
+        },
+        {
+          "spatial_transfers": 6,
+          "minimum": 0,
+          "maximum": 480,
+          "origin_sum": 0
+        },
+        {
+          "spatial_transfers": 7,
+          "minimum": 0,
+          "maximum": 1352,
+          "origin_sum": 0
+        },
+        {
+          "spatial_transfers": 8,
+          "minimum": 0,
+          "maximum": 4830,
+          "origin_sum": 0
+        },
+        {
+          "spatial_transfers": 9,
+          "minimum": 0,
+          "maximum": 13028,
+          "origin_sum": 0
+        },
+        {
+          "spatial_transfers": 10,
+          "minimum": 0,
+          "maximum": 47808,
+          "origin_sum": 0
+        },
+        {
+          "spatial_transfers": 11,
+          "minimum": 0,
+          "maximum": 127898,
+          "origin_sum": 0
+        },
+        {
+          "spatial_transfers": 12,
+          "minimum": 0,
+          "maximum": 475914,
+          "origin_sum": 0
+        },
+        {
+          "spatial_transfers": 13,
+          "minimum": 0,
+          "maximum": 1292924,
+          "origin_sum": 196488
+        }
+      ],
+      "root_after_final_closure": 196488,
+      "root_with_exact_final_origin_contraction": 196488,
+      "roots_with_exact_origin_boundary": {
+        "3": {
+          "upper_count": 196488,
+          "compressed_spatial_transfers": 10,
+          "exact_boundary_paths_with_multiplicity": 128,
+          "distinct_boundary_states": 22
+        },
+        "2": {
+          "upper_count": 196488,
+          "compressed_spatial_transfers": 11,
+          "exact_boundary_paths_with_multiplicity": 32,
+          "distinct_boundary_states": 10
+        },
+        "1": {
+          "upper_count": 196488,
+          "compressed_spatial_transfers": 12,
+          "exact_boundary_paths_with_multiplicity": 8,
+          "distinct_boundary_states": 4
+        }
+      },
+      "first_positive_message": null
+    }
+  ],
+  "n9_r24_prefix_controls": [
+    {
+      "depth": 9,
+      "guarded_tape": "000111000",
+      "original_length": 24,
+      "retained_temporal_pairs": [
+        [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        [
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ]
+      ],
+      "A0_retained_in_every_bag": true,
+      "steps": [
+        {
+          "spatial_transfers": 0,
+          "minimum": 0,
+          "maximum": 1,
+          "origin_sum": 0
+        },
+        {
+          "spatial_transfers": 1,
+          "minimum": 0,
+          "maximum": 2,
+          "origin_sum": 0
+        },
+        {
+          "spatial_transfers": 2,
+          "minimum": 0,
+          "maximum": 6,
+          "origin_sum": 0
+        },
+        {
+          "spatial_transfers": 3,
+          "minimum": 0,
+          "maximum": 14,
+          "origin_sum": 0
+        },
+        {
+          "spatial_transfers": 4,
+          "minimum": 0,
+          "maximum": 54,
+          "origin_sum": 0
+        },
+        {
+          "spatial_transfers": 5,
+          "minimum": 0,
+          "maximum": 134,
+          "origin_sum": 0
+        },
+        {
+          "spatial_transfers": 6,
+          "minimum": 0,
+          "maximum": 480,
+          "origin_sum": 0
+        },
+        {
+          "spatial_transfers": 7,
+          "minimum": 0,
+          "maximum": 1244,
+          "origin_sum": 0
+        },
+        {
+          "spatial_transfers": 8,
+          "minimum": 0,
+          "maximum": 4506,
+          "origin_sum": 0
+        },
+        {
+          "spatial_transfers": 9,
+          "minimum": 0,
+          "maximum": 11624,
+          "origin_sum": 0
+        },
+        {
+          "spatial_transfers": 10,
+          "minimum": 0,
+          "maximum": 43056,
+          "origin_sum": 0
+        },
+        {
+          "spatial_transfers": 11,
+          "minimum": 0,
+          "maximum": 111914,
+          "origin_sum": 0
+        },
+        {
+          "spatial_transfers": 12,
+          "minimum": 0,
+          "maximum": 413814,
+          "origin_sum": 0
+        },
+        {
+          "spatial_transfers": 13,
+          "minimum": 0,
+          "maximum": 1079840,
+          "origin_sum": 0
+        },
+        {
+          "spatial_transfers": 14,
+          "minimum": 0,
+          "maximum": 3987402,
+          "origin_sum": 0
+        },
+        {
+          "spatial_transfers": 15,
+          "minimum": 0,
+          "maximum": 10400144,
+          "origin_sum": 0
+        },
+        {
+          "spatial_transfers": 16,
+          "minimum": 0,
+          "maximum": 38448144,
+          "origin_sum": 0
+        },
+        {
+          "spatial_transfers": 17,
+          "minimum": 0,
+          "maximum": 100284776,
+          "origin_sum": 292248
+        },
+        {
+          "spatial_transfers": 18,
+          "minimum": 0,
+          "maximum": 370801452,
+          "origin_sum": 1162512
+        },
+        {
+          "spatial_transfers": 19,
+          "minimum": 0,
+          "maximum": 968009942,
+          "origin_sum": 19939770
+        },
+        {
+          "spatial_transfers": 20,
+          "minimum": 0,
+          "maximum": 3580747350,
+          "origin_sum": 62766918
+        },
+        {
+          "spatial_transfers": 21,
+          "minimum": 0,
+          "maximum": 9360726728,
+          "origin_sum": 354472020
+        },
+        {
+          "spatial_transfers": 22,
+          "minimum": 0,
+          "maximum": 34637793858,
+          "origin_sum": 1305126594
+        },
+        {
+          "spatial_transfers": 23,
+          "minimum": 466919154,
+          "maximum": 91015338770,
+          "origin_sum": 5094846684
+        }
+      ],
+      "root_after_final_closure": 5094846684,
+      "root_with_exact_final_origin_contraction": 5094846684,
+      "roots_with_exact_origin_boundary": {
+        "3": {
+          "upper_count": 3741235704,
+          "compressed_spatial_transfers": 20,
+          "exact_boundary_paths_with_multiplicity": 128,
+          "distinct_boundary_states": 22
+        },
+        "2": {
+          "upper_count": 4503077388,
+          "compressed_spatial_transfers": 21,
+          "exact_boundary_paths_with_multiplicity": 32,
+          "distinct_boundary_states": 10
+        },
+        "1": {
+          "upper_count": 5094846684,
+          "compressed_spatial_transfers": 22,
+          "exact_boundary_paths_with_multiplicity": 8,
+          "distinct_boundary_states": 4
+        }
+      },
+      "first_positive_message": {
+        "transfers": 23,
+        "minimum": 466919154,
+        "permanent_normalized_origin_floor": "233459577/35184372088832"
+      }
+    },
+    {
+      "depth": 9,
+      "guarded_tape": "000111000",
+      "original_length": 24,
+      "retained_temporal_pairs": [
+        [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        [
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        [
+          1,
+          2,
+          3,
+          4,
+          7,
+          8,
+          9
+        ]
+      ],
+      "A0_retained_in_every_bag": true,
+      "steps": [
+        {
+          "spatial_transfers": 0,
+          "minimum": 0,
+          "maximum": 1,
+          "origin_sum": 0
+        },
+        {
+          "spatial_transfers": 1,
+          "minimum": 0,
+          "maximum": 2,
+          "origin_sum": 0
+        },
+        {
+          "spatial_transfers": 2,
+          "minimum": 0,
+          "maximum": 6,
+          "origin_sum": 0
+        },
+        {
+          "spatial_transfers": 3,
+          "minimum": 0,
+          "maximum": 14,
+          "origin_sum": 0
+        },
+        {
+          "spatial_transfers": 4,
+          "minimum": 0,
+          "maximum": 54,
+          "origin_sum": 0
+        },
+        {
+          "spatial_transfers": 5,
+          "minimum": 0,
+          "maximum": 134,
+          "origin_sum": 0
+        },
+        {
+          "spatial_transfers": 6,
+          "minimum": 0,
+          "maximum": 480,
+          "origin_sum": 0
+        },
+        {
+          "spatial_transfers": 7,
+          "minimum": 0,
+          "maximum": 1244,
+          "origin_sum": 0
+        },
+        {
+          "spatial_transfers": 8,
+          "minimum": 0,
+          "maximum": 4506,
+          "origin_sum": 0
+        },
+        {
+          "spatial_transfers": 9,
+          "minimum": 0,
+          "maximum": 11624,
+          "origin_sum": 0
+        },
+        {
+          "spatial_transfers": 10,
+          "minimum": 0,
+          "maximum": 43056,
+          "origin_sum": 0
+        },
+        {
+          "spatial_transfers": 11,
+          "minimum": 0,
+          "maximum": 111914,
+          "origin_sum": 0
+        },
+        {
+          "spatial_transfers": 12,
+          "minimum": 0,
+          "maximum": 413814,
+          "origin_sum": 0
+        },
+        {
+          "spatial_transfers": 13,
+          "minimum": 0,
+          "maximum": 1079840,
+          "origin_sum": 0
+        },
+        {
+          "spatial_transfers": 14,
+          "minimum": 0,
+          "maximum": 3987402,
+          "origin_sum": 0
+        },
+        {
+          "spatial_transfers": 15,
+          "minimum": 0,
+          "maximum": 10400144,
+          "origin_sum": 0
+        },
+        {
+          "spatial_transfers": 16,
+          "minimum": 0,
+          "maximum": 38448144,
+          "origin_sum": 0
+        },
+        {
+          "spatial_transfers": 17,
+          "minimum": 0,
+          "maximum": 100284776,
+          "origin_sum": 255312
+        },
+        {
+          "spatial_transfers": 18,
+          "minimum": 0,
+          "maximum": 370801452,
+          "origin_sum": 988200
+        },
+        {
+          "spatial_transfers": 19,
+          "minimum": 0,
+          "maximum": 967811654,
+          "origin_sum": 10611216
+        },
+        {
+          "spatial_transfers": 20,
+          "minimum": 0,
+          "maximum": 3578986086,
+          "origin_sum": 53516196
+        },
+        {
+          "spatial_transfers": 21,
+          "minimum": 0,
+          "maximum": 9354743744,
+          "origin_sum": 258736752
+        },
+        {
+          "spatial_transfers": 22,
+          "minimum": 0,
+          "maximum": 34612920378,
+          "origin_sum": 1067968728
+        },
+        {
+          "spatial_transfers": 23,
+          "minimum": 459320706,
+          "maximum": 90811830086,
+          "origin_sum": 4051343556
+        }
+      ],
+      "root_after_final_closure": 4051343556,
+      "root_with_exact_final_origin_contraction": 3952981782,
+      "roots_with_exact_origin_boundary": {
+        "3": {
+          "upper_count": 2705778216,
+          "compressed_spatial_transfers": 20,
+          "exact_boundary_paths_with_multiplicity": 128,
+          "distinct_boundary_states": 22
+        },
+        "2": {
+          "upper_count": 3548111298,
+          "compressed_spatial_transfers": 21,
+          "exact_boundary_paths_with_multiplicity": 32,
+          "distinct_boundary_states": 10
+        },
+        "1": {
+          "upper_count": 3952981782,
+          "compressed_spatial_transfers": 22,
+          "exact_boundary_paths_with_multiplicity": 8,
+          "distinct_boundary_states": 4
+        }
+      },
+      "first_positive_message": {
+        "transfers": 23,
+        "minimum": 459320706,
+        "permanent_normalized_origin_floor": "229660353/35184372088832"
+      }
+    },
+    {
+      "depth": 9,
+      "guarded_tape": "000111000",
+      "original_length": 24,
+      "retained_temporal_pairs": [
+        [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ]
+      ],
+      "A0_retained_in_every_bag": true,
+      "steps": [
+        {
+          "spatial_transfers": 0,
+          "minimum": 0,
+          "maximum": 1,
+          "origin_sum": 0
+        },
+        {
+          "spatial_transfers": 1,
+          "minimum": 0,
+          "maximum": 2,
+          "origin_sum": 0
+        },
+        {
+          "spatial_transfers": 2,
+          "minimum": 0,
+          "maximum": 6,
+          "origin_sum": 0
+        },
+        {
+          "spatial_transfers": 3,
+          "minimum": 0,
+          "maximum": 14,
+          "origin_sum": 0
+        },
+        {
+          "spatial_transfers": 4,
+          "minimum": 0,
+          "maximum": 54,
+          "origin_sum": 0
+        },
+        {
+          "spatial_transfers": 5,
+          "minimum": 0,
+          "maximum": 134,
+          "origin_sum": 0
+        },
+        {
+          "spatial_transfers": 6,
+          "minimum": 0,
+          "maximum": 480,
+          "origin_sum": 0
+        },
+        {
+          "spatial_transfers": 7,
+          "minimum": 0,
+          "maximum": 1244,
+          "origin_sum": 0
+        },
+        {
+          "spatial_transfers": 8,
+          "minimum": 0,
+          "maximum": 4506,
+          "origin_sum": 0
+        },
+        {
+          "spatial_transfers": 9,
+          "minimum": 0,
+          "maximum": 11624,
+          "origin_sum": 0
+        },
+        {
+          "spatial_transfers": 10,
+          "minimum": 0,
+          "maximum": 43056,
+          "origin_sum": 0
+        },
+        {
+          "spatial_transfers": 11,
+          "minimum": 0,
+          "maximum": 111914,
+          "origin_sum": 0
+        },
+        {
+          "spatial_transfers": 12,
+          "minimum": 0,
+          "maximum": 413814,
+          "origin_sum": 0
+        },
+        {
+          "spatial_transfers": 13,
+          "minimum": 0,
+          "maximum": 1079840,
+          "origin_sum": 0
+        },
+        {
+          "spatial_transfers": 14,
+          "minimum": 0,
+          "maximum": 3987402,
+          "origin_sum": 0
+        },
+        {
+          "spatial_transfers": 15,
+          "minimum": 0,
+          "maximum": 10400144,
+          "origin_sum": 0
+        },
+        {
+          "spatial_transfers": 16,
+          "minimum": 0,
+          "maximum": 38448144,
+          "origin_sum": 0
+        },
+        {
+          "spatial_transfers": 17,
+          "minimum": 0,
+          "maximum": 100284776,
+          "origin_sum": 648
+        },
+        {
+          "spatial_transfers": 18,
+          "minimum": 0,
+          "maximum": 370801452,
+          "origin_sum": 0
+        },
+        {
+          "spatial_transfers": 19,
+          "minimum": 0,
+          "maximum": 968001950,
+          "origin_sum": 1216944
+        },
+        {
+          "spatial_transfers": 20,
+          "minimum": 0,
+          "maximum": 3578239374,
+          "origin_sum": 16541496
+        },
+        {
+          "spatial_transfers": 21,
+          "minimum": 0,
+          "maximum": 9344799428,
+          "origin_sum": 54228204
+        },
+        {
+          "spatial_transfers": 22,
+          "minimum": 0,
+          "maximum": 34543937430,
+          "origin_sum": 233000388
+        },
+        {
+          "spatial_transfers": 23,
+          "minimum": 0,
+          "maximum": 90171575378,
+          "origin_sum": 951964326
+        }
+      ],
+      "root_after_final_closure": 951964326,
+      "root_with_exact_final_origin_contraction": 951964326,
+      "roots_with_exact_origin_boundary": {
+        "3": {
+          "upper_count": 895675266,
+          "compressed_spatial_transfers": 20,
+          "exact_boundary_paths_with_multiplicity": 128,
+          "distinct_boundary_states": 22
+        },
+        "2": {
+          "upper_count": 904166226,
+          "compressed_spatial_transfers": 21,
+          "exact_boundary_paths_with_multiplicity": 32,
+          "distinct_boundary_states": 10
+        },
+        "1": {
+          "upper_count": 951964326,
+          "compressed_spatial_transfers": 22,
+          "exact_boundary_paths_with_multiplicity": 8,
+          "distinct_boundary_states": 4
+        }
+      },
+      "first_positive_message": null
+    }
+  ],
+  "twenty_scalar_tape_application": {
+    "original_length": 24,
+    "full_tape": "00011100001111111100",
+    "repeats": 15,
+    "certified_guarded_prefix": "000111000",
+    "reason_prefix_upper_bound_applies": "C_24(full_tape) is a subset of C_24(prefix), with the same original length and every prefix guard preserved.",
+    "candidate_count_threshold": 4294967296,
+    "bridge_bound_after_final_closure": 4051343556,
+    "bridge_bound_with_exact_final_origin": 3952981782,
+    "contiguous_seven_bound_with_three_exact_boundary_steps": 3741235704,
+    "bridge_bound_with_three_exact_boundary_steps": 2705778216,
+    "interpretation": "Three exact boundary steps alone make contiguous width-seven bags satisfy the instance threshold; the separated bridge bag strengthens that certificate further.",
+    "full_history_exact_count_recomputed": false,
+    "prefix_exact_count_recomputed": false
+  },
+  "source_sha256": {
+    "guarded_message_independent_audit.py": "aaf67442573f0ed2a95910b7d26182fa42d1b7b3b1fe2d4c851ad546adcc1445",
+    "cumulative_history_transfer.py": "63fbc2090b863a47feca1f8e995ea2d2e88ebfd0b4029434f8b8cf1199edb1c2",
+    "constant_high_history_certificate.py": "20d69e1d0ca7c4ece9f52cc9af5c85a3fb09610c0d1e6f86b50ab977cc01d567"
+  }
+}

@@ -1,0 +1,39 @@
+control: replay of the published census
+  n=  7 got M2=  7 M3=  6  published (7, 6)  OK
+  n=  8 got M2=  6 M3=  7  published (6, 7)  OK
+  n=  9 got M2=  5 M3=  8  published (5, 8)  OK
+  n= 10 got M2=  9 M3=  9  published (9, 9)  OK
+  n= 11 got M2=  9 M3=  8  published (9, 8)  OK
+  n= 12 got M2=  9 M3= 11  published (9, 11)  OK
+  n= 13 got M2= 10 M3= 10  published (10, 10)  OK
+  n= 14 got M2= 11 M3= 11  published (11, 11)  OK
+  n= 15 got M2= 11 M3= 16  published (11, 16)  OK
+  n= 16 got M2= 14 M3= 14  published (14, 14)  OK
+  n= 17 got M2= 13 M3= 13  published (13, 13)  OK
+  n= 18 got M2= 17 M3= 18  published (17, 18)  OK
+  n= 19 got M2= 18 M3= 16  published (18, 16)  OK
+  n= 20 got M2= 16 M3= 17  published (16, 17)  OK
+  control PASS
+
+exact n=  7 c2=M7 W=1212212 | c3=M6 W=1112211 | max-n=+0 |     0.0s
+exact n=  8 c2=M6 W=12121211 | c3=M7 W=21222111 | max-n=-1 |     0.0s
+exact n=  9 c2=M5 W=211221121 | c3=M8 W=112212221 | max-n=-1 |     0.0s
+exact n= 10 c2=M9 W=1111111221 | c3=M9 W=1121121111 | max-n=-1 |     0.0s
+exact n= 11 c2=M9 W=12111112221 | c3=M8 W=12111212221 | max-n=-2 |     0.0s
+exact n= 12 c2=M9 W=111122211121 | c3=M11 W=121222211221 | max-n=-1 |     0.0s
+exact n= 13 c2=M10 W=1212112222111 | c3=M10 W=1122112122121 | max-n=-3 |     0.0s
+exact n= 14 c2=M11 W=11121222211121 | c3=M11 W=12111122112211 | max-n=-3 |     0.0s
+exact n= 15 c2=M11 W=111112122112111 | c3=M16 W=111212211212112 | max-n=+1 |     0.0s
+exact n= 16 c2=M14 W=1111111112121111 | c3=M14 W=1121221121211212 | max-n=-2 |     0.0s
+exact n= 17 c2=M13 W=11112211111211121 | c3=M13 W=11112212221211211 | max-n=-4 |     0.1s
+exact n= 18 c2=M17 W=111122121111112122 | c3=M18 W=212211212112122122 | max-n=+0 |     0.2s
+exact n= 19 c2=M18 W=1121221112221211221 | c3=M16 W=1212212122211221122 | max-n=-1 |     0.4s
+exact n= 20 c2=M16 W=11122111222121122121 | c3=M17 W=12122112212211111121 | max-n=-3 |     0.9s
+exact n= 21 c2=M16 W=111211212111212222212 | c3=M21 W=111111122212122111122 | max-n=+0 |     1.9s
+exact n= 22 c2=M18 W=1121221212122112222212 | c3=M19 W=1211121221212211112221 | max-n=-3 |     4.4s
+exact n= 23 c2=M19 W=11111111211221222122211 | c3=M17 W=11112122121221111222111 | max-n=-4 |     9.7s
+exact n= 24 c2=M21 W=111212212111222221221221 | c3=M23 W=112121222111222221222221 | max-n=-1 |    20.8s
+exact n= 25 c2=M20 W=1121221222221221222112221 | c3=M21 W=1112121111212222122222111 | max-n=-4 |    45.6s
+
+(BWH+) failures, M_c(n) >= n+2: 0
+rc=0

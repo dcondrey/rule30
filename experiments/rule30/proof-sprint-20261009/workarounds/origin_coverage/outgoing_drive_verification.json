@@ -1,0 +1,84 @@
+{
+  "verified": true,
+  "local_transfer_cones": 34816,
+  "prefix_potential_refutation": {
+    "edges": 2,
+    "tail_increment_sum": 26,
+    "combined_seeds": [
+      381,
+      983
+    ],
+    "scope": "Refutes fixed prefix offsets in the specified normalization inequality"
+  },
+  "birth_specialization": {
+    "birth_cones": 12,
+    "minimal_A0_birth_repetition_counterexample_seed": 14,
+    "actual_tail": 452,
+    "repeated_word_tail": 454
+  },
+  "complete_cascade_controls": [
+    {
+      "seed": "14",
+      "width": 3,
+      "singleton_origin": false,
+      "complete_right_rows": 65,
+      "complete_inner_rows": 80
+    },
+    {
+      "seed": "36",
+      "width": 3,
+      "singleton_origin": true,
+      "complete_right_rows": 65,
+      "complete_inner_rows": 80
+    },
+    {
+      "seed": "36",
+      "width": 7,
+      "singleton_origin": true,
+      "complete_right_rows": 65,
+      "complete_inner_rows": 80
+    },
+    {
+      "seed": "560606",
+      "width": 3,
+      "singleton_origin": true,
+      "complete_right_rows": 65,
+      "complete_inner_rows": 80
+    },
+    {
+      "seed": "560606",
+      "width": 7,
+      "singleton_origin": true,
+      "complete_right_rows": 65,
+      "complete_inner_rows": 80
+    }
+  ],
+  "negative_controls_rejected": 9,
+  "negative_controls": [
+    "changed outgoing phase",
+    "tail increase relabeled as descent",
+    "independent graph edges promoted to one orbit",
+    "first outgoing drive repeated without a proof",
+    "high tail truncated",
+    "evolving prefix defect discarded",
+    "changed complete singleton history",
+    "origin equations suppressed",
+    "finite control promoted to infinite compatibility"
+  ],
+  "all_onset_exclusion_proved": false,
+  "representatives_closed": [],
+  "scope": "Exact representation and negative results; no full-state rank",
+  "source_sha256": {
+    "experiments/rule30/proof-sprint-20261009/workarounds/origin_coverage/outgoing_drive.py": "237e23df0d7a45f3fe2c25b3e181fb34a523929e479e928f1c9283e3ba7be825",
+    "experiments/rule30/proof-sprint-20261009/workarounds/origin_coverage/verify_outgoing_drive.py": "a8d3f02daa1a36475e3915fd4f586342c4a3a310e2f28da63944ff1875e9f41c",
+    "experiments/rule30/proof-sprint-20261009/workarounds/origin_coverage/verify_coverage.py": "6fb4889892f3867c25a92ea2fb64da60b2b8d3c1ba9a11378571f1c926fec599",
+    "experiments/rule30/proof-sprint-20261009/workarounds/origin_coverage/verify_origin_defects.py": "3db125a3bf024a368b81cf746559586cb7561ab66f4d4926bcb1cceb98f7ba45",
+    "experiments/rule30/proof-sprint-20261009/workarounds/origin_coverage/origin_defects.py": "9c16e2d3edbe29555ea950d961b33b023319ebd39eb12b0ca9cc29ebc687a0ac",
+    "experiments/rule30/proof-sprint-20261009/workarounds/origin_coverage/finite_bridge.py": "422ac5b0ac3f56993c4cb73c4d13f3ae662a6667055fb54a727b3882d9397b34",
+    "experiments/rule30/proof-sprint-20261009/workarounds/origin_coverage/PREREGISTRATION.md": "d55e80c7a5ea291df9961a79874ffc9931d96c4a94d643f441b8861a85a2f659",
+    "experiments/rule30/proof-sprint-20261009/workarounds/origin_coverage/RESULTS.md": "b7a18119f9ab229c879fe9d73f1e4848c7946d22dc5f25f2124a008f0880492b"
+  },
+  "artifact_sha256": {
+    "outgoing_drive.json": "e84be7dc0ca2eaf4d09fbcc702353fed6004fb3ed4aee606e7f030130fb17491"
+  }
+}

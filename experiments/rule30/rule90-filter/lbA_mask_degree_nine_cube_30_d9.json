@@ -1,0 +1,163 @@
+{
+  "rule": 30,
+  "depth": 9,
+  "status": "sat",
+  "solver_seconds_limit": 60,
+  "z3_version": "5.1.0",
+  "scope": "Control replay of mask_degree_nine_cube.py: SAT means an eight-mask cube with odd output parity exists at depth nine for this rule (degree two refuted); UNSAT excludes only this witness class at this depth.",
+  "witnesses": [
+    {
+      "corner": 0,
+      "center": "0110010010",
+      "mask": "100010000",
+      "right_seed": "111110010",
+      "initial_left": "000110010",
+      "initial_ones": [
+        -8,
+        -5,
+        -4,
+        1,
+        2,
+        3,
+        4,
+        5,
+        8
+      ],
+      "value": 0,
+      "scalar_replay_rule": 30
+    },
+    {
+      "corner": 1,
+      "center": "0110010010",
+      "mask": "100110010",
+      "right_seed": "100101001",
+      "initial_left": "000000100",
+      "initial_ones": [
+        -7,
+        1,
+        4,
+        6,
+        9
+      ],
+      "value": 0,
+      "scalar_replay_rule": 30
+    },
+    {
+      "corner": 2,
+      "center": "0110010010",
+      "mask": "000110010",
+      "right_seed": "010001001",
+      "initial_left": "111111001",
+      "initial_ones": [
+        -9,
+        -6,
+        -5,
+        -4,
+        -3,
+        -2,
+        -1,
+        2,
+        6,
+        9
+      ],
+      "value": 1,
+      "scalar_replay_rule": 30
+    },
+    {
+      "corner": 3,
+      "center": "0110010010",
+      "mask": "000010000",
+      "right_seed": "000001001",
+      "initial_left": "111010010",
+      "initial_ones": [
+        -8,
+        -5,
+        -3,
+        -2,
+        -1,
+        6,
+        9
+      ],
+      "value": 0,
+      "scalar_replay_rule": 30
+    },
+    {
+      "corner": 4,
+      "center": "0110010010",
+      "mask": "100110000",
+      "right_seed": "100010010",
+      "initial_left": "000000111",
+      "initial_ones": [
+        -9,
+        -8,
+        -7,
+        1,
+        5,
+        8
+      ],
+      "value": 1,
+      "scalar_replay_rule": 30
+    },
+    {
+      "corner": 5,
+      "center": "0110010010",
+      "mask": "100010010",
+      "right_seed": "111100110",
+      "initial_left": "000110001",
+      "initial_ones": [
+        -9,
+        -5,
+        -4,
+        1,
+        2,
+        3,
+        4,
+        7,
+        8
+      ],
+      "value": 1,
+      "scalar_replay_rule": 30
+    },
+    {
+      "corner": 6,
+      "center": "0110010010",
+      "mask": "000010010",
+      "right_seed": "000000000",
+      "initial_left": "111010001",
+      "initial_ones": [
+        -9,
+        -5,
+        -3,
+        -2,
+        -1
+      ],
+      "value": 1,
+      "scalar_replay_rule": 30
+    },
+    {
+      "corner": 7,
+      "center": "0110010010",
+      "mask": "000110000",
+      "right_seed": "011101001",
+      "initial_left": "111111011",
+      "initial_ones": [
+        -9,
+        -8,
+        -6,
+        -5,
+        -4,
+        -3,
+        -2,
+        -1,
+        2,
+        3,
+        4,
+        6,
+        9
+      ],
+      "value": 1,
+      "scalar_replay_rule": 30
+    }
+  ],
+  "degree_two_refuted": true
+}

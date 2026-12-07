@@ -1,0 +1,337 @@
+{
+  "complete": true,
+  "scope": {
+    "all_depth_seed_lower_profiles_certified": true,
+    "uniform_repeat_bound_proved": false,
+    "original_frontiers_enumerated": false
+  },
+  "proof": "The Boolean core is the exact support of the canonical integer message. Every positive integer is at least one. Divide by4^B. The inverse-front theorem factors every larger-depth message into this core and one fixed tail. The complete inverse-memory return proves the alternating tail forever. The last core bag pins its whole window, so each added pin bag is equivalent to exactly its new tail pin. This proves the same profile lower bound at every n>=B+1.",
+  "records": [
+    {
+      "window_width": 2,
+      "seed_spatial_steps": 6,
+      "core_temporal_depth": 7,
+      "core_support_masks_hex": [
+        "0xffffffff",
+        "0xffffffff",
+        "0xff0ff00f",
+        "0xff0",
+        "0xf000000",
+        "0xc0"
+      ],
+      "normalized_lower_amplitude": "4^-6",
+      "inverse_output_through_return": [
+        0,
+        3,
+        0,
+        3,
+        0,
+        3,
+        0,
+        3,
+        0,
+        3,
+        0
+      ],
+      "inverse_memory_at_core_cut": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          1
+        ]
+      ],
+      "inverse_memory_two_layers_later": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          1
+        ]
+      ],
+      "inverse_memory_return_verified": true,
+      "core_last_pinned_window": [
+        3,
+        0
+      ],
+      "core_last_mask_hex": "0xc0",
+      "next_two_pin_masks_hex": [
+        "0x3000000",
+        "0xc0"
+      ],
+      "full_depth_32_proposed_seed_profile": [
+        "0xffffffff",
+        "0xffffffff",
+        "0xff0ff00f",
+        "0xff0",
+        "0xf000000",
+        "0xc0",
+        "0x3000000",
+        "0xc0",
+        "0x3000000",
+        "0xc0",
+        "0x3000000",
+        "0xc0",
+        "0x3000000",
+        "0xc0",
+        "0x3000000",
+        "0xc0",
+        "0x3000000",
+        "0xc0",
+        "0x3000000",
+        "0xc0",
+        "0x3000000",
+        "0xc0",
+        "0x3000000",
+        "0xc0",
+        "0x3000000",
+        "0xc0",
+        "0x3000000",
+        "0xc0",
+        "0x3000000",
+        "0xc0",
+        "0x3000000"
+      ],
+      "all_depth_base_lift_uses": "RESULTS-inverse-message-front.md section 3",
+      "all_temporal_depths_at_least": 7
+    },
+    {
+      "window_width": 3,
+      "seed_spatial_steps": 10,
+      "core_temporal_depth": 11,
+      "core_support_masks_hex": [
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffff0ff00fffffffffffffffffffff",
+        "0xf00fffff0fffff0f0000ff0ff00f0ff0",
+        "0xffff0fff",
+        "0xff000000000000000000000000",
+        "0x3000000",
+        "0xc0000000000000000000000000",
+        "0x3000000"
+      ],
+      "normalized_lower_amplitude": "4^-10",
+      "inverse_output_through_return": [
+        0,
+        3,
+        0,
+        3,
+        0,
+        3,
+        0,
+        3,
+        0,
+        3,
+        0,
+        3,
+        0,
+        3,
+        0
+      ],
+      "inverse_memory_at_core_cut": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          1
+        ]
+      ],
+      "inverse_memory_two_layers_later": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          1
+        ]
+      ],
+      "inverse_memory_return_verified": true,
+      "core_last_pinned_window": [
+        0,
+        3,
+        0
+      ],
+      "core_last_mask_hex": "0x3000000",
+      "next_two_pin_masks_hex": [
+        "0xc0000000000000000000000000",
+        "0x3000000"
+      ],
+      "full_depth_32_proposed_seed_profile": [
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffff0ff00fffffffffffffffffffff",
+        "0xf00fffff0fffff0f0000ff0ff00f0ff0",
+        "0xffff0fff",
+        "0xff000000000000000000000000",
+        "0x3000000",
+        "0xc0000000000000000000000000",
+        "0x3000000",
+        "0xc0000000000000000000000000",
+        "0x3000000",
+        "0xc0000000000000000000000000",
+        "0x3000000",
+        "0xc0000000000000000000000000",
+        "0x3000000",
+        "0xc0000000000000000000000000",
+        "0x3000000",
+        "0xc0000000000000000000000000",
+        "0x3000000",
+        "0xc0000000000000000000000000",
+        "0x3000000",
+        "0xc0000000000000000000000000",
+        "0x3000000",
+        "0xc0000000000000000000000000",
+        "0x3000000",
+        "0xc0000000000000000000000000",
+        "0x3000000",
+        "0xc0000000000000000000000000",
+        "0x3000000",
+        "0xc0000000000000000000000000"
+      ],
+      "all_depth_base_lift_uses": "RESULTS-inverse-message-front.md section 3",
+      "all_temporal_depths_at_least": 11
+    }
+  ],
+  "seconds": 0.018105833005392924,
+  "sha256": {
+    "experiments/rule30/message_wave_seed.py": "64b9ee35b8d39a598eb1e1ecd3b35e2356abcda6c9647570793fa13cfb7b8704",
+    "experiments/rule30/message_channel_dp.py": "f5a2ec734bcaf08362814fdd4cdee31eb08cc3ffe2276f843f8c13c22fa2f403",
+    "experiments/rule30/message-channel-dp.json": "46d5a6ef2392178018afe6721df706567d101a6825ad81dac411ea4731f32600",
+    "docs/rule30/RESULTS-inverse-message-front.md": "1230c8d0b4a62f315115aec1830880846723df1ca3472ef9d3d236be4504a933"
+  }
+}

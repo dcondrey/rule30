@@ -1,0 +1,18 @@
+A: experiments/rule30/p1-period2-invariant/forward-boundary/right_seed_margin.json
+B: experiments/rule30/p1-period2-invariant/crosscheck/right-seed-margin/rcheck.json
+A.M=4096 A.WIDTH=16  B.gate pass=True n=100
+== Comparison 1: Z at M=512, all 65536 seeds ==
+agree     65536
+disagree  0
+
+== Comparison 2: Z, a, p, Z_tail at M=4096, B.M4096 seeds vs A.per_seed and A.top ==
+seeds in B.M4096  200
+agree     200
+disagree  0
+per-field disagreements vs A.per_seed: {'Z': 0, 'a': 0, 'p': 0, 'Z_tail': 0}
+per-field disagreements vs A.top:      {'z': 0, 'a': 0, 'p': 0}
+B.M4096 seeds absent from A.top: 0 []
+A.top seeds absent from B.M4096: 0 []
+
+SUMMARY agree_512=65536 disagree_512=0 agree_4096=200 disagree_4096=0
+VERDICT AGREE

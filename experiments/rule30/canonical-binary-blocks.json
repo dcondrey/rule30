@@ -1,0 +1,522 @@
+{
+  "schema": "rule30.canonical-binary-blocks.v1",
+  "complete": true,
+  "scope": {
+    "all_nonnegative_block_counts_proved": true,
+    "irreducibility_proved": true,
+    "distinct_guarded_two_step_fibers_proved": true,
+    "later_survival_asserted": false,
+    "repeat_rate_proved": false,
+    "period_two_excluded": false
+  },
+  "original_language": "32001 {00000,10001}^m",
+  "parameter": "every integer m >= 0",
+  "original_length": "5+5m",
+  "distinct_originals_and_two_step_fibers": "2^m",
+  "first_two_guarded_scalars": "01",
+  "common_normal_state": [
+    [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    0
+  ],
+  "second_image_formula": "32100 phi(b_1)...phi(b_m) 32",
+  "phi": {
+    "0": "00000",
+    "1": "32100"
+  },
+  "proof": [
+    "The legal prefix and each block follow accepted normal transitions and end at the same state.",
+    "Concatenation therefore gives an irreducible original for every binary block word.",
+    "Both bulk terminal pairs are zero, so the actual first two guarded scalars are 01.",
+    "The second output blocks have equal length and differ, so the second images decode every binary choice uniquely.",
+    "Consequently all 2^m originals belong to distinct E_2 fibers at the same original length."
+  ],
+  "local_paths": [
+    {
+      "role": "prefix",
+      "word": "32001",
+      "first_bulk_output": "30310",
+      "second_bulk_output": "32100",
+      "first_exit_memory": [
+        0,
+        0,
+        0
+      ],
+      "second_exit_memory": [
+        0,
+        0,
+        0
+      ],
+      "normal_automaton_path": [
+        {
+          "before": [
+            [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            0
+          ],
+          "input": 3,
+          "second_output": 3,
+          "after": [
+            [
+              1,
+              1,
+              1,
+              1,
+              1
+            ],
+            0
+          ]
+        },
+        {
+          "before": [
+            [
+              1,
+              1,
+              1,
+              1,
+              1
+            ],
+            0
+          ],
+          "input": 2,
+          "second_output": 2,
+          "after": [
+            [
+              1,
+              0,
+              0,
+              1,
+              0
+            ],
+            0
+          ]
+        },
+        {
+          "before": [
+            [
+              1,
+              0,
+              0,
+              1,
+              0
+            ],
+            0
+          ],
+          "input": 0,
+          "second_output": 1,
+          "after": [
+            [
+              0,
+              1,
+              1,
+              0,
+              1
+            ],
+            0
+          ]
+        },
+        {
+          "before": [
+            [
+              0,
+              1,
+              1,
+              0,
+              1
+            ],
+            0
+          ],
+          "input": 0,
+          "second_output": 0,
+          "after": [
+            [
+              0,
+              0,
+              1,
+              0,
+              0
+            ],
+            0
+          ]
+        },
+        {
+          "before": [
+            [
+              0,
+              0,
+              1,
+              0,
+              0
+            ],
+            0
+          ],
+          "input": 1,
+          "second_output": 0,
+          "after": [
+            [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "role": "block_0",
+      "word": "00000",
+      "first_bulk_output": "00000",
+      "second_bulk_output": "00000",
+      "first_exit_memory": [
+        0,
+        0,
+        0
+      ],
+      "second_exit_memory": [
+        0,
+        0,
+        0
+      ],
+      "normal_automaton_path": [
+        {
+          "before": [
+            [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            0
+          ],
+          "input": 0,
+          "second_output": 0,
+          "after": [
+            [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            0
+          ]
+        },
+        {
+          "before": [
+            [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            0
+          ],
+          "input": 0,
+          "second_output": 0,
+          "after": [
+            [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            0
+          ]
+        },
+        {
+          "before": [
+            [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            0
+          ],
+          "input": 0,
+          "second_output": 0,
+          "after": [
+            [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            0
+          ]
+        },
+        {
+          "before": [
+            [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            0
+          ],
+          "input": 0,
+          "second_output": 0,
+          "after": [
+            [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            0
+          ]
+        },
+        {
+          "before": [
+            [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            0
+          ],
+          "input": 0,
+          "second_output": 0,
+          "after": [
+            [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "role": "block_1",
+      "word": "10001",
+      "first_bulk_output": "31310",
+      "second_bulk_output": "32100",
+      "first_exit_memory": [
+        0,
+        0,
+        0
+      ],
+      "second_exit_memory": [
+        0,
+        0,
+        0
+      ],
+      "normal_automaton_path": [
+        {
+          "before": [
+            [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            0
+          ],
+          "input": 1,
+          "second_output": 3,
+          "after": [
+            [
+              0,
+              1,
+              1,
+              1,
+              1
+            ],
+            0
+          ]
+        },
+        {
+          "before": [
+            [
+              0,
+              1,
+              1,
+              1,
+              1
+            ],
+            0
+          ],
+          "input": 0,
+          "second_output": 2,
+          "after": [
+            [
+              0,
+              0,
+              1,
+              1,
+              0
+            ],
+            0
+          ]
+        },
+        {
+          "before": [
+            [
+              0,
+              0,
+              1,
+              1,
+              0
+            ],
+            0
+          ],
+          "input": 0,
+          "second_output": 1,
+          "after": [
+            [
+              0,
+              1,
+              1,
+              0,
+              1
+            ],
+            0
+          ]
+        },
+        {
+          "before": [
+            [
+              0,
+              1,
+              1,
+              0,
+              1
+            ],
+            0
+          ],
+          "input": 0,
+          "second_output": 0,
+          "after": [
+            [
+              0,
+              0,
+              1,
+              0,
+              0
+            ],
+            0
+          ]
+        },
+        {
+          "before": [
+            [
+              0,
+              0,
+              1,
+              0,
+              0
+            ],
+            0
+          ],
+          "input": 1,
+          "second_output": 0,
+          "after": [
+            [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            0
+          ]
+        }
+      ]
+    }
+  ],
+  "independent_guarded_controls": [
+    {
+      "binary_choices": [],
+      "original": "32001",
+      "guarded_tape": "01",
+      "second_image": "3210032"
+    },
+    {
+      "binary_choices": [
+        0
+      ],
+      "original": "3200100000",
+      "guarded_tape": "01",
+      "second_image": "321000000032"
+    },
+    {
+      "binary_choices": [
+        1
+      ],
+      "original": "3200110001",
+      "guarded_tape": "01",
+      "second_image": "321003210032"
+    },
+    {
+      "binary_choices": [
+        0,
+        0
+      ],
+      "original": "320010000000000",
+      "guarded_tape": "01",
+      "second_image": "32100000000000032"
+    },
+    {
+      "binary_choices": [
+        0,
+        1
+      ],
+      "original": "320010000010001",
+      "guarded_tape": "01",
+      "second_image": "32100000003210032"
+    },
+    {
+      "binary_choices": [
+        1,
+        0
+      ],
+      "original": "320011000100000",
+      "guarded_tape": "01",
+      "second_image": "32100321000000032"
+    },
+    {
+      "binary_choices": [
+        1,
+        1
+      ],
+      "original": "320011000110001",
+      "guarded_tape": "01",
+      "second_image": "32100321003210032"
+    }
+  ],
+  "source_sha256": {
+    "canonical_binary_blocks.py": "d2d33cacd3b8127a2e7777c0cd76993bcdf413606aed2069c2cb70c3573b983a",
+    "panel/cert33.py": "fc723bdceb17641934264d158c49952d89400e207312a11d9ab4007e63e4637f",
+    "aperiodic_mortality_audit.py": "957317a0548dbcae9f55ed4a033cda0044be4d654517027019316ce634d2d5e4",
+    "canonical_ancestry_certificate.py": "11485ffe3dcf9cb9b9a31839e9ad539e1d3d883f89e7bf7b2c1a31a9da1f9563",
+    "lower_multiplicity_certificate.py": "eeca86e26866dbe771a0f1c1eb7820d074fb2d8a5d2d62c108cf3d907c8725a4"
+  }
+}

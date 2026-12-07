@@ -1,0 +1,28 @@
+prefix L | right period (pure) | left eventual period, preperiod
+1 1 1 0
+4 4 2 2
+8 32 2 2
+16 128 4 13
+24 256 4 25
+32 4096 8 34
+inverse of 64-cell prefix map, 1024 transitions, failures: 0
+log2 Q_j, j=0..40: 0 1 1 2 3 3 4 5 5 6 6 6 6 6 6 7 8 8 8 8 8 8 8 8 9 10 10 11 11 12 12 12 12 12 13 13 14 15 15 16 16
+prefix period doubles or stays (P_j in {P_j-1, 2 P_j-1}): True
+center reads with t >= Q_t, t=0..40: [2]
+Nersissian bound Q_j >= floor((j+1)/2)+1 on j=0..40: True
+center black 16525/32768 = 50.4303%
+H | t with X_t(x)=0 for |x|<=H-1 | iid expectation T/2^(2H-1)
+1 16243 16384.0
+2 3992 4096.0
+3 1007 1024.0
+4 238 256.0
+5 51 64.0
+6 8 16.0
+7 2 4.0
+8 0 1.0
+records (generation, height, base width): [(2, 1, 1), (6, 2, 3), (86, 3, 5), (156, 5, 9), (442, 6, 11), (5808, 7, 13)]
+longest temporal white run of the center below T: 19
+duration law R(t) = first reference mismatch, white generations: (16240, 0)
+max A(t) over d = 2 generations (A = R - 1), generation: (18, 32198)
+temporal white-run records (start, length, first right black d): [(2, 1, 2), (6, 2, 3), (10, 3, 1), (43, 4, 2), (86, 5, 3), (117, 7, 2), (292, 10, 3), (1269, 12, 4), (11109, 14, 2), (26216, 15, 2), (32198, 19, 2)]
+spectral peak / T = 8.869; iid controls with a stronger peak: 928/1000

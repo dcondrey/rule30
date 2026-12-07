@@ -1,0 +1,72 @@
+{
+  "evidence": "C independent full-residue gate projection and existential CNF checks",
+  "small": {
+    "cores": 128,
+    "models": 4352,
+    "accepted": 2039,
+    "rejected": 2313,
+    "full_residue_states": 48764,
+    "scaled_prefix_states": 1192,
+    "concrete_gate_tuples": 34552,
+    "variables": 1615,
+    "clauses": 7539,
+    "encoding": {
+      "depth": 3,
+      "prefix_states": 10,
+      "symbolic_gates": 420,
+      "added_variables": 948,
+      "added_clauses": 7448
+    },
+    "sampling": "All128 padded N2 cores; two exact ethers and16 one-bit mutations per ether."
+  },
+  "rule90": {
+    "full_core_states": 5,
+    "lookup_period": 40,
+    "spatial": 8,
+    "depth": 3,
+    "full_residue_states": 555,
+    "scaled_prefix_states": 25,
+    "exact_gate_tuples": 415,
+    "existential_CNF_accepted": true,
+    "encoding": {
+      "depth": 3,
+      "prefix_states": 25,
+      "symbolic_gates": 1050,
+      "added_variables": 3600,
+      "added_clauses": 48410
+    }
+  },
+  "unchanged_rule90_control": [
+    {
+      "T": 2,
+      "L90_bijective": true,
+      "max_col_m1_period": 2,
+      "V": "00",
+      "spatial_period": 6,
+      "torus_ok": true,
+      "msg": "ok",
+      "col_m1": "10"
+    },
+    {
+      "T": 4,
+      "L90_bijective": true,
+      "max_col_m1_period": 4,
+      "V": "1000",
+      "spatial_period": 12,
+      "torus_ok": true,
+      "msg": "ok",
+      "col_m1": "0010"
+    },
+    {
+      "T": 6,
+      "L90_bijective": true,
+      "max_col_m1_period": 6,
+      "V": "100000",
+      "spatial_period": 30,
+      "torus_ok": true,
+      "msg": "ok",
+      "col_m1": "001010"
+    }
+  ],
+  "scope": "Necessary bounded suffix gates only; no complete all-coordinate or R1 claim."
+}

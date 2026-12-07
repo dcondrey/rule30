@@ -1,0 +1,49 @@
+{
+  "schema": "rule30.nist-uniformity-null.v1",
+  "block_bits": 10000,
+  "bins": 10,
+  "exact_bin_weights_fair_coin": [
+    0.09893809183279847,
+    0.09811008786566654,
+    0.1059615810082281,
+    0.09231641892161596,
+    0.10753357257551917,
+    0.09325438108625145,
+    0.10042445168670906,
+    0.10605027431176259,
+    0.09397841014157082,
+    0.10343273056987774
+  ],
+  "max_abs_deviation_from_0.1": 0.007683581078384044,
+  "per_block_excess_chi2": 0.0028636453548740873,
+  "chi2_threshold_at_P_T_1e-4_9df": 33.719948438964636,
+  "crossover_K": 8632.335843155255,
+  "rows": [
+    {
+      "K": 100,
+      "expected_chi2_perfect_coin": 9.286364535487408,
+      "rejects_a_perfect_coin": false
+    },
+    {
+      "K": 1000,
+      "expected_chi2_perfect_coin": 11.863645354874087,
+      "rejects_a_perfect_coin": false
+    },
+    {
+      "K": 10000,
+      "expected_chi2_perfect_coin": 37.636453548740874,
+      "rejects_a_perfect_coin": true
+    },
+    {
+      "K": 100000,
+      "expected_chi2_perfect_coin": 295.3645354874087,
+      "rejects_a_perfect_coin": true
+    },
+    {
+      "K": 1000000,
+      "expected_chi2_perfect_coin": 2872.6453548740874,
+      "rejects_a_perfect_coin": true
+    }
+  ],
+  "reading": "The monobit p-value on a 10^4-bit block is a function of a lattice-valued statistic, so its 10-bin law is fixed and unequal. E[chi2] = K*slope + 9 against a threshold that does not move with K, so NIST's uniformity meta-test rejects a perfect coin for every K above the crossover. The pass proportion is unaffected and remains the sound half of the protocol."
+}

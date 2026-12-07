@@ -1,0 +1,2256 @@
+{
+  "evidence": "C exact six return languages; U countability implication at each certified time",
+  "source_blocks": [
+    "010",
+    "100"
+  ],
+  "microtimes": [
+    2,
+    4,
+    6,
+    8,
+    10,
+    12
+  ],
+  "records": [
+    {
+      "microtime": 2,
+      "data_window_width": 3,
+      "input_block_offsets": [
+        -1,
+        1
+      ],
+      "assignments": 8,
+      "allowed_window_count": 4,
+      "allowed_windows": [
+        {
+          "data": "010",
+          "source": 2,
+          "target": 1,
+          "output_data": 1
+        },
+        {
+          "data": "011",
+          "source": 2,
+          "target": 3,
+          "output_data": 1
+        },
+        {
+          "data": "100",
+          "source": 1,
+          "target": 0,
+          "output_data": 1
+        },
+        {
+          "data": "101",
+          "source": 1,
+          "target": 2,
+          "output_data": 1
+        }
+      ],
+      "recurrent_components": [
+        {
+          "vertices": [
+            1,
+            2
+          ],
+          "edges": [
+            [
+              2,
+              1
+            ],
+            [
+              1,
+              2
+            ]
+          ],
+          "periodic_data": "10"
+        }
+      ],
+      "recurrent_vertices": 2,
+      "recurrent_edges": 2,
+      "every_recurrent_component_is_a_simple_cycle": true,
+      "frozen_forward_cells": 64
+    },
+    {
+      "microtime": 4,
+      "data_window_width": 5,
+      "input_block_offsets": [
+        -2,
+        2
+      ],
+      "assignments": 32,
+      "allowed_window_count": 0,
+      "allowed_windows": [],
+      "recurrent_components": [],
+      "recurrent_vertices": 0,
+      "recurrent_edges": 0,
+      "every_recurrent_component_is_a_simple_cycle": true,
+      "frozen_forward_cells": 768
+    },
+    {
+      "microtime": 6,
+      "data_window_width": 5,
+      "input_block_offsets": [
+        -2,
+        2
+      ],
+      "assignments": 32,
+      "allowed_window_count": 14,
+      "allowed_windows": [
+        {
+          "data": "00010",
+          "source": 8,
+          "target": 4,
+          "output_data": 1
+        },
+        {
+          "data": "00011",
+          "source": 8,
+          "target": 12,
+          "output_data": 1
+        },
+        {
+          "data": "00110",
+          "source": 12,
+          "target": 6,
+          "output_data": 1
+        },
+        {
+          "data": "00111",
+          "source": 12,
+          "target": 14,
+          "output_data": 1
+        },
+        {
+          "data": "01100",
+          "source": 6,
+          "target": 3,
+          "output_data": 0
+        },
+        {
+          "data": "01101",
+          "source": 6,
+          "target": 11,
+          "output_data": 0
+        },
+        {
+          "data": "01111",
+          "source": 14,
+          "target": 15,
+          "output_data": 0
+        },
+        {
+          "data": "10000",
+          "source": 1,
+          "target": 0,
+          "output_data": 0
+        },
+        {
+          "data": "10010",
+          "source": 9,
+          "target": 4,
+          "output_data": 0
+        },
+        {
+          "data": "10011",
+          "source": 9,
+          "target": 12,
+          "output_data": 0
+        },
+        {
+          "data": "11000",
+          "source": 3,
+          "target": 1,
+          "output_data": 1
+        },
+        {
+          "data": "11001",
+          "source": 3,
+          "target": 9,
+          "output_data": 1
+        },
+        {
+          "data": "11100",
+          "source": 7,
+          "target": 3,
+          "output_data": 1
+        },
+        {
+          "data": "11101",
+          "source": 7,
+          "target": 11,
+          "output_data": 1
+        }
+      ],
+      "recurrent_components": [
+        {
+          "vertices": [
+            3,
+            9,
+            12,
+            6
+          ],
+          "edges": [
+            [
+              12,
+              6
+            ],
+            [
+              6,
+              3
+            ],
+            [
+              9,
+              12
+            ],
+            [
+              3,
+              9
+            ]
+          ],
+          "periodic_data": "1100"
+        }
+      ],
+      "recurrent_vertices": 4,
+      "recurrent_edges": 4,
+      "every_recurrent_component_is_a_simple_cycle": true,
+      "frozen_forward_cells": 1536
+    },
+    {
+      "microtime": 8,
+      "data_window_width": 7,
+      "input_block_offsets": [
+        -3,
+        3
+      ],
+      "assignments": 128,
+      "allowed_window_count": 40,
+      "allowed_windows": [
+        {
+          "data": "0000100",
+          "source": 16,
+          "target": 8,
+          "output_data": 0
+        },
+        {
+          "data": "0000101",
+          "source": 16,
+          "target": 40,
+          "output_data": 0
+        },
+        {
+          "data": "0000110",
+          "source": 48,
+          "target": 24,
+          "output_data": 0
+        },
+        {
+          "data": "0000111",
+          "source": 48,
+          "target": 56,
+          "output_data": 0
+        },
+        {
+          "data": "0010100",
+          "source": 20,
+          "target": 10,
+          "output_data": 1
+        },
+        {
+          "data": "0010101",
+          "source": 20,
+          "target": 42,
+          "output_data": 1
+        },
+        {
+          "data": "0011000",
+          "source": 12,
+          "target": 6,
+          "output_data": 1
+        },
+        {
+          "data": "0011001",
+          "source": 12,
+          "target": 38,
+          "output_data": 1
+        },
+        {
+          "data": "0011010",
+          "source": 44,
+          "target": 22,
+          "output_data": 1
+        },
+        {
+          "data": "0011011",
+          "source": 44,
+          "target": 54,
+          "output_data": 1
+        },
+        {
+          "data": "0011110",
+          "source": 60,
+          "target": 30,
+          "output_data": 1
+        },
+        {
+          "data": "0011111",
+          "source": 60,
+          "target": 62,
+          "output_data": 1
+        },
+        {
+          "data": "0110000",
+          "source": 6,
+          "target": 3,
+          "output_data": 1
+        },
+        {
+          "data": "0110001",
+          "source": 6,
+          "target": 35,
+          "output_data": 1
+        },
+        {
+          "data": "0110010",
+          "source": 38,
+          "target": 19,
+          "output_data": 1
+        },
+        {
+          "data": "0110011",
+          "source": 38,
+          "target": 51,
+          "output_data": 1
+        },
+        {
+          "data": "0111100",
+          "source": 30,
+          "target": 15,
+          "output_data": 0
+        },
+        {
+          "data": "0111101",
+          "source": 30,
+          "target": 47,
+          "output_data": 0
+        },
+        {
+          "data": "0111110",
+          "source": 62,
+          "target": 31,
+          "output_data": 1
+        },
+        {
+          "data": "0111111",
+          "source": 62,
+          "target": 63,
+          "output_data": 1
+        },
+        {
+          "data": "1000000",
+          "source": 1,
+          "target": 0,
+          "output_data": 1
+        },
+        {
+          "data": "1000001",
+          "source": 1,
+          "target": 32,
+          "output_data": 1
+        },
+        {
+          "data": "1000010",
+          "source": 33,
+          "target": 16,
+          "output_data": 0
+        },
+        {
+          "data": "1000011",
+          "source": 33,
+          "target": 48,
+          "output_data": 0
+        },
+        {
+          "data": "1001100",
+          "source": 25,
+          "target": 12,
+          "output_data": 1
+        },
+        {
+          "data": "1001101",
+          "source": 25,
+          "target": 44,
+          "output_data": 1
+        },
+        {
+          "data": "1001110",
+          "source": 57,
+          "target": 28,
+          "output_data": 1
+        },
+        {
+          "data": "1001111",
+          "source": 57,
+          "target": 60,
+          "output_data": 1
+        },
+        {
+          "data": "1100000",
+          "source": 3,
+          "target": 1,
+          "output_data": 1
+        },
+        {
+          "data": "1100001",
+          "source": 3,
+          "target": 33,
+          "output_data": 1
+        },
+        {
+          "data": "1100100",
+          "source": 19,
+          "target": 9,
+          "output_data": 1
+        },
+        {
+          "data": "1100101",
+          "source": 19,
+          "target": 41,
+          "output_data": 1
+        },
+        {
+          "data": "1100110",
+          "source": 51,
+          "target": 25,
+          "output_data": 1
+        },
+        {
+          "data": "1100111",
+          "source": 51,
+          "target": 57,
+          "output_data": 1
+        },
+        {
+          "data": "1101010",
+          "source": 43,
+          "target": 21,
+          "output_data": 1
+        },
+        {
+          "data": "1101011",
+          "source": 43,
+          "target": 53,
+          "output_data": 1
+        },
+        {
+          "data": "1111000",
+          "source": 15,
+          "target": 7,
+          "output_data": 0
+        },
+        {
+          "data": "1111001",
+          "source": 15,
+          "target": 39,
+          "output_data": 0
+        },
+        {
+          "data": "1111010",
+          "source": 47,
+          "target": 23,
+          "output_data": 0
+        },
+        {
+          "data": "1111011",
+          "source": 47,
+          "target": 55,
+          "output_data": 0
+        }
+      ],
+      "recurrent_components": [
+        {
+          "vertices": [
+            12,
+            38,
+            51,
+            25
+          ],
+          "edges": [
+            [
+              12,
+              38
+            ],
+            [
+              38,
+              51
+            ],
+            [
+              25,
+              12
+            ],
+            [
+              51,
+              25
+            ]
+          ],
+          "periodic_data": "0011"
+        }
+      ],
+      "recurrent_vertices": 4,
+      "recurrent_edges": 4,
+      "every_recurrent_component_is_a_simple_cycle": true,
+      "frozen_forward_cells": 10240
+    },
+    {
+      "microtime": 10,
+      "data_window_width": 9,
+      "input_block_offsets": [
+        -4,
+        4
+      ],
+      "assignments": 512,
+      "allowed_window_count": 104,
+      "allowed_windows": [
+        {
+          "data": "000010100",
+          "source": 80,
+          "target": 40,
+          "output_data": 0
+        },
+        {
+          "data": "000010101",
+          "source": 80,
+          "target": 168,
+          "output_data": 0
+        },
+        {
+          "data": "000010110",
+          "source": 208,
+          "target": 104,
+          "output_data": 0
+        },
+        {
+          "data": "000010111",
+          "source": 208,
+          "target": 232,
+          "output_data": 0
+        },
+        {
+          "data": "000101000",
+          "source": 40,
+          "target": 20,
+          "output_data": 0
+        },
+        {
+          "data": "000101001",
+          "source": 40,
+          "target": 148,
+          "output_data": 0
+        },
+        {
+          "data": "001010000",
+          "source": 20,
+          "target": 10,
+          "output_data": 1
+        },
+        {
+          "data": "001010001",
+          "source": 20,
+          "target": 138,
+          "output_data": 1
+        },
+        {
+          "data": "001010010",
+          "source": 148,
+          "target": 74,
+          "output_data": 1
+        },
+        {
+          "data": "001010011",
+          "source": 148,
+          "target": 202,
+          "output_data": 1
+        },
+        {
+          "data": "001011000",
+          "source": 52,
+          "target": 26,
+          "output_data": 1
+        },
+        {
+          "data": "001011001",
+          "source": 52,
+          "target": 154,
+          "output_data": 1
+        },
+        {
+          "data": "001011010",
+          "source": 180,
+          "target": 90,
+          "output_data": 1
+        },
+        {
+          "data": "001011011",
+          "source": 180,
+          "target": 218,
+          "output_data": 1
+        },
+        {
+          "data": "001011100",
+          "source": 116,
+          "target": 58,
+          "output_data": 1
+        },
+        {
+          "data": "001011101",
+          "source": 116,
+          "target": 186,
+          "output_data": 1
+        },
+        {
+          "data": "001011110",
+          "source": 244,
+          "target": 122,
+          "output_data": 1
+        },
+        {
+          "data": "001011111",
+          "source": 244,
+          "target": 250,
+          "output_data": 1
+        },
+        {
+          "data": "001101100",
+          "source": 108,
+          "target": 54,
+          "output_data": 0
+        },
+        {
+          "data": "001101101",
+          "source": 108,
+          "target": 182,
+          "output_data": 0
+        },
+        {
+          "data": "001101110",
+          "source": 236,
+          "target": 118,
+          "output_data": 0
+        },
+        {
+          "data": "001101111",
+          "source": 236,
+          "target": 246,
+          "output_data": 0
+        },
+        {
+          "data": "001111000",
+          "source": 60,
+          "target": 30,
+          "output_data": 1
+        },
+        {
+          "data": "001111001",
+          "source": 60,
+          "target": 158,
+          "output_data": 1
+        },
+        {
+          "data": "001111010",
+          "source": 188,
+          "target": 94,
+          "output_data": 1
+        },
+        {
+          "data": "001111011",
+          "source": 188,
+          "target": 222,
+          "output_data": 1
+        },
+        {
+          "data": "010000100",
+          "source": 66,
+          "target": 33,
+          "output_data": 1
+        },
+        {
+          "data": "010000101",
+          "source": 66,
+          "target": 161,
+          "output_data": 1
+        },
+        {
+          "data": "010000110",
+          "source": 194,
+          "target": 97,
+          "output_data": 1
+        },
+        {
+          "data": "010000111",
+          "source": 194,
+          "target": 225,
+          "output_data": 1
+        },
+        {
+          "data": "010010000",
+          "source": 18,
+          "target": 9,
+          "output_data": 0
+        },
+        {
+          "data": "010010001",
+          "source": 18,
+          "target": 137,
+          "output_data": 0
+        },
+        {
+          "data": "010010010",
+          "source": 146,
+          "target": 73,
+          "output_data": 0
+        },
+        {
+          "data": "010010011",
+          "source": 146,
+          "target": 201,
+          "output_data": 0
+        },
+        {
+          "data": "010100000",
+          "source": 10,
+          "target": 5,
+          "output_data": 1
+        },
+        {
+          "data": "010100001",
+          "source": 10,
+          "target": 133,
+          "output_data": 1
+        },
+        {
+          "data": "010100010",
+          "source": 138,
+          "target": 69,
+          "output_data": 1
+        },
+        {
+          "data": "010100011",
+          "source": 138,
+          "target": 197,
+          "output_data": 1
+        },
+        {
+          "data": "010100100",
+          "source": 74,
+          "target": 37,
+          "output_data": 1
+        },
+        {
+          "data": "010100101",
+          "source": 74,
+          "target": 165,
+          "output_data": 1
+        },
+        {
+          "data": "010100110",
+          "source": 202,
+          "target": 101,
+          "output_data": 1
+        },
+        {
+          "data": "010100111",
+          "source": 202,
+          "target": 229,
+          "output_data": 1
+        },
+        {
+          "data": "010101100",
+          "source": 106,
+          "target": 53,
+          "output_data": 1
+        },
+        {
+          "data": "010101101",
+          "source": 106,
+          "target": 181,
+          "output_data": 1
+        },
+        {
+          "data": "010101110",
+          "source": 234,
+          "target": 117,
+          "output_data": 1
+        },
+        {
+          "data": "010101111",
+          "source": 234,
+          "target": 245,
+          "output_data": 1
+        },
+        {
+          "data": "011010110",
+          "source": 214,
+          "target": 107,
+          "output_data": 0
+        },
+        {
+          "data": "011010111",
+          "source": 214,
+          "target": 235,
+          "output_data": 0
+        },
+        {
+          "data": "011101000",
+          "source": 46,
+          "target": 23,
+          "output_data": 0
+        },
+        {
+          "data": "011101001",
+          "source": 46,
+          "target": 151,
+          "output_data": 0
+        },
+        {
+          "data": "011101010",
+          "source": 174,
+          "target": 87,
+          "output_data": 0
+        },
+        {
+          "data": "011101011",
+          "source": 174,
+          "target": 215,
+          "output_data": 0
+        },
+        {
+          "data": "100010100",
+          "source": 81,
+          "target": 40,
+          "output_data": 0
+        },
+        {
+          "data": "100010101",
+          "source": 81,
+          "target": 168,
+          "output_data": 0
+        },
+        {
+          "data": "100010110",
+          "source": 209,
+          "target": 104,
+          "output_data": 0
+        },
+        {
+          "data": "100010111",
+          "source": 209,
+          "target": 232,
+          "output_data": 0
+        },
+        {
+          "data": "100101000",
+          "source": 41,
+          "target": 20,
+          "output_data": 0
+        },
+        {
+          "data": "100101001",
+          "source": 41,
+          "target": 148,
+          "output_data": 0
+        },
+        {
+          "data": "101010000",
+          "source": 21,
+          "target": 10,
+          "output_data": 1
+        },
+        {
+          "data": "101010001",
+          "source": 21,
+          "target": 138,
+          "output_data": 1
+        },
+        {
+          "data": "101010010",
+          "source": 149,
+          "target": 74,
+          "output_data": 1
+        },
+        {
+          "data": "101010011",
+          "source": 149,
+          "target": 202,
+          "output_data": 1
+        },
+        {
+          "data": "101011000",
+          "source": 53,
+          "target": 26,
+          "output_data": 1
+        },
+        {
+          "data": "101011001",
+          "source": 53,
+          "target": 154,
+          "output_data": 1
+        },
+        {
+          "data": "101011010",
+          "source": 181,
+          "target": 90,
+          "output_data": 1
+        },
+        {
+          "data": "101011011",
+          "source": 181,
+          "target": 218,
+          "output_data": 1
+        },
+        {
+          "data": "101011100",
+          "source": 117,
+          "target": 58,
+          "output_data": 1
+        },
+        {
+          "data": "101011101",
+          "source": 117,
+          "target": 186,
+          "output_data": 1
+        },
+        {
+          "data": "101011110",
+          "source": 245,
+          "target": 122,
+          "output_data": 1
+        },
+        {
+          "data": "101011111",
+          "source": 245,
+          "target": 250,
+          "output_data": 1
+        },
+        {
+          "data": "101101100",
+          "source": 109,
+          "target": 54,
+          "output_data": 0
+        },
+        {
+          "data": "101101101",
+          "source": 109,
+          "target": 182,
+          "output_data": 0
+        },
+        {
+          "data": "101101110",
+          "source": 237,
+          "target": 118,
+          "output_data": 0
+        },
+        {
+          "data": "101101111",
+          "source": 237,
+          "target": 246,
+          "output_data": 0
+        },
+        {
+          "data": "101111000",
+          "source": 61,
+          "target": 30,
+          "output_data": 1
+        },
+        {
+          "data": "101111001",
+          "source": 61,
+          "target": 158,
+          "output_data": 1
+        },
+        {
+          "data": "101111010",
+          "source": 189,
+          "target": 94,
+          "output_data": 1
+        },
+        {
+          "data": "101111011",
+          "source": 189,
+          "target": 222,
+          "output_data": 1
+        },
+        {
+          "data": "110000100",
+          "source": 67,
+          "target": 33,
+          "output_data": 1
+        },
+        {
+          "data": "110000101",
+          "source": 67,
+          "target": 161,
+          "output_data": 1
+        },
+        {
+          "data": "110000110",
+          "source": 195,
+          "target": 97,
+          "output_data": 1
+        },
+        {
+          "data": "110000111",
+          "source": 195,
+          "target": 225,
+          "output_data": 1
+        },
+        {
+          "data": "110010000",
+          "source": 19,
+          "target": 9,
+          "output_data": 0
+        },
+        {
+          "data": "110010001",
+          "source": 19,
+          "target": 137,
+          "output_data": 0
+        },
+        {
+          "data": "110010010",
+          "source": 147,
+          "target": 73,
+          "output_data": 0
+        },
+        {
+          "data": "110010011",
+          "source": 147,
+          "target": 201,
+          "output_data": 0
+        },
+        {
+          "data": "110100000",
+          "source": 11,
+          "target": 5,
+          "output_data": 1
+        },
+        {
+          "data": "110100001",
+          "source": 11,
+          "target": 133,
+          "output_data": 1
+        },
+        {
+          "data": "110100010",
+          "source": 139,
+          "target": 69,
+          "output_data": 1
+        },
+        {
+          "data": "110100011",
+          "source": 139,
+          "target": 197,
+          "output_data": 1
+        },
+        {
+          "data": "110100100",
+          "source": 75,
+          "target": 37,
+          "output_data": 1
+        },
+        {
+          "data": "110100101",
+          "source": 75,
+          "target": 165,
+          "output_data": 1
+        },
+        {
+          "data": "110100110",
+          "source": 203,
+          "target": 101,
+          "output_data": 1
+        },
+        {
+          "data": "110100111",
+          "source": 203,
+          "target": 229,
+          "output_data": 1
+        },
+        {
+          "data": "110101100",
+          "source": 107,
+          "target": 53,
+          "output_data": 1
+        },
+        {
+          "data": "110101101",
+          "source": 107,
+          "target": 181,
+          "output_data": 1
+        },
+        {
+          "data": "110101110",
+          "source": 235,
+          "target": 117,
+          "output_data": 1
+        },
+        {
+          "data": "110101111",
+          "source": 235,
+          "target": 245,
+          "output_data": 1
+        },
+        {
+          "data": "111010110",
+          "source": 215,
+          "target": 107,
+          "output_data": 0
+        },
+        {
+          "data": "111010111",
+          "source": 215,
+          "target": 235,
+          "output_data": 0
+        },
+        {
+          "data": "111101000",
+          "source": 47,
+          "target": 23,
+          "output_data": 0
+        },
+        {
+          "data": "111101001",
+          "source": 47,
+          "target": 151,
+          "output_data": 0
+        },
+        {
+          "data": "111101010",
+          "source": 175,
+          "target": 87,
+          "output_data": 0
+        },
+        {
+          "data": "111101011",
+          "source": 175,
+          "target": 215,
+          "output_data": 0
+        }
+      ],
+      "recurrent_components": [],
+      "recurrent_vertices": 0,
+      "recurrent_edges": 0,
+      "every_recurrent_component_is_a_simple_cycle": true,
+      "frozen_forward_cells": 61440
+    },
+    {
+      "microtime": 12,
+      "data_window_width": 9,
+      "input_block_offsets": [
+        -4,
+        4
+      ],
+      "assignments": 512,
+      "allowed_window_count": 170,
+      "allowed_windows": [
+        {
+          "data": "000000010",
+          "source": 128,
+          "target": 64,
+          "output_data": 1
+        },
+        {
+          "data": "000000011",
+          "source": 128,
+          "target": 192,
+          "output_data": 1
+        },
+        {
+          "data": "000000100",
+          "source": 64,
+          "target": 32,
+          "output_data": 1
+        },
+        {
+          "data": "000000101",
+          "source": 64,
+          "target": 160,
+          "output_data": 1
+        },
+        {
+          "data": "000000110",
+          "source": 192,
+          "target": 96,
+          "output_data": 1
+        },
+        {
+          "data": "000000111",
+          "source": 192,
+          "target": 224,
+          "output_data": 1
+        },
+        {
+          "data": "000001000",
+          "source": 32,
+          "target": 16,
+          "output_data": 0
+        },
+        {
+          "data": "000001001",
+          "source": 32,
+          "target": 144,
+          "output_data": 0
+        },
+        {
+          "data": "000010100",
+          "source": 80,
+          "target": 40,
+          "output_data": 1
+        },
+        {
+          "data": "000010101",
+          "source": 80,
+          "target": 168,
+          "output_data": 1
+        },
+        {
+          "data": "000010110",
+          "source": 208,
+          "target": 104,
+          "output_data": 1
+        },
+        {
+          "data": "000010111",
+          "source": 208,
+          "target": 232,
+          "output_data": 1
+        },
+        {
+          "data": "000100000",
+          "source": 8,
+          "target": 4,
+          "output_data": 0
+        },
+        {
+          "data": "000100010",
+          "source": 136,
+          "target": 68,
+          "output_data": 0
+        },
+        {
+          "data": "000100011",
+          "source": 136,
+          "target": 196,
+          "output_data": 0
+        },
+        {
+          "data": "000100100",
+          "source": 72,
+          "target": 36,
+          "output_data": 0
+        },
+        {
+          "data": "000100101",
+          "source": 72,
+          "target": 164,
+          "output_data": 0
+        },
+        {
+          "data": "000100110",
+          "source": 200,
+          "target": 100,
+          "output_data": 0
+        },
+        {
+          "data": "000100111",
+          "source": 200,
+          "target": 228,
+          "output_data": 0
+        },
+        {
+          "data": "000111000",
+          "source": 56,
+          "target": 28,
+          "output_data": 1
+        },
+        {
+          "data": "000111001",
+          "source": 56,
+          "target": 156,
+          "output_data": 1
+        },
+        {
+          "data": "000111010",
+          "source": 184,
+          "target": 92,
+          "output_data": 1
+        },
+        {
+          "data": "000111011",
+          "source": 184,
+          "target": 220,
+          "output_data": 1
+        },
+        {
+          "data": "001000000",
+          "source": 4,
+          "target": 2,
+          "output_data": 1
+        },
+        {
+          "data": "001000001",
+          "source": 4,
+          "target": 130,
+          "output_data": 1
+        },
+        {
+          "data": "001001000",
+          "source": 36,
+          "target": 18,
+          "output_data": 1
+        },
+        {
+          "data": "001001001",
+          "source": 36,
+          "target": 146,
+          "output_data": 1
+        },
+        {
+          "data": "001001010",
+          "source": 164,
+          "target": 82,
+          "output_data": 1
+        },
+        {
+          "data": "001001011",
+          "source": 164,
+          "target": 210,
+          "output_data": 1
+        },
+        {
+          "data": "001001100",
+          "source": 100,
+          "target": 50,
+          "output_data": 1
+        },
+        {
+          "data": "001001101",
+          "source": 100,
+          "target": 178,
+          "output_data": 1
+        },
+        {
+          "data": "001001110",
+          "source": 228,
+          "target": 114,
+          "output_data": 1
+        },
+        {
+          "data": "001001111",
+          "source": 228,
+          "target": 242,
+          "output_data": 1
+        },
+        {
+          "data": "001010000",
+          "source": 20,
+          "target": 10,
+          "output_data": 1
+        },
+        {
+          "data": "001010001",
+          "source": 20,
+          "target": 138,
+          "output_data": 1
+        },
+        {
+          "data": "001010010",
+          "source": 148,
+          "target": 74,
+          "output_data": 1
+        },
+        {
+          "data": "001010011",
+          "source": 148,
+          "target": 202,
+          "output_data": 1
+        },
+        {
+          "data": "001010110",
+          "source": 212,
+          "target": 106,
+          "output_data": 1
+        },
+        {
+          "data": "001010111",
+          "source": 212,
+          "target": 234,
+          "output_data": 1
+        },
+        {
+          "data": "001011110",
+          "source": 244,
+          "target": 122,
+          "output_data": 0
+        },
+        {
+          "data": "001101100",
+          "source": 108,
+          "target": 54,
+          "output_data": 1
+        },
+        {
+          "data": "001101101",
+          "source": 108,
+          "target": 182,
+          "output_data": 1
+        },
+        {
+          "data": "001101110",
+          "source": 236,
+          "target": 118,
+          "output_data": 1
+        },
+        {
+          "data": "001101111",
+          "source": 236,
+          "target": 246,
+          "output_data": 1
+        },
+        {
+          "data": "001110000",
+          "source": 28,
+          "target": 14,
+          "output_data": 1
+        },
+        {
+          "data": "001110001",
+          "source": 28,
+          "target": 142,
+          "output_data": 1
+        },
+        {
+          "data": "001110010",
+          "source": 156,
+          "target": 78,
+          "output_data": 1
+        },
+        {
+          "data": "001110011",
+          "source": 156,
+          "target": 206,
+          "output_data": 1
+        },
+        {
+          "data": "001110100",
+          "source": 92,
+          "target": 46,
+          "output_data": 1
+        },
+        {
+          "data": "001110101",
+          "source": 92,
+          "target": 174,
+          "output_data": 1
+        },
+        {
+          "data": "010000010",
+          "source": 130,
+          "target": 65,
+          "output_data": 0
+        },
+        {
+          "data": "010000011",
+          "source": 130,
+          "target": 193,
+          "output_data": 0
+        },
+        {
+          "data": "010001010",
+          "source": 162,
+          "target": 81,
+          "output_data": 0
+        },
+        {
+          "data": "010001011",
+          "source": 162,
+          "target": 209,
+          "output_data": 0
+        },
+        {
+          "data": "010001100",
+          "source": 98,
+          "target": 49,
+          "output_data": 0
+        },
+        {
+          "data": "010001101",
+          "source": 98,
+          "target": 177,
+          "output_data": 0
+        },
+        {
+          "data": "010001110",
+          "source": 226,
+          "target": 113,
+          "output_data": 0
+        },
+        {
+          "data": "010001111",
+          "source": 226,
+          "target": 241,
+          "output_data": 0
+        },
+        {
+          "data": "010010000",
+          "source": 18,
+          "target": 9,
+          "output_data": 0
+        },
+        {
+          "data": "010010001",
+          "source": 18,
+          "target": 137,
+          "output_data": 0
+        },
+        {
+          "data": "010010010",
+          "source": 146,
+          "target": 73,
+          "output_data": 0
+        },
+        {
+          "data": "010010011",
+          "source": 146,
+          "target": 201,
+          "output_data": 0
+        },
+        {
+          "data": "010011000",
+          "source": 50,
+          "target": 25,
+          "output_data": 0
+        },
+        {
+          "data": "010011001",
+          "source": 50,
+          "target": 153,
+          "output_data": 0
+        },
+        {
+          "data": "010011010",
+          "source": 178,
+          "target": 89,
+          "output_data": 0
+        },
+        {
+          "data": "010011011",
+          "source": 178,
+          "target": 217,
+          "output_data": 0
+        },
+        {
+          "data": "010011100",
+          "source": 114,
+          "target": 57,
+          "output_data": 0
+        },
+        {
+          "data": "010011101",
+          "source": 114,
+          "target": 185,
+          "output_data": 0
+        },
+        {
+          "data": "010011110",
+          "source": 242,
+          "target": 121,
+          "output_data": 0
+        },
+        {
+          "data": "010011111",
+          "source": 242,
+          "target": 249,
+          "output_data": 0
+        },
+        {
+          "data": "010101100",
+          "source": 106,
+          "target": 53,
+          "output_data": 0
+        },
+        {
+          "data": "010101101",
+          "source": 106,
+          "target": 181,
+          "output_data": 0
+        },
+        {
+          "data": "010101110",
+          "source": 234,
+          "target": 117,
+          "output_data": 0
+        },
+        {
+          "data": "010101111",
+          "source": 234,
+          "target": 245,
+          "output_data": 0
+        },
+        {
+          "data": "011010100",
+          "source": 86,
+          "target": 43,
+          "output_data": 0
+        },
+        {
+          "data": "011010101",
+          "source": 86,
+          "target": 171,
+          "output_data": 0
+        },
+        {
+          "data": "011010110",
+          "source": 214,
+          "target": 107,
+          "output_data": 0
+        },
+        {
+          "data": "011010111",
+          "source": 214,
+          "target": 235,
+          "output_data": 0
+        },
+        {
+          "data": "011101100",
+          "source": 110,
+          "target": 55,
+          "output_data": 1
+        },
+        {
+          "data": "011101101",
+          "source": 110,
+          "target": 183,
+          "output_data": 1
+        },
+        {
+          "data": "011101110",
+          "source": 238,
+          "target": 119,
+          "output_data": 1
+        },
+        {
+          "data": "011101111",
+          "source": 238,
+          "target": 247,
+          "output_data": 1
+        },
+        {
+          "data": "011111100",
+          "source": 126,
+          "target": 63,
+          "output_data": 0
+        },
+        {
+          "data": "011111101",
+          "source": 126,
+          "target": 191,
+          "output_data": 0
+        },
+        {
+          "data": "011111111",
+          "source": 254,
+          "target": 255,
+          "output_data": 0
+        },
+        {
+          "data": "100000000",
+          "source": 1,
+          "target": 0,
+          "output_data": 0
+        },
+        {
+          "data": "100000010",
+          "source": 129,
+          "target": 64,
+          "output_data": 0
+        },
+        {
+          "data": "100000011",
+          "source": 129,
+          "target": 192,
+          "output_data": 0
+        },
+        {
+          "data": "100010000",
+          "source": 17,
+          "target": 8,
+          "output_data": 1
+        },
+        {
+          "data": "100010001",
+          "source": 17,
+          "target": 136,
+          "output_data": 1
+        },
+        {
+          "data": "100010010",
+          "source": 145,
+          "target": 72,
+          "output_data": 1
+        },
+        {
+          "data": "100010011",
+          "source": 145,
+          "target": 200,
+          "output_data": 1
+        },
+        {
+          "data": "100101000",
+          "source": 41,
+          "target": 20,
+          "output_data": 0
+        },
+        {
+          "data": "100101001",
+          "source": 41,
+          "target": 148,
+          "output_data": 0
+        },
+        {
+          "data": "100101010",
+          "source": 169,
+          "target": 84,
+          "output_data": 0
+        },
+        {
+          "data": "100101011",
+          "source": 169,
+          "target": 212,
+          "output_data": 0
+        },
+        {
+          "data": "101010000",
+          "source": 21,
+          "target": 10,
+          "output_data": 0
+        },
+        {
+          "data": "101010001",
+          "source": 21,
+          "target": 138,
+          "output_data": 0
+        },
+        {
+          "data": "101010010",
+          "source": 149,
+          "target": 74,
+          "output_data": 0
+        },
+        {
+          "data": "101010011",
+          "source": 149,
+          "target": 202,
+          "output_data": 0
+        },
+        {
+          "data": "101100000",
+          "source": 13,
+          "target": 6,
+          "output_data": 0
+        },
+        {
+          "data": "101100001",
+          "source": 13,
+          "target": 134,
+          "output_data": 0
+        },
+        {
+          "data": "101100010",
+          "source": 141,
+          "target": 70,
+          "output_data": 0
+        },
+        {
+          "data": "101100011",
+          "source": 141,
+          "target": 198,
+          "output_data": 0
+        },
+        {
+          "data": "101100100",
+          "source": 77,
+          "target": 38,
+          "output_data": 0
+        },
+        {
+          "data": "101100101",
+          "source": 77,
+          "target": 166,
+          "output_data": 0
+        },
+        {
+          "data": "101100110",
+          "source": 205,
+          "target": 102,
+          "output_data": 0
+        },
+        {
+          "data": "101100111",
+          "source": 205,
+          "target": 230,
+          "output_data": 0
+        },
+        {
+          "data": "101101100",
+          "source": 109,
+          "target": 54,
+          "output_data": 0
+        },
+        {
+          "data": "101101101",
+          "source": 109,
+          "target": 182,
+          "output_data": 0
+        },
+        {
+          "data": "101101110",
+          "source": 237,
+          "target": 118,
+          "output_data": 0
+        },
+        {
+          "data": "101101111",
+          "source": 237,
+          "target": 246,
+          "output_data": 0
+        },
+        {
+          "data": "101110000",
+          "source": 29,
+          "target": 14,
+          "output_data": 0
+        },
+        {
+          "data": "101110001",
+          "source": 29,
+          "target": 142,
+          "output_data": 0
+        },
+        {
+          "data": "101110010",
+          "source": 157,
+          "target": 78,
+          "output_data": 0
+        },
+        {
+          "data": "101110011",
+          "source": 157,
+          "target": 206,
+          "output_data": 0
+        },
+        {
+          "data": "101110100",
+          "source": 93,
+          "target": 46,
+          "output_data": 0
+        },
+        {
+          "data": "101110101",
+          "source": 93,
+          "target": 174,
+          "output_data": 0
+        },
+        {
+          "data": "101111100",
+          "source": 125,
+          "target": 62,
+          "output_data": 0
+        },
+        {
+          "data": "101111101",
+          "source": 125,
+          "target": 190,
+          "output_data": 0
+        },
+        {
+          "data": "110001010",
+          "source": 163,
+          "target": 81,
+          "output_data": 1
+        },
+        {
+          "data": "110001011",
+          "source": 163,
+          "target": 209,
+          "output_data": 1
+        },
+        {
+          "data": "110001100",
+          "source": 99,
+          "target": 49,
+          "output_data": 1
+        },
+        {
+          "data": "110001101",
+          "source": 99,
+          "target": 177,
+          "output_data": 1
+        },
+        {
+          "data": "110001110",
+          "source": 227,
+          "target": 113,
+          "output_data": 1
+        },
+        {
+          "data": "110001111",
+          "source": 227,
+          "target": 241,
+          "output_data": 1
+        },
+        {
+          "data": "110010000",
+          "source": 19,
+          "target": 9,
+          "output_data": 1
+        },
+        {
+          "data": "110010001",
+          "source": 19,
+          "target": 137,
+          "output_data": 1
+        },
+        {
+          "data": "110010010",
+          "source": 147,
+          "target": 73,
+          "output_data": 1
+        },
+        {
+          "data": "110010011",
+          "source": 147,
+          "target": 201,
+          "output_data": 1
+        },
+        {
+          "data": "110100001",
+          "source": 11,
+          "target": 133,
+          "output_data": 0
+        },
+        {
+          "data": "110101000",
+          "source": 43,
+          "target": 21,
+          "output_data": 1
+        },
+        {
+          "data": "110101001",
+          "source": 43,
+          "target": 149,
+          "output_data": 1
+        },
+        {
+          "data": "110101100",
+          "source": 107,
+          "target": 53,
+          "output_data": 1
+        },
+        {
+          "data": "110101101",
+          "source": 107,
+          "target": 181,
+          "output_data": 1
+        },
+        {
+          "data": "110101110",
+          "source": 235,
+          "target": 117,
+          "output_data": 1
+        },
+        {
+          "data": "110101111",
+          "source": 235,
+          "target": 245,
+          "output_data": 1
+        },
+        {
+          "data": "110110000",
+          "source": 27,
+          "target": 13,
+          "output_data": 1
+        },
+        {
+          "data": "110110001",
+          "source": 27,
+          "target": 141,
+          "output_data": 1
+        },
+        {
+          "data": "110110010",
+          "source": 155,
+          "target": 77,
+          "output_data": 1
+        },
+        {
+          "data": "110110011",
+          "source": 155,
+          "target": 205,
+          "output_data": 1
+        },
+        {
+          "data": "110110100",
+          "source": 91,
+          "target": 45,
+          "output_data": 1
+        },
+        {
+          "data": "110110101",
+          "source": 91,
+          "target": 173,
+          "output_data": 1
+        },
+        {
+          "data": "110110110",
+          "source": 219,
+          "target": 109,
+          "output_data": 1
+        },
+        {
+          "data": "110110111",
+          "source": 219,
+          "target": 237,
+          "output_data": 1
+        },
+        {
+          "data": "110111110",
+          "source": 251,
+          "target": 125,
+          "output_data": 1
+        },
+        {
+          "data": "110111111",
+          "source": 251,
+          "target": 253,
+          "output_data": 1
+        },
+        {
+          "data": "111000100",
+          "source": 71,
+          "target": 35,
+          "output_data": 1
+        },
+        {
+          "data": "111000101",
+          "source": 71,
+          "target": 163,
+          "output_data": 1
+        },
+        {
+          "data": "111000110",
+          "source": 199,
+          "target": 99,
+          "output_data": 1
+        },
+        {
+          "data": "111000111",
+          "source": 199,
+          "target": 227,
+          "output_data": 1
+        },
+        {
+          "data": "111011000",
+          "source": 55,
+          "target": 27,
+          "output_data": 0
+        },
+        {
+          "data": "111011001",
+          "source": 55,
+          "target": 155,
+          "output_data": 0
+        },
+        {
+          "data": "111011010",
+          "source": 183,
+          "target": 91,
+          "output_data": 0
+        },
+        {
+          "data": "111011011",
+          "source": 183,
+          "target": 219,
+          "output_data": 0
+        },
+        {
+          "data": "111011100",
+          "source": 119,
+          "target": 59,
+          "output_data": 0
+        },
+        {
+          "data": "111011101",
+          "source": 119,
+          "target": 187,
+          "output_data": 0
+        },
+        {
+          "data": "111011111",
+          "source": 247,
+          "target": 251,
+          "output_data": 0
+        },
+        {
+          "data": "111101000",
+          "source": 47,
+          "target": 23,
+          "output_data": 1
+        },
+        {
+          "data": "111101001",
+          "source": 47,
+          "target": 151,
+          "output_data": 1
+        },
+        {
+          "data": "111101010",
+          "source": 175,
+          "target": 87,
+          "output_data": 1
+        },
+        {
+          "data": "111101011",
+          "source": 175,
+          "target": 215,
+          "output_data": 1
+        },
+        {
+          "data": "111110110",
+          "source": 223,
+          "target": 111,
+          "output_data": 0
+        },
+        {
+          "data": "111110111",
+          "source": 223,
+          "target": 239,
+          "output_data": 0
+        },
+        {
+          "data": "111111000",
+          "source": 63,
+          "target": 31,
+          "output_data": 1
+        },
+        {
+          "data": "111111001",
+          "source": 63,
+          "target": 159,
+          "output_data": 1
+        },
+        {
+          "data": "111111010",
+          "source": 191,
+          "target": 95,
+          "output_data": 1
+        },
+        {
+          "data": "111111011",
+          "source": 191,
+          "target": 223,
+          "output_data": 1
+        },
+        {
+          "data": "111111100",
+          "source": 127,
+          "target": 63,
+          "output_data": 1
+        },
+        {
+          "data": "111111101",
+          "source": 127,
+          "target": 191,
+          "output_data": 1
+        }
+      ],
+      "recurrent_components": [],
+      "recurrent_vertices": 0,
+      "recurrent_edges": 0,
+      "every_recurrent_component_is_a_simple_cycle": true,
+      "frozen_forward_cells": 86016
+    }
+  ],
+  "frozen_ladder_sha256": "589ab8443e8e61a604561823335d1066eeac5d6b093800a70e8d4a1f943ff96e",
+  "unchanged_rule90_control": [
+    {
+      "T": 2,
+      "L90_bijective": true,
+      "max_col_m1_period": 2,
+      "V": "00",
+      "spatial_period": 6,
+      "torus_ok": true,
+      "msg": "ok",
+      "col_m1": "10"
+    },
+    {
+      "T": 4,
+      "L90_bijective": true,
+      "max_col_m1_period": 4,
+      "V": "1000",
+      "spatial_period": 12,
+      "torus_ok": true,
+      "msg": "ok",
+      "col_m1": "0010"
+    },
+    {
+      "T": 6,
+      "L90_bijective": true,
+      "max_col_m1_period": 6,
+      "V": "100000",
+      "spatial_period": 30,
+      "torus_ok": true,
+      "msg": "ok",
+      "col_m1": "001010"
+    }
+  ],
+  "scope": "No Cantor invariant return subset inside S at these six times. No claim for longer returns, other source languages, or R1.",
+  "rule90_same_source_languages": [
+    {
+      "microtime": 2,
+      "allowed_windows": 2,
+      "recurrent_vertices": 2,
+      "recurrent_edges": 2
+    },
+    {
+      "microtime": 4,
+      "allowed_windows": 8,
+      "recurrent_vertices": 2,
+      "recurrent_edges": 2
+    },
+    {
+      "microtime": 6,
+      "allowed_windows": 8,
+      "recurrent_vertices": 2,
+      "recurrent_edges": 2
+    },
+    {
+      "microtime": 8,
+      "allowed_windows": 32,
+      "recurrent_vertices": 2,
+      "recurrent_edges": 2
+    },
+    {
+      "microtime": 10,
+      "allowed_windows": 128,
+      "recurrent_vertices": 2,
+      "recurrent_edges": 2
+    },
+    {
+      "microtime": 12,
+      "allowed_windows": 128,
+      "recurrent_vertices": 2,
+      "recurrent_edges": 2
+    }
+  ]
+}

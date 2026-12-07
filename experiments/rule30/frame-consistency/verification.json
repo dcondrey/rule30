@@ -1,0 +1,37 @@
+{
+ "status": "PASS",
+ "date": "2026-09-29",
+ "sha256": {
+  "RESULTS.md": "80d3d97134f527ce2a98d6766407eaf27621d03d4b2821e6089025356c8073de",
+  "SCOPE.md": "eef1c67fb25b1beebc3c88e294a9504e7616e870f5c2eb0cb1a51b5486f5c282",
+  "frame_check.py": "83b6a6bdf3e3909e2f77775d3727644aa7ed98f80c4d78fb6421364218381faf",
+  "frame_check.json": "23b71932217735c178fd4a6c54cb9b88627e30d959313f29204b6ad0c3f3b1a5"
+ },
+ "checks": {
+  "singleton_recurrence_violations": 0,
+  "singleton_first_depths_2_4_8": {
+   "2": 3,
+   "4": 8,
+   "8": 29
+  },
+  "singleton_first_depths_expected": true,
+  "singleton_centre_matches_json": true,
+  "json_first_depths_match": true,
+  "json_recurrence_all_zero": true,
+  "seed_11_column0_equal_60": true,
+  "seed_1001_first_difference": 7,
+  "rule210_recurrence_violations": 0,
+  "rule210_frame_is_pascal_mod_2": true,
+  "rule210_centre_eventually_periodic": true,
+  "rule210_largest_depths": {
+   "2": 3,
+   "4": 7,
+   "8": 15,
+   "16": 31,
+   "32": 40
+  },
+  "rule210_largest_depths_expected": true,
+  "control_corrupted_frame_violations": 3,
+  "control_failed_as_required": true
+ }
+}

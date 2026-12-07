@@ -1,0 +1,219 @@
+{
+  "status": "pass",
+  "kernel_cases": 16,
+  "pin_conditioned_feedback_cases": 24,
+  "torus_cells": 28,
+  "periodic_interior_and_zero_wall_cases": 56,
+  "torus_columns_leftward": [
+    "0101",
+    "0111",
+    "1001",
+    "1100",
+    "0100",
+    "0100",
+    "1100"
+  ],
+  "periodic_rows_nearest_to_farthest": [
+    [
+      0,
+      1,
+      1,
+      0,
+      0,
+      1,
+      0
+    ],
+    [
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1
+    ]
+  ],
+  "lag_two_left_defect": [
+    1,
+    0,
+    1,
+    0
+  ],
+  "truncation_controls": [
+    {
+      "R": 0,
+      "width": 2,
+      "seeds": [
+        2,
+        1
+      ],
+      "traces": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "R": 1,
+      "width": 4,
+      "seeds": [
+        6,
+        1
+      ],
+      "traces": [
+        [
+          0,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "R": 3,
+      "width": 8,
+      "seeds": [
+        38,
+        129
+      ],
+      "traces": [
+        [
+          0,
+          1,
+          1,
+          1,
+          0,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          0,
+          1,
+          1,
+          1,
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "R": 7,
+      "width": 16,
+      "seeds": [
+        37670,
+        16513
+      ],
+      "traces": [
+        [
+          0,
+          1,
+          1,
+          1,
+          0,
+          1,
+          1,
+          1,
+          0,
+          1,
+          1,
+          1,
+          0,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          0,
+          1,
+          1,
+          1,
+          0,
+          1,
+          1,
+          1,
+          0,
+          1,
+          1,
+          1,
+          0,
+          1
+        ]
+      ]
+    }
+  ],
+  "triangular_prefix_controls": [
+    {
+      "width": 1,
+      "distinct_prefixes": 2
+    },
+    {
+      "width": 2,
+      "distinct_prefixes": 4
+    },
+    {
+      "width": 3,
+      "distinct_prefixes": 8
+    },
+    {
+      "width": 4,
+      "distinct_prefixes": 16
+    },
+    {
+      "width": 5,
+      "distinct_prefixes": 32
+    },
+    {
+      "width": 6,
+      "distinct_prefixes": 64
+    }
+  ],
+  "negative_control": {
+    "x": 0,
+    "c": 1,
+    "next_c": 0,
+    "actual": 1,
+    "unguarded_formula": 0
+  },
+  "evidence_scope": "Complete local identities and finite periodic certificate; small prefix and truncation controls. The all-period and all-R statements use written proofs.",
+  "checker_sha256": "bd9f867cd27694831cd5e89fcd41e5f503548efa8a2dd2bad9a1b1204e27c50e",
+  "source_sha256": {
+    "experiments/rule30/p1-period2-invariant/RESULTS-FORWARD-BOUNDARY-CENSUS.md": "f93b6eb770629e48d086899251210b98b129786a5982ddb42a1664434f045e23",
+    "experiments/rule30/p1-period2-invariant/r-structure/theory-s3/refute-knot-theory.md": "09ed105e3860e59e6bbd209227542e73c9ed691922ebdf273d30401f3309e649",
+    "docs/rule30/RESULTS-other/RESULTS-ladder-rung2-periodic-realizability.md": "a058f1509a5ac13784401d748cdd912fc24441525aa6459d9022b280f48d791a",
+    "experiments/rule30/sampled-trace-reconstruction/RESULTS.md": "7b8015fd99181eab33eac314116cfd80e1b8297375be88a0ab4a4f4d02da68a8"
+  }
+}

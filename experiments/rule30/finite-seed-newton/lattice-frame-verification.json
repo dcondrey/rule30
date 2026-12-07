@@ -1,0 +1,151 @@
+{
+  "status": "passed",
+  "scope": "The relay lattice as a period-four full-line orbit; quietness is the phase-two pin of cell three with lattice columns at sites one and two; exact front kinematics; greatest tail-independent quiet sets funnel into X; every one-period lattice defect is absorbed into an X interface; the debt-free capture statement (QC'') is unfalsified. No universal termination theorem.",
+  "lattice_orbit": {
+    "period": 4,
+    "spatial_period": 7,
+    "columns_by_residue": [
+      "0011",
+      "0110",
+      "1101",
+      "0101",
+      "0011",
+      "0001",
+      "0001"
+    ],
+    "numbered_gates": 28
+  },
+  "quiet_columns": {
+    "prefix_width": 10,
+    "exteriors": 16,
+    "complete_cones": 4096
+  },
+  "front_rule": {
+    "cases": 224,
+    "advancing_residues_by_phase": {
+      "0": [
+        0,
+        1,
+        2,
+        4,
+        5,
+        6
+      ],
+      "1": [
+        0,
+        1,
+        5,
+        6
+      ],
+      "2": [
+        0,
+        3,
+        4,
+        6
+      ],
+      "3": [
+        2
+      ]
+    }
+  },
+  "x_protected_classes": {
+    "522": 522,
+    "674": 674,
+    "1546": 522,
+    "1698": 674,
+    "2570": 522,
+    "4618": 522,
+    "4770": 674,
+    "6666": 522,
+    "8866": 674,
+    "9738": 522,
+    "9890": 674,
+    "10762": 522,
+    "12962": 674,
+    "13986": 674,
+    "14858": 522
+  },
+  "safe_sets": [
+    {
+      "width": 14,
+      "safe_words": 171,
+      "closure_rounds": 7,
+      "captured_words": 15,
+      "closed_non_X_families": 0,
+      "max_blocks_to_X_prefix": 6,
+      "numbered_rule_transitions": 2736,
+      "sha256": "cefb1cb0484ca0495b1340e96ae3ed64c75af086b45b99ec8f1b6c9ad08b30ba"
+    },
+    {
+      "width": 15,
+      "safe_words": 483,
+      "closure_rounds": 8,
+      "captured_words": 30,
+      "closed_non_X_families": 0,
+      "max_blocks_to_X_prefix": 6,
+      "numbered_rule_transitions": 7728,
+      "sha256": "1aa68efe3cfa4138ea709bbfcfc8b9539f41040824abaddddde40a69dcb7e48a"
+    },
+    {
+      "width": 16,
+      "safe_words": 1141,
+      "closure_rounds": 7,
+      "captured_words": 60,
+      "closed_non_X_families": 0,
+      "max_blocks_to_X_prefix": 8,
+      "numbered_rule_transitions": 18256,
+      "sha256": "c397c28a4442483c4b4ea73fd2b698d4261b40dfef106de14fd7da3c9e9c886d"
+    }
+  ],
+  "single_period_defects": {
+    "defects": 127,
+    "block_limit": 400,
+    "latest_absorption_block": 117,
+    "largest_front_excursion": 60,
+    "interface_sites": [
+      -63,
+      -49,
+      -42,
+      -35,
+      -28,
+      -21,
+      -14,
+      -7,
+      0
+    ],
+    "cap_words": [
+      522,
+      674,
+      2570,
+      4618,
+      4770,
+      8866,
+      9890,
+      10762,
+      14858
+    ]
+  },
+  "debt_free_sweep": {
+    "core_width_limit": 18,
+    "normalized_cores": 260096,
+    "block_limit": 2000,
+    "unresolved": [],
+    "latest_first_X_block": 147,
+    "latest_core": 118005,
+    "minimum_debt": -12,
+    "minimum_debt_core": 118005
+  },
+  "sha256": {
+    "RESULTS.md": "148208c4f33782b4610d9d14c4b22b8ccb2326b1cee467b1d09df6e2bb189c59",
+    "lattice_frame.py": "be185bc62f030f899b6c3c6cfb4fa50991e2fb79eee90cf9c7dd8b00112142e2",
+    "test_lattice_frame.py": "f166401e95e3eb86749988aa3dc3f49528ab6ea212a2bfe222cf42262bafb131",
+    "relay_debt.py": "90a075eaa2ac94e1684a6bb07ee585b5e89b4fb3a039b1ad37c38683acf0cc50",
+    "defect_rank.py": "a26a373a887adba1bbb0a01c9d689237c8143418aabd588f6e9a303c8c2d95db",
+    "zero_suffix.py": "b2c7d491665446c3302e9fa2185562f7b7468ff5d10a9047ba9ad79b74b0a165",
+    "survivors.py": "3a79e7f04f7f69a88b061d85187a227c6cc67a93b87c23f82c6f204561e9a075",
+    "verify.py": "c44b56f34239dd4dc3fa14ef0194be6fe440a8c405f1a2911f9c18304771eef4"
+  },
+  "cap_sha256": "90313885ec5ddcf4513dce996fce93c655e06b7343e62cdb348c6ace1a30d38b",
+  "certificate": "lattice-defect-certificate.json",
+  "certificate_sha256": "6a98b92dfbc8c4a824c9e43402b31c4ce1094e9d14aec2696be7284c73c04eb3"
+}

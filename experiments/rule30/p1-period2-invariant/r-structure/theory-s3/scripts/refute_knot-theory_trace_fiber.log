@@ -1,0 +1,104 @@
+Fiber census, T = 2..18, 10 threads.
+Exact: the 2^(2T-1) cell words on [0, 2T-2] are the whole domain.
+
+== controls 1-4, and the census ==
+  T     W(T)   E1 ref  sum=4^T/2   u~u^1      maxfiber  argmax alt  nargmax
+  1        2        2       True    True             1        True        2
+  2        4        4       True    True             3        True        2
+  3        8        8       True    True             9        True        2
+  4       16       16       True    True            29        True        2
+  5       30       30       True    True            88        True        2
+  6       54       54       True    True           277        True        2
+  7       96       96       True    True           884        True        2
+  8      170      170       True    True          2749        True        2
+  9      302      302       True    True          8815        True        2
+ 10      536      536       True    True         28416        True        2
+ 11      924      924       True    True         90610        True        2
+ 12     1576     1576       True    True        289161        True        2
+ 13     2670     2670       True    True        909815        True        2
+ 14     4518     4518       True    True       2856492        True        2
+ 15     7626     7626       True    True       9063416        True        2
+ 16    12840    12840       True    True      29036057        True        2
+ 17    21542    21542       True    True      93438887        True        2
+ 18    36048    36048       True    True     299792554        True        2
+
+control 4: p_1 = 0.750000, expected 0.750000 -> True
+
+== Renyi rates of the OR-word distribution (bits per step) ==
+  n          p_n  -lg p_n / n    local          C_n  -lg C_n / n    local  lg W / T
+  1    7.500e-01       0.4150             6.250e-01       0.6781             1.0000
+  2    5.625e-01       0.4150   0.4150    3.906e-01       0.6781   0.6781    1.0000
+  3    4.531e-01       0.3807   0.3119    2.598e-01       0.6482   0.5886    1.0000
+  4    3.438e-01       0.3851   0.3985    1.661e-01       0.6474   0.6448    0.9814
+  5    2.705e-01       0.3773   0.3457    1.092e-01       0.6391   0.6059    0.9591
+  6    2.158e-01       0.3687   0.3258    7.217e-02       0.6321   0.5970    0.9407
+  7    1.678e-01       0.3679   0.3632    4.759e-02       0.6276   0.6008    0.9262
+  8    1.345e-01       0.3618   0.3189    3.171e-02       0.6224   0.5858    0.9154
+  9    1.084e-01       0.3562   0.3113    2.138e-02       0.6164   0.5683    0.9066
+ 10    8.641e-02       0.3533   0.3270    1.439e-02       0.6119   0.5714    0.8956
+ 11    6.894e-02       0.3508   0.3259    9.685e-03       0.6082   0.5714    0.8852
+ 12    5.423e-02       0.3504   0.3463    6.445e-03       0.6065   0.5875    0.8756
+ 13    4.257e-02       0.3503   0.3494    4.289e-03       0.6050   0.5877    0.8672
+ 14    3.376e-02       0.3492   0.3342    2.866e-03       0.6033   0.5815    0.8598
+ 15    2.704e-02       0.3472   0.3203    1.925e-03       0.6014   0.5740    0.8530
+ 16    2.176e-02       0.3452   0.3138    1.296e-03       0.5995   0.5706    0.8468
+ 17    1.745e-02       0.3436   0.3181    8.733e-04       0.5977   0.5699    0.8410
+
+control 5, Renyi ordering at n = 17: inf 0.3436 <= 2 0.5977 <= Shannon (F6) 0.6420 <= W ratio 0.8410 -> True
+
+== T2, T3: full grids, every (n, m) with n, m >= 1, n + m <= 17 ==
+  p (order inf)  pairs tested  136   min slack +0.0000 bits at (n,m) = (1,1)   SUPERMULTIPLICATIVE on the whole grid
+  C (order 2)    pairs tested  136   min slack +0.0000 bits at (n,m) = (1,1)   SUPERMULTIPLICATIVE on the whole grid
+  Scope: measured on this grid only. IF superadditivity of -log p and
+  -log C holds for all (n, m), then every finite value of either rate is
+  an upper bound on its limit and no finite computation of either
+  certifies positivity. That antecedent is unproved: positive association
+  was not established, and one violating pair at any larger n + m would
+  instead hand over the certificate. The unconditional companion is that
+  L_(n+m) is inside L_n x L_m, so (1/T) log2 W(T) bounds h above for all T.
+
+== T4: minimal uniform gluing gap m*(a,b), from L_18 ==
+'.' = undecided, no m with a + m + b <= 18; not a failure.
+a\b    1   2   3   4   5   6   7   8   9  10
+1      0   0   0   1   1   1   1   1   2   2
+2      0   0   1   1   2   2   4   4   4   5
+3      0   1   2   2   3   4   4   5   5   .
+4      1   1   2   3   4   4   6   .   .   .
+5      1   2   4   4   6   .   .   .   .   .
+6      1   2   4   6   .   .   .   .   .   .
+7      2   4   5   7   .   .   .   .   .   .
+8      3   4   5   .   .   .   .   .   .   .
+9      4   4   6   .   .   .   .   .   .   .
+10     4   6   .   .   .   .   .   .   .   .
+
+  max decided m* by a+b (a lower bound; truncation removes the hardest cells first)
+    a+b    2   3   4   5   6   7   8   9  10  11  12
+     m*    0   0   0   1   2   2   4   4   6   7   6
+  T4 kill (m* not bounded by a constant on the tested range): FIRED
+
+== T5 (post-hoc, not pre-registered): follower rigidity ==
+R(u) = 1 + the LAST offset m at which the trace symbol at time a+m is
+forced over all extensions of u. Forcing recurs after a gap (it does at
+a = 8), so the initial forced run undercounts and is not the right
+quantity. R*(a) = max_u R(u) is exactly m*(a,1): the smallest offset past
+which no length-a word forces the next symbol. Unbounded R* therefore
+denies any uniform gluing gap outright, rather than bounding one below.
+  fiber(0^T) = 1, fiber(1^T) = 1 at T = 18: both rigid.
+  But 1^a is NOT the gluing obstruction -- its forced zero triangle has
+  expired by time a. The extremal words below are the obstruction, and
+  no characterisation of them was found.
+    a  R*(a)  m*(a,1)  #argmax  extremal u (t=0..a-1)  Delta u
+    2      0        0        4  00                     0
+    3      0        0        8  000                    00
+    4      1        1        2  0010                   011
+    5      1        1        6  11100                  0010
+    6      1        1       12  011100                 10010
+    7      2        2        2  1111100                000010
+    8      3        3        2  00111110               0100001
+    9      4        4        2  001110010              01001011
+   10      4        4        4  0001100000             001010000
+   11      5     None        4  00001101000            0001011100
+   12      5     None        6  100001101000           10001011100
+
+== verdict ==
+  all controls passed; no pre-registered kill inverted the conclusion

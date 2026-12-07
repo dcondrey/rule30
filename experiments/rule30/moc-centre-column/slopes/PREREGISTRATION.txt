@@ -1,0 +1,19 @@
+Zones along oblique lines of the Rule 30 triangle: pre-registration (written 2026-10-15 before the confirmatory runs; follows the exploratory scan in NOTE.txt)
+
+Question. Along the line x = floor(s t) from the seed, is the maximum order complexity M of the first T bits consistent with i.i.d. bits? Where are the boundaries of the consistent band, and do they move with T?
+
+Data. Rule 30 from one black cell, rows 0..T-1; slopes s = j/64 for j = -64..64 (129 lines); T = 2^14, 2^16, 2^18, 2^20. M by moc.c (validated, see ../PREREGISTRATION.txt).
+
+Null. M(T) of i.i.d. fair bits: mean and standard deviation per T from the 1110 sequences of ../out (k = 14, 16, 18, 20).
+
+Statistic. z_j(T) = (M_j(T) - null mean(T)) / null sd(T). A slope is "structured" if its M exceeds the largest M among the 1110 null sequences for that T (empirical tail probability below 1/1110; the null right tail of M is exponential, so z >= 4 would be a tail of about 0.5%, not 3e-5 as a normal approximation suggests; the first draft of this file said so and was corrected before any run). z is reported for description. The band is the maximal run of slopes around j = 0 containing no structured slope; its right edge is the first j > 0 that is structured followed by at least three further slopes that are structured (or the end of the grid), its left edge likewise for j < 0. The two constant-one edges j = +-64 are structured by definition.
+
+Predictions made before the runs (from the exploratory scan, T = 2^18, denominators <= 8): left edge between j = -52 and -46 (s about -0.8 to -0.72); right edge between j = 16 and 26 (s about 0.25 to 0.4). Stability prediction: edges move by no more than 2 grid steps between T = 2^16 and 2^20. If the edges move monotonically toward j = +-64 by more than 4 grid steps from 2^14 to 2^20, the structured zones shrink with T (the band is a finite-size effect). If they move toward 0 by more than 4 steps, the band shrinks.
+
+Controls. (1) Block-shuffled copy (blocks of 4096 bits, fixed seed, as implemented in moc.c (the first draft said 256; corrected before analysis; at T = 2^14 this is only 4 blocks, so the control is weak there)) of every sequence: the fraction of shuffled sequences that are structured must be below 1%. (2) Row index sanity: the j = 0 line at T = 2^20 must reproduce M = 37 of the centre-column run (../out/centre_2e27.txt, N = 2^20).
+
+What this does not control for. 129 lines per T are tested with a one-sided empirical-maximum rule (about 0.1% of a full grid by chance under the null); M is one statistic; lines of neighbouring slopes share cells and are not independent; the null sd is that of M for i.i.d. bits and the distribution of M is not exactly normal. A band edge is a description of this statistic, not a structural theorem.
+
+Confirmatory extension (written 2026-10-15 after RESULTS.txt, before the runs): T = 2^22 and 2^24, same 129 lines, same statistic.
+Threshold: the null has 110 sequences at these T (the 1110 sequences exist only up to 2^20), so a line is structured if M exceeds the null maximum plus 3 (the null right tail halves per step of M, so ten times fewer null runs lowers the expected maximum by about log2(10) = 3.3).
+Hypotheses. Shrink: the structured set keeps growing; at 2^22 at least 35 structured lines and a right band edge at or below 42, and at 2^24 at least as many as at 2^22. Saturate: edges within 2 grid steps of the 2^20 values (L = -55, R = 42) and the structured count within 5 of 35. The result is called "shrink" only if both conditions hold at the larger T; "saturate" only if both saturate conditions hold at both T; anything else is "unresolved". Controls: bit-permutation of every line (fixed seed): no interior line above the threshold; the j = 0 line must agree with the centre-column run (M = 37 at 2^20 extended to the 2^22 and 2^24 entries of ../out/centre_2e27.txt: 44 and 50).

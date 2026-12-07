@@ -1,0 +1,104 @@
+{
+  "additional_memory_tables_with_zero_allowed": 90,
+  "inverse_pair_edges": 8,
+  "iterate_leftmost_bit_controls": 84,
+  "opposite_sign_periodic_fiber_controls": [
+    {
+      "input": [
+        0,
+        0,
+        1
+      ],
+      "output": [
+        1,
+        1,
+        1
+      ],
+      "sign": 1
+    },
+    {
+      "input": [
+        0,
+        1,
+        0
+      ],
+      "output": [
+        1,
+        1,
+        1
+      ],
+      "sign": -1
+    }
+  ],
+  "rational_probability_controls": 12,
+  "reset_boundary_controls": 8,
+  "rule90_center_controls": 64,
+  "rule90_mirror_controls": 256,
+  "rule90_uniform_output_words_per_B": 16,
+  "scope": "Finite identity controls only; all-site and all-memory proofs are written. The retained biased invariant-law construction is a reviewed mathematical dependency, not a finite-check conclusion.",
+  "short_nonzero_corridors": [
+    {
+      "backward_memories": [
+        0
+      ],
+      "memory_bound": 0,
+      "nonzero_successors": 0
+    },
+    {
+      "backward_memories": [
+        1
+      ],
+      "memory_bound": 1,
+      "nonzero_successors": 0
+    },
+    {
+      "backward_memories": [
+        0,
+        2
+      ],
+      "memory_bound": 2,
+      "nonzero_successors": 1
+    },
+    {
+      "backward_memories": [
+        1,
+        3
+      ],
+      "memory_bound": 3,
+      "nonzero_successors": 1
+    },
+    {
+      "backward_memories": [
+        0,
+        2,
+        4
+      ],
+      "memory_bound": 4,
+      "nonzero_successors": 2
+    },
+    {
+      "backward_memories": [
+        1,
+        3,
+        5
+      ],
+      "memory_bound": 5,
+      "nonzero_successors": 2
+    }
+  ],
+  "sign_valued_memory_tables": 278,
+  "sources": [
+    {
+      "bytes": 17613,
+      "path": "RESULTS.md",
+      "sha256": "a2cac5cc0e30b090134cf6ac45a05efa45add2f15f26ec98cb9927753000f9d7"
+    },
+    {
+      "bytes": 8355,
+      "path": "verify.py",
+      "sha256": "77c68bf5b95c4bee8670f882f3e95e20b8c24e34ee8ad0259c395724a3edb8ac"
+    }
+  ],
+  "status": "PASS",
+  "wrong_reset_orientation_rejected": true
+}

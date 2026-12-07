@@ -1,0 +1,1972 @@
+{
+  "evidence": "U+C",
+  "name": "Clock-40 preimage-collision obstruction",
+  "scope": "All finite factor radii and spatial lookup periods with any temporal/spatial shift of this all-zero-source torus background; not a kill of R1",
+  "ring_width": 8,
+  "temporal_period": 40,
+  "rows": [
+    7,
+    137,
+    222,
+    66,
+    231,
+    56,
+    76,
+    246,
+    18,
+    63,
+    193,
+    98,
+    183,
+    144,
+    249,
+    14,
+    19,
+    189,
+    132,
+    207,
+    112,
+    152,
+    237,
+    36,
+    126,
+    131,
+    196,
+    111,
+    33,
+    243,
+    28,
+    38,
+    123,
+    9,
+    159,
+    224,
+    49,
+    219,
+    72,
+    252
+  ],
+  "centre": "1100100001101010110100100101110011101100",
+  "neighbour": "1011100111011001100100001101010110100100",
+  "persistent_critical_zero_diagonal_checked": 40,
+  "cases": [
+    {
+      "phase": 7,
+      "background": 246,
+      "background_word": "01101111",
+      "c": 0,
+      "r": 1,
+      "output": 18,
+      "backward8_state_map": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "preimages": [
+        {
+          "state": 2,
+          "period": 8,
+          "row": [
+            0,
+            1,
+            1,
+            0,
+            1,
+            1,
+            1,
+            1
+          ],
+          "word": "01101111",
+          "c": 0,
+          "r": 1
+        }
+      ],
+      "same_c_toggled_r_candidates": []
+    },
+    {
+      "phase": 15,
+      "background": 14,
+      "background_word": "01110000",
+      "c": 0,
+      "r": 1,
+      "output": 19,
+      "backward8_state_map": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "preimages": [
+        {
+          "state": 2,
+          "period": 8,
+          "row": [
+            0,
+            1,
+            1,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          "word": "01110000",
+          "c": 0,
+          "r": 1
+        }
+      ],
+      "same_c_toggled_r_candidates": []
+    },
+    {
+      "phase": 31,
+      "background": 38,
+      "background_word": "01100100",
+      "c": 0,
+      "r": 1,
+      "output": 123,
+      "backward8_state_map": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "preimages": [
+        {
+          "state": 2,
+          "period": 8,
+          "row": [
+            0,
+            1,
+            1,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          "word": "01100100",
+          "c": 0,
+          "r": 1
+        }
+      ],
+      "same_c_toggled_r_candidates": []
+    },
+    {
+      "phase": 23,
+      "background": 36,
+      "background_word": "00100100",
+      "c": 0,
+      "r": 0,
+      "output": 126,
+      "backward8_state_map": [
+        0,
+        1,
+        1,
+        1
+      ],
+      "preimages": [
+        {
+          "state": 0,
+          "period": 8,
+          "row": [
+            0,
+            0,
+            1,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          "word": "00100100",
+          "c": 0,
+          "r": 0
+        },
+        {
+          "state": 1,
+          "period": 8,
+          "row": [
+            1,
+            0,
+            0,
+            1,
+            0,
+            0,
+            1,
+            1
+          ],
+          "word": "10010011",
+          "c": 1,
+          "r": 0
+        }
+      ],
+      "same_c_toggled_r_candidates": []
+    }
+  ],
+  "all_phase_gates": [
+    {
+      "phase": 0,
+      "background": 7,
+      "backward8_state_map": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "preimages": [
+        {
+          "state": 3,
+          "period": 8,
+          "row": [
+            1,
+            1,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "word": "11100000",
+          "c": 1,
+          "r": 1
+        }
+      ],
+      "alternatives": []
+    },
+    {
+      "phase": 1,
+      "background": 137,
+      "backward8_state_map": [
+        2,
+        1,
+        1,
+        1
+      ],
+      "preimages": [
+        {
+          "state": 1,
+          "period": 8,
+          "row": [
+            1,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1
+          ],
+          "word": "10010001",
+          "c": 1,
+          "r": 0
+        }
+      ],
+      "alternatives": []
+    },
+    {
+      "phase": 2,
+      "background": 222,
+      "backward8_state_map": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "preimages": [
+        {
+          "state": 2,
+          "period": 8,
+          "row": [
+            0,
+            1,
+            1,
+            1,
+            1,
+            0,
+            1,
+            1
+          ],
+          "word": "01111011",
+          "c": 0,
+          "r": 1
+        }
+      ],
+      "alternatives": []
+    },
+    {
+      "phase": 3,
+      "background": 66,
+      "backward8_state_map": [
+        0,
+        0,
+        2,
+        0
+      ],
+      "preimages": [
+        {
+          "state": 0,
+          "period": 8,
+          "row": [
+            0,
+            0,
+            1,
+            1,
+            1,
+            0,
+            0,
+            1
+          ],
+          "word": "00111001",
+          "c": 0,
+          "r": 0
+        },
+        {
+          "state": 2,
+          "period": 8,
+          "row": [
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          "word": "01000010",
+          "c": 0,
+          "r": 1
+        }
+      ],
+      "alternatives": [
+        {
+          "state": 0,
+          "period": 8,
+          "row": [
+            0,
+            0,
+            1,
+            1,
+            1,
+            0,
+            0,
+            1
+          ],
+          "word": "00111001",
+          "c": 0,
+          "r": 0
+        }
+      ]
+    },
+    {
+      "phase": 4,
+      "background": 231,
+      "backward8_state_map": [
+        0,
+        3,
+        3,
+        3
+      ],
+      "preimages": [
+        {
+          "state": 0,
+          "period": 8,
+          "row": [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          "word": "00001000",
+          "c": 0,
+          "r": 0
+        },
+        {
+          "state": 3,
+          "period": 8,
+          "row": [
+            1,
+            1,
+            1,
+            0,
+            0,
+            1,
+            1,
+            1
+          ],
+          "word": "11100111",
+          "c": 1,
+          "r": 1
+        }
+      ],
+      "alternatives": []
+    },
+    {
+      "phase": 5,
+      "background": 56,
+      "backward8_state_map": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "preimages": [
+        {
+          "state": 0,
+          "period": 8,
+          "row": [
+            0,
+            0,
+            0,
+            1,
+            1,
+            1,
+            0,
+            0
+          ],
+          "word": "00011100",
+          "c": 0,
+          "r": 0
+        }
+      ],
+      "alternatives": []
+    },
+    {
+      "phase": 6,
+      "background": 76,
+      "backward8_state_map": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "preimages": [
+        {
+          "state": 0,
+          "period": 8,
+          "row": [
+            0,
+            0,
+            1,
+            1,
+            0,
+            0,
+            1,
+            0
+          ],
+          "word": "00110010",
+          "c": 0,
+          "r": 0
+        }
+      ],
+      "alternatives": []
+    },
+    {
+      "phase": 7,
+      "background": 246,
+      "backward8_state_map": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "preimages": [
+        {
+          "state": 2,
+          "period": 8,
+          "row": [
+            0,
+            1,
+            1,
+            0,
+            1,
+            1,
+            1,
+            1
+          ],
+          "word": "01101111",
+          "c": 0,
+          "r": 1
+        }
+      ],
+      "alternatives": []
+    },
+    {
+      "phase": 8,
+      "background": 18,
+      "backward8_state_map": [
+        0,
+        0,
+        2,
+        0
+      ],
+      "preimages": [
+        {
+          "state": 0,
+          "period": 8,
+          "row": [
+            0,
+            0,
+            1,
+            0,
+            0,
+            1,
+            1,
+            1
+          ],
+          "word": "00100111",
+          "c": 0,
+          "r": 0
+        },
+        {
+          "state": 2,
+          "period": 8,
+          "row": [
+            0,
+            1,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          "word": "01001000",
+          "c": 0,
+          "r": 1
+        }
+      ],
+      "alternatives": [
+        {
+          "state": 0,
+          "period": 8,
+          "row": [
+            0,
+            0,
+            1,
+            0,
+            0,
+            1,
+            1,
+            1
+          ],
+          "word": "00100111",
+          "c": 0,
+          "r": 0
+        }
+      ]
+    },
+    {
+      "phase": 9,
+      "background": 63,
+      "backward8_state_map": [
+        0,
+        3,
+        3,
+        3
+      ],
+      "preimages": [
+        {
+          "state": 0,
+          "period": 8,
+          "row": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "word": "00000001",
+          "c": 0,
+          "r": 0
+        },
+        {
+          "state": 3,
+          "period": 8,
+          "row": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            0,
+            0
+          ],
+          "word": "11111100",
+          "c": 1,
+          "r": 1
+        }
+      ],
+      "alternatives": []
+    },
+    {
+      "phase": 10,
+      "background": 193,
+      "backward8_state_map": [
+        2,
+        1,
+        1,
+        1
+      ],
+      "preimages": [
+        {
+          "state": 1,
+          "period": 8,
+          "row": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            1
+          ],
+          "word": "10000011",
+          "c": 1,
+          "r": 0
+        }
+      ],
+      "alternatives": []
+    },
+    {
+      "phase": 11,
+      "background": 98,
+      "backward8_state_map": [
+        2,
+        0,
+        2,
+        0
+      ],
+      "preimages": [
+        {
+          "state": 2,
+          "period": 8,
+          "row": [
+            0,
+            1,
+            0,
+            0,
+            0,
+            1,
+            1,
+            0
+          ],
+          "word": "01000110",
+          "c": 0,
+          "r": 1
+        }
+      ],
+      "alternatives": []
+    },
+    {
+      "phase": 12,
+      "background": 183,
+      "backward8_state_map": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "preimages": [
+        {
+          "state": 3,
+          "period": 8,
+          "row": [
+            1,
+            1,
+            1,
+            0,
+            1,
+            1,
+            0,
+            1
+          ],
+          "word": "11101101",
+          "c": 1,
+          "r": 1
+        }
+      ],
+      "alternatives": []
+    },
+    {
+      "phase": 13,
+      "background": 144,
+      "backward8_state_map": [
+        0,
+        3,
+        3,
+        3
+      ],
+      "preimages": [
+        {
+          "state": 0,
+          "period": 8,
+          "row": [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            1
+          ],
+          "word": "00001001",
+          "c": 0,
+          "r": 0
+        },
+        {
+          "state": 3,
+          "period": 8,
+          "row": [
+            1,
+            1,
+            1,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          "word": "11100100",
+          "c": 1,
+          "r": 1
+        }
+      ],
+      "alternatives": []
+    },
+    {
+      "phase": 14,
+      "background": 249,
+      "backward8_state_map": [
+        0,
+        1,
+        1,
+        1
+      ],
+      "preimages": [
+        {
+          "state": 0,
+          "period": 8,
+          "row": [
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "word": "00100000",
+          "c": 0,
+          "r": 0
+        },
+        {
+          "state": 1,
+          "period": 8,
+          "row": [
+            1,
+            0,
+            0,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "word": "10011111",
+          "c": 1,
+          "r": 0
+        }
+      ],
+      "alternatives": []
+    },
+    {
+      "phase": 15,
+      "background": 14,
+      "backward8_state_map": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "preimages": [
+        {
+          "state": 2,
+          "period": 8,
+          "row": [
+            0,
+            1,
+            1,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          "word": "01110000",
+          "c": 0,
+          "r": 1
+        }
+      ],
+      "alternatives": []
+    },
+    {
+      "phase": 16,
+      "background": 19,
+      "backward8_state_map": [
+        1,
+        3,
+        1,
+        3
+      ],
+      "preimages": [
+        {
+          "state": 3,
+          "period": 8,
+          "row": [
+            1,
+            1,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          "word": "11001000",
+          "c": 1,
+          "r": 1
+        }
+      ],
+      "alternatives": []
+    },
+    {
+      "phase": 17,
+      "background": 189,
+      "backward8_state_map": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "preimages": [
+        {
+          "state": 1,
+          "period": 8,
+          "row": [
+            1,
+            0,
+            1,
+            1,
+            1,
+            1,
+            0,
+            1
+          ],
+          "word": "10111101",
+          "c": 1,
+          "r": 0
+        }
+      ],
+      "alternatives": []
+    },
+    {
+      "phase": 18,
+      "background": 132,
+      "backward8_state_map": [
+        0,
+        1,
+        1,
+        1
+      ],
+      "preimages": [
+        {
+          "state": 0,
+          "period": 8,
+          "row": [
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "word": "00100001",
+          "c": 0,
+          "r": 0
+        },
+        {
+          "state": 1,
+          "period": 8,
+          "row": [
+            1,
+            0,
+            0,
+            1,
+            1,
+            1,
+            0,
+            0
+          ],
+          "word": "10011100",
+          "c": 1,
+          "r": 0
+        }
+      ],
+      "alternatives": []
+    },
+    {
+      "phase": 19,
+      "background": 207,
+      "backward8_state_map": [
+        0,
+        3,
+        3,
+        3
+      ],
+      "preimages": [
+        {
+          "state": 0,
+          "period": 8,
+          "row": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          "word": "00000100",
+          "c": 0,
+          "r": 0
+        },
+        {
+          "state": 3,
+          "period": 8,
+          "row": [
+            1,
+            1,
+            1,
+            1,
+            0,
+            0,
+            1,
+            1
+          ],
+          "word": "11110011",
+          "c": 1,
+          "r": 1
+        }
+      ],
+      "alternatives": []
+    },
+    {
+      "phase": 20,
+      "background": 112,
+      "backward8_state_map": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "preimages": [
+        {
+          "state": 0,
+          "period": 8,
+          "row": [
+            0,
+            0,
+            0,
+            0,
+            1,
+            1,
+            1,
+            0
+          ],
+          "word": "00001110",
+          "c": 0,
+          "r": 0
+        }
+      ],
+      "alternatives": []
+    },
+    {
+      "phase": 21,
+      "background": 152,
+      "backward8_state_map": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "preimages": [
+        {
+          "state": 0,
+          "period": 8,
+          "row": [
+            0,
+            0,
+            0,
+            1,
+            1,
+            0,
+            0,
+            1
+          ],
+          "word": "00011001",
+          "c": 0,
+          "r": 0
+        }
+      ],
+      "alternatives": []
+    },
+    {
+      "phase": 22,
+      "background": 237,
+      "backward8_state_map": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "preimages": [
+        {
+          "state": 1,
+          "period": 8,
+          "row": [
+            1,
+            0,
+            1,
+            1,
+            0,
+            1,
+            1,
+            1
+          ],
+          "word": "10110111",
+          "c": 1,
+          "r": 0
+        }
+      ],
+      "alternatives": []
+    },
+    {
+      "phase": 23,
+      "background": 36,
+      "backward8_state_map": [
+        0,
+        1,
+        1,
+        1
+      ],
+      "preimages": [
+        {
+          "state": 0,
+          "period": 8,
+          "row": [
+            0,
+            0,
+            1,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          "word": "00100100",
+          "c": 0,
+          "r": 0
+        },
+        {
+          "state": 1,
+          "period": 8,
+          "row": [
+            1,
+            0,
+            0,
+            1,
+            0,
+            0,
+            1,
+            1
+          ],
+          "word": "10010011",
+          "c": 1,
+          "r": 0
+        }
+      ],
+      "alternatives": []
+    },
+    {
+      "phase": 24,
+      "background": 126,
+      "backward8_state_map": [
+        2,
+        1,
+        2,
+        1
+      ],
+      "preimages": [
+        {
+          "state": 1,
+          "period": 8,
+          "row": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "word": "10000000",
+          "c": 1,
+          "r": 0
+        },
+        {
+          "state": 2,
+          "period": 8,
+          "row": [
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            0
+          ],
+          "word": "01111110",
+          "c": 0,
+          "r": 1
+        }
+      ],
+      "alternatives": []
+    },
+    {
+      "phase": 25,
+      "background": 131,
+      "backward8_state_map": [
+        1,
+        3,
+        3,
+        3
+      ],
+      "preimages": [
+        {
+          "state": 3,
+          "period": 8,
+          "row": [
+            1,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "word": "11000001",
+          "c": 1,
+          "r": 1
+        }
+      ],
+      "alternatives": []
+    },
+    {
+      "phase": 26,
+      "background": 196,
+      "backward8_state_map": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "preimages": [
+        {
+          "state": 0,
+          "period": 8,
+          "row": [
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1,
+            1
+          ],
+          "word": "00100011",
+          "c": 0,
+          "r": 0
+        }
+      ],
+      "alternatives": []
+    },
+    {
+      "phase": 27,
+      "background": 111,
+      "backward8_state_map": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "preimages": [
+        {
+          "state": 3,
+          "period": 8,
+          "row": [
+            1,
+            1,
+            1,
+            1,
+            0,
+            1,
+            1,
+            0
+          ],
+          "word": "11110110",
+          "c": 1,
+          "r": 1
+        }
+      ],
+      "alternatives": []
+    },
+    {
+      "phase": 28,
+      "background": 33,
+      "backward8_state_map": [
+        2,
+        1,
+        2,
+        1
+      ],
+      "preimages": [
+        {
+          "state": 1,
+          "period": 8,
+          "row": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          "word": "10000100",
+          "c": 1,
+          "r": 0
+        },
+        {
+          "state": 2,
+          "period": 8,
+          "row": [
+            0,
+            1,
+            1,
+            1,
+            0,
+            0,
+            1,
+            0
+          ],
+          "word": "01110010",
+          "c": 0,
+          "r": 1
+        }
+      ],
+      "alternatives": []
+    },
+    {
+      "phase": 29,
+      "background": 243,
+      "backward8_state_map": [
+        0,
+        3,
+        3,
+        3
+      ],
+      "preimages": [
+        {
+          "state": 0,
+          "period": 8,
+          "row": [
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          "word": "00010000",
+          "c": 0,
+          "r": 0
+        },
+        {
+          "state": 3,
+          "period": 8,
+          "row": [
+            1,
+            1,
+            0,
+            0,
+            1,
+            1,
+            1,
+            1
+          ],
+          "word": "11001111",
+          "c": 1,
+          "r": 1
+        }
+      ],
+      "alternatives": []
+    },
+    {
+      "phase": 30,
+      "background": 28,
+      "backward8_state_map": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "preimages": [
+        {
+          "state": 0,
+          "period": 8,
+          "row": [
+            0,
+            0,
+            1,
+            1,
+            1,
+            0,
+            0,
+            0
+          ],
+          "word": "00111000",
+          "c": 0,
+          "r": 0
+        }
+      ],
+      "alternatives": []
+    },
+    {
+      "phase": 31,
+      "background": 38,
+      "backward8_state_map": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "preimages": [
+        {
+          "state": 2,
+          "period": 8,
+          "row": [
+            0,
+            1,
+            1,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          "word": "01100100",
+          "c": 0,
+          "r": 1
+        }
+      ],
+      "alternatives": []
+    },
+    {
+      "phase": 32,
+      "background": 123,
+      "backward8_state_map": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "preimages": [
+        {
+          "state": 3,
+          "period": 8,
+          "row": [
+            1,
+            1,
+            0,
+            1,
+            1,
+            1,
+            1,
+            0
+          ],
+          "word": "11011110",
+          "c": 1,
+          "r": 1
+        }
+      ],
+      "alternatives": []
+    },
+    {
+      "phase": 33,
+      "background": 9,
+      "backward8_state_map": [
+        2,
+        1,
+        2,
+        1
+      ],
+      "preimages": [
+        {
+          "state": 1,
+          "period": 8,
+          "row": [
+            1,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          "word": "10010000",
+          "c": 1,
+          "r": 0
+        },
+        {
+          "state": 2,
+          "period": 8,
+          "row": [
+            0,
+            1,
+            0,
+            0,
+            1,
+            1,
+            1,
+            0
+          ],
+          "word": "01001110",
+          "c": 0,
+          "r": 1
+        }
+      ],
+      "alternatives": []
+    },
+    {
+      "phase": 34,
+      "background": 159,
+      "backward8_state_map": [
+        0,
+        3,
+        3,
+        3
+      ],
+      "preimages": [
+        {
+          "state": 0,
+          "period": 8,
+          "row": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          "word": "00000010",
+          "c": 0,
+          "r": 0
+        },
+        {
+          "state": 3,
+          "period": 8,
+          "row": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            0,
+            0,
+            1
+          ],
+          "word": "11111001",
+          "c": 1,
+          "r": 1
+        }
+      ],
+      "alternatives": []
+    },
+    {
+      "phase": 35,
+      "background": 224,
+      "backward8_state_map": [
+        0,
+        0,
+        3,
+        0
+      ],
+      "preimages": [
+        {
+          "state": 0,
+          "period": 8,
+          "row": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            1,
+            1
+          ],
+          "word": "00000111",
+          "c": 0,
+          "r": 0
+        }
+      ],
+      "alternatives": []
+    },
+    {
+      "phase": 36,
+      "background": 49,
+      "backward8_state_map": [
+        2,
+        1,
+        1,
+        1
+      ],
+      "preimages": [
+        {
+          "state": 1,
+          "period": 8,
+          "row": [
+            1,
+            0,
+            0,
+            0,
+            1,
+            1,
+            0,
+            0
+          ],
+          "word": "10001100",
+          "c": 1,
+          "r": 0
+        }
+      ],
+      "alternatives": []
+    },
+    {
+      "phase": 37,
+      "background": 219,
+      "backward8_state_map": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "preimages": [
+        {
+          "state": 3,
+          "period": 8,
+          "row": [
+            1,
+            1,
+            0,
+            1,
+            1,
+            0,
+            1,
+            1
+          ],
+          "word": "11011011",
+          "c": 1,
+          "r": 1
+        }
+      ],
+      "alternatives": []
+    },
+    {
+      "phase": 38,
+      "background": 72,
+      "backward8_state_map": [
+        0,
+        3,
+        3,
+        3
+      ],
+      "preimages": [
+        {
+          "state": 0,
+          "period": 8,
+          "row": [
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            1,
+            0
+          ],
+          "word": "00010010",
+          "c": 0,
+          "r": 0
+        },
+        {
+          "state": 3,
+          "period": 8,
+          "row": [
+            1,
+            1,
+            0,
+            0,
+            1,
+            0,
+            0,
+            1
+          ],
+          "word": "11001001",
+          "c": 1,
+          "r": 1
+        }
+      ],
+      "alternatives": []
+    },
+    {
+      "phase": 39,
+      "background": 252,
+      "backward8_state_map": [
+        0,
+        0,
+        2,
+        0
+      ],
+      "preimages": [
+        {
+          "state": 0,
+          "period": 8,
+          "row": [
+            0,
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "word": "00111111",
+          "c": 0,
+          "r": 0
+        },
+        {
+          "state": 2,
+          "period": 8,
+          "row": [
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "word": "01000000",
+          "c": 0,
+          "r": 1
+        }
+      ],
+      "alternatives": [
+        {
+          "state": 2,
+          "period": 8,
+          "row": [
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "word": "01000000",
+          "c": 0,
+          "r": 1
+        }
+      ]
+    }
+  ],
+  "shifted_collision_towers": [
+    {
+      "phase": 3,
+      "alternative": {
+        "state": 0,
+        "period": 8,
+        "row": [
+          0,
+          0,
+          1,
+          1,
+          1,
+          0,
+          0,
+          1
+        ],
+        "word": "00111001",
+        "c": 0,
+        "r": 0
+      },
+      "levels": [
+        {
+          "distance": 1,
+          "old_clock_phase": 2,
+          "required_centre": 0,
+          "checks": [
+            {
+              "output": 156,
+              "output_word": "00111001",
+              "inverse_map": [
+                3,
+                3,
+                3,
+                3
+              ],
+              "predecessors": [
+                {
+                  "state": 3,
+                  "period": 8,
+                  "row": [
+                    1,
+                    1,
+                    0,
+                    0,
+                    1,
+                    1,
+                    0,
+                    1
+                  ],
+                  "word": "11001101",
+                  "c": 1,
+                  "r": 1
+                }
+              ]
+            }
+          ],
+          "surviving_rows": []
+        }
+      ],
+      "extinction_distance": 1
+    },
+    {
+      "phase": 8,
+      "alternative": {
+        "state": 0,
+        "period": 8,
+        "row": [
+          0,
+          0,
+          1,
+          0,
+          0,
+          1,
+          1,
+          1
+        ],
+        "word": "00100111",
+        "c": 0,
+        "r": 0
+      },
+      "levels": [
+        {
+          "distance": 1,
+          "old_clock_phase": 7,
+          "required_centre": 0,
+          "checks": [
+            {
+              "output": 228,
+              "output_word": "00100111",
+              "inverse_map": [
+                3,
+                1,
+                1,
+                1
+              ],
+              "predecessors": [
+                {
+                  "state": 1,
+                  "period": 8,
+                  "row": [
+                    1,
+                    0,
+                    1,
+                    1,
+                    1,
+                    0,
+                    0,
+                    1
+                  ],
+                  "word": "10111001",
+                  "c": 1,
+                  "r": 0
+                }
+              ]
+            }
+          ],
+          "surviving_rows": []
+        }
+      ],
+      "extinction_distance": 1
+    },
+    {
+      "phase": 39,
+      "alternative": {
+        "state": 2,
+        "period": 8,
+        "row": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "word": "01000000",
+        "c": 0,
+        "r": 1
+      },
+      "levels": [
+        {
+          "distance": 1,
+          "old_clock_phase": 38,
+          "required_centre": 0,
+          "checks": [
+            {
+              "output": 2,
+              "output_word": "01000000",
+              "inverse_map": [
+                1,
+                2,
+                2,
+                2
+              ],
+              "predecessors": [
+                {
+                  "state": 2,
+                  "period": 8,
+                  "row": [
+                    0,
+                    1,
+                    1,
+                    1,
+                    1,
+                    1,
+                    1,
+                    1
+                  ],
+                  "word": "01111111",
+                  "c": 0,
+                  "r": 1
+                }
+              ]
+            }
+          ],
+          "surviving_rows": [
+            [
+              0,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1
+            ]
+          ]
+        },
+        {
+          "distance": 2,
+          "old_clock_phase": 37,
+          "required_centre": 1,
+          "checks": [
+            {
+              "output": 254,
+              "output_word": "01111111",
+              "inverse_map": [
+                1,
+                2,
+                2,
+                2
+              ],
+              "predecessors": [
+                {
+                  "state": 2,
+                  "period": 8,
+                  "row": [
+                    0,
+                    1,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    1
+                  ],
+                  "word": "01001001",
+                  "c": 0,
+                  "r": 1
+                }
+              ]
+            }
+          ],
+          "surviving_rows": []
+        }
+      ],
+      "extinction_distance": 2
+    }
+  ],
+  "backward_maps_checked": 48,
+  "backward_map_states": 192,
+  "direct_ring_rows_checked": 1024,
+  "frozen_FWD_cells_checked": 9032,
+  "ladder_sha256": "589ab8443e8e61a604561823335d1066eeac5d6b093800a70e8d4a1f943ff96e",
+  "rule90_filter": "The inverse-periodicity lemma is generic; the explicit preimage maps use Rule30 OR. Rule90 has two periodic preimages of zero with equal centre0 and opposite neighbour, so its pulse collision is possible.",
+  "rule90_control_cells_checked": 16
+}

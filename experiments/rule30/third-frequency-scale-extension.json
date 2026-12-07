@@ -1,0 +1,807 @@
+{
+  "status": "PASS",
+  "scope": "Exact ladder over stored cached bits; no asymptotic claim, no new frequency, no fit",
+  "extends": "third-frequency-scale-audit.json, k=0..10, verified identical on the shared range",
+  "sign_convention": "s_t=(-1)^c_t; opposite to 2*c_t-1, with identical amplitudes",
+  "omega": "exp(-2*pi*i/3); exact pair (a,b) means a+b*omega",
+  "arithmetic": "Exact integers in Z[omega]; floating values are display only",
+  "source": {
+    "path": "experiments/attack-series/frontier_attack/a20_deep_simulation/ref/wdr_billion.bin",
+    "origin": "Wolfram Data Repository, A Billion Bits of the Center Column of the Rule 30 Cellular Automaton",
+    "payload_offset_bytes": 239,
+    "used_bits": 268435456,
+    "used_payload_sha256": "11b8149b47d998f3cf8e7fdf599a4a2c07dd8411f31d60cc67234d686e3d74b7",
+    "independent_packed_prefix_bits": 8192,
+    "independent_scalar_prefix_bits": 257,
+    "full_payload_independently_recomputed": false
+  },
+  "script_sha256": "aff006f09f28cfca813181db08493f2f5a370fcb34d07888628dd14a09706118",
+  "helper_sha256": "4c6fe0bdbee5895700f6a611afd3a683b7d05678b940cdf826409b22239acc9f",
+  "max_k": 14,
+  "exact_energy_identity_checks": 14,
+  "negative_radial_cross_terms": 13,
+  "radial_cross_terms_checked": 14,
+  "records": [
+    {
+      "k": 0,
+      "N": 1,
+      "F": {
+        "eisenstein_pair": [
+          -1,
+          0
+        ],
+        "norm_squared": 1,
+        "denominator": 1,
+        "real_approx": -1.0,
+        "imag_approx": 0.0,
+        "amplitude_approx": 1.0
+      },
+      "D": {
+        "eisenstein_pair": [
+          0,
+          -2
+        ],
+        "norm_squared": 4,
+        "denominator": 1,
+        "real_approx": 1.0,
+        "imag_approx": 1.7320508075688772,
+        "amplitude_approx": 1.9999999999999998
+      },
+      "F_over_3_power_k": {
+        "eisenstein_pair": [
+          -1,
+          0
+        ],
+        "norm_squared": 1,
+        "denominator": 1,
+        "real_approx": -1.0,
+        "imag_approx": 0.0,
+        "amplitude_approx": 1.0
+      },
+      "F_over_N": {
+        "eisenstein_pair": [
+          -1,
+          0
+        ],
+        "norm_squared": 1,
+        "denominator": 1,
+        "real_approx": -1.0,
+        "imag_approx": 0.0,
+        "amplitude_approx": 1.0
+      },
+      "F_over_sqrt_N": 1.0,
+      "energy": 1,
+      "next_energy": 7,
+      "twice_real_F_conjugate_D": -2,
+      "defect_energy": 4
+    },
+    {
+      "k": 1,
+      "N": 4,
+      "F": {
+        "eisenstein_pair": [
+          -3,
+          -2
+        ],
+        "norm_squared": 7,
+        "denominator": 1,
+        "real_approx": -2.0,
+        "imag_approx": 1.7320508075688772,
+        "amplitude_approx": 2.6457513110645907
+      },
+      "D": {
+        "eisenstein_pair": [
+          6,
+          4
+        ],
+        "norm_squared": 28,
+        "denominator": 1,
+        "real_approx": 4.0,
+        "imag_approx": -3.4641016151377544,
+        "amplitude_approx": 5.291502622129181
+      },
+      "F_over_3_power_k": {
+        "eisenstein_pair": [
+          -3,
+          -2
+        ],
+        "norm_squared": 7,
+        "denominator": 3,
+        "real_approx": -0.6666666666666666,
+        "imag_approx": 0.5773502691896257,
+        "amplitude_approx": 0.8819171036881969
+      },
+      "F_over_N": {
+        "eisenstein_pair": [
+          -3,
+          -2
+        ],
+        "norm_squared": 7,
+        "denominator": 4,
+        "real_approx": -0.5,
+        "imag_approx": 0.4330127018922193,
+        "amplitude_approx": 0.6614378277661477
+      },
+      "F_over_sqrt_N": 1.75,
+      "energy": 7,
+      "next_energy": 7,
+      "twice_real_F_conjugate_D": -28,
+      "defect_energy": 28
+    },
+    {
+      "k": 2,
+      "N": 16,
+      "F": {
+        "eisenstein_pair": [
+          -3,
+          -2
+        ],
+        "norm_squared": 7,
+        "denominator": 1,
+        "real_approx": -2.0,
+        "imag_approx": 1.7320508075688772,
+        "amplitude_approx": 2.6457513110645907
+      },
+      "D": {
+        "eisenstein_pair": [
+          6,
+          6
+        ],
+        "norm_squared": 36,
+        "denominator": 1,
+        "real_approx": 3.0,
+        "imag_approx": -5.196152422706632,
+        "amplitude_approx": 6.0
+      },
+      "F_over_3_power_k": {
+        "eisenstein_pair": [
+          -3,
+          -2
+        ],
+        "norm_squared": 7,
+        "denominator": 9,
+        "real_approx": -0.2222222222222222,
+        "imag_approx": 0.19245008972987523,
+        "amplitude_approx": 0.2939723678960656
+      },
+      "F_over_N": {
+        "eisenstein_pair": [
+          -3,
+          -2
+        ],
+        "norm_squared": 7,
+        "denominator": 16,
+        "real_approx": -0.125,
+        "imag_approx": 0.10825317547305482,
+        "amplitude_approx": 0.16535945694153692
+      },
+      "F_over_sqrt_N": 0.4375,
+      "energy": 7,
+      "next_energy": 9,
+      "twice_real_F_conjugate_D": -30,
+      "defect_energy": 36
+    },
+    {
+      "k": 3,
+      "N": 64,
+      "F": {
+        "eisenstein_pair": [
+          -3,
+          0
+        ],
+        "norm_squared": 9,
+        "denominator": 1,
+        "real_approx": -3.0,
+        "imag_approx": 0.0,
+        "amplitude_approx": 3.0
+      },
+      "D": {
+        "eisenstein_pair": [
+          4,
+          0
+        ],
+        "norm_squared": 16,
+        "denominator": 1,
+        "real_approx": 4.0,
+        "imag_approx": 0.0,
+        "amplitude_approx": 4.0
+      },
+      "F_over_3_power_k": {
+        "eisenstein_pair": [
+          -3,
+          0
+        ],
+        "norm_squared": 9,
+        "denominator": 27,
+        "real_approx": -0.1111111111111111,
+        "imag_approx": 0.0,
+        "amplitude_approx": 0.1111111111111111
+      },
+      "F_over_N": {
+        "eisenstein_pair": [
+          -3,
+          0
+        ],
+        "norm_squared": 9,
+        "denominator": 64,
+        "real_approx": -0.046875,
+        "imag_approx": 0.0,
+        "amplitude_approx": 0.046875
+      },
+      "F_over_sqrt_N": 0.140625,
+      "energy": 9,
+      "next_energy": 25,
+      "twice_real_F_conjugate_D": -24,
+      "defect_energy": 16
+    },
+    {
+      "k": 4,
+      "N": 256,
+      "F": {
+        "eisenstein_pair": [
+          -5,
+          0
+        ],
+        "norm_squared": 25,
+        "denominator": 1,
+        "real_approx": -5.0,
+        "imag_approx": 0.0,
+        "amplitude_approx": 5.0
+      },
+      "D": {
+        "eisenstein_pair": [
+          68,
+          36
+        ],
+        "norm_squared": 3472,
+        "denominator": 1,
+        "real_approx": 50.0,
+        "imag_approx": -31.17691453623979,
+        "amplitude_approx": 58.92367945062494
+      },
+      "F_over_3_power_k": {
+        "eisenstein_pair": [
+          -5,
+          0
+        ],
+        "norm_squared": 25,
+        "denominator": 81,
+        "real_approx": -0.06172839506172839,
+        "imag_approx": 0.0,
+        "amplitude_approx": 0.06172839506172839
+      },
+      "F_over_N": {
+        "eisenstein_pair": [
+          -5,
+          0
+        ],
+        "norm_squared": 25,
+        "denominator": 256,
+        "real_approx": -0.01953125,
+        "imag_approx": 0.0,
+        "amplitude_approx": 0.01953125
+      },
+      "F_over_sqrt_N": 0.09765625,
+      "energy": 25,
+      "next_energy": 2197,
+      "twice_real_F_conjugate_D": -500,
+      "defect_energy": 3472
+    },
+    {
+      "k": 5,
+      "N": 1024,
+      "F": {
+        "eisenstein_pair": [
+          53,
+          36
+        ],
+        "norm_squared": 2197,
+        "denominator": 1,
+        "real_approx": 35.0,
+        "imag_approx": -31.17691453623979,
+        "amplitude_approx": 46.87216658103186
+      },
+      "D": {
+        "eisenstein_pair": [
+          -64,
+          -82
+        ],
+        "norm_squared": 5572,
+        "denominator": 1,
+        "real_approx": -23.0,
+        "imag_approx": 71.01408311032397,
+        "amplitude_approx": 74.64583042608609
+      },
+      "F_over_3_power_k": {
+        "eisenstein_pair": [
+          53,
+          36
+        ],
+        "norm_squared": 2197,
+        "denominator": 243,
+        "real_approx": 0.1440329218106996,
+        "imag_approx": -0.12830005981991682,
+        "amplitude_approx": 0.19288957440753854
+      },
+      "F_over_N": {
+        "eisenstein_pair": [
+          53,
+          36
+        ],
+        "norm_squared": 2197,
+        "denominator": 1024,
+        "real_approx": 0.0341796875,
+        "imag_approx": -0.03044620560179667,
+        "amplitude_approx": 0.04577360017678893
+      },
+      "F_over_sqrt_N": 2.1455078125,
+      "energy": 2197,
+      "next_energy": 7231,
+      "twice_real_F_conjugate_D": -6038,
+      "defect_energy": 5572
+    },
+    {
+      "k": 6,
+      "N": 4096,
+      "F": {
+        "eisenstein_pair": [
+          95,
+          26
+        ],
+        "norm_squared": 7231,
+        "denominator": 1,
+        "real_approx": 82.0,
+        "imag_approx": -22.516660498395403,
+        "amplitude_approx": 85.03528679318957
+      },
+      "D": {
+        "eisenstein_pair": [
+          -256,
+          -100
+        ],
+        "norm_squared": 49936,
+        "denominator": 1,
+        "real_approx": -206.0,
+        "imag_approx": 86.60254037844386,
+        "amplitude_approx": 223.46364357541475
+      },
+      "F_over_3_power_k": {
+        "eisenstein_pair": [
+          95,
+          26
+        ],
+        "norm_squared": 7231,
+        "denominator": 729,
+        "real_approx": 0.11248285322359397,
+        "imag_approx": -0.030887051438128126,
+        "amplitude_approx": 0.11664648394127514
+      },
+      "F_over_N": {
+        "eisenstein_pair": [
+          95,
+          26
+        ],
+        "norm_squared": 7231,
+        "denominator": 4096,
+        "real_approx": 0.02001953125,
+        "imag_approx": -0.005497231566991065,
+        "amplitude_approx": 0.020760568064743547
+      },
+      "F_over_sqrt_N": 1.765380859375,
+      "energy": 7231,
+      "next_energy": 1963,
+      "twice_real_F_conjugate_D": -37684,
+      "defect_energy": 49936
+    },
+    {
+      "k": 7,
+      "N": 16384,
+      "F": {
+        "eisenstein_pair": [
+          29,
+          -22
+        ],
+        "norm_squared": 1963,
+        "denominator": 1,
+        "real_approx": 40.0,
+        "imag_approx": 19.05255888325765,
+        "amplitude_approx": 44.30575583375144
+      },
+      "D": {
+        "eisenstein_pair": [
+          -70,
+          -418
+        ],
+        "norm_squared": 150364,
+        "denominator": 1,
+        "real_approx": 139.0,
+        "imag_approx": 361.99861878189535,
+        "amplitude_approx": 387.76797185946134
+      },
+      "F_over_3_power_k": {
+        "eisenstein_pair": [
+          29,
+          -22
+        ],
+        "norm_squared": 1963,
+        "denominator": 2187,
+        "real_approx": 0.01828989483310471,
+        "imag_approx": 0.008711732456907933,
+        "amplitude_approx": 0.020258690367513234
+      },
+      "F_over_N": {
+        "eisenstein_pair": [
+          29,
+          -22
+        ],
+        "norm_squared": 1963,
+        "denominator": 16384,
+        "real_approx": 0.00244140625,
+        "imag_approx": 0.0011628759084019562,
+        "amplitude_approx": 0.002704208730087368
+      },
+      "F_over_sqrt_N": 0.11981201171875,
+      "energy": 1963,
+      "next_energy": 242773,
+      "twice_real_F_conjugate_D": 24914,
+      "defect_energy": 150364
+    },
+    {
+      "k": 8,
+      "N": 65536,
+      "F": {
+        "eisenstein_pair": [
+          17,
+          -484
+        ],
+        "norm_squared": 242773,
+        "denominator": 1,
+        "real_approx": 259.0,
+        "imag_approx": 419.1562954316683,
+        "amplitude_approx": 492.7200016236402
+      },
+      "D": {
+        "eisenstein_pair": [
+          100,
+          232
+        ],
+        "norm_squared": 40624,
+        "denominator": 1,
+        "real_approx": -16.0,
+        "imag_approx": -200.91789367798975,
+        "amplitude_approx": 201.55396299750595
+      },
+      "F_over_3_power_k": {
+        "eisenstein_pair": [
+          17,
+          -484
+        ],
+        "norm_squared": 242773,
+        "denominator": 6561,
+        "real_approx": 0.039475689681451,
+        "imag_approx": 0.06388603801732484,
+        "amplitude_approx": 0.07509830843219634
+      },
+      "F_over_N": {
+        "eisenstein_pair": [
+          17,
+          -484
+        ],
+        "norm_squared": 242773,
+        "denominator": 65536,
+        "real_approx": 0.0039520263671875,
+        "imag_approx": 0.006395817496210759,
+        "amplitude_approx": 0.007518310571649783
+      },
+      "F_over_sqrt_N": 3.7044219970703125,
+      "energy": 242773,
+      "next_energy": 1695421,
+      "twice_real_F_conjugate_D": -176720,
+      "defect_energy": 40624
+    },
+    {
+      "k": 9,
+      "N": 262144,
+      "F": {
+        "eisenstein_pair": [
+          151,
+          -1220
+        ],
+        "norm_squared": 1695421,
+        "denominator": 1,
+        "real_approx": 761.0,
+        "imag_approx": 1056.550992617015,
+        "amplitude_approx": 1302.0833306666666
+      },
+      "D": {
+        "eisenstein_pair": [
+          -626,
+          1902
+        ],
+        "norm_squared": 5200132,
+        "denominator": 1,
+        "real_approx": -1577.0,
+        "imag_approx": -1647.1803179980022,
+        "amplitude_approx": 2280.379792929239
+      },
+      "F_over_3_power_k": {
+        "eisenstein_pair": [
+          151,
+          -1220
+        ],
+        "norm_squared": 1695421,
+        "denominator": 19683,
+        "real_approx": 0.03866280546664634,
+        "imag_approx": 0.053678351502159986,
+        "amplitude_approx": 0.06615268661620011
+      },
+      "F_over_N": {
+        "eisenstein_pair": [
+          151,
+          -1220
+        ],
+        "norm_squared": 1695421,
+        "denominator": 262144,
+        "real_approx": 0.002902984619140625,
+        "imag_approx": 0.004030422182529507,
+        "amplitude_approx": 0.004967053721110026
+      },
+      "F_over_sqrt_N": 6.467517852783203,
+      "energy": 1695421,
+      "next_energy": 2816359,
+      "twice_real_F_conjugate_D": -5880854,
+      "defect_energy": 5200132
+    },
+    {
+      "k": 10,
+      "N": 1048576,
+      "F": {
+        "eisenstein_pair": [
+          -173,
+          -1758
+        ],
+        "norm_squared": 2816359,
+        "denominator": 1,
+        "real_approx": 706.0,
+        "imag_approx": 1522.472659853043,
+        "amplitude_approx": 1678.2011202475107
+      },
+      "D": {
+        "eisenstein_pair": [
+          586,
+          966
+        ],
+        "norm_squared": 710476,
+        "denominator": 1,
+        "real_approx": 103.0,
+        "imag_approx": -836.5805400557676,
+        "amplitude_approx": 842.897384027261
+      },
+      "F_over_3_power_k": {
+        "eisenstein_pair": [
+          -173,
+          -1758
+        ],
+        "norm_squared": 2816359,
+        "denominator": 59049,
+        "real_approx": 0.011956171992751782,
+        "imag_approx": 0.025783208180545702,
+        "amplitude_approx": 0.02842048333159767
+      },
+      "F_over_N": {
+        "eisenstein_pair": [
+          -173,
+          -1758
+        ],
+        "norm_squared": 2816359,
+        "denominator": 1048576,
+        "real_approx": 0.0006732940673828125,
+        "imag_approx": 0.001451943073132556,
+        "amplitude_approx": 0.0016004573061442478
+      },
+      "F_over_sqrt_N": 2.68588924407959,
+      "energy": 2816359,
+      "next_energy": 18851989,
+      "twice_real_F_conjugate_D": -2401906,
+      "defect_energy": 710476
+    },
+    {
+      "k": 11,
+      "N": 4194304,
+      "F": {
+        "eisenstein_pair": [
+          67,
+          -4308
+        ],
+        "norm_squared": 18851989,
+        "denominator": 1,
+        "real_approx": 2221.0,
+        "imag_approx": 3730.8374395033616,
+        "amplitude_approx": 4341.887723099251
+      },
+      "D": {
+        "eisenstein_pair": [
+          4098,
+          12416
+        ],
+        "norm_squared": 120069892,
+        "denominator": 1,
+        "real_approx": -2110.0,
+        "imag_approx": -10752.57141338759,
+        "amplitude_approx": 10957.640804479768
+      },
+      "F_over_3_power_k": {
+        "eisenstein_pair": [
+          67,
+          -4308
+        ],
+        "norm_squared": 18851989,
+        "denominator": 177147,
+        "real_approx": 0.01253761000750789,
+        "imag_approx": 0.021060686545656217,
+        "amplitude_approx": 0.02451008328167709
+      },
+      "F_over_N": {
+        "eisenstein_pair": [
+          67,
+          -4308
+        ],
+        "norm_squared": 18851989,
+        "denominator": 4194304,
+        "real_approx": 0.0005295276641845703,
+        "imag_approx": 0.0008895009611853031,
+        "amplitude_approx": 0.001035186701559842
+      },
+      "F_over_sqrt_N": 4.494664430618286,
+      "energy": 18851989,
+      "next_energy": 20923357,
+      "twice_real_F_conjugate_D": -89604812,
+      "defect_energy": 120069892
+    },
+    {
+      "k": 12,
+      "N": 16777216,
+      "F": {
+        "eisenstein_pair": [
+          4299,
+          -508
+        ],
+        "norm_squared": 20923357,
+        "denominator": 1,
+        "real_approx": 4553.0,
+        "imag_approx": 439.9409051224948,
+        "amplitude_approx": 4574.205614093009
+      },
+      "D": {
+        "eisenstein_pair": [
+          -4724,
+          4854
+        ],
+        "norm_squared": 68807788,
+        "denominator": 1,
+        "real_approx": -7151.0,
+        "imag_approx": -4203.687309969665,
+        "amplitude_approx": 8295.045991433683
+      },
+      "F_over_3_power_k": {
+        "eisenstein_pair": [
+          4299,
+          -508
+        ],
+        "norm_squared": 20923357,
+        "denominator": 531441,
+        "real_approx": 0.008567272754642566,
+        "imag_approx": 0.0008278264287521942,
+        "amplitude_approx": 0.008607174858719988
+      },
+      "F_over_N": {
+        "eisenstein_pair": [
+          4299,
+          -508
+        ],
+        "norm_squared": 20923357,
+        "denominator": 16777216,
+        "real_approx": 0.0002713799476623535,
+        "imag_approx": 2.6222521371990134e-05,
+        "amplitude_approx": 0.00027264390075761133
+      },
+      "F_over_sqrt_N": 1.2471292614936829,
+      "energy": 20923357,
+      "next_energy": 50670739,
+      "twice_real_F_conjugate_D": -68815754,
+      "defect_energy": 68807788
+    },
+    {
+      "k": 13,
+      "N": 67108864,
+      "F": {
+        "eisenstein_pair": [
+          8173,
+          3330
+        ],
+        "norm_squared": 50670739,
+        "denominator": 1,
+        "real_approx": 6508.0,
+        "imag_approx": -2883.8645946021807,
+        "amplitude_approx": 7118.338218994655
+      },
+      "D": {
+        "eisenstein_pair": [
+          -15322,
+          -9634
+        ],
+        "norm_squared": 179965492,
+        "denominator": 1,
+        "real_approx": -10505.0,
+        "imag_approx": 8343.28874005928,
+        "amplitude_approx": 13415.121766126462
+      },
+      "F_over_3_power_k": {
+        "eisenstein_pair": [
+          8173,
+          3330
+        ],
+        "norm_squared": 50670739,
+        "denominator": 1594323,
+        "real_approx": 0.004081983387306086,
+        "imag_approx": -0.0018088333384152274,
+        "amplitude_approx": 0.004464803066251102
+      },
+      "F_over_N": {
+        "eisenstein_pair": [
+          8173,
+          3330
+        ],
+        "norm_squared": 50670739,
+        "denominator": 67108864,
+        "real_approx": 9.697675704956055e-05,
+        "imag_approx": -4.297293118539722e-05,
+        "amplitude_approx": 0.0001060715052335658
+      },
+      "F_over_sqrt_N": 0.755052849650383,
+      "energy": 50670739,
+      "next_energy": 81437413,
+      "twice_real_F_conjugate_D": -184854910,
+      "defect_energy": 179965492
+    },
+    {
+      "k": 14,
+      "N": 268435456,
+      "F": {
+        "eisenstein_pair": [
+          9197,
+          356
+        ],
+        "norm_squared": 81437413,
+        "denominator": 1,
+        "real_approx": 9019.0,
+        "imag_approx": -308.30504374726013,
+        "amplitude_approx": 9024.268003555746
+      },
+      "F_over_3_power_k": {
+        "eisenstein_pair": [
+          9197,
+          356
+        ],
+        "norm_squared": 81437413,
+        "denominator": 4782969,
+        "real_approx": 0.0018856488511633674,
+        "imag_approx": -6.445892577335545e-05,
+        "amplitude_approx": 0.0018867502598398078
+      },
+      "F_over_N": {
+        "eisenstein_pair": [
+          9197,
+          356
+        ],
+        "norm_squared": 81437413,
+        "denominator": 268435456,
+        "real_approx": 3.3598393201828e-05,
+        "imag_approx": -1.1485257884385442e-06,
+        "amplitude_approx": 3.3618018044366486e-05
+      },
+      "F_over_sqrt_N": 0.30337800458073616,
+      "energy": 81437413
+    }
+  ]
+}

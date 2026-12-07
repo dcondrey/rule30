@@ -1,0 +1,24 @@
+{
+  "schema": "rule30.local-falsification-contract.v1",
+  "temporal_depth": 10,
+  "hypothesis": "2*sum_C forced >= D*|C|, with every chronological guard",
+  "original_length_transfer_cap": 64,
+  "external_wall_seconds": 60,
+  "resident_memory_bytes": 1073741824,
+  "stop_at": [
+    "first negative valid-signature surplus",
+    "positive-cone tail certificate",
+    "arithmetic or external resource cap"
+  ],
+  "negative_decision": "retain and independently verify witness; do not reduce constant automatically",
+  "positive_decision": "stop increasing temporal depth and attempt uniform proof",
+  "paid_compute": false,
+  "seed_generation": false,
+  "source_sha256": {
+    "average_forced_depth10.py": "2e805804ddc544fa8e439aea9300d008a26e4753d0f11fb10f51b779c653dcae",
+    "average_forced_history_probe.py": "39cbd02223d7df6aae2672e76d305bf82ab1eafbd2c30625b93f2ca2e8b1f8dc",
+    "cumulative_history_transfer.py": "63fbc2090b863a47feca1f8e995ea2d2e88ebfd0b4029434f8b8cf1199edb1c2",
+    "history_locality_certificate.py": "d195d9b570ec63f64e7c115319bb4b32ec35379f8d05b15aeadba92b5235caf2",
+    "panel/cert33.py": "fc723bdceb17641934264d158c49952d89400e207312a11d9ab4007e63e4637f"
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "status": "passed",
+  "small_lengths": [
+    0,
+    6
+  ],
+  "small_control_words": 127,
+  "first_boundary_difference_pairs": 2667,
+  "cylinder_cones": [
+    {
+      "width": 124,
+      "period": 10,
+      "complete_exterior_assignments": 1024
+    },
+    {
+      "width": 104,
+      "period": 14,
+      "complete_exterior_assignments": 16384
+    }
+  ],
+  "controllers": [
+    {
+      "case": "empty",
+      "width": 124,
+      "onset": 124
+    },
+    {
+      "case": "empty",
+      "width": 104,
+      "onset": 124
+    },
+    {
+      "case": "actual_first_eight",
+      "width": 124,
+      "onset": 132
+    },
+    {
+      "case": "actual_first_eight",
+      "width": 104,
+      "onset": 132
+    }
+  ],
+  "constant_one_pair_table": {
+    "00": [
+      "10",
+      "11"
+    ],
+    "01": [
+      "01"
+    ],
+    "10": [
+      "00",
+      "01"
+    ],
+    "11": [
+      "00"
+    ]
+  },
+  "gated_discrepancy": {
+    "residue": 4,
+    "modulus": 70,
+    "common_boundary": 0,
+    "first_output": 0,
+    "second_output": 1
+  },
+  "negative_controls": [
+    "changed controller",
+    "changed cylinder prefix",
+    "changed trace"
+  ],
+  "proof_scope": "Written all-length controller induction plus complete shield return cones; no eventual-periodicity claim for zero-origin 01.",
+  "sha256": {
+    "experiments/rule30/boundary-prefix-control/verify.py": "7a10f814f8e98c759bb40b2d60d68a662b949c6aa869395de011fd0ca84737db",
+    "experiments/rule30/boundary-prefix-control/controllers.json": "59c52e9f82b7e7d2b17f2126af5a79faab31572cfdf1b67f8d0d0e1a267da2d7",
+    "experiments/rule30/r1-isolated-column/torus_prefix_cuts.json": "5e7f90aef96ad5a16d5d389a427bc0eb0b3d89416bfa6d584fba1ff625d4c303"
+  }
+}

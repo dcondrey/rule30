@@ -1,0 +1,65 @@
+ok   cone: capture constant nine is sharp : pairs at t=8 ['01', '10'], at t=9 ['01'], witness pair 10, recorded sharp L 9
+ok   cone: 01111111 certificate at depth 12 : x_1(12) over all 2^13 prefixes = [0], x_1(4) = [0, 1], every phase certified with value 0, least depth 12
+ok   cone: rule and target controls : rule 90 x_1(12) = [0, 1], rule 210 x_1(4) = [1], wrong target holds False, 0111 certificate None
+ok   cone: 0111 depth lower bound and lone cells : maxima [(12, 404), (13, 404), (14, 460), (15, 520)], lone cell disagreements {12: 2, 20: 2, 40: 0, 80: 0, 160: 0, 320: 0, 640: 0, 1280: 0}, problems none
+ok   local tables : rules 30, 90, 210 reproduced from their local tables
+ok   latch : latch table exact and shared by rules 30 and 210 only
+ok   column-1 density : column-1 density minima agree across the family: {30: 0.125, 90: 0.1249, 210: 0.1249}
+ok   C1 settlers : 5 recorded settlers are q-periodic on the tail of an independent run at T=4096; mismatches []
+ok   C1 non-settlers : 8 recorded non-settlers show no period <= q_eff at T=2048; exceptions []
+ok   C2b width<=12 : 6 clean rows and 6 witnesses reproduced; problems []
+ok   C2b period 8 : 6 clean rows and 6 witnesses reproduced; problems []
+ok   C2b period 8, all witnesses recorded : 0 clean rows and 6 witnesses reproduced; problems []
+ok   C2b width<=16 : 3 clean rows and 0 witnesses reproduced; problems []
+ok   C2 forgetting : 5 late-disagreement witnesses still disagree on Z(c) past T/2; problems []
+ok   C2 forgetting sampled : 5 late-disagreement witnesses still disagree on Z(c) past T/2; problems []
+ok   C5 shield recomputation at j=10 : 18 shield rows recomputed; mismatches []
+ok   C5 separation at j=10 : forcing recorded for rule 210 only, at ['001', '0011', '011', '0111']
+ok   C5 separation at j=14 : forcing recorded for rule 210 only, at ['0011', '0111']
+ok   C5 separation at j=16 : forcing recorded for rule 210 only, at ['0011', '0111']
+ok   C5 separation at j=18 : forcing recorded for rule 210 only, at ['0011', '0111']
+ok   C5 separation at j=20 : forcing recorded for rule 210 only, at ['0011', '0111']
+ok   C5 certificate recomputed at j=10 : 9 certificate rows recomputed at j<=10; mismatches []
+ok   C5 certificate pattern : certified exactly for [(210, '0011'), (210, '0111')]
+ok   C5 certificate still fails for rule 30 at j=16..20 : 9 rows, none certified
+ok   attractor selection 0111 : 6 seeds under 0111 give the recorded constant 0 on Z(c); exceptions []
+ok   attractor selection 0011 : 0011 is not recorded as single-attractor; nothing to check
+ok   period-eight non-survivors : 5 of the 22 non-surviving period-eight words show no period <= q_eff at T=4096; problems []
+ok   capture onset at 0111 : independent worst onset 288 at W=8, recorded 288
+ok   spatial consistency vacuous : interior set recorded full at j=6: 64 of 64
+ok   invasion front : constant wall advances, nonconstant walls do not; problems []
+ok   factor saturation : band 9 k=6 saturation reproduced: 64 of 64
+ok   anchored language at 0111 : 0111 anchored sets contained and x_1 = 0 at the zero phase, W=8 warmup=500; problems []
+ok   two-cell exclusion at 0111 : no anchored window at the phase before the zero has (x_1,x_2)=(0,0); exceptions []
+ok   adjacent-column periodicity : all rows have every seed periodic, and an independent sweep at W=6 agrees; problems []
+ok   adjacent-column periodicity, exhaustive : all rows have every seed periodic, and an independent sweep at W=6 agrees; problems []
+ok   adjacent-column periodicity, other periods : 26 clean rows and 10 wholly aperiodic rows, four clean words resweept at W=6; problems []
+ok   targeted counterexample search : 3 words, no counterexample by any route, guided scan discriminates; problems []
+ok   adjacent-column periodicity, other periods : 26 clean rows and 10 wholly aperiodic rows, four clean words resweept at W=6; problems []
+ok   control flipped latch flag : mutated input rejected (latch flags disagree for rule 30)
+ok   control zeroed column-1 density : mutated input rejected (zero column-1 density recorded: [(30, '01')])
+ok   control non-settler relabelled as settling : mutated input rejected (1 recorded settlers are q-periodic on the tail of an independent run at T=4096; mismatches [(30, '01', 3)])
+ok   control settler relabelled as non-settling : mutated input rejected (1 recorded non-settlers show no period <= q_eff at T=2048; exceptions [(30, '001', 14)])
+ok   control witness row relabelled clean : mutated input rejected (1 clean rows and 0 witnesses reproduced; problems [('clean row has a non-settling seed', 30, '01', 1068)])
+ok   control invented late-disagreement witness : mutated input rejected (1 late-disagreement witnesses still disagree on Z(c) past T/2; problems [(30, '0111', 0, None)])
+ok   control interior set claimed to shrink : mutated input rejected (recorded interior set is not full: 3 of 64)
+ok   control invasion front claimed at 0111 : mutated input rejected (constant wall advances, nonconstant walls do not; problems [('0111', 'recorded a front', 150)])
+ok   control x_1 = 0 claim withdrawn : mutated input rejected (0111 anchored sets contained and x_1 = 0 at the zero phase, W=8 warmup=500; problems [('record does not assert x_1 = 0',)])
+ok   control zero-phase set replaced by an x_1 = 1 window : mutated input rejected (0111 anchored sets contained and x_1 = 0 at the zero phase, W=8 warmup=500; problems [('phase set not contained', 0, ['0010', '0100', '0101'], ['1111'])])
+ok   control rule 30 settling certificate asserted : mutated input rejected (9 certificate rows recomputed at j<=10; mismatches [(30, '0001', 10, True, False, 5, 5, '241 windows, mixed cyclic components 5')])
+ok   control rule 30 certificate in the pattern check : mutated input rejected (a Rule 30 certificate is recorded: [(30, '0001'), (210, '0011'), (210, '0111')])
+ok   control 0111 attractor value flipped : mutated input rejected (3 seeds under 0111 give the recorded constant 1 on Z(c); exceptions [(2092, [0]), (2937, [0]), (237, [0])])
+ok   control period-eight word relabelled as settling : mutated input rejected (1 of the 22 non-surviving period-eight words show no period <= q_eff at T=4096; problems [('recorded as settling', '00000111')])
+ok   control a seed recorded with no period : mutated input rejected (all rows have every seed periodic, and an independent sweep at W=6 agrees; problems [('recorded a seed with no period', '0111', 10, 1, 3)])
+ok   control recorded period set replaced : mutated input rejected (all rows have every seed periodic, and an independent sweep at W=6 agrees; problems [('independent period not in the record', '0001', 0, 4, [37])])
+ok   control a counterexample claimed by the climb : mutated input rejected (3 words, no counterexample by any route, guided scan discriminates; problems [('recorded climb counterexample', '0111')])
+ok   control guided scan recorded as never firing : mutated input rejected (3 words, no counterexample by any route, guided scan discriminates; problems [('guided scan never fires', '0011'), ('guided scan never fires', '0001')])
+ok   control rule 30 shield forcing asserted : mutated input rejected (18 shield rows recomputed; mismatches [(30, '0001', 10, True, False, 4, 4)])
+ok   control capture constant claimed sharp at eight : mutated input rejected (pairs at t=8 ['01', '10'], at t=9 ['01'], witness pair 10, recorded sharp L 8)
+ok   control 01111111 certificate claimed at depth 4 : mutated input rejected (x_1(4) over all 2^5 prefixes = [0, 1], x_1(-4) = [0, 1], every phase certified with value 0, least depth 4)
+ok   control 01111111 certificate value flipped to 1 : mutated input rejected (x_1(12) over all 2^13 prefixes = [0], x_1(4) = [0, 1], every phase certified with value 1, least depth 12)
+ok   control rule 90 claimed certified : mutated input rejected (rule 90 x_1(12) = [0, 1], rule 210 x_1(4) = [1], wrong target holds False, 0111 certificate None)
+ok   control width-15 onset lowered to 400 : mutated input rejected (maxima [(12, 404), (13, 404), (14, 460), (15, 400)], lone cell disagreements {12: 2, 20: 2, 40: 0, 80: 0, 160: 0, 320: 0, 640: 0, 1280: 0}, problems [(15, 400, 456)])
+ok   control lone cell at column 12 claimed absorbed : mutated input rejected (maxima [(12, 404), (13, 404), (14, 460), (15, 520)], lone cell disagreements {12: 0, 20: 2, 40: 0, 80: 0, 160: 0, 320: 0, 640: 0, 1280: 0}, problems [('lone', 12, 2, 0)])
+
+status: pass | failures: none

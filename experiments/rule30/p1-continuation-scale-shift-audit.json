@@ -1,0 +1,53 @@
+{
+  "status": "PASS",
+  "scope": "Bounded implementation controls for symbolic all-length identities; no mortality claim.",
+  "counts": {
+    "local_phi_pairs": 16,
+    "boundary_symbols": 4,
+    "independent_four_state_edges_lengths_1_to_6": 5460,
+    "live_shift_all_sources_lengths_1_to_5_all_appended_pairs": 21824,
+    "binary_continuation_source_tail_cases_lengths_1_to_8": 1020,
+    "arbitrary_continuation_source_tail_cases_lengths_1_to_3": 168,
+    "finite_horizon_recurrence": {
+      "binary": 255,
+      "hard_core_with_junction": 166
+    }
+  },
+  "continuation_windows": {
+    "binary_before_shift": 12,
+    "binary_after_shift": 10,
+    "arbitrary_before_shift": 7,
+    "arbitrary_after_shift": 5
+  },
+  "full_edge_negative_control": {
+    "left_input": [
+      0,
+      1,
+      0,
+      0
+    ],
+    "right_input": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "left_edge": [
+      3,
+      2,
+      1,
+      1
+    ],
+    "right_edge": [
+      3,
+      2,
+      1,
+      2
+    ]
+  },
+  "source_sha256": {
+    "experiments/rule30/p1_continuation_scale_shift_audit.py": "f4958fbeed48ab2dd57b7fa98dcd56f2c9413067289bf4f63a10fe8dd688a6cb",
+    "experiments/rule30/p1-period2-invariant/constant_tail_scale.py": "ea52cb49ed7e8d43c48b6413ebdbd8ca2646411a334dd0c013208ff7d3f99c00",
+    "experiments/rule30/p1-period2-invariant/dyadic_periodicity_analyzer.py": "09c28d575f8067ddea73bf3591b8669318df6159a1edb36259a91d4c5a73a1d9"
+  }
+}

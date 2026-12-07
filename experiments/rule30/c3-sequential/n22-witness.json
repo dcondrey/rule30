@@ -1,0 +1,11 @@
+{
+  "n": 22,
+  "tail": 2,
+  "row": 2,
+  "cut": 17,
+  "distinct_residuals": 13207,
+  "prefix_encoding": "bit i=1 iff W_i=1; otherwise W_i=2, i<17",
+  "suffix_encoding": "bit s of residual_table is E_2 for suffix mask s on positions 17..21",
+  "certificate_sha256": "c19edf8573bf0ca8b464a3c615c26b9a686d12b8d5d40119524cd18391ccaf36",
+  "pair_separation": "For any two rows, any set bit of their residual-table XOR is a distinguishing common suffix."
+}

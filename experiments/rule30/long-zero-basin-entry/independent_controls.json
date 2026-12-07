@@ -1,0 +1,109 @@
+{
+  "status": "pass",
+  "independent_cases": [
+    {
+      "pulse": 1,
+      "satisfiable": false,
+      "variables": 1265,
+      "clauses": 9541,
+      "complete_initial_cone_width": 50,
+      "canonical_clause_sha256": "df7eebb138023e0f70534eca9aec40ebcedfa72d62b195c5da5249aa09ec3ef0",
+      "independent_RUP_replay": {
+        "added_RUP_clauses": 1370,
+        "soundly_ignored_deletions": 830,
+        "empty_clause_checked": true,
+        "proof_sha256": "b7dbfb3b563975208765af9cad0b20d52291f77a234f6f01366020f43625e138"
+      }
+    },
+    {
+      "pulse": 8,
+      "satisfiable": false,
+      "variables": 1643,
+      "clauses": 12481,
+      "complete_initial_cone_width": 57,
+      "canonical_clause_sha256": "eda32895d3c0359d4118d07abe667ec30f9046db3427014f6f4dab17fdbd565b",
+      "independent_RUP_replay": {
+        "added_RUP_clauses": 1453,
+        "soundly_ignored_deletions": 201,
+        "empty_clause_checked": true,
+        "proof_sha256": "7bc8ed89cfe2572e6c32ce4c5400a292d345863e89fd5d53fef00f8addb8bb07"
+      }
+    }
+  ],
+  "SAT_controls_with_direct_scalar_replay": [
+    {
+      "name": "wrong_target",
+      "rule": 30,
+      "satisfiable": true,
+      "finite_initial_row": "01011001101100111111111011111101110010111000010000",
+      "occupied_positive_sites": [
+        2,
+        4,
+        5,
+        8,
+        9,
+        11,
+        12,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        32,
+        33,
+        34,
+        37,
+        39,
+        40,
+        41,
+        46
+      ],
+      "zero_right_tail": true,
+      "scalar_final_prefix": "10101",
+      "forbidden_target": "10100"
+    },
+    {
+      "name": "rule90",
+      "rule": 90,
+      "satisfiable": true,
+      "finite_initial_row": "11101101001000000001000000011110111101000101000000",
+      "occupied_positive_sites": [
+        1,
+        2,
+        3,
+        5,
+        6,
+        8,
+        11,
+        20,
+        28,
+        29,
+        30,
+        31,
+        33,
+        34,
+        35,
+        36,
+        38,
+        42,
+        44
+      ],
+      "zero_right_tail": true,
+      "scalar_final_prefix": "00000",
+      "forbidden_target": "10101"
+    }
+  ],
+  "RUP_mechanism_controls": 4,
+  "scope": "Independent model and second proof replay for L1/L8 only; main verifier covers all eight certificates.",
+  "checker_sha256": "6c343a63e6f2a1cdd66099a987d24f41dc5fc2c40f5aef3f6ccfb5686edefbcc"
+}

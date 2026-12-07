@@ -1,0 +1,297 @@
+{
+  "status": "passed",
+  "scope": "Finite controls for formulas, reset, branch indexing, and truncation; the fixed-time limit is proved in the report, and no diagonal rate is asserted.",
+  "numbered_rule_comparisons": 128,
+  "reset_table": [
+    {
+      "letters_read": "1",
+      "states": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "letters_read": "11",
+      "states": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "letters_read": "110",
+      "states": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "letters_read": "1101",
+      "states": [
+        [
+          1,
+          0,
+          0
+        ]
+      ]
+    }
+  ],
+  "prefix_bijections": [
+    {
+      "time": 0,
+      "output_bits": 0,
+      "bijection_size": 1
+    },
+    {
+      "time": 0,
+      "output_bits": 1,
+      "bijection_size": 2
+    },
+    {
+      "time": 0,
+      "output_bits": 2,
+      "bijection_size": 4
+    },
+    {
+      "time": 0,
+      "output_bits": 3,
+      "bijection_size": 8
+    },
+    {
+      "time": 0,
+      "output_bits": 4,
+      "bijection_size": 16
+    },
+    {
+      "time": 1,
+      "output_bits": 0,
+      "bijection_size": 2
+    },
+    {
+      "time": 1,
+      "output_bits": 1,
+      "bijection_size": 4
+    },
+    {
+      "time": 1,
+      "output_bits": 2,
+      "bijection_size": 8
+    },
+    {
+      "time": 1,
+      "output_bits": 3,
+      "bijection_size": 16
+    },
+    {
+      "time": 1,
+      "output_bits": 4,
+      "bijection_size": 32
+    },
+    {
+      "time": 2,
+      "output_bits": 0,
+      "bijection_size": 4
+    },
+    {
+      "time": 2,
+      "output_bits": 1,
+      "bijection_size": 8
+    },
+    {
+      "time": 2,
+      "output_bits": 2,
+      "bijection_size": 16
+    },
+    {
+      "time": 2,
+      "output_bits": 3,
+      "bijection_size": 32
+    },
+    {
+      "time": 2,
+      "output_bits": 4,
+      "bijection_size": 64
+    },
+    {
+      "time": 3,
+      "output_bits": 0,
+      "bijection_size": 8
+    },
+    {
+      "time": 3,
+      "output_bits": 1,
+      "bijection_size": 16
+    },
+    {
+      "time": 3,
+      "output_bits": 2,
+      "bijection_size": 32
+    },
+    {
+      "time": 3,
+      "output_bits": 3,
+      "bijection_size": 64
+    },
+    {
+      "time": 3,
+      "output_bits": 4,
+      "bijection_size": 128
+    }
+  ],
+  "one_step_controls": [
+    {
+      "width": 0,
+      "time": 1,
+      "energy": 1,
+      "singleton_inputs": 1,
+      "defect_upper_bound": "1"
+    },
+    {
+      "width": 1,
+      "time": 1,
+      "energy": 2,
+      "singleton_inputs": 2,
+      "defect_upper_bound": "2"
+    },
+    {
+      "width": 2,
+      "time": 1,
+      "energy": 4,
+      "singleton_inputs": 4,
+      "defect_upper_bound": "4"
+    },
+    {
+      "width": 3,
+      "time": 1,
+      "energy": 10,
+      "singleton_inputs": 6,
+      "defect_upper_bound": "8"
+    },
+    {
+      "width": 4,
+      "time": 1,
+      "energy": 22,
+      "singleton_inputs": 10,
+      "defect_upper_bound": "15"
+    },
+    {
+      "width": 5,
+      "time": 1,
+      "energy": 46,
+      "singleton_inputs": 18,
+      "defect_upper_bound": "30"
+    },
+    {
+      "width": 6,
+      "time": 1,
+      "energy": 98,
+      "singleton_inputs": 30,
+      "defect_upper_bound": "60"
+    }
+  ],
+  "reset_protected_inputs_checked": 17,
+  "complete_output_truncation": {
+    "time": 2,
+    "originals": [
+      83,
+      100,
+      101,
+      102
+    ],
+    "agreement_cutoff": 7,
+    "common_exterior": 38912,
+    "extended_inputs": [
+      38995,
+      39012,
+      39013,
+      39014
+    ],
+    "complete_output": 198545,
+    "safe_width": 11,
+    "safe_output": 401,
+    "unsafe_width": 6,
+    "unsafe_outputs": [
+      97,
+      193
+    ]
+  },
+  "rule90_negative_control": {
+    "reset_states_remaining": [
+      [
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        0
+      ],
+      [
+        1,
+        1,
+        1
+      ]
+    ],
+    "finite_injectivity_controls": [
+      {
+        "width": 6,
+        "time": 1,
+        "image_size": 64,
+        "normalized_energy": "1/2"
+      },
+      {
+        "width": 6,
+        "time": 2,
+        "image_size": 64,
+        "normalized_energy": "1/4"
+      },
+      {
+        "width": 6,
+        "time": 3,
+        "image_size": 64,
+        "normalized_energy": "1/8"
+      }
+    ],
+    "haar_preservation_alone_suffices": false
+  },
+  "source_hashes": {
+    "experiments/rule30/nonstationary-entropy-rigidity/RESULTS-FIXED-TIME-FIBER-SATURATION.md": "e2678e085ed806d382e7fec8bdd0bcf0bb66f8ae5d6f7d28b982ec45adb3306d",
+    "experiments/rule30/nonstationary-entropy-rigidity/RESULTS-ORBIT-GROWTH-CONTROLS.md": "06e65c49c3e21567b3fdb4fbf911466c9c1917234247bf8bff0891a5b9689a37",
+    "experiments/rule30/deep-finite-repair/RESULTS.md": "50655cae38db9130ae59ec4417c7830683376021543dabeb4a3a68404ebac7f3"
+  },
+  "checker_sha256": "5768c93197b374d4a8a98e1a8258413c11af4300cbbfe319f352fc8f22217d27"
+}

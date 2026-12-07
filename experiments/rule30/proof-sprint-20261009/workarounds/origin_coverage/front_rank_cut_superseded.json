@@ -1,0 +1,54 @@
+{
+  "status": "superseded_by_complete_actual_front_case_constraints",
+  "all_onset_exclusion_proved": false,
+  "representatives_closed": [],
+  "small_exact_probe_solver_outcome": null,
+  "small_exact_probe_exit_code": 143,
+  "cut_streams": [
+    {
+      "residue": 0,
+      "exit_code": 143,
+      "solver_outcome": null,
+      "reason": "Complete-case replacement after unstable cut streams",
+      "model_sha256": "e5d50d3e9742ab15fae866ae471a84f61c64aca6a192a08c873b8833570c6cf2",
+      "words": 129,
+      "cycles": 124
+    },
+    {
+      "residue": 1,
+      "exit_code": 1,
+      "solver_outcome": null,
+      "reason": "Numerical face inconsistent",
+      "model_sha256": "b5a55ef2d6a1a4d1d2a1cb57653e6aaf2dc5af7dbb62fd4320459d9e98413f51",
+      "words": 71,
+      "cycles": 67
+    },
+    {
+      "residue": 2,
+      "exit_code": 143,
+      "solver_outcome": null,
+      "reason": "Complete-case replacement after unstable cut streams",
+      "model_sha256": "563d93ba0c19ae418e80441d8100602973aa6901fd46362870beda6e1ae29a2c",
+      "words": 83,
+      "cycles": 78
+    },
+    {
+      "residue": 3,
+      "exit_code": 1,
+      "solver_outcome": null,
+      "reason": "No mathematical rank resolution",
+      "model_sha256": "09ee723caf78a0eaa9bf6be54ccc5a889a8c83180c4c5b5ee3838427313682f0",
+      "words": 102,
+      "cycles": 97
+    }
+  ],
+  "artifact_sha256": {
+    "front_graph_result_1.json": "e41cbf51924aefc628227197647e4dd637db093362e8bf736e56f9db7c2084fb",
+    "front_graph_verification_1.json": "cc68b5bdf1a11f0399fe2bf5e785ae01baf9207a7f7ce7c0899b3a201dec4488",
+    "front_rank_state_0.json": "0c07b002912978dfb818c9ea9ce52a5fddbc5e1ad1ddd38b4dd48bcf83afd6a0",
+    "front_rank_state_1.json": "341991313b8e8d9802e6da76ab856201e7dfac1b25346390fee74e6c4804c2d9",
+    "front_rank_state_2.json": "dafdfc8a488803cac119121c50743c7dd8ac024069e0e9ce51326606d6e479b7",
+    "front_rank_state_3.json": "2cbce5ae2cd8c7390eff3bd7f0adebbccb84263b6ad34812d2797ddc536a942c"
+  },
+  "reason": "Independent exact2456-row Farkas refutation of the complete nonnegative front clock1 domain supersedes the unresolved partial clock1 QF_LRA probe and cut-based fitting as a route to that universal template. This is not a solver outcome or an impossibility claim for signed ranks or actual singleton exclusion."
+}

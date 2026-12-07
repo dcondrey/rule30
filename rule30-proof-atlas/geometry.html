@@ -1,0 +1,1159 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Rule 30 Geometry Lab</title>
+<meta name="description" content="Map the Rule 30 bit pattern onto curves, tilings, lattices and surfaces, read from the left, the centre or the right of the pattern, and compare the three side by side.">
+<meta name="author" content="David L. Condrey">
+<link rel="canonical" href="https://dcondrey.github.io/rule30/geometry.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Rule 30 Geometry Lab">
+<meta property="og:description" content="Map the Rule 30 bit pattern onto curves, tilings, lattices and surfaces, read from the left, the centre or the right, and compare the three.">
+<meta property="og:image" content="https://dcondrey.github.io/rule30/social-banner.png">
+<meta name="theme-color" content="#0d6f86">
+<link rel="stylesheet" href="fonts/fonts.css">
+<style>
+:root{
+  color-scheme:light;
+  --bg:#eceff2; --surface:#ffffff; --surface-2:#f4f6f8; --line:#ccd5dc; --line-soft:#dde4e9;
+  --ink:#0f171e; --ink-2:#41525f; --ink-3:#6b7d8b; --accent:#0d6f86; --accent-ink:#ffffff;
+  --left:#c2410c; --right:#5350cc; --bad:#bd3357;
+  --ui:"Archivo",-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+  --serif:"Source Serif 4",Georgia,serif; --mono:"IBM Plex Mono",ui-monospace,Menlo,monospace;
+}
+@media (prefers-color-scheme: dark){
+  :root{ color-scheme:dark;
+    --bg:#0a1017; --surface:#111a22; --surface-2:#16212b; --line:#25333f; --line-soft:#1c2933;
+    --ink:#e7eef4; --ink-2:#a3b4c2; --ink-3:#7a8b99; --accent:#46b6cf; --accent-ink:#04191f;
+    --left:#f08a4b; --right:#8f8cf0; --bad:#d9536f; }
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--ui);font-size:15px;line-height:1.5;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1420px;margin:0 auto;padding:0 clamp(16px,3vw,36px)}
+h1,h2,h3{margin:0;text-wrap:balance}
+button,input,select{font:inherit;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-radius:3px}
+a{color:var(--accent);text-underline-offset:3px}
+.masthead{border-bottom:1px solid var(--line);background:var(--surface)}
+.masthead .wrap{padding-block:22px 18px}
+.eyebrow{font-family:var(--mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent)}
+.masthead h1{font-size:clamp(26px,3.6vw,38px);letter-spacing:-.02em;line-height:1.05;margin:8px 0 6px;font-weight:700}
+.dek{font-family:var(--serif);font-size:16px;color:var(--ink-2);max-width:78ch;margin:0 0 4px}
+.lab{display:grid;grid-template-columns:260px minmax(0,1fr);gap:18px;padding-block:18px 10px;align-items:start}
+@media (max-width:860px){.lab{grid-template-columns:1fr}}
+#side{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:10px;position:sticky;top:10px;max-height:calc(100vh - 20px);display:flex;flex-direction:column}
+@media (max-width:860px){#side{position:static}}
+#q{width:100%;padding:7px 10px;border:1px solid var(--line);border-radius:7px;background:var(--surface-2);font-size:13.5px}
+#list{overflow-y:auto;margin-top:8px;min-height:0}
+#list h3{font-family:var(--mono);font-size:10.5px;font-weight:500;text-transform:uppercase;letter-spacing:.08em;color:var(--ink-3);margin:10px 4px 3px}
+#list button{display:block;width:100%;text-align:left;border:0;background:transparent;padding:4px 8px;border-radius:6px;font-size:13.5px;line-height:1.3}
+#list button:hover{background:var(--surface-2)}
+#list button[aria-current="true"]{background:var(--accent);color:var(--accent-ink)}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:14px 16px}
+.controls{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center}
+.ctl{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+.ctl[hidden]{display:none}
+.ctl>label,.ctl>.k{font-family:var(--mono);font-size:10.5px;text-transform:uppercase;letter-spacing:.07em;color:var(--ink-3)}
+.chip{border:1px solid var(--line);background:var(--surface-2);border-radius:999px;padding:3px 11px;font-family:var(--mono);font-size:12px}
+.chip[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+.chip.L[aria-pressed="true"]{background:var(--left);border-color:var(--left);color:#fff}
+.chip.R[aria-pressed="true"]{background:var(--right);border-color:var(--right);color:#fff}
+input[type=range]{width:118px;accent-color:var(--accent)}
+.val{font-family:var(--mono);font-size:12px;color:var(--ink-2);min-width:2.6em}
+#panels{display:grid;gap:12px;margin-top:12px}
+#panels.single{grid-template-columns:minmax(0,640px)}
+#panels.compare{grid-template-columns:repeat(auto-fit,minmax(250px,1fr))}
+@media (max-width:860px){#panels.compare{grid-template-columns:1fr 1fr;gap:8px}.pane{padding:6px}.pane h3{font-size:10.5px}}
+.env svg{display:block;width:100%;height:auto;margin-top:4px}
+.envlab{font-family:var(--mono);font-size:11.5px;color:var(--ink-2);margin-top:6px}
+.envnote{font-family:var(--serif);font-size:13px;color:var(--ink-3);margin-top:3px}
+.chip:disabled{opacity:.4;cursor:not-allowed}
+.pane{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:8px;min-width:0}
+.pane h3{font-family:var(--mono);font-size:11.5px;font-weight:500;margin:2px 4px 6px;display:flex;gap:8px;align-items:center}
+.pane h3 .sw{width:10px;height:10px;border-radius:2px;display:inline-block}
+.pane canvas{display:block;width:100%;aspect-ratio:1;cursor:crosshair;touch-action:pan-y}
+.pane canvas.grab{cursor:grab;touch-action:none}
+.pane canvas.grabbing{cursor:grabbing}
+.cv{position:relative;overflow:hidden;border-radius:6px}
+.hx,.hy{position:absolute;pointer-events:none;background:var(--ink);opacity:.4;display:none}
+.hx{left:0;right:0;height:1px;top:var(--hy,50%)}
+.hy{top:0;bottom:0;width:1px;left:var(--hx,50%)}
+#panels.hover .hx,#panels.hover .hy{display:block}
+.mini{border:1px solid var(--line);background:transparent;border-radius:5px;padding:0 6px;font-family:var(--mono);font-size:10.5px;color:var(--ink-3);line-height:1.7}
+.mini:hover{color:var(--ink)}
+.mini[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+.pane h3 .mini{margin-left:auto}
+select{border:1px solid var(--line);background:var(--surface-2);border-radius:7px;padding:3px 6px;font-family:var(--mono);font-size:12px}
+.hint{font-family:var(--mono);font-size:11px;color:var(--ink-3);margin:8px 2px 0;display:flex;flex-wrap:wrap;gap:2px 14px}
+.hint .live{color:var(--ink-2);margin-left:auto;white-space:pre}
+.hint .touch{display:none}
+@media (hover:none){.hint .mouse{display:none}.hint .touch{display:inline}}
+@media (max-width:860px){#side{max-height:210px}}
+#info{margin-top:12px;display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:12px}
+@media (max-width:1000px){#info{grid-template-columns:1fr}}
+#info h2{font-size:17px;margin-bottom:2px}
+#info .grp{font-family:var(--mono);font-size:11px;color:var(--ink-3);text-transform:uppercase;letter-spacing:.08em}
+#info p{font-family:var(--serif);font-size:14.5px;color:var(--ink-2);margin:8px 0 0;max-width:80ch}
+#info .lab2{font-family:var(--mono);font-size:10.5px;text-transform:uppercase;letter-spacing:.07em;color:var(--ink-3);margin-top:12px}
+#report{font-family:var(--mono);font-size:12px;color:var(--ink-2);margin:6px 0 0;padding:0;list-style:none}
+#report li{padding:2px 0;border-bottom:1px solid var(--line-soft)}
+table.st{border-collapse:collapse;font-family:var(--mono);font-size:12px;width:100%;margin-top:6px}
+table.st td,table.st th{padding:3px 8px 3px 0;text-align:left;border-bottom:1px solid var(--line-soft);font-weight:400}
+table.st th{color:var(--ink-3)}
+.caveat{border-left:3px solid var(--accent);padding:10px 14px;background:var(--surface);border-radius:0 8px 8px 0;font-family:var(--serif);font-size:14.5px;color:var(--ink-2);margin:0 0 12px}
+.sitefoot{margin-top:28px;border-top:1px solid var(--line);background:var(--surface);padding:22px 0 30px}
+.sitefoot p{margin:0 0 6px;font-family:var(--serif);font-size:14px;color:var(--ink-2);max-width:90ch}
+.err{color:var(--bad);font-family:var(--mono);font-size:12px}
+</style>
+<style>@media (prefers-reduced-motion: reduce){*{animation-duration:0.01ms !important;transition-duration:0.01ms !important;scroll-behavior:auto !important}}</style>
+</head>
+<body>
+<header class="masthead"><div class="wrap">
+  <div class="eyebrow">Rule 30 &middot; geometry lab</div>
+  <h1>Rule 30 Geometry Lab</h1>
+  <p class="dek">The single-seed Rule 30 pattern, re-drawn as curves, tilings, lattices, surfaces and simple physical models. Read the bits from the left of the pattern, from the centre column or from the right, and set the three pictures side by side.</p>
+  <p class="dek"><a href="index.html">Proof atlas</a> &middot; <a href="https://github.com/dcondrey/rule30">Repository</a> &middot; <a href="#" id="aboutLink">What these pictures are and are not</a></p>
+</div></header>
+
+<main class="wrap lab">
+  <aside id="side">
+    <input id="q" type="search" placeholder="Filter mappings" aria-label="Filter mappings">
+    <div id="list" role="listbox" aria-label="Mappings"></div>
+  </aside>
+  <section id="stage">
+    <p class="caveat"><b>Every picture is an encoding of the same bits.</b> The update is <span style="font-family:var(--mono);font-size:13px">x(t+1,i) = x(t,i&minus;1) XOR (x(t,i) OR x(t,i+1))</span> from one black cell. The geometry belongs to the encoding, not to Rule 30: a pattern in a picture is a property of the bit stream only if it survives a change of encoding, and none of these views is evidence about the prize problems.</p>
+    <div class="card controls" id="controls"></div>
+    <p class="hint"><span>Drag to pan a zoomed picture or to turn a 3D one</span><span class="mouse">double-click or Ctrl+scroll to zoom</span><span class="touch">double-tap to zoom, then pinch</span><span class="mouse">arrow keys change the mapping</span><span class="mouse">L C R A pick a view</span><span>run sweeps a control</span><span class="live"><span id="pos"></span>  <span id="perf"></span></span></p>
+    <div id="panels" class="single"></div>
+    <div id="info">
+      <div class="card"><div class="grp" id="mGroup"></div><h2 id="mName"></h2><p id="mHow"></p>
+        <div class="lab2">This picture</div><ul id="report"></ul></div>
+      <div class="card"><div class="grp">The three streams, <span id="stN"></span></div><div id="stats"></div>
+        <p id="stNote" style="font-size:13.5px"></p>
+        <div class="lab2">Against 16 fair-coin planes</div><div id="env" class="env"></div></div>
+    </div>
+  </section>
+</main>
+
+<footer class="sitefoot" id="about"><div class="wrap">
+  <p><b>Reading the three perspectives.</b> With <i>columns</i>, Left is the column <i>d</i> cells left of the centre, Centre is the centre column, Right is the column <i>d</i> cells right. With <i>diagonals</i>, Left and Right are the diagonals <i>d</i> cells inside the left and right edges of the pattern. Grid mappings use the block of cells starting <i>d</i> cells left of the centre (mirrored, so it reads outward), the block centred on it, and the block starting <i>d</i> cells right, all starting at row 256 plus the start step, inside the light cone. The combined views apply the rule's own connectives to the streams; at <i>d</i> = 1 with columns, Left XOR (Centre OR Right) is the centre column one step later.</p>
+  <p><b>The fourth panel.</b> For ten mappings it is a joint construction fed by Left and Right together: two Loewner traces in one half-plane, Left minus Right Betti curves, big-endian Left and little-endian Right on one 2-adic tree, two voices on one Tonnetz, the domain wall between spin-glass states relaxed from Left and from Right on Centre's bonds, Left and mirrored Right on one hyperbolic boundary, counter-rotating gear trains, the braid of Left followed by the inverse of Right's, and Left and Right on the two halves of the Klein bottle and of Boy's surface. For the rest it marks the pixels where the Left and Right pictures differ.</p>
+  <p><b>Fair-coin comparison.</b> After each picture settles, the same mapping is run on sixteen fair-coin planes, cut into Left, Centre and Right by the same code at the same settings, and the panel beside the picture shows where Left, Centre, Right and the joint construction fall among them. The statistic is the mapping's own number where it has one and the inked share of the picture otherwise. With seventeen values, a rank of 1 or 17 happens by chance one time in seventeen.</p>
+  <p><b>Controls and other sources.</b> The source menu swaps Rule 30 for its mirror image (Rule 86, which exchanges Left and Right exactly), for Rules 90, 110 and 150, or for a fair coin with a fixed seed. A feature that also appears for the coin belongs to the mapping, not to Rule 30. <i>Start step</i> moves the window along the streams and moves the grid block down by the same number of rows. Every slider can be run back and forth, and zoom, pan and rotation are shared by the three pictures, so they stay comparable.</p>
+  <p><b>What the names mean here.</b> Each mapping states its construction exactly. Names taken from physics and geometry (spin glass, Loewner evolution, Tonnetz, holography, tensor network, black-hole chart and the rest) name the drawing scheme that the bits drive. They are not simulations of those systems beyond what the construction says, and they make no claim about Rule 30.</p>
+  <p><b>Reproducing a picture.</b> The address bar holds the full state of the page, so a link reproduces the picture exactly. Everything is computed in the browser from the rule; there is no data file.</p>
+  <p>David L. Condrey, <a href="https://orcid.org/0009-0003-1849-2963">ORCID 0009-0003-1849-2963</a>. Corrections are welcome as <a href="https://github.com/dcondrey/rule30/issues">issues</a>.</p>
+</div></footer>
+<pre id="selftest" hidden></pre>
+
+<script>
+(function(){
+'use strict';
+/* ---------------- Rule 30, single seed, and the control sources ---------------- */
+const T = 4096, OFF = T + 1, WID = 2*T + 3;
+const X = new Uint8Array((T + 1) * WID);
+const SOURCES = [['30','Rule 30'],['86','Rule 86 (mirror image)'],['90','Rule 90'],['110','Rule 110'],['150','Rule 150'],['coin','fair coin']];
+let srcNow = '';
+let genMs = 0;
+function generate(src){
+  if(src === srcNow) return; srcNow = src; const t0 = performance.now(); X.fill(0);
+  if(src === 'coin'){ let s = 0x9E3779B9;               // xorshift32, fixed seed: the control is reproducible
+    for(let t = 0; t <= T; t++){ const a = t*WID + OFF; for(let i = -t; i <= t; i++){ s ^= s << 13; s ^= s >>> 17; s ^= s << 5; X[a+i] = (s >>> 15) & 1; } }
+    genMs = performance.now() - t0; return; }
+  const rule = +src; X[OFF] = 1;                         // even rules only: the background stays 0
+  for(let t = 0; t < T; t++){ const a = t*WID + OFF, b = a + WID;
+    for(let i = -t-1; i <= t+1; i++) X[b+i] = (rule >> (X[a+i-1] << 2 | X[a+i] << 1 | X[a+i+1])) & 1; }
+  genMs = performance.now() - t0;
+}
+generate('30');
+const cell = (t,i) => (t < 0 || t > T || i < -T || i > T) ? 0 : X[t*WID + OFF + i];
+
+/* ---------------- perspectives ---------------- */
+const R0 = 256;                      // first row of the grid blocks
+const dark = () => matchMedia('(prefers-color-scheme: dark)').matches;
+const hex = h => [parseInt(h.slice(1,3),16), parseInt(h.slice(3,5),16), parseInt(h.slice(5,7),16)];
+function theme(){
+  return dark() ? {bg:'#111a22', ink:'#e7eef4', dim:'#3a4a57', L:'#f08a4b', C:'#46b6cf', R:'#8f8cf0', bad:'#d9536f'}
+                : {bg:'#ffffff', ink:'#0f171e', dim:'#b8c4cd', L:'#c2410c', C:'#0d6f86', R:'#5350cc', bad:'#bd3357'};
+}
+const VIEWS = [
+  {k:'L', name:'Left', cls:'L'}, {k:'C', name:'Centre', cls:'C'}, {k:'R', name:'Right', cls:'R'},
+  {k:'LxC', name:'L XOR C'}, {k:'LxR', name:'L XOR R'}, {k:'CoR', name:'C OR R'}, {k:'rule', name:'L XOR (C OR R)'}
+];
+function streams(d, mode, cf){
+  cf = cf || cell;
+  const L = new Uint8Array(T+1), C = new Uint8Array(T+1), R = new Uint8Array(T+1);
+  for(let n = 0; n <= T; n++){
+    C[n] = cf(n,0);
+    if(mode === 'diag'){ L[n] = cf(n, -n+d); R[n] = cf(n, n-d); }
+    else { L[n] = cf(n,-d); R[n] = cf(n,d); }
+  }
+  return {L, C, R};
+}
+const gridSize = n => Math.max(16, Math.min(128, Math.round(Math.sqrt(n)*2.83)));
+/* a fair-coin stand-in with the same interface, from a stateless hash so that seed k is the same stream every time */
+function hb(seed, a, b){ let h = Math.imul(seed + 0x3C6EF372, 0x9E3779B1) ^ Math.imul(a + 0x7F4A7C15, 0x85EBCA77) ^ Math.imul(b + 0x165667B1, 0xC2B2AE3D);
+  h ^= h >>> 15; h = Math.imul(h, 0x2C1B3C6D); h ^= h >>> 12; h = Math.imul(h, 0x297A2D39); h ^= h >>> 15; return (h >>> 9) & 1; }
+/* the null: a fair-coin plane in the same light cone, cut into Left, Centre and Right by the same code as the real one */
+function nullSet(seed, st, n){ const cf = (t,i) => (t < 0 || t > T || i < -t || i > t) ? 0 : hb(seed, t, i), s2 = {streams: streams(st.d || 1, st.mode || 'col', cf), t0: st.t0 || 0, d: st.d || 1};
+  return k => perspective(k, s2, n, cf); }
+function perspective(key, st, n, cf){
+  cf = cf || cell;
+  const base = st.streams, th = theme();
+  const G = gridSize(n), dd = st.d || 1;
+  const t0 = st.t0 || 0, r0 = R0 + t0;
+  const fL = (r,c) => cf(r0+r, -dd-c), fC = (r,c) => cf(r0+r, c-(G>>1)), fR = (r,c) => cf(r0+r, dd+c);
+  let arr, field, color = th.ink;
+  if(key === 'L'){ arr = base.L; field = fL; color = th.L; }
+  else if(key === 'C'){ arr = base.C; field = fC; color = th.C; }
+  else if(key === 'R'){ arr = base.R; field = fR; color = th.R; }
+  else {
+    arr = new Uint8Array(T+1);
+    const f = key==='LxC' ? (l,c,r)=>l^c : key==='LxR' ? (l,c,r)=>l^r : key==='CoR' ? (l,c,r)=>c|r : (l,c,r)=>l^(c|r);
+    for(let i = 0; i <= T; i++) arr[i] = f(base.L[i], base.C[i], base.R[i]);
+    field = (r,c) => f(fL(r,c), fC(r,c), fR(r,c));
+  }
+  const used = {mb: -1}, bit = k => { if(k > used.mb) used.mb = k; return (k >= 0 && k + t0 <= T) ? arr[k + t0] : 0; };
+  return { key, n, G, row: r0, avail: T + 1 - t0, color, used, bit, pm: k => bit(k) ? 1 : -1,
+    word: (k,w) => { let v = 0; for(let i = 0; i < w; i++) v = v*2 + bit(k+i); return v; },
+    field: (r,c) => (r < 0 || c < 0 || r > 255 || c > 255) ? 0 : field(r,c) };
+}
+
+/* ---------------- drawing helpers (unit-square coordinates) ---------------- */
+const TAU = Math.PI*2, cl = (v,a,b) => v < a ? a : v > b ? b : v;
+const lw = (g,o,k) => { g.lineWidth = k / o.px; };
+function path(g, pts, close){ g.beginPath(); for(let i = 0; i < pts.length; i++){ const p = pts[i]; if(i) g.lineTo(p[0],p[1]); else g.moveTo(p[0],p[1]); } if(close) g.closePath(); }
+function fitter(pts, m){
+  m = m == null ? 0.06 : m; let a=1e9,b=-1e9,c=1e9,d=-1e9;
+  for(const p of pts){ if(p[0]<a)a=p[0]; if(p[0]>b)b=p[0]; if(p[1]<c)c=p[1]; if(p[1]>d)d=p[1]; }
+  const s = (1-2*m)/Math.max(b-a, d-c, 1e-9), ox = 0.5 - s*(a+b)/2, oy = 0.5 - s*(c+d)/2;
+  const f = p => [p[0]*s+ox, p[1]*s+oy]; f.s = s; return f;
+}
+const fit = (pts, m) => pts.map(fitter(pts, m));
+const dot = (g,x,y,r) => { g.beginPath(); g.arc(x,y,r,0,TAU); g.fill(); };
+const OFFS = {};
+/* fn(i,j): 0..1 mixes background to the perspective colour, -1..0 mixes background to ink, 2 is ink, 3 is the alert colour */
+function raster(g, o, w, h, fn, smooth){
+  const key = w+'x'+h; let c = OFFS[key];
+  if(!c){ c = OFFS[key] = document.createElement('canvas'); c.width = w; c.height = h; }
+  const x = c.getContext('2d'), im = x.createImageData(w,h), D = im.data, B = o.rgb.bg, F = o.rgb.fg, I = o.rgb.ink, A = o.rgb.bad;
+  for(let j = 0, k = 0; j < h; j++) for(let i = 0; i < w; i++, k += 4){
+    let v = fn(i,j), P = F;
+    if(v === 2){ D[k]=I[0]; D[k+1]=I[1]; D[k+2]=I[2]; D[k+3]=255; continue; }
+    if(v === 3){ D[k]=A[0]; D[k+1]=A[1]; D[k+2]=A[2]; D[k+3]=255; continue; }
+    if(v < 0){ v = -v; P = I; }
+    if(!(v <= 1)) v = 1;
+    D[k]=B[0]+(P[0]-B[0])*v; D[k+1]=B[1]+(P[1]-B[1])*v; D[k+2]=B[2]+(P[2]-B[2])*v; D[k+3]=255;
+  }
+  x.putImageData(im,0,0); g.imageSmoothingEnabled = !!smooth; g.drawImage(c,0,0,1,1);
+}
+function blurField(S, G, rad){
+  const out = new Float32Array(G*G), area = (2*rad+1)*(2*rad+1);
+  for(let r = 0; r < G; r++) for(let c = 0; c < G; c++){ let s = 0;
+    for(let a = -rad; a <= rad; a++) for(let b = -rad; b <= rad; b++) s += S.field((r+a+G)%G, (c+b+G)%G);
+    out[r*G+c] = s/area; }
+  return out;
+}
+function surface(g, S, o, U, V, fn, ang, tilt){
+  tilt += o.tilt || 0;
+  const ca=Math.cos(ang), sa=Math.sin(ang), ct=Math.cos(tilt), st=Math.sin(tilt), P = [], flat = [];
+  for(let u = 0; u <= U; u++){ P[u] = []; for(let v = 0; v <= V; v++){
+    const q = fn(u/U, v/V), x1 = q[0]*ca + q[2]*sa, z1 = -q[0]*sa + q[2]*ca, y1 = q[1]*ct - z1*st, z2 = q[1]*st + z1*ct;
+    const p = [x1, y1, z2, 0, 0]; P[u][v] = p; flat.push(p); } }
+  const f = fitter(flat, 0.05); for(const p of flat){ const q = f(p); p[3] = q[0]; p[4] = q[1]; }
+  const quads = [];
+  for(let u = 0; u < U; u++) for(let v = 0; v < V; v++){ const a=P[u][v], b=P[u+1][v], c=P[u+1][v+1], d=P[u][v+1];
+    quads.push([(a[2]+b[2]+c[2]+d[2])/4, a, b, c, d, S.field(v,u)]); }
+  quads.sort((p,q) => p[0]-q[0]); lw(g,o,0.5); g.strokeStyle = o.dim;
+  for(const q of quads){ g.beginPath(); g.moveTo(q[1][3],q[1][4]); g.lineTo(q[2][3],q[2][4]); g.lineTo(q[3][3],q[3][4]); g.lineTo(q[4][3],q[4][4]); g.closePath();
+    g.fillStyle = q[5] === 2 ? o.fg2 : q[5] ? o.fg : o.bg; g.globalAlpha = 0.9; g.fill(); g.globalAlpha = 1; g.stroke(); }
+  return P;
+}
+
+/* ---------------- mappings ---------------- */
+const NOTE = ['C','C#','D','Eb','E','F','F#','G','Ab','A','Bb','B'];
+function d2xy(n, d){ let x = 0, y = 0, t = d;
+  for(let s = 1; s < n; s *= 2){ const rx = 1 & (t/2), ry = 1 & (t ^ rx);
+    if(ry === 0){ if(rx === 1){ x = s-1-x; y = s-1-y; } const q = x; x = y; y = q; }
+    x += s*rx; y += s*ry; t = Math.floor(t/4); }
+  return [x,y]; }
+function sidePow2(n){ let s = 1; while(4*s*s <= n) s *= 2; return s; }
+function waveField(src, k){ return (x,y) => { let re = 0, im = 0;
+  for(const s of src){ const r = Math.hypot(x-s[0], y-s[1]) + 0.02, a = s[2]/Math.sqrt(r), ph = k*r; re += a*Math.cos(ph); im += a*Math.sin(ph); }
+  return re*re + im*im; }; }
+function components(mask, w, h, eight, out){
+  const lab = new Int32Array(w*h).fill(-1), stack = []; let n = 0, bounded = 0;
+  for(let s = 0; s < w*h; s++){ if(!mask[s] || lab[s] >= 0) continue; let touches = false; lab[s] = n; stack.push(s);
+    while(stack.length){ const p = stack.pop(), x = p % w, y = (p-x)/w; if(x === 0 || y === 0 || x === w-1 || y === h-1) touches = true;
+      for(let dy = -1; dy <= 1; dy++) for(let dx = -1; dx <= 1; dx++){ if(!dx && !dy) continue; if(!eight && dx && dy) continue;
+        const X2 = x+dx, Y2 = y+dy; if(X2 < 0 || Y2 < 0 || X2 >= w || Y2 >= h) continue; const q = Y2*w+X2; if(mask[q] && lab[q] < 0){ lab[q] = n; stack.push(q); } } }
+    n++; if(!touches) bounded++; }
+  if(out) out.lab = lab; return {n, bounded}; }
+
+const MAPS = [
+/* ================= grids and tilings ================= */
+{id:'grid', name:'Space-time grid', group:'Grids and tilings',
+ how:'The plain picture every other mapping re-draws: rows are time, columns are cells. Left shows the block just left of the centre column mirrored so it reads outward, Centre the block centred on it, Right the block just right.',
+ draw(g,S,o){ const G = S.G; raster(g,o,G,G,(i,j) => S.field(j,i)); o.report.push(`${G} x ${G} cells from row ${S.row}`); }},
+{id:'polar', name:'Polar grid', group:'Grids and tilings',
+ how:'Row t becomes the ring at radius t and the cell index becomes the angle, so the block wraps once around the centre.',
+ draw(g,S,o){ const G = S.G, R = 360; raster(g,o,R,R,(i,j) => { const x = i/R-0.5, y = j/R-0.5, r = Math.hypot(x,y)*2.08; if(r >= 1) return 0;
+   let a = Math.atan2(y,x)/TAU; if(a < 0) a += 1; return S.field(Math.floor(r*G), Math.floor(a*G)); }); }},
+{id:'cylinder', name:'Cylindrical grid', group:'Grids and tilings', ps:[['rot','rotation',0,360,5,40]],
+ how:'The block is wrapped around a cylinder with time running down the axis; cells on the far side are drawn faint.',
+ draw(g,S,o){ const G = Math.min(S.G,64), rot = o.p.rot*Math.PI/180, w = 0.72*Math.PI/G, h = 0.74/G;
+   for(const front of [false,true]){ g.globalAlpha = front ? 1 : 0.22;
+     for(let r = 0; r < G; r++) for(let c = 0; c < G; c++){ if(!S.field(r,c)) continue; const a = TAU*c/G + rot, s = Math.sin(a); if((s > 0) !== front) continue;
+       const x = 0.5 + 0.36*Math.cos(a), y = 0.1 + 0.74*r/G + 0.05*s; g.fillRect(x - w*Math.abs(s)/2 - 0.001, y, w*Math.abs(s) + 0.002, h*1.05); } }
+   g.globalAlpha = 1; }},
+{id:'hilbert', name:'Hilbert curve', group:'Grids and tilings', aka:'space-filling curve',
+ how:'Bit n is placed at the n-th cell along a Hilbert curve, so bits that are close in time stay close in the plane.',
+ draw(g,S,o){ const s = sidePow2(S.n)*2 > 64 ? 64 : Math.max(8, sidePow2(S.n)), grid = new Uint8Array(s*s);
+   for(let n = 0; n < s*s && n < 2048; n++){ const p = d2xy(s,n); grid[p[1]*s+p[0]] = S.bit(n); }
+   raster(g,o,s,s,(i,j) => grid[j*s+i]); o.report.push(`${Math.min(s*s,2048)} bits on a ${s} x ${s} curve`); }},
+{id:'zorder', name:'Z-order (Morton) curve', group:'Grids and tilings', aka:'space-filling curve',
+ how:'Bit n is placed at the cell whose x and y coordinates are the even and odd binary digits of n.',
+ draw(g,S,o){ const s = Math.max(8, Math.min(32, sidePow2(S.n))), grid = new Uint8Array(s*s);
+   for(let n = 0; n < s*s; n++){ let x = 0, y = 0; for(let b = 0; b < 8; b++){ x |= ((n >> (2*b)) & 1) << b; y |= ((n >> (2*b+1)) & 1) << b; } grid[y*s+x] = S.bit(n); }
+   raster(g,o,s,s,(i,j) => grid[j*s+i]); o.report.push(`${s*s} bits on a ${s} x ${s} curve`); }},
+{id:'truchet', name:'Truchet labyrinth', group:'Grids and tilings', aka:'labyrinth connectivity, maze',
+ how:'Each cell holds one diagonal wall, leaning by its bit. Walls that touch form connected pieces; the largest piece is drawn in colour and the rest in grey.',
+ draw(g,S,o){ const G = Math.min(S.G,48), V = G+1, par = new Int32Array(V*V); for(let i = 0; i < par.length; i++) par[i] = i;
+   const find = a => { while(par[a] !== a){ par[a] = par[par[a]]; a = par[a]; } return a; }, ends = [];
+   for(let r = 0; r < G; r++) for(let c = 0; c < G; c++){ const b = S.field(r,c), a = b ? r*V+c : r*V+c+1, e = b ? (r+1)*V+c+1 : (r+1)*V+c; ends.push([a,e]); par[find(a)] = find(e); }
+   const size = new Map(); for(const e of ends){ const f = find(e[0]); size.set(f, (size.get(f)||0)+1); }
+   let top = -1, best = 0; for(const [k,v] of size) if(v > best){ best = v; top = k; }
+   const P = i => [(i % V)/G*0.94+0.03, Math.floor(i/V)/G*0.94+0.03]; lw(g,o,1.3);
+   for(const pass of [0,1]){ g.strokeStyle = pass ? o.fg : o.dim; g.beginPath();
+     for(const e of ends){ if((find(e[0]) === top) !== !!pass) continue; const a = P(e[0]), b = P(e[1]); g.moveTo(a[0],a[1]); g.lineTo(b[0],b[1]); } g.stroke(); }
+   o.report.push(`${size.size} connected wall pieces; the largest holds ${best} of ${ends.length} walls`); }},
+{id:'loom', name:'Loom weave', group:'Grids and tilings', aka:'braid-lock loom, drawdown',
+ how:'A weaving drawdown: at each crossing the vertical thread passes over when the cell is 1 and under when it is 0.',
+ draw(g,S,o){ const G = Math.min(S.G,48), s = 0.94/G;
+   for(let r = 0; r < G; r++) for(let c = 0; c < G; c++){ const x = 0.03+c*s, y = 0.03+r*s;
+     if(S.field(r,c)){ g.fillStyle = o.fg; g.globalAlpha = 1; g.fillRect(x+0.16*s, y-0.02*s, 0.68*s, 1.04*s); }
+     else { g.fillStyle = o.ink; g.globalAlpha = 0.45; g.fillRect(x-0.02*s, y+0.16*s, 1.04*s, 0.68*s); } } g.globalAlpha = 1; }},
+{id:'penrose', name:'Penrose tiling', group:'Grids and tilings', aka:'quasicrystal projection',
+ how:'A Penrose tiling built by repeatedly subdividing Robinson triangles from a ten-fold wheel. Triangle n in subdivision order is filled when bit n is 1.',
+ draw(g,S,o){ const phi = (1+Math.sqrt(5))/2; let tri = [];
+   for(let i = 0; i < 10; i++){ let B = [Math.cos((2*i-1)*Math.PI/10), Math.sin((2*i-1)*Math.PI/10)], C = [Math.cos((2*i+1)*Math.PI/10), Math.sin((2*i+1)*Math.PI/10)];
+     if(i % 2 === 0){ const q = B; B = C; C = q; } tri.push([0,[0,0],B,C]); }
+   const mix = (a,b,t) => [a[0]+(b[0]-a[0])*t, a[1]+(b[1]-a[1])*t], depth = (S.n >= 1300 ? 5 : S.n >= 480 ? 4 : 3) + Math.min(2, lod(o));
+   let capped = false; for(let d = 0; d < depth; d++){ const nx = [];
+     for(const [k,A,B,C] of tri){ if(k === 0){ const P = mix(A,B,1/phi); nx.push([0,C,P,B],[1,P,C,A]); }
+       else { const Q = mix(B,A,1/phi), R = mix(B,C,1/phi); nx.push([1,R,C,A],[1,Q,R,B],[0,R,Q,A]); } } if(nx.length > S.avail){ capped = true; break; } tri = nx; }
+   const f = p => [0.5+0.47*p[0], 0.5+0.47*p[1]]; lw(g,o,0.6); g.strokeStyle = o.dim; let ones = 0;
+   tri.forEach((t,n) => { const a = f(t[1]), b = f(t[2]), c = f(t[3]); g.beginPath(); g.moveTo(c[0],c[1]); g.lineTo(a[0],a[1]); g.lineTo(b[0],b[1]);
+     if(S.bit(n)){ ones++; g.closePath(); g.fillStyle = o.fg; g.fill(); } g.stroke(); });
+   o.report.push(`${tri.length} triangles, ${ones} filled` + (capped ? '; finer levels would need more bits than the streams hold' : '')); }},
+{id:'hyperbolic', name:'Hyperbolic binary tiling', group:'Grids and tilings', aka:'Poincare disk',
+ how:'The binary tiling of the hyperbolic plane, drawn in the Poincare disk: every tile has two tiles below it. Tiles are filled by bit, level by level.',
+ draw(g,S,o){ const P = (x,y) => { const dr = x, di = y+1, nr = x, ni = y-1, m = dr*dr+di*di; return [0.5+0.47*(nr*dr+ni*di)/m, 0.5-0.47*(ni*dr-nr*di)/m]; };
+   let n = 0, ones = 0; lw(g,o,0.5); g.strokeStyle = o.dim;
+   const kmin = -4 - Math.min(3, lod(o)); let lv = 0;
+    for(let k = 3; k >= kmin; k--){ const s = Math.pow(2,k), J = Math.ceil(8/s); if(n + 2*J > S.avail) break; lv++;
+     for(let j = -J; j < J; j++){ const x0 = j*s, x1 = x0+s, y0 = s, y1 = 2*s, pts = [];
+       for(let q = 0; q <= 6; q++) pts.push(P(x0+(x1-x0)*q/6, y0)); for(let q = 1; q <= 4; q++) pts.push(P(x1, y0+(y1-y0)*q/4));
+       for(let q = 1; q <= 6; q++) pts.push(P(x1-(x1-x0)*q/6, y1)); for(let q = 1; q < 4; q++) pts.push(P(x0, y1-(y1-y0)*q/4));
+       path(g,pts,true); if(S.bit(n)){ g.fillStyle = o.fg; g.fill(); ones++; } g.stroke(); n++; } }
+   g.strokeStyle = o.ink; lw(g,o,1); g.beginPath(); g.arc(0.5,0.5,0.47,0,TAU); g.stroke(); o.report.push(`${n} tiles over ${lv} levels, ${ones} filled`); }},
+{id:'voronoi', name:'Voronoi cells and foam relaxation', group:'Grids and tilings', aka:'soap foam, surface tension, Lloyd relaxation', ps:[['relax','relaxation steps',0,30,1,0]],
+ how:'Sixteen bits place each site (eight for x, eight for y). Cells are the regions nearest each site. Relaxation moves every site to the centroid of its cell, which evens the cells out the way a foam coarsens.',
+ draw(g,S,o){ const K = cl(Math.floor(S.n/16),4,64), R = 150, sx = [], sy = []; for(let i = 0; i < K; i++){ sx.push((S.word(16*i,8)+0.5)/256); sy.push((S.word(16*i+8,8)+0.5)/256); }
+   const own = new Int16Array(R*R), assign = () => { for(let j = 0; j < R; j++) for(let i = 0; i < R; i++){ const x = (i+0.5)/R, y = (j+0.5)/R; let b = 0, bd = 9;
+     for(let k = 0; k < K; k++){ const d = (x-sx[k])*(x-sx[k]) + (y-sy[k])*(y-sy[k]); if(d < bd){ bd = d; b = k; } } own[j*R+i] = b; } };
+   assign(); for(let it = 0; it < o.p.relax; it++){ const ax = new Float64Array(K), ay = new Float64Array(K), an = new Float64Array(K);
+     for(let j = 0; j < R; j++) for(let i = 0; i < R; i++){ const k = own[j*R+i]; ax[k] += (i+0.5)/R; ay[k] += (j+0.5)/R; an[k]++; }
+     for(let k = 0; k < K; k++) if(an[k]){ sx[k] = ax[k]/an[k]; sy[k] = ay[k]/an[k]; } assign(); }
+   raster(g,o,R,R,(i,j) => { const k = own[j*R+i]; if((i+1 < R && own[j*R+i+1] !== k) || (j+1 < R && own[(j+1)*R+i] !== k)) return 2; return 0.1 + 0.55*((k*0.618034) % 1); });
+   g.fillStyle = o.ink; for(let k = 0; k < K; k++) dot(g, sx[k], sy[k], 0.006);
+   const area = new Float64Array(K); for(let p = 0; p < R*R; p++) area[own[p]]++; let mn = 1e9, mx = 0; for(let k = 0; k < K; k++){ if(area[k] < mn) mn = area[k]; if(area[k] > mx) mx = area[k]; }
+   o.report.push(`${K} cells; largest to smallest area ratio ${(mx/Math.max(mn,1)).toFixed(1)}`); }},
+{id:'apollonian', name:'Apollonian circle packing', group:'Grids and tilings', aka:'Apollonian gasket',
+ how:'An Apollonian gasket grown by Descartes reflection from three equal circles in a disk. Circle n in order of creation is filled when bit n is 1.',
+ draw(g,S,o){ const r = 2*Math.sqrt(3)-3, k1 = 1/r, O = {k:-1,x:0,y:0}, c = [0,1,2].map(i => ({k:k1, x:(1-r)*Math.cos(Math.PI/2+i*TAU/3), y:(1-r)*Math.sin(Math.PI/2+i*TAU/3)}));
+   const refl = (a,b,cc,d) => { const k = 2*(a.k+b.k+cc.k) - d.k; return {k, x:(2*(a.x*a.k+b.x*b.k+cc.x*cc.k) - d.x*d.k)/k, y:(2*(a.y*a.k+b.y*b.k+cc.y*cc.k) - d.y*d.k)/k}; };
+   const queue = [[c[0],c[1],c[2],O],[O,c[0],c[1],c[2]],[O,c[1],c[2],c[0]],[O,c[0],c[2],c[1]]], out = c.slice(); let qi = 0;
+   const cap = Math.min(S.avail, Math.min(S.n,1500)*Math.min(4, 1 << lod(o))), rmin = 0.004/Math.min(8, o.z || 1);
+    while(qi < queue.length && out.length < cap){ const q = queue[qi++], n = refl(q[0],q[1],q[2],q[3]); if(!(n.k > 0) || 1/n.k < rmin) continue; out.push(n); queue.push([q[0],q[1],n,q[2]],[q[0],q[2],n,q[1]],[q[1],q[2],n,q[0]]); }
+   lw(g,o,0.7); g.strokeStyle = o.ink; g.beginPath(); g.arc(0.5,0.5,0.47,0,TAU); g.stroke(); let ones = 0;
+   out.forEach((q,n) => { g.beginPath(); g.arc(0.5+0.47*q.x, 0.5-0.47*q.y, 0.47/q.k, 0, TAU); if(S.bit(n)){ ones++; g.fillStyle = o.fg; g.fill(); } else { g.strokeStyle = o.dim; g.stroke(); } });
+   o.report.push(`${out.length} circles, ${ones} filled`); }},
+{id:'origami', name:'Origami crease pattern', group:'Grids and tilings', aka:'Miura-ori, flat-foldability, self-folding, light-cone tethers',
+ how:'A Miura-style sheet whose zigzag creases lean left or right in each band by one bit. Mountain and valley labels satisfy Maekawa\'s rule by construction. Kawasaki\'s angle condition holds at a fold line only where the lean reverses; the lines where it fails are marked.',
+ draw(g,S,o){ const R = 12, Cn = 12, d = 0.32, lean = [], off = [0]; for(let r = 0; r < R; r++){ lean.push(S.pm(r)); off.push(off[r] + lean[r]*d); }
+   const pts = []; for(let r = 0; r <= R; r++) for(let c = 0; c <= Cn; c++) pts.push([c+off[r], r]); const f = fitter(pts,0.05), P = (c,r) => f([c+off[r], r]); let ok = 0;
+   for(let r = 0; r <= R; r++){ const good = r === 0 || r === R || lean[r-1] !== lean[r]; if(r > 0 && r < R && good) ok++;
+     for(let c = 0; c < Cn; c++){ const a = P(c,r), b = P(c+1,r), m = (r+c) % 2 === 0; g.setLineDash(m ? [] : [0.012,0.008]); g.strokeStyle = good ? (m ? o.fg : o.ink) : o.bad; lw(g,o,good ? 1.1 : 2); g.beginPath(); g.moveTo(a[0],a[1]); g.lineTo(b[0],b[1]); g.stroke(); } }
+   for(let c = 0; c <= Cn; c++){ const m = c % 2 === 0; g.setLineDash(m ? [] : [0.012,0.008]); g.strokeStyle = m ? o.fg : o.ink; lw(g,o,1.1); const line = []; for(let r = 0; r <= R; r++) line.push(P(c,r)); path(g,line); g.stroke(); }
+   g.setLineDash([]); o.report.push(`Kawasaki's condition holds on ${ok} of ${R-1} fold lines; solid = mountain, dashed = valley`); o.report.push(ok === R-1 ? 'locally flat-foldable at every vertex' : 'not flat-foldable as drawn'); }},
+
+/* ================= curves and walks ================= */
+{id:'spiro', name:'Spirograph', group:'Curves and walks', ov:true, aka:'hypotrochoid, epitrochoid', ps:[['q','lobes',3,15,1,7],['epi','0 inside, 1 outside',0,1,1,0]],
+ how:'A wheel rolls inside (hypotrochoid) or outside (epitrochoid) a fixed circle. Each bit pushes the pen toward or away from the wheel\'s centre, so the stream is written into the width of the loops.',
+ draw(g,S,o){ const q = o.p.q, p = 3, r = p/q, n = S.n, pts = []; let pen = 0.65;
+   for(let i = 0; i <= n*4; i++){ if(i % 4 === 0) pen += 0.18*((S.bit(i/4) ? 1.0 : 0.3) - pen); const th = TAU*p*i/(n*4);
+     if(o.p.epi) pts.push([(1+r)*Math.cos(th) - pen*r*Math.cos((1+r)/r*th), (1+r)*Math.sin(th) - pen*r*Math.sin((1+r)/r*th)]);
+     else pts.push([(1-r)*Math.cos(th) + pen*r*Math.cos((1-r)/r*th), (1-r)*Math.sin(th) - pen*r*Math.sin((1-r)/r*th)]); }
+   lw(g,o,0.9); g.globalAlpha = 0.85; path(g, fit(pts)); g.stroke(); }},
+{id:'lissajous', name:'Lissajous and harmonograph', group:'Curves and walks', ov:true, ps:[['damp','damping',0,3,0.1,0.8],['kick','phase kick',0,0.5,0.01,0.12]],
+ how:'Two perpendicular oscillations draw the curve. Each bit nudges the phase of one of them forward or back; with damping above zero the swings decay as on a harmonograph.',
+ draw(g,S,o){ const a = 2 + S.word(0,2), b = 3 + S.word(2,2), n = S.n, pts = []; let px = 0, py = 0;
+   for(let i = 0; i < n*6; i++){ const t = i/(n*6); if(i % 6 === 0){ const k = i/6; if(k % 2) px += o.p.kick*S.pm(k); else py += o.p.kick*S.pm(k); }
+     const e = Math.exp(-o.p.damp*t); pts.push([e*Math.sin(TAU*a*6*t + px), e*Math.sin(TAU*b*6*t + py)]); }
+   lw(g,o,0.8); g.globalAlpha = 0.8; path(g, pts.map(p => [0.5+0.46*p[0], 0.5+0.46*p[1]])); g.stroke(); o.report.push(`frequency ratio ${a}:${b}`); }},
+{id:'turtle', name:'Turtle walk', group:'Curves and walks', ov:true, aka:'L-system walk, turtle graphics', ps:[['ang','turn angle',15,170,5,90]],
+ how:'A turtle turns left on 0 and right on 1 by the chosen angle, then steps forward one unit.',
+ draw(g,S,o){ const a = o.p.ang*Math.PI/180, pts = [[0,0]]; let h = 0, x = 0, y = 0;
+   for(let n = 0; n < S.n; n++){ h += S.bit(n) ? a : -a; x += Math.cos(h); y += Math.sin(h); pts.push([x,y]); }
+   lw(g,o,0.9); g.globalAlpha = 0.8; path(g, fit(pts)); g.stroke(); o.report.push(`ends ${Math.hypot(x,y).toFixed(1)} steps from the start after ${S.n} steps`); }},
+{id:'sle', name:'Loewner evolution', group:'Curves and walks', ov:true, aka:'Schramm-Loewner evolution, SLE, conformal drift', ps:[['kappa','kappa',0.5,8,0.5,2]],
+ how:'The chordal Loewner equation with the bits as its driving function: the driver steps up or down by sqrt(kappa dt) on each bit and the curve is the trace it generates in the upper half-plane. With fair coin flips this converges to SLE(kappa); here the flips are the stream.',
+  draw(g,S,o){ const n = Math.min(S.n,700), {pts, xi} = sleTrace(S, o.p.kappa, n);
+    const f = fitter(pts.concat([[-0.5,0],[0.5,0]])), base = f([0,0])[1]; lw(g,o,0.6); g.strokeStyle = o.dim; g.beginPath(); g.moveTo(0.02,base); g.lineTo(0.98,base); g.stroke();
+    g.strokeStyle = o.fg; lw(g,o,1); g.globalAlpha = 0.85; path(g, pts.map(f)); g.stroke(); o.stat = ['height of the trace tip', -pts[n][1]]; o.report.push(`${n} steps; driver ends at ${xi[n].toFixed(3)}`); }},
+{id:'braid', name:'Braid', group:'Curves and walks', aka:'knot projection, topological braid, braid lock', ps:[['str','strands',3,7,1,4]],
+ how:'Three bits make each crossing: two choose which neighbouring pair of strands cross and one chooses which strand passes over.',
+  draw(g,S,o){ const s = o.p.str, m = cl(Math.floor(S.n/3),4,36), word = braidWord(S,s,m), pos = drawBraid(g,o,s,word,0.04,0.96,[o.fg, o.ink, o.bad, o.dim, o.fg, o.ink, o.bad]);
+    let writhe = 0; for(const w of word) writhe += w[1] ? 1 : -1; o.stat = ['writhe', writhe];
+    o.report.push(`${m} crossings on ${s} strands; writhe ${writhe}; final order ${pos.map(p => p+1).join(' ')}`); }},
+{id:'timestable', name:'Modular times table', group:'Curves and walks', aka:'cardioid, modular arithmetic circle', ps:[['mult','multiplier',2,24,1,2]],
+ how:'Points 0 to M-1 sit on a circle. The chord from n to (multiplier x n mod M) is drawn only when bit n is 1, so the stream thins the cardioid-family envelope.',
+ draw(g,S,o){ const M = Math.min(S.n,360), P = n => [0.5+0.46*Math.cos(TAU*n/M - Math.PI/2), 0.5+0.46*Math.sin(TAU*n/M - Math.PI/2)]; lw(g,o,0.6); g.globalAlpha = 0.6; g.beginPath(); let k = 0;
+   for(let n = 0; n < M; n++){ if(!S.bit(n)) continue; k++; const a = P(n), b = P((o.p.mult*n) % M); g.moveTo(a[0],a[1]); g.lineTo(b[0],b[1]); } g.stroke(); g.globalAlpha = 1;
+   g.strokeStyle = o.dim; g.beginPath(); g.arc(0.5,0.5,0.46,0,TAU); g.stroke(); o.report.push(`${k} of ${M} chords drawn`); }},
+{id:'gears', name:'Escapement gear train', group:'Curves and walks', aka:'clockwork, chiral escapement',
+ how:'An escapement advances the first gear one tooth on a 1 and lets it slip back one tooth on a 0. The other gears mesh with it, so each turns the opposite way at the ratio of the tooth counts. The pointers show the net position.',
+  draw(g,S,o){ let walk = 0; for(let n = 0; n < S.n; n++) walk += S.pm(n); gearTrain(g,o,walk,0.5,o.fg,1);
+    o.stat = ['net escapement position', walk]; o.report.push(`net escapement position ${walk > 0 ? '+' : ''}${walk} teeth after ${S.n} ticks`); }},
+
+/* ================= graphs and trees ================= */
+{id:'debruijn', name:'De Bruijn graph', group:'Graphs and trees', ps:[['k','word length',2,7,1,4]],
+ how:'Nodes are the binary words of the chosen length. Each step of a sliding window over the stream follows one edge; an edge is darker the more often it is used.',
+ draw(g,S,o){ const k = o.p.k, V = 1 << k, cnt = new Map(); let w = S.word(0,k), mx = 0;
+   for(let n = k; n < S.n; n++){ const w2 = ((w << 1) | S.bit(n)) & (V-1), e = w*V+w2, c = (cnt.get(e)||0)+1; cnt.set(e,c); if(c > mx) mx = c; w = w2; }
+   const P = i => [0.5+0.44*Math.cos(TAU*i/V), 0.5+0.44*Math.sin(TAU*i/V)];
+   for(const [e,c] of cnt){ const a = Math.floor(e/V), b = e % V, pa = P(a), pb = P(b); g.globalAlpha = 0.15+0.85*c/mx; lw(g,o,0.5+1.8*c/mx); g.beginPath();
+     if(a === b) g.arc(0.5+0.47*Math.cos(TAU*a/V), 0.5+0.47*Math.sin(TAU*a/V), 0.02, 0, TAU); else { g.moveTo(pa[0],pa[1]); g.quadraticCurveTo(0.5+(pa[0]+pb[0]-1)*0.18, 0.5+(pa[1]+pb[1]-1)*0.18, pb[0],pb[1]); } g.stroke(); }
+   g.globalAlpha = 1; g.fillStyle = o.ink; for(let i = 0; i < V; i++){ const p = P(i); dot(g,p[0],p[1],0.006); }
+   o.report.push(`${cnt.size} of ${2*V} possible edges used (words of length ${k+1} seen)`); }},
+{id:'tritree', name:'Nested triangle tree', group:'Graphs and trees', aka:'dual graph, Sierpinski',
+ how:'A triangle is split into four when its bit is 1 and left whole when it is 0, breadth first. The coloured tree is the dual graph: it joins each triangle to the pieces it was split into.',
+ draw(g,S,o){ const q = [{p:[[0.5,0.05],[0.03,0.93],[0.97,0.93]], d:0}], mid = (a,b) => [(a[0]+b[0])/2,(a[1]+b[1])/2], cen = t => [(t[0][0]+t[1][0]+t[2][0])/3,(t[0][1]+t[1][1]+t[2][1])/3]; let qi = 0, n = 0, leaves = 0; const edges = [];
+   lw(g,o,0.6);
+   while(qi < q.length){ const t = q[qi++], split = t.d === 0 || (t.d < 6 + Math.min(2, lod(o)) && n < S.n && S.bit(n++));
+     if(!split){ leaves++; g.strokeStyle = o.dim; path(g,t.p,true); g.stroke(); continue; }
+     const [a,b,c] = t.p, ab = mid(a,b), bc = mid(b,c), ca = mid(c,a); for(const p of [[a,ab,ca],[ab,b,bc],[ca,bc,c],[ab,bc,ca]]){ q.push({p, d:t.d+1}); edges.push([cen(t.p), cen(p)]); } }
+   g.strokeStyle = o.fg; lw(g,o,0.9); g.beginPath(); for(const e of edges){ g.moveTo(e[0][0],e[0][1]); g.lineTo(e[1][0],e[1][1]); } g.stroke(); o.report.push(`${leaves} leaf triangles, ${n} bits read`); }},
+{id:'padic', name:'2-adic tree', group:'Graphs and trees', aka:'Bruhat-Tits tree, ultrametric, big-endian, little-endian', ps:[['depth','depth',3,9,1,7],['endian','0 big-endian, 1 little-endian',0,1,1,0]],
+ how:'The rooted binary tree of 2-adic digits. Every window of the stream is read as a path from the root, first bit first (big-endian) or last bit first (little-endian); an edge is darker the more windows pass along it.',
+ draw(g,S,o){ const D = o.p.depth, cnt = new Map(); let mx = 0, leaves = new Set();
+   for(let n = 0; n + D <= S.n; n++){ let node = 1; for(let k = 0; k < D; k++){ const b = o.p.endian ? S.bit(n+D-1-k) : S.bit(n+k); node = node*2 + b; const c = (cnt.get(node)||0)+1; cnt.set(node,c); if(c > mx) mx = c; } leaves.add(node); }
+   const P = node => { const k = Math.floor(Math.log2(node)), j = node - (1 << k); return [0.5 + 0.47*(k/D)*Math.cos(TAU*(j+0.5)/(1 << k) - Math.PI/2), 0.5 + 0.47*(k/D)*Math.sin(TAU*(j+0.5)/(1 << k) - Math.PI/2)]; };
+   for(const [node,c] of cnt){ const a = P(node >> 1), b = P(node); g.globalAlpha = 0.2 + 0.8*Math.log(1+c)/Math.log(1+mx); lw(g,o,0.5 + 2.2*Math.log(1+c)/Math.log(1+mx)); g.beginPath(); g.moveTo(a[0],a[1]); g.lineTo(b[0],b[1]); g.stroke(); }
+   g.globalAlpha = 1; o.report.push(`${leaves.size} of ${1 << D} leaves reached`); }},
+{id:'tonnetz', name:'Tonnetz walk', group:'Graphs and trees', ov:true, aka:'harmonic lattice, neo-Riemannian, counterpoint, musical geometry',
+ how:'The Tonnetz is the triangular lattice of pitch classes in which each triangle is a major or minor triad. Starting from C major, each pair of bits applies one neo-Riemannian move: parallel, leading-tone exchange or relative. The path is the resulting chord progression.',
+  draw(g,S,o){ const steps = Math.min(Math.floor(S.n/2),500), seq = tonnetzSeq(S, steps), cnt = tzCount(seq);
+    const pts = seq.map(s => tzCen(s[0],s[1],s[2])), f = fitter(pts,0.08), V = (a,b) => f([a+b/2, -b*0.866]);
+    tzTriads(g,o,cnt,V,o.fg); g.strokeStyle = o.fg; g.globalAlpha = 0.9; lw(g,o,1); path(g, pts.map(f)); g.stroke(); g.globalAlpha = 1;
+    o.stat = ['distinct triads', cnt.size]; o.report.push(`${cnt.size} distinct triads in ${steps} moves; opens ${seq.slice(0,8).map(s => tzName(s[0],s[1],s[2])).join(' ')}`); }},
+{id:'mera', name:'Coarse-graining network', group:'Graphs and trees', aka:'MERA, tensor network, entanglement renormalization, wormhole',
+ how:'A network with the shape of a MERA tensor network, run on classical bits. Each layer first applies a gate across block boundaries (the right bit of a pair is XORed into its neighbour), then merges each block of two into their XOR. Squares are bits; the top is one bit that summarises the row.',
+ draw(g,S,o){ let w = 64; while(w > S.n) w /= 2; let row = []; for(let i = 0; i < w; i++) row.push(S.bit(i)); const layers = [row];
+   while(row.length > 1){ const dz = row.slice(); for(let i = 1; i+1 < dz.length; i += 2) dz[i+1] ^= dz[i]; const nx = []; for(let i = 0; i < dz.length; i += 2) nx.push(dz[i]^dz[i+1]); layers.push(nx); row = nx; }
+   const L = layers.length, Y = k => 0.94 - 0.88*k/(L-1), Xp = (k,i) => 0.03 + 0.94*(i+0.5)/layers[k].length; lw(g,o,0.6); g.strokeStyle = o.dim; g.beginPath();
+   for(let k = 0; k+1 < L; k++) for(let i = 0; i < layers[k].length; i++){ g.moveTo(Xp(k,i),Y(k)); g.lineTo(Xp(k+1,i >> 1),Y(k+1)); } g.stroke();
+   for(let k = 0; k < L; k++){ const s = Math.min(0.02, 0.4/layers[k].length); layers[k].forEach((v,i) => { g.fillStyle = v ? o.fg : o.bg; g.strokeStyle = o.fg; g.beginPath(); g.rect(Xp(k,i)-s, Y(k)-s, 2*s, 2*s); g.fill(); g.stroke(); }); }
+   o.report.push(`${w} bits, ${L-1} layers; top bit ${layers[L-1][0]}`); }},
+{id:'persistence', name:'Persistent homology', group:'Graphs and trees', aka:'topological data analysis, Betti barcode, TDA',
+ how:'Sixteen bits place each point of a cloud. Top right is its H0 barcode: one bar per point, ending at the distance where its cluster merges into another (exact, from the minimum spanning tree). Below are the Betti numbers of the union of disks of growing radius, counted on a raster: pieces, and enclosed holes.',
+  draw(g,S,o){ const {M, px, py, deaths, mst, b0, b1, K} = persistData(S); let top = 1; for(const v of b0.concat(b1)) if(v > top) top = v;
+    const A = (x,y) => [0.04+0.42*x, 0.04+0.42*y]; lw(g,o,0.5); g.strokeStyle = o.dim; g.strokeRect(0.04,0.04,0.42,0.42); g.beginPath(); for(const e of mst){ const a = A(px[e[1]],py[e[1]]), b = A(px[e[2]],py[e[2]]); g.moveTo(a[0],a[1]); g.lineTo(b[0],b[1]); } g.stroke();
+    g.fillStyle = o.fg; for(let i = 0; i < M; i++){ const a = A(px[i],py[i]); dot(g,a[0],a[1],0.005); }
+    const dm = deaths[deaths.length-1] || 1; g.strokeStyle = o.fg; lw(g,o,Math.max(0.5, 0.42*o.px/(M*1.6)) ); g.beginPath(); deaths.forEach((d,i) => { const y = 0.05+0.4*i/M; g.moveTo(0.54,y); g.lineTo(0.54+0.42*d/dm,y); }); g.stroke();
+    const Bx = s => 0.06+0.9*s/(K-1), By = v => 0.95-0.36*v/top; lw(g,o,0.5); g.strokeStyle = o.dim; g.strokeRect(0.06,0.59,0.9,0.36);
+    lw(g,o,1.4); g.strokeStyle = o.fg; path(g, b0.map((v,s) => [Bx(s),By(v)])); g.stroke(); g.strokeStyle = o.ink; path(g, b1.map((v,s) => [Bx(s),By(v)])); g.stroke();
+    o.stat = ['longest finite H0 bar', dm]; o.report.push(`${M} points; longest finite H0 bar ${dm.toFixed(3)}; most holes at one radius ${Math.max.apply(null,b1)} (colour = pieces, ink = holes)`); }},
+{id:'holography', name:'Boundary-to-bulk disk', group:'Graphs and trees', aka:'AdS/CFT, holography, bulk-boundary, information mirror, Ryu-Takayanagi',
+ how:'The stream runs once around the boundary of a Poincare disk. Every dyadic interval of the boundary is spanned by the hyperbolic geodesic over it, so longer intervals reach deeper into the disk. A geodesic is drawn heavier the further its interval is from half ones, in colour for an excess of ones and in ink for an excess of zeros.',
+  draw(g,S,o){ const {M, out} = holoIntervals(S), R = 0.46; lw(g,o,0.6); g.strokeStyle = o.dim; g.beginPath(); g.arc(0.5,0.5,R,0,TAU); g.stroke(); let worst = 0, wl = 0;
+    for(const q of out){ const mag = Math.abs(q.im); if(mag*Math.sqrt(q.len) > worst){ worst = mag*Math.sqrt(q.len); wl = q.len; } if(mag < 0.02) continue;
+      g.strokeStyle = q.im > 0 ? o.fg : o.ink; g.globalAlpha = Math.min(1, 0.15+mag*1.6); lw(g,o,0.5+2.5*mag); geodesic(g, R, TAU*q.s/M, TAU*(q.s+q.len)/M); }
+    g.globalAlpha = 1; for(let i = 0; i < M; i++) if(S.bit(i)){ const t = TAU*(i+0.5)/M; g.fillStyle = o.fg; dot(g, 0.5+(R+0.012)*Math.cos(t), 0.5+(R+0.012)*Math.sin(t), 0.0035); }
+    o.stat = ['largest imbalance in standard deviations', worst]; o.report.push(`${M} boundary bits; largest imbalance in standard deviations ${worst.toFixed(2)}, on an interval of length ${wl}`); }},
+
+/* ================= fields and waves ================= */
+{id:'moire', name:'Moire', group:'Fields and waves', ps:[['ang','rotation',0,20,0.5,4]],
+ how:'The block is laid over a copy of itself turned by a small angle. Cells black in both layers are drawn solid, cells black in one are drawn light.',
+ draw(g,S,o){ const G = S.G, R = 320, a = o.p.ang*Math.PI/180, ca = Math.cos(a), sa = Math.sin(a);
+   raster(g,o,R,R,(i,j) => { const x = i/R, y = j/R, v1 = S.field(Math.floor(y*G), Math.floor(x*G)), u = 0.5+(x-0.5)*ca-(y-0.5)*sa, w = 0.5+(x-0.5)*sa+(y-0.5)*ca;
+     const v2 = (u < 0 || w < 0 || u >= 1 || w >= 1) ? 0 : S.field(Math.floor(w*G), Math.floor(u*G)); return (v1 && v2) ? 1 : (v1 || v2) ? 0.3 : 0; }); }},
+{id:'interference', name:'Interference grid', group:'Fields and waves', aka:'wave interference', ps:[['wl','wavelength',0.02,0.2,0.005,0.06]],
+ how:'A row of point sources along the bottom edge emits circular waves. Source k is on when bit k is 1 and half a wavelength out of phase when bit 32+k is 1. Brightness is the intensity of the summed wave.',
+ draw(g,S,o){ const K = 32, src = []; for(let k = 0; k < K; k++) if(S.bit(k)) src.push([(k+0.5)/K, 1.02, S.bit(K+k) ? -1 : 1]); if(!src.length) src.push([0.5,1.02,1]);
+   const I = waveField(src, TAU/o.p.wl), R = 200, buf = new Float32Array(R*R); let mx = 0; for(let j = 0; j < R; j++) for(let i = 0; i < R; i++){ const v = I((i+0.5)/R,(j+0.5)/R); buf[j*R+i] = v; if(v > mx) mx = v; }
+   raster(g,o,R,R,(i,j) => Math.sqrt(buf[j*R+i]/mx), true); o.report.push(`${src.length} of ${K} sources on`); }},
+{id:'levitation', name:'Standing-wave traps', group:'Fields and waves', aka:'acoustic levitation, ferrofluid, standing wave sculpting', ps:[['wl','wavelength',0.04,0.3,0.01,0.12]],
+ how:'Two facing rows of emitters, each in or out of phase by one bit, set up a standing wave. Test particles, placed by further bits, slide downhill in wave intensity and collect at the quiet nodes, as small objects do in an acoustic levitator.',
+ draw(g,S,o){ const K = 16, src = []; for(let k = 0; k < K; k++){ src.push([(k+0.5)/K, -0.03, S.pm(k)]); src.push([(k+0.5)/K, 1.03, S.pm(K+k)]); }
+   const I = waveField(src, TAU/o.p.wl), R = 170, buf = new Float32Array(R*R); let mx = 0; for(let j = 0; j < R; j++) for(let i = 0; i < R; i++){ const v = I((i+0.5)/R,(j+0.5)/R); buf[j*R+i] = v; if(v > mx) mx = v; }
+   raster(g,o,R,R,(i,j) => 0.85*Math.sqrt(buf[j*R+i]/mx), true); g.fillStyle = o.ink; const h = 0.003;
+   for(let p = 0; p < 40; p++){ let x = 0.08+0.84*S.word(32+16*p,8)/255, y = 0.08+0.84*S.word(40+16*p,8)/255;
+     for(let it = 0; it < 90; it++){ const gx = I(x+h,y)-I(x-h,y), gy = I(x,y+h)-I(x,y-h), m = Math.hypot(gx,gy); if(m < 1e-9) break; x = cl(x-0.0025*gx/m,0.02,0.98); y = cl(y-0.0025*gy/m,0.02,0.98); } dot(g,x,y,0.007); }
+   o.report.push('40 test particles after 90 downhill steps'); }},
+{id:'chladni', name:'Chladni figure', group:'Fields and waves', aka:'acoustic resonance plate', ps:[['modes','modes',1,6,1,3]],
+ how:'A square plate vibrating in a sum of standing modes. Each mode takes eight bits: three for each of its two wave numbers and one for each of its two signs. The dark lines are where the plate does not move, where sand would gather.',
+ draw(g,S,o){ const K = o.p.modes, md = []; for(let k = 0; k < K; k++) md.push([1+S.word(8*k,3), 1+S.word(8*k+3,3), S.pm(8*k+6), S.pm(8*k+7)]);
+   const R = 240, buf = new Float32Array(R*R); let mx = 0; for(let j = 0; j < R; j++) for(let i = 0; i < R; i++){ const x = Math.PI*(i+0.5)/R, y = Math.PI*(j+0.5)/R; let f = 0;
+     for(const m of md) f += m[2]*(Math.cos(m[0]*x)*Math.cos(m[1]*y) + m[3]*Math.cos(m[1]*x)*Math.cos(m[0]*y)); buf[j*R+i] = f; if(Math.abs(f) > mx) mx = Math.abs(f); }
+   raster(g,o,R,R,(i,j) => { const f = buf[j*R+i]/mx; return Math.abs(f) < 0.045 ? 2 : (f > 0 ? 0.16 : 0); }, true); o.report.push('modes ' + md.map(m => `(${m[0]},${m[1]})`).join(' ')); }},
+{id:'caustics', name:'Caustics', group:'Fields and waves', aka:'refraction, ray tracing', ps:[['depth','depth',0.2,3,0.1,1.2]],
+ how:'The block, smoothed, is the height of a rippled water surface. Vertical light rays are bent by the slope where they enter and land on the floor below; brightness counts the rays that land at each point.',
+ draw(g,S,o){ const G = Math.min(S.G,64), H = blurField(S,G,2), at = (x,y) => { const fx = x*G-0.5, fy = y*G-0.5, i0 = Math.floor(fx), j0 = Math.floor(fy), u = fx-i0, v = fy-j0, q = (i,j) => H[((j+G)%G)*G+((i+G)%G)];
+     return q(i0,j0)*(1-u)*(1-v) + q(i0+1,j0)*u*(1-v) + q(i0,j0+1)*(1-u)*v + q(i0+1,j0+1)*u*v; };
+   const R = 170, acc = new Float32Array(R*R), Sn = 340, e = 1/G; for(let j = 0; j < Sn; j++) for(let i = 0; i < Sn; i++){ const x = (i+0.5)/Sn, y = (j+0.5)/Sn, gx = (at(x+e,y)-at(x-e,y))/(2*e), gy = (at(x,y+e)-at(x,y-e))/(2*e);
+     const X2 = Math.floor((x - o.p.depth*0.012*gx)*R), Y2 = Math.floor((y - o.p.depth*0.012*gy)*R); if(X2 >= 0 && Y2 >= 0 && X2 < R && Y2 < R) acc[Y2*R+X2]++; }
+   raster(g,o,R,R,(i,j) => Math.min(1, acc[j*R+i]/12), true); }},
+{id:'heightmap', name:'Height map', group:'Fields and waves', aka:'3D heightmap, ridgeline',
+ how:'The block, smoothed, is drawn as terrain: each row is a ridge line whose height is the local density of black cells, with nearer rows hiding farther ones.',
+ draw(g,S,o){ const G = Math.min(S.G,56), H = blurField(S,G,2); lw(g,o,0.8);
+   for(let r = 0; r < G; r++){ const y0 = 0.2+0.74*r/G, pts = []; for(let c = 0; c < G; c++) pts.push([0.05+0.9*c/(G-1), y0 - 0.16*H[r*G+c]]);
+     g.beginPath(); g.moveTo(pts[0][0], y0+0.02); for(const p of pts) g.lineTo(p[0],p[1]); g.lineTo(pts[G-1][0], y0+0.02); g.closePath(); g.fillStyle = o.bg; g.fill(); path(g,pts); g.strokeStyle = o.fg; g.stroke(); } }},
+{id:'quasi', name:'Five-wave quasicrystal', group:'Fields and waves', aka:'quasicrystal projection, pentagrid',
+ how:'Five plane waves at 72 degree steps are summed; where the sum is high the picture is dark. The phase of each wave is set by eight bits. The pattern has five-fold order and never repeats.',
+ draw(g,S,o){ const ph = []; for(let k = 0; k < 5; k++) ph.push(TAU*S.word(8*k,8)/256); const R = 260, dx = [], dy = []; for(let k = 0; k < 5; k++){ dx.push(Math.cos(TAU*k/5)); dy.push(Math.sin(TAU*k/5)); }
+   raster(g,o,R,R,(i,j) => { const x = (i/R-0.5)*70, y = (j/R-0.5)*70; let s = 0; for(let k = 0; k < 5; k++) s += Math.cos(x*dx[k]+y*dy[k]+ph[k]); return s > 1.2 ? 1 : s > 0.2 ? 0.25 : 0; }, true); }},
+
+/* ================= models with dynamics ================= */
+{id:'rd', name:'Reaction-diffusion', group:'Models with dynamics', aka:'Turing pattern, morphogenesis, Gray-Scott', ps:[['steps','steps',0,3000,100,1500]],
+ how:'The Gray-Scott model of two reacting, diffusing chemicals (feed 0.037, kill 0.06) on a 128 x 128 torus. The second chemical is seeded in a 4 x 4 patch at the middle of each 8 x 8 tile whose cell in a 16 x 16 block is black, then the model runs for the chosen number of steps.',
+ draw(g,S,o){ const N = 128, U = new Float32Array(N*N).fill(1), V = new Float32Array(N*N), U2 = new Float32Array(N*N), V2 = new Float32Array(N*N);
+   for(let r = 0; r < N; r++) for(let c = 0; c < N; c++) if(S.field(r >> 3, c >> 3) && ((r & 7) >> 2 ^ (r & 7) >> 1 & 1) && ((c & 7) >> 2 ^ (c & 7) >> 1 & 1)){ V[r*N+c] = 0.25; U[r*N+c] = 0.5; }
+   let a = U, b = V, a2 = U2, b2 = V2; for(let t = 0; t < o.p.steps; t++){
+     for(let r = 0; r < N; r++){ const up = ((r+N-1)%N)*N, dn = ((r+1)%N)*N, me = r*N; for(let c = 0; c < N; c++){ const l = (c+N-1)%N, rt = (c+1)%N, i = me+c, u = a[i], v = b[i], uvv = u*v*v;
+       a2[i] = u + 0.16*(a[up+c]+a[dn+c]+a[me+l]+a[me+rt]-4*u) - uvv + 0.037*(1-u); b2[i] = v + 0.08*(b[up+c]+b[dn+c]+b[me+l]+b[me+rt]-4*v) + uvv - 0.097*v; } }
+     let q = a; a = a2; a2 = q; q = b; b = b2; b2 = q; }
+   raster(g,o,N,N,(i,j) => Math.min(1, b[j*N+i]/0.38), true); let cover = 0; for(let i = 0; i < N*N; i++) if(b[i] > 0.15) cover++;
+   o.report.push(cover ? `after ${o.p.steps} steps the second chemical covers ${(100*cover/(N*N)).toFixed(1)}% of the torus` : `after ${o.p.steps} steps the second chemical has died out`); }},
+{id:'ising', name:'Spin glass', group:'Models with dynamics', aka:'Ising, Edwards-Anderson, magnetic frustration, domain wall tearing, chiral', ps:[['sweeps','sweeps',0,40,1,12]],
+ how:'An Edwards-Anderson spin glass on a 48 x 48 torus: every bond between neighbouring spins is ferromagnetic or antiferromagnetic by one bit of the block. All spins start up and are relaxed at zero temperature, flipping any spin that lowers the energy. Ink dots mark frustrated plaquettes, where no assignment satisfies all four bonds. Compare Left and Right to see where their domain walls part.',
+  draw(g,S,o){ const N = 48, [Jh, Jv] = isingBonds(S,N), s = new Int8Array(N*N).fill(1), q = isingRelax(N,Jh,Jv,s,o.p.sweeps);
+    raster(g,o,N,N,(i,j) => s[j*N+i] > 0 ? 0.75 : 0.08); g.fillStyle = o.ink; for(const i of q.frus) dot(g,(i%N+1)/N,(Math.floor(i/N)+1)/N,0.0035);
+    o.stat = ['energy per spin', q.E/(N*N)]; o.report.push(`${(100*q.frus.length/(N*N)).toFixed(1)}% of plaquettes frustrated; energy per spin ${(q.E/(N*N)).toFixed(3)}; ${q.flips} flips`); }},
+{id:'truss', name:'Truss in equilibrium', group:'Models with dynamics', aka:'tensegrity, structural truss',
+ how:'A pin-jointed frame under its own weight, held at its two lower corners. Each bay is braced by one diagonal, leaning by its bit. The frame is relaxed to equilibrium; members in tension (cables, in a tensegrity reading) are drawn in colour and members in compression (struts) in the alert colour, heavier for larger force. The sag is exaggerated.',
+ draw(g,S,o){ const Cn = 10, Rn = 5, id = (i,j) => j*Cn+i, N = Cn*Rn, x = new Float64Array(N), y = new Float64Array(N), x0 = new Float64Array(N), y0 = new Float64Array(N), vx = new Float64Array(N), vy = new Float64Array(N), mem = [];
+   for(let j = 0; j < Rn; j++) for(let i = 0; i < Cn; i++){ x[id(i,j)] = x0[id(i,j)] = i; y[id(i,j)] = y0[id(i,j)] = j; if(i+1 < Cn) mem.push([id(i,j),id(i+1,j)]); if(j+1 < Rn) mem.push([id(i,j),id(i,j+1)]);
+     if(i+1 < Cn && j+1 < Rn) mem.push(S.field(j,i) ? [id(i,j),id(i+1,j+1)] : [id(i+1,j),id(i,j+1)]); }
+   const L0 = mem.map(m => Math.hypot(x[m[0]]-x[m[1]], y[m[0]]-y[m[1]])), pin = new Set([id(0,Rn-1), id(Cn-1,Rn-1)]), fx = new Float64Array(N), fy = new Float64Array(N);
+   for(let it = 0; it < 900; it++){ fx.fill(0); fy.fill(0.012); mem.forEach((m,k) => { const dx = x[m[1]]-x[m[0]], dy = y[m[1]]-y[m[0]], l = Math.hypot(dx,dy), f = 40*(l-L0[k])/L0[k]; fx[m[0]] += f*dx/l; fy[m[0]] += f*dy/l; fx[m[1]] -= f*dx/l; fy[m[1]] -= f*dy/l; });
+     for(let n = 0; n < N; n++){ if(pin.has(n)) continue; vx[n] = (vx[n]+fx[n]*0.05)*0.93; vy[n] = (vy[n]+fy[n]*0.05)*0.93; x[n] += vx[n]*0.05; y[n] += vy[n]*0.05; } }
+   const st = mem.map((m,k) => (Math.hypot(x[m[0]]-x[m[1]], y[m[0]]-y[m[1]])-L0[k])/L0[k]), mx = Math.max.apply(null, st.map(Math.abs)) || 1, ex = 14, pts = []; for(let n = 0; n < N; n++) pts.push([x0[n]+ex*(x[n]-x0[n]), y0[n]+ex*(y[n]-y0[n])]);
+   const f = fitter(pts,0.07); let ten = 0; mem.forEach((m,k) => { const a = f(pts[m[0]]), b = f(pts[m[1]]); if(st[k] > 0) ten++; g.strokeStyle = st[k] > 0 ? o.fg : o.bad; lw(g,o,0.5+3.5*Math.abs(st[k])/mx); g.beginPath(); g.moveTo(a[0],a[1]); g.lineTo(b[0],b[1]); g.stroke(); });
+   g.fillStyle = o.ink; for(const n of pin){ const a = f(pts[n]); dot(g,a[0],a[1],0.012); } o.report.push(`${ten} members in tension, ${mem.length-ten} in compression`); }},
+{id:'standardmap', name:'Kicked rotor', group:'Models with dynamics', aka:'KAM tori, symplectic phase space, standard map, Chirikov', ps:[['K','kick strength',0,2.5,0.05,0.9],['eps','bit modulation',0,0.5,0.01,0.15]],
+ how:'The Chirikov standard map, an area-preserving map of the torus. Each kick has the chosen strength, raised or lowered by one bit of the stream. With no modulation the smooth closed curves are KAM tori; modulating the kicks with the stream breaks them up.',
+ draw(g,S,o){ const R = 300, acc = new Uint16Array(R*R), n = Math.min(S.n,2048);
+   for(let k = 0; k < 48; k++){ let th = 0.5, p = (k+0.5)/48; for(let i = 0; i < n; i++){ const K = o.p.K*(1+o.p.eps*S.pm(i)); p = p + K/TAU*Math.sin(TAU*th); p -= Math.floor(p); th = th + p; th -= Math.floor(th); acc[Math.floor(p*R)*R+Math.floor(th*R)]++; } }
+   let filled = 0; for(let i = 0; i < R*R; i++) if(acc[i]) filled++; raster(g,o,R,R,(i,j) => Math.min(1, acc[j*R+i]/3)); o.report.push(`48 orbits of ${n} kicks visit ${(100*filled/(R*R)).toFixed(1)}% of the phase-space cells`); }},
+{id:'arnold', name:'Arnold tongues', group:'Models with dynamics', aka:'circle map, mode locking, devil\'s staircase', ps:[['eps','bit forcing',0,0.1,0.005,0.02]],
+ how:'The sine circle map, forced a little forward or back by each bit. Across is the bare frequency, down is the coupling. A point is coloured where the measured rotation number is locked to a fraction with denominator up to five; without forcing these are the Arnold tongues.',
+ draw(g,S,o){ const W = 150, H = 100, n = Math.min(S.n,240), buf = new Float32Array(W*H);
+   for(let j = 0; j < H; j++){ const K = 1.5*j/(H-1); for(let i = 0; i < W; i++){ const Om = i/(W-1); let th = 0; for(let t = 0; t < n; t++) th += Om - K/TAU*Math.sin(TAU*th) + o.p.eps*S.pm(t);
+     const w = th/n; let lock = 0; for(let q = 1; q <= 5 && !lock; q++) if(Math.abs(w*q - Math.round(w*q)) < 1.2*q/n) lock = q; buf[j*W+i] = lock ? 1 - 0.14*(lock-1) : -Math.min(0.25, 0.25*w); } }
+   raster(g,o,W,H,(i,j) => buf[j*W+i]); let locked = 0; for(let i = 0; i < W*H; i++) if(buf[i] > 0) locked++; o.report.push(`${(100*locked/(W*H)).toFixed(1)}% of the plane mode-locked over ${n} iterations`); }},
+
+/* ================= surfaces and charts ================= */
+{id:'klein', tilt:1, name:'Klein bottle', group:'Surfaces and charts', aka:'4D Klein bottle seam, self-intersection, immersion', ps:[['rot','rotation',0,360,5,30]],
+ how:'The block is wrapped onto the figure-eight immersion of the Klein bottle. A Klein bottle closes up with a flip, so the last column meets the first column reversed; the report counts how many cells disagree across that seam.',
+  draw(g,S,o){ const U = 48, V = 20; surface(g,S,o,U,V,KLEIN, o.p.rot*Math.PI/180, 1.0);
+    let mis = 0; for(let v = 0; v < V; v++) if(S.field(v,U-1) !== S.field(V-1-v,0)) mis++; o.stat = ['cells disagreeing across the flipped seam', mis]; o.report.push(`${mis} of ${V} cells disagree across the flipped seam`); }},
+{id:'boy', tilt:1, name:'Boy\'s surface', group:'Surfaces and charts', aka:'projective plane, immersion, self-intersection', ps:[['rot','rotation',0,360,5,20]],
+ how:'The block is wrapped onto Boy\'s surface, an immersion of the projective plane, using the Bryant-Kusner parametrisation of the unit disk: rows run outward from the centre of the disk and columns run around it.',
+  draw(g,S,o){ surface(g,S,o,56,18,BOY, o.p.rot*Math.PI/180, 0.9); }},
+{id:'calabi', name:'Calabi-Yau cross-section', group:'Surfaces and charts', aka:'quintic, string compactification', ps:[['rot','rotation',0,360,5,35]],
+ how:'The standard picture of a two-dimensional slice of the quintic Calabi-Yau threefold: the complex curve z1^5 + z2^5 = 1, which splits into twenty-five patches, projected to the page. Patch n is drawn in colour when bit n is 1 and faint when it is 0.',
+ draw(g,S,o){ const al = o.p.rot*Math.PI/180, lines = [], pw = (re,im) => { const m = Math.pow(Math.hypot(re,im),0.4), a = 0.4*Math.atan2(im,re); return [m*Math.cos(a), m*Math.sin(a)]; };
+   for(let k1 = 0; k1 < 5; k1++) for(let k2 = 0; k2 < 5; k2++){ const pt = (xi,th) => { const c = pw(Math.cosh(xi)*Math.cos(th), Math.sinh(xi)*Math.sin(th)), s = pw(Math.sinh(xi)*Math.cos(th), Math.cosh(xi)*Math.sin(th));
+       const a1 = TAU*k1/5, a2 = TAU*k2/5, z1 = [c[0]*Math.cos(a1)-c[1]*Math.sin(a1), c[0]*Math.sin(a1)+c[1]*Math.cos(a1)], z2 = [s[0]*Math.cos(a2)-s[1]*Math.sin(a2), s[0]*Math.sin(a2)+s[1]*Math.cos(a2)];
+       const zz = Math.cos(al)*z1[1] + Math.sin(al)*z2[1]; return [z1[0]*0.9 + zz*0.35, z2[0]*0.9 - zz*0.35]; }, on = S.bit(k1*5+k2);
+     for(let i = 0; i <= 8; i++){ const a = [], b = []; for(let j = 0; j <= 8; j++){ a.push(pt(-1+2*i/8, Math.PI/2*j/8)); b.push(pt(-1+2*j/8, Math.PI/2*i/8)); } lines.push([a,on],[b,on]); } }
+   const all = []; for(const l of lines) for(const p of l[0]) all.push(p); const f = fitter(all,0.04);
+   for(const pass of [0,1]) for(const l of lines){ if(l[1] !== pass) continue; g.strokeStyle = pass ? o.fg : o.dim; g.globalAlpha = pass ? 0.8 : 0.5; lw(g,o,pass ? 0.8 : 0.4); path(g, l[0].map(f)); g.stroke(); }
+   g.globalAlpha = 1; let on = 0; for(let n = 0; n < 25; n++) on += S.bit(n); o.report.push(`${on} of 25 patches on`); }},
+{id:'horizon', name:'Horizon chart', group:'Surfaces and charts', aka:'black hole metric, ergosphere, Kerr, causal metric, frame dragging', ps:[['spin','spin',-1,1,0.05,0.6]],
+ how:'A coordinate picture, not a solution of Einstein\'s equations. Rows of the block are rings around a dark disk; later rows crowd exponentially toward its edge, as late signals from an infalling source do toward a horizon. The spin twists rings more the closer they are, as frame dragging does; the outline marks an ergosphere-shaped region.',
+ draw(g,S,o){ const G = S.G, R = 360, rh = 0.22, a = o.p.spin;
+   raster(g,o,R,R,(i,j) => { const x = (i/R-0.5)*2.1, y = (j/R-0.5)*2.1, r = Math.hypot(x,y); if(r >= 1) return 0; if(r <= rh) return 2;
+     const row = Math.floor(-Math.log((r-rh)/(1-rh))*G/3.2); if(row >= G) return -0.5; let th = (Math.atan2(y,x) - a*1.4*(rh*rh/(r*r)))/TAU; th -= Math.floor(th); return S.field(row, Math.floor(th*G)); });
+   g.strokeStyle = o.bad; lw(g,o,1.2); g.beginPath(); for(let k = 0; k <= 90; k++){ const t = TAU*k/90, re = rh*(1+0.55*a*a*Math.cos(t)*Math.cos(t))/2.1; const X2 = 0.5+re*Math.cos(t), Y2 = 0.5+re*Math.sin(t); if(k) g.lineTo(X2,Y2); else g.moveTo(X2,Y2); } g.stroke(); }},
+{id:'labyrinth', name:'Curved-ray labyrinth', group:'Surfaces and charts', aka:'non-Euclidean raymarching, hyperbolic labyrinth, 3D', ps:[['curv','ray curvature',-0.6,0.6,0.02,0.18],['head','turn',-180,180,5,0]],
+  how:'The block carves a maze of 12 x 12 cells: each cell opens either the wall above it or the wall to its left, by one bit, so every cell can be reached. The view is ray-marched from the end of the longest straight corridor away from the top and left edges (those two are open in every such maze), looking along it, one ray per screen column. With curvature zero the rays are straight; otherwise every ray bends steadily as it travels, as geodesics do in a curved space, so corridors appear to bend. The inset is the plan with a few of the rays.',
+  draw(g,S,o){ const K = 12, M = 2*K+1, plan = new Uint8Array(M*M).fill(1);
+    for(let i = 0; i < K; i++) for(let j = 0; j < K; j++){ const r = 2*i+1, c = 2*j+1; plan[r*M+c] = 0; if(!i && !j) continue; if(i === 0 || (j > 0 && S.field(i,j))) plan[r*M+c-1] = 0; else plan[(r-1)*M+c] = 0; }
+    const wall = (x,y) => (x < 0 || y < 0 || x >= M || y >= M) ? 1 : plan[Math.floor(y)*M+Math.floor(x)], W = 240, st = 0.02, trails = []; let far = 0, sx = 1.5, sy = 1.5, dir = 0, best = -1;
+    for(let r = 3; r < M; r += 2) for(let c = 3; c < M; c += 2) for(let k = 0; k < 4; k++){ const dx = [1,0,-1,0][k], dy = [0,1,0,-1][k]; let n = 0; while(!wall(c+dx*(n+1), r+dy*(n+1))) n++; if(n > best){ best = n; sx = c+0.5; sy = r+0.5; dir = k; } }
+    const h0 = dir*Math.PI/2 + o.p.head*Math.PI/180;
+    g.fillStyle = o.dim; g.globalAlpha = 0.3; g.fillRect(0,0.5,1,0.5); g.globalAlpha = 1;
+    for(let c = 0; c < W; c++){ const off = (c/W-0.5)*1.5, keep = c % 30 === 15, tr = keep ? [[sx,sy]] : null; let a = h0+off, x = sx, y = sy, d = 0, hit = 0, side = 0;
+      for(let s = 0; s < 1500; s++){ a += o.p.curv*st; const nx = x+Math.cos(a)*st, ny = y+Math.sin(a)*st; d += st; if(wall(nx,ny)){ hit = 1; side = Math.floor(nx) !== Math.floor(x) ? 1 : 0; x = nx; y = ny; break; } x = nx; y = ny; if(tr && s % 8 === 0) tr.push([x,y]); }
+      if(tr){ tr.push([x,y]); trails.push(tr); } if(!hit) continue; if(d > far) far = d; const dist = Math.max(0.12, d*Math.cos(off)), hgt = Math.min(1, 0.5/dist);
+      g.fillStyle = o.fg; g.globalAlpha = cl(1.3/(1+dist*0.45),0.1,1)*(side ? 1 : 0.62); g.fillRect(c/W, 0.5-hgt/2, 1/W+0.001, hgt); }
+    g.globalAlpha = 1; const q = 0.3/M, ox = 0.015, oy = 0.015; g.fillStyle = o.bg; g.fillRect(ox-0.006, oy-0.006, 0.312, 0.312); g.fillStyle = o.ink;
+    for(let r = 0; r < M; r++) for(let c = 0; c < M; c++) if(plan[r*M+c]) g.fillRect(ox+c*q, oy+r*q, q*1.03, q*1.03);
+    g.strokeStyle = o.bad; lw(g,o,1); for(const tr of trails){ path(g, tr.map(p => [ox+p[0]*q, oy+p[1]*q])); g.stroke(); }
+    o.report.push(`maze of ${K} x ${K} cells; view along a corridor ${best} cells long from plan cell (${Math.floor(sx)}, ${Math.floor(sy)}); the farthest wall seen is ${far.toFixed(1)} cells away along its ray`); }},
+
+/* ================= tapes and boundaries ================= */
+{id:'tape', name:'Twisted and self-reading tapes', group:'Tapes and boundaries', aka:'Mobius short-circuit, Godelian tape, self-modifying boundary, self-referential', ps:[['w','tape width',16,160,4,96],['kind','0 ring, 1 Mobius, 2 stream-driven, 3 self-reading',0,3,1,2]],
+ how:'Rule 30 re-run from one black cell on a finite tape whose two ends are joined. Ring: joined plainly. Mobius: joined with a twist, so a cell looking across the seam sees the opposite colour. Stream-driven: the twist is on only at steps where the chosen stream is 1. Self-reading: the twist is on only when the tape\'s own first cell is 1, so the tape sets its own boundary rule.',
+ draw(g,S,o){ const w = o.p.w, rows = w, kind = o.p.kind, grid = new Uint8Array(w*rows); let cur = new Uint8Array(w); cur[w >> 1] = 1; const seen = new Map(); let rep = -1, twists = 0;
+   for(let t = 0; t < rows; t++){ grid.set(cur, t*w); const key = cur.join(''); if(rep < 0 && seen.has(key)) rep = t; seen.set(key,t);
+     const tw = kind === 0 ? 0 : kind === 1 ? 1 : kind === 2 ? S.bit(t) : cur[0]; twists += tw; const nx = new Uint8Array(w);
+     for(let i = 0; i < w; i++){ const l = i > 0 ? cur[i-1] : cur[w-1]^tw, r = i < w-1 ? cur[i+1] : cur[0]^tw; nx[i] = l ^ (cur[i] | r); } cur = nx; }
+   raster(g,o,w,rows,(i,j) => grid[j*w+i]); g.strokeStyle = o.bad; lw(g,o,1); g.beginPath(); g.moveTo(0.001,0); g.lineTo(0.001,1); g.moveTo(0.999,0); g.lineTo(0.999,1); g.stroke();
+   o.report.push(`${['ring','Mobius tape','stream-driven twist','self-reading twist'][kind]} of width ${w}; twist on at ${twists} of ${rows} steps; ` + (rep < 0 ? 'no state repeats in the rows shown' : `a state first repeats at step ${rep}`) + (kind === 2 ? '' : '; this tape does not read the stream, so the three pictures are equal')); }}
+];
+
+
+
+/* ---------------- shared constructions (single views and joint views use the same code) ---------------- */
+function sleTrace(S, kappa, n){ const dt = 1/n, s = Math.sqrt(kappa*dt), xi = new Float64Array(n+1); for(let k = 1; k <= n; k++) xi[k] = xi[k-1] + s*S.pm(k-1);
+  const pts = [[0,0]]; for(let k = 1; k <= n; k++){ let zr = xi[k], zi = 0;
+    for(let j = k; j >= 1; j--){ const a = zr-xi[j], re = a*a - zi*zi - 4*dt, im = 2*a*zi, m = Math.hypot(re,im); let sr = Math.sqrt(Math.max(0,(m+re)/2)); const si = Math.sqrt(Math.max(0,(m-re)/2));
+      if(im < 0 || (im === 0 && a < 0)) sr = -sr; zr = xi[j]+sr; zi = si; } pts.push([zr,-zi]); }
+  return {pts, xi}; }
+function persistData(S){ const M = cl(Math.floor(S.n/16),6,120), px = [], py = []; for(let i = 0; i < M; i++){ px.push(S.word(16*i,8)/255); py.push(S.word(16*i+8,8)/255); }
+  const E = []; for(let i = 0; i < M; i++) for(let j = i+1; j < M; j++) E.push([Math.hypot(px[i]-px[j],py[i]-py[j]),i,j]); E.sort((a,b) => a[0]-b[0]);
+  const par = []; for(let i = 0; i < M; i++) par.push(i); const find = a => { while(par[a] !== a){ par[a] = par[par[a]]; a = par[a]; } return a; }, deaths = [], mst = [];
+  for(const e of E){ const a = find(e[1]), b = find(e[2]); if(a !== b){ par[a] = b; deaths.push(e[0]); mst.push(e); } }
+  const Rz = 80, dist = new Float32Array(Rz*Rz); for(let j = 0; j < Rz; j++) for(let i = 0; i < Rz; i++){ let m = 9; const x = (i+0.5)/Rz, y = (j+0.5)/Rz; for(let k = 0; k < M; k++){ const d = Math.hypot(x-px[k],y-py[k]); if(d < m) m = d; } dist[j*Rz+i] = m; }
+  const K = 22, b0 = [], b1 = [], mask = new Uint8Array(Rz*Rz), inv = new Uint8Array(Rz*Rz);
+  for(let s = 1; s <= K; s++){ const eps = 0.25*s/K; for(let p = 0; p < Rz*Rz; p++){ mask[p] = dist[p] <= eps ? 1 : 0; inv[p] = 1-mask[p]; } b0.push(components(mask,Rz,Rz,true).n); b1.push(components(inv,Rz,Rz,false).bounded); }
+  return {M, px, py, deaths, mst, b0, b1, K}; }
+const mod12 = v => ((v % 12) + 12) % 12;
+const tzCen = (a,b,up) => up ? [a+1/3+(b+1/3)/2, -(b+1/3)*0.866] : [a+2/3+(b+2/3)/2, -(b+2/3)*0.866];
+const tzRoot = (a,b,up) => up ? mod12(7*a+4*b) : mod12(7*a+4*b+4);
+const tzName = (a,b,up) => NOTE[tzRoot(a,b,up)] + (up ? '' : 'm');
+function tonnetzSeq(S, steps){ let a = 0, b = 0, up = true; const seq = [[a,b,up]];
+  for(let n = 0; n < steps; n++){ const m = S.word(2*n,2) % 3;
+    if(up){ if(m === 0) b -= 1; else if(m === 2) a -= 1; } else { if(m === 0) b += 1; else if(m === 2) a += 1; } up = !up; seq.push([a,b,up]); }
+  return seq; }
+function tzTriads(g, o, cnt, V, col){ g.fillStyle = col; g.strokeStyle = col;
+  for(const [k,c] of cnt){ const [ta,tb,tu] = k.split(','), A = +ta, B = +tb, U = tu === 'true', tri = U ? [V(A,B),V(A+1,B),V(A,B+1)] : [V(A+1,B),V(A,B+1),V(A+1,B+1)];
+    path(g,tri,true); g.globalAlpha = Math.min(0.75, 0.12+0.1*c); g.fill(); g.globalAlpha = 0.5; lw(g,o,0.5); g.stroke(); } g.globalAlpha = 1; }
+const tzCount = seq => { const cnt = new Map(); for(const s of seq){ const k = s.join(','); cnt.set(k,(cnt.get(k)||0)+1); } return cnt; };
+function isingBonds(S, N){ const Jh = new Int8Array(N*N), Jv = new Int8Array(N*N);
+  for(let r = 0; r < N; r++) for(let c = 0; c < N; c++){ Jh[r*N+c] = S.field(r,c) ? 1 : -1; Jv[r*N+c] = S.field(r+N,c) ? 1 : -1; } return [Jh, Jv]; }
+function isingRelax(N, Jh, Jv, s, sweeps){
+  const loc = (r,c) => { const i = r*N+c, rt = r*N+(c+1)%N, lf = r*N+(c+N-1)%N, dn = ((r+1)%N)*N+c, up = ((r+N-1)%N)*N+c; return Jh[i]*s[rt] + Jh[lf]*s[lf] + Jv[i]*s[dn] + Jv[up]*s[up]; };
+  let flips = 0; for(let t = 0; t < sweeps; t++){ let f = 0; for(let r = 0; r < N; r++) for(let c = 0; c < N; c++) if(s[r*N+c]*loc(r,c) < 0){ s[r*N+c] = -s[r*N+c]; f++; } flips += f; if(!f) break; }
+  let E = 0; const frus = [];
+  for(let r = 0; r < N; r++) for(let c = 0; c < N; c++){ const i = r*N+c; E -= s[i]*(Jh[i]*s[r*N+(c+1)%N] + Jv[i]*s[((r+1)%N)*N+c]);
+    if(Jh[i]*Jv[i]*Jh[((r+1)%N)*N+c]*Jv[r*N+(c+1)%N] < 0) frus.push(i); }
+  return {flips, E, frus}; }
+function holoIntervals(S){ let M = 256; while(M > S.n) M /= 2; const out = [];
+  for(let len = M/2; len >= 2; len /= 2) for(let s = 0; s < M; s += len){ let ones = 0; for(let i = s; i < s+len; i++) ones += S.bit(i); out.push({s, len, im: 2*ones/len - 1}); }
+  return {M, out}; }
+function geodesic(g, R, t1, t2){ const mid = (t1+t2)/2, del = (t2-t1)/2; g.beginPath();
+  if(del > Math.PI/2 - 1e-6){ g.moveTo(0.5+R*Math.cos(t1), 0.5+R*Math.sin(t1)); g.lineTo(0.5+R*Math.cos(t2), 0.5+R*Math.sin(t2)); }
+  else { const cd = R/Math.cos(del), rr = R*Math.tan(del), cx = 0.5+cd*Math.cos(mid), cy = 0.5+cd*Math.sin(mid); g.arc(cx,cy,rr, mid+Math.PI/2+del, mid+1.5*Math.PI-del); }
+  g.stroke(); }
+const GEAR_TEETH = [12,18,24,36,48,60];
+function gearTrain(g, o, walk, cy, col, sgn){ const teeth = GEAR_TEETH, tot = teeth.reduce((a,b) => a+b, 0), u = 0.9/(2*tot), ang = [sgn*walk*TAU/teeth[0]];
+  for(let j = 1; j < teeth.length; j++) ang.push(-ang[j-1]*teeth[j-1]/teeth[j]);
+  let x = 0.05; teeth.forEach((t,j) => { const r = t*u, cx = x+r; x += 2*r; lw(g,o,1); g.strokeStyle = col; g.beginPath(); g.arc(cx,cy,r*0.9,0,TAU); g.stroke();
+    g.beginPath(); for(let k = 0; k < t; k++){ const a = ang[j] + TAU*k/t; g.moveTo(cx+r*0.9*Math.cos(a), cy+r*0.9*Math.sin(a)); g.lineTo(cx+r*1.0*Math.cos(a), cy+r*1.0*Math.sin(a)); } g.stroke();
+    g.strokeStyle = o.ink; lw(g,o,1.8); g.beginPath(); g.moveTo(cx,cy); g.lineTo(cx+r*0.8*Math.cos(ang[j]-Math.PI/2), cy+r*0.8*Math.sin(ang[j]-Math.PI/2)); g.stroke(); g.fillStyle = o.ink; dot(g,cx,cy,0.006); });
+  return ang; }
+function braidWord(S, s, m){ const w = []; for(let k = 0; k < m; k++) w.push([S.word(3*k,2) % (s-1), S.bit(3*k+2)]); return w; }
+function drawBraid(g, o, s, word, y0, y1, cols){ const hh = (y1-y0)/word.length, xs = i => 0.12 + 0.76*i/(s-1), pos = []; for(let i = 0; i < s; i++) pos.push(i);
+  word.forEach(([i, over], k) => { const ya = y0+k*hh, yb = ya+hh;
+    const seg = (a,b,id,wide) => { g.beginPath(); g.moveTo(xs(a),ya); g.bezierCurveTo(xs(a),ya+hh*0.5, xs(b),yb-hh*0.5, xs(b),yb); if(wide){ g.strokeStyle = o.bg; lw(g,o,7); g.stroke(); } g.strokeStyle = cols[id]; lw(g,o,2.4); g.stroke(); };
+    for(let p = 0; p < s; p++) if(p !== i && p !== i+1) seg(p,p,pos[p],false);
+    const under = over ? i+1 : i, top = over ? i : i+1; seg(under, under === i ? i+1 : i, pos[under], false); seg(top, top === i ? i+1 : i, pos[top], true);
+    const q = pos[i]; pos[i] = pos[i+1]; pos[i+1] = q; });
+  return pos; }
+const KLEIN = (u,v) => { const a = TAU*u, b = TAU*v, w = 2 + Math.cos(a/2)*Math.sin(b) - Math.sin(a/2)*Math.sin(2*b); return [w*Math.cos(a), w*Math.sin(a), Math.sin(a/2)*Math.sin(b) + Math.cos(a/2)*Math.sin(2*b)]; };
+const S5 = Math.sqrt(5);
+const BOY = (u,v) => { const a = TAU*u, r = 0.04+0.96*v, zr = r*Math.cos(a), zi = r*Math.sin(a);
+  const pw = (n) => { const m = Math.pow(r,n); return [m*Math.cos(n*a), m*Math.sin(n*a)]; }, z3 = pw(3), z4 = pw(4), z6 = pw(6), dr = z6[0]+S5*z3[0]-1, di = z6[1]+S5*z3[1], dm = dr*dr+di*di;
+  const div = (xr,xi) => [(xr*dr+xi*di)/dm, (xi*dr-xr*di)/dm], n1 = div(zr*(1-z4[0])+zi*z4[1], zi*(1-z4[0])-zr*z4[1]), n2 = div(zr*(1+z4[0])-zi*z4[1], zi*(1+z4[0])+zr*z4[1]), n3 = div(1+z6[0], z6[1]);
+  const g1 = -1.5*n1[1], g2 = -1.5*n2[0], g3 = n3[1]-0.5, gg = g1*g1+g2*g2+g3*g3; return [g1/gg, g2/gg, g3/gg]; };
+const lod = o => Math.max(0, Math.floor(Math.log2(o.z || 1)));
+
+/* ---------------- joint views: one construction fed by Left and by Right ----------------
+   draw(g, L, C, R, o): o.cL, o.cC, o.cR are the perspective colours; o.fg is ink. */
+const pctx = v => (100*v).toFixed(1) + '%';
+const halves = (L, R, U) => ({field: (r,c) => c < U/2 ? (L.field(r,c) ? 1 : 0) : (R.field(r, c - U/2) ? 2 : 0)});
+const JOINT = {
+ sle: {name:'Loewner traces driven by Left and by Right', draw(g,L,C,R,o){ const n = Math.min(L.n,700), a = sleTrace(L,o.p.kappa,n), b = sleTrace(R,o.p.kappa,n);
+    const f = fitter(a.pts.concat(b.pts,[[-0.5,0],[0.5,0]])), base = f([0,0])[1]; lw(g,o,0.6); g.strokeStyle = o.dim; g.beginPath(); g.moveTo(0.02,base); g.lineTo(0.98,base); g.stroke();
+    lw(g,o,1); g.globalAlpha = 0.85; g.strokeStyle = o.cL; path(g, a.pts.map(f)); g.stroke(); g.strokeStyle = o.cR; path(g, b.pts.map(f)); g.stroke(); g.globalAlpha = 1;
+    let gap = 0, at = 0; for(let k = 0; k <= n; k++){ const d = Math.abs(a.xi[k]-b.xi[k]); if(d > gap){ gap = d; at = k; } }
+    const tip = Math.hypot(a.pts[n][0]-b.pts[n][0], a.pts[n][1]-b.pts[n][1]);
+    o.stat = ['largest gap between the two drivers', gap];
+    o.report.push(`the two drivers are furthest apart, ${gap.toFixed(3)}, at step ${at} of ${n}; they end ${Math.abs(a.xi[n]-b.xi[n]).toFixed(3)} apart`);
+    o.report.push(`the tips of the two traces end ${tip.toFixed(3)} apart in the half-plane`); }},
+ persistence: {name:'Left minus Right: H0 bars and Betti curves', draw(g,L,C,R,o){ const a = persistData(L), b = persistData(R), M = a.M;
+    const da = a.deaths.slice().sort((x,y) => x-y), db = b.deaths.slice().sort((x,y) => x-y), dm = Math.max(da[da.length-1] || 1, db[db.length-1] || 1);
+    lw(g,o,Math.max(0.5, 0.42*o.px/(M*1.6)));
+    g.strokeStyle = o.cL; g.beginPath(); da.forEach((d,i) => { const y = 0.05+0.42*i/M; g.moveTo(0.5,y); g.lineTo(0.5-0.45*d/dm,y); }); g.stroke();
+    g.strokeStyle = o.cR; g.beginPath(); db.forEach((d,i) => { const y = 0.05+0.42*i/M; g.moveTo(0.5,y); g.lineTo(0.5+0.45*d/dm,y); }); g.stroke();
+    lw(g,o,0.6); g.strokeStyle = o.dim; g.beginPath(); g.moveTo(0.5,0.04); g.lineTo(0.5,0.48); g.stroke();
+    let gap = 0; for(let i = 0; i < Math.min(da.length,db.length); i++) gap = Math.max(gap, Math.abs(da[i]-db[i]));
+    const K = a.K, d0 = a.b0.map((v,i) => v-b.b0[i]), d1 = a.b1.map((v,i) => v-b.b1[i]); let top = 1; for(const v of d0.concat(d1)) top = Math.max(top, Math.abs(v));
+    const Bx = s => 0.06+0.9*s/(K-1), By = v => 0.77-0.16*v/top; g.strokeRect(0.06,0.59,0.9,0.36); g.beginPath(); g.moveTo(0.06,0.77); g.lineTo(0.96,0.77); g.stroke();
+    lw(g,o,1.4); g.strokeStyle = o.ink; path(g, d0.map((v,s) => [Bx(s),By(v)])); g.stroke(); g.strokeStyle = o.bad; path(g, d1.map((v,s) => [Bx(s),By(v)])); g.stroke();
+    const s0 = d0.reduce((x,v) => x+Math.abs(v),0), s1 = d1.reduce((x,v) => x+Math.abs(v),0);
+    o.stat = ['largest gap between matched H0 bars', gap];
+    o.report.push(`top: H0 bars sorted by length, Left growing left and Right growing right; the largest gap between matched bars is ${gap.toFixed(3)}`);
+    o.report.push(`bottom: Left minus Right over ${K} radii, pieces in ink (total ${s0}) and holes in the alert colour (total ${s1}); the axis is zero`); }},
+ padic: {name:'Left big-endian and Right little-endian on one tree', draw(g,L,C,R,o){ const D = o.p.depth;
+    const counts = (S, little) => { const cnt = new Map(), leaf = new Map(); let mx = 0;
+      for(let n = 0; n + D <= S.n; n++){ let node = 1; for(let k = 0; k < D; k++){ node = node*2 + (little ? S.bit(n+D-1-k) : S.bit(n+k)); const c = (cnt.get(node)||0)+1; cnt.set(node,c); if(c > mx) mx = c; } leaf.set(node,(leaf.get(node)||0)+1); }
+      return {cnt, leaf, mx}; };
+    const a = counts(L,false), b = counts(R,true), mx = Math.max(a.mx, b.mx);
+    const P = (node, side) => { const k = Math.floor(Math.log2(node)), j = node - (1 << k), t = Math.PI/2 + side*Math.PI*(j+0.5)/(1 << k); return [0.5 + 0.47*(k/D)*Math.cos(t), 0.5 + 0.47*(k/D)*Math.sin(t)]; };
+    for(const [q, side, col] of [[a,1,o.cL],[b,-1,o.cR]]){ g.strokeStyle = col;
+      for(const [node,c] of q.cnt){ const p = P(node >> 1, side), r = P(node, side); g.globalAlpha = 0.2 + 0.8*Math.log(1+c)/Math.log(1+mx); lw(g,o,0.5 + 2.2*Math.log(1+c)/Math.log(1+mx)); g.beginPath(); g.moveTo(p[0],p[1]); g.lineTo(r[0],r[1]); g.stroke(); } }
+    g.globalAlpha = 1; lw(g,o,0.6); g.strokeStyle = o.dim; g.beginPath(); g.moveTo(0.5,0.02); g.lineTo(0.5,0.98); g.stroke();
+    const na = [...a.leaf.values()].reduce((x,v) => x+v, 0) || 1, nb = [...b.leaf.values()].reduce((x,v) => x+v, 0) || 1; let tv = 0;
+    for(const k of new Set([...a.leaf.keys(), ...b.leaf.keys()])) tv += Math.abs((a.leaf.get(k)||0)/na - (b.leaf.get(k)||0)/nb); tv /= 2;
+    o.stat = ['distance between the two leaf distributions', tv];
+    o.report.push(`left half: Left read first digit first; right half: Right read last digit first, mirrored`);
+    o.report.push(`leaves reached: Left ${a.leaf.size}, Right ${b.leaf.size} of ${1 << D}; total variation distance between their leaf distributions ${tv.toFixed(3)}`); }},
+ tonnetz: {name:'Left and Right as two voices on one Tonnetz', draw(g,L,C,R,o){ const steps = Math.min(Math.floor(L.n/2),500), a = tonnetzSeq(L,steps), b = tonnetzSeq(R,steps);
+    const pa = a.map(s => tzCen(s[0],s[1],s[2])), pb = b.map(s => tzCen(s[0],s[1],s[2])), f0 = fitter(pa.concat(pb),0.06), f = p => { const q = f0(p); return [0.1+0.8*q[0], 0.8*q[1]]; }, V = (x,y) => f([x+y/2, -y*0.866]);
+    tzTriads(g,o,tzCount(a),V,o.cL); tzTriads(g,o,tzCount(b),V,o.cR);
+    lw(g,o,1); g.globalAlpha = 0.9; g.strokeStyle = o.cL; path(g, pa.map(f)); g.stroke(); g.strokeStyle = o.cR; path(g, pb.map(f)); g.stroke(); g.globalAlpha = 1;
+    const IC = ['unison','minor second','major second','minor third','major third','fourth','tritone'], hist = new Array(7).fill(0), ics = []; let same = 0;
+    for(let k = 0; k <= steps; k++){ const iv = mod12(tzRoot(...b[k]) - tzRoot(...a[k])), ic = Math.min(iv, 12-iv); ics.push(ic); hist[ic]++; if(a[k].join() === b[k].join()) same++; }
+    const X = k => 0.05 + 0.9*k/steps, Y = ic => 0.975 - 0.13*ic/6; lw(g,o,0.5); g.strokeStyle = o.dim; g.strokeRect(0.05,0.845,0.9,0.13);
+    lw(g,o,0.9); g.strokeStyle = o.ink; path(g, ics.map((ic,k) => [X(k), Y(ic)])); g.stroke();
+    const top = hist.indexOf(Math.max(...hist));
+    o.stat = ['share of chords where the two voices sound the same triad', same/(steps+1)];
+    o.report.push(`the two voices sound the same triad on ${same} of ${steps+1} chords; the interval between their roots is most often a ${IC[top]} (${pctx(hist[top]/(steps+1))})`);
+    o.report.push(`strip at the bottom: the interval class between the roots, unison at the bottom, tritone at the top`); }},
+ ising: {name:'Centre bonds relaxed from Left spins and from Right spins', draw(g,L,C,R,o){ const N = 48, [Jh, Jv] = isingBonds(C,N), sa = new Int8Array(N*N), sb = new Int8Array(N*N);
+    for(let r = 0; r < N; r++) for(let c = 0; c < N; c++){ sa[r*N+c] = L.field(r,c) ? 1 : -1; sb[r*N+c] = R.field(r,c) ? 1 : -1; }
+    const qa = isingRelax(N,Jh,Jv,sa,o.p.sweeps), qb = isingRelax(N,Jh,Jv,sb,o.p.sweeps); let dis = 0; for(let i = 0; i < N*N; i++) if(sa[i] !== sb[i]) dis++;
+    const flip = dis > N*N/2 ? -1 : 1;
+    raster(g,o,N,N,(i,j) => { const k = j*N+i; return sa[k] !== flip*sb[k] ? 0.9 : (sa[k] > 0 ? 0.18 : 0.06); });
+    let wall = 0; lw(g,o,1); g.strokeStyle = o.bad; g.globalAlpha = 0.85; g.beginPath();
+    for(let r = 0; r < N; r++) for(let c = 0; c < N; c++){ const i = r*N+c, rt = r*N+(c+1)%N, dn = ((r+1)%N)*N+c;
+      if(Jh[i]*sa[i]*sa[rt] !== Jh[i]*sb[i]*sb[rt]){ wall++; g.moveTo((c+1)/N, r/N); g.lineTo((c+1)/N, (r+1)/N); }
+      if(Jv[i]*sa[i]*sa[dn] !== Jv[i]*sb[i]*sb[dn]){ wall++; g.moveTo(c/N, (r+1)/N); g.lineTo((c+1)/N, (r+1)/N); } }
+    g.stroke(); g.globalAlpha = 1; const eff = Math.min(dis, N*N-dis);
+    o.stat = ['share of bonds on the domain wall', wall/(2*N*N)];
+    o.report.push(`bonds from Centre; relaxed from Left's spins the energy per spin is ${(qa.E/(N*N)).toFixed(3)}, from Right's ${(qb.E/(N*N)).toFixed(3)}`);
+    o.report.push(`the two states differ on ${pctx(eff/(N*N))} of spins after allowing a global flip (drawn in ink); the domain wall, ${wall} bonds satisfied in one state and not the other, is in the alert colour`); }},
+ holography: {name:'Left on the upper boundary, Right mirrored below', draw(g,L,C,R,o){ const a = holoIntervals(L), b = holoIntervals(R), M = a.M, Rr = 0.46;
+    lw(g,o,0.6); g.strokeStyle = o.dim; g.beginPath(); g.arc(0.5,0.5,Rr,0,TAU); g.moveTo(0.5-Rr,0.5); g.lineTo(0.5+Rr,0.5); g.stroke();
+    const side = (q, col, up) => { for(const iv of q.out){ const mag = Math.abs(iv.im); if(mag < 0.02) continue; g.strokeStyle = col; g.globalAlpha = Math.min(1, 0.15+mag*1.6); lw(g,o,0.5+2.5*mag); g.setLineDash(iv.im < 0 ? [0.012, 0.01] : []);
+      if(up) geodesic(g, Rr, Math.PI + Math.PI*iv.s/M, Math.PI + Math.PI*(iv.s+iv.len)/M); else geodesic(g, Rr, Math.PI - Math.PI*(iv.s+iv.len)/M, Math.PI - Math.PI*iv.s/M); } };
+    side(a, o.cL, true); side(b, o.cR, false); g.setLineDash([]); g.globalAlpha = 1;
+    const x = a.out.map(q => q.im), y = b.out.map(q => q.im), n = x.length, mx = x.reduce((s,v) => s+v, 0)/n, my = y.reduce((s,v) => s+v, 0)/n; let sxy = 0, sxx = 0, syy = 0, opp = 0;
+    for(let i = 0; i < n; i++){ sxy += (x[i]-mx)*(y[i]-my); sxx += (x[i]-mx)**2; syy += (y[i]-my)**2; if(x[i]*y[i] < 0) opp++; }
+    const r = sxx && syy ? sxy/Math.sqrt(sxx*syy) : 0;
+    o.stat = ['correlation of Left and Right interval imbalances', r];
+    o.report.push(`${n} dyadic intervals on each side; the correlation between Left's and Right's imbalance on the same interval is ${r.toFixed(3)}, opposite signs on ${opp}`);
+    o.report.push(`solid geodesics: excess of ones; dashed: excess of zeros; Right is reflected across the diameter`); }},
+ gears: {name:'Left drives one train, Right a counter-rotating one', draw(g,L,C,R,o){ let wa = 0, wb = 0; for(let n = 0; n < L.n; n++){ wa += L.pm(n); wb += R.pm(n); }
+    const aa = gearTrain(g,o,wa,0.27,o.cL,1), ab = gearTrain(g,o,wb,0.73,o.cR,-1), last = GEAR_TEETH.length-1;
+    const ph = ((((aa[last]-ab[last])*180/Math.PI) % 360) + 360) % 360;
+    o.stat = ['net escapement difference in teeth', wa - wb];
+    o.report.push(`Left net ${wa > 0 ? '+' : ''}${wa} teeth, Right net ${wb > 0 ? '+' : ''}${wb}, driven the other way round`);
+    o.report.push(`the two ${GEAR_TEETH[last]}-tooth output gears end ${ph.toFixed(1)} degrees apart`); }},
+ braid: {name:'The braid of Left followed by the inverse braid of Right', draw(g,L,C,R,o){ const s = o.p.str, m = cl(Math.floor(L.n/3),4,36), wa = braidWord(L,s,m), wb = braidWord(R,s,m);
+    const word = wa.concat(wb.slice().reverse().map(([i,ov]) => [i, 1-ov])), cols = [o.cL, o.ink, o.bad, o.cR, o.dim, o.cC, o.ink];
+    const pos = drawBraid(g,o,s,word,0.03,0.97,cols); lw(g,o,0.8); g.strokeStyle = o.dim; g.setLineDash([0.01,0.01]); g.beginPath(); g.moveTo(0.04,0.5); g.lineTo(0.96,0.5); g.stroke(); g.setLineDash([]);
+    const st = []; for(const w of word){ const t = st[st.length-1]; if(t && t[0] === w[0] && t[1] !== w[1]) st.pop(); else st.push(w); }
+    const seen = new Array(s).fill(false); let cyc = 0; for(let i = 0; i < s; i++) if(!seen[i]){ cyc++; for(let j = i; !seen[j]; j = pos[j]) seen[j] = true; }
+    let wr = 0; for(const w of word) wr += w[1] ? 1 : -1;
+    o.stat = ['crossings left after cancelling adjacent inverse pairs', st.length];
+    o.report.push(`upper half: Left's ${m} crossings; lower half: Right's crossings in reverse order with over and under exchanged`);
+    o.report.push(`cancelling adjacent inverse pairs leaves ${st.length} of ${2*m} crossings (0 only if the two words agree); writhe ${wr}; the closure has ${cyc} component${cyc === 1 ? '' : 's'}`); }},
+ klein: {name:'Left on one half of the bottle, Right on the other', draw(g,L,C,R,o){ const U = 48, V = 20;
+    surface(g, halves(L,R,U), Object.assign({}, o, {fg: o.cL, fg2: o.cR}), U, V, KLEIN, o.p.rot*Math.PI/180, 1.0);
+    let flipSeam = 0, plainSeam = 0; for(let v = 0; v < V; v++){ if(R.field(v,U/2-1) !== L.field(V-1-v,0)) flipSeam++; if(L.field(v,U/2-1) !== R.field(v,0)) plainSeam++; }
+    o.stat = ['cells disagreeing across the flipped seam', flipSeam];
+    o.report.push(`across the flipped seam, where the bottle passes through itself, ${flipSeam} of ${V} cells disagree; across the plain join ${plainSeam} of ${V}`); }},
+ boy: {name:'Left on one half of the surface, Right on the other', draw(g,L,C,R,o){ const U = 56, V = 18;
+    surface(g, halves(L,R,U), Object.assign({}, o, {fg: o.cL, fg2: o.cR}), U, V, BOY, o.p.rot*Math.PI/180, 0.9);
+    let a = 0, b = 0; for(let v = 0; v < V; v++) for(let u = 0; u < U/2; u++){ a += L.field(v,u); b += R.field(v,u); }
+    o.stat = ['difference in filled cells', a - b];
+    o.report.push(`Left fills ${a} and Right ${b} of the ${V*U/2} cells on their halves`); }}
+};
+
+/* ---------------- page ---------------- */
+const $ = s => document.querySelector(s);
+const byId = new Map(MAPS.map(m => [m.id, m]));
+const NMAX = 2048, T0MAX = 2048, ZMAX = 32;
+const state = {map: MAPS[0].id, view: 'C', layout: 'compare', n: 1024, d: 1, mode: 'col', p: {}, src: '30', t0: 0, z: 1, cx: 0.5, cy: 0.5, tilt: 0};
+function clampView(){ const h = 0.5/state.z; state.cx = cl(state.cx, h, 1-h); state.cy = cl(state.cy, h, 1-h); }
+function readHash(){
+  const h = new URLSearchParams(location.hash.slice(1));
+  if(byId.has(h.get('map'))) state.map = h.get('map');
+  if(VIEWS.some(v => v.k === h.get('view'))) state.view = h.get('view');
+  if(['single','compare','overlay'].includes(h.get('layout'))) state.layout = h.get('layout');
+  if(h.get('n')) state.n = cl(+h.get('n')|0, 32, NMAX);
+  if(h.get('d')) state.d = cl(+h.get('d')|0, 1, 64);
+  if(['col','diag'].includes(h.get('mode'))) state.mode = h.get('mode');
+  state.src = SOURCES.some(s => s[0] === h.get('src')) ? h.get('src') : '30';
+  state.t0 = cl(+h.get('t0')|0, 0, T0MAX);
+  const zv = (h.get('zoom')||'').split(',').map(Number);
+  if(zv.length === 3 && zv.every(isFinite)){ state.z = cl(zv[0], 1, ZMAX); state.cx = zv[1]; state.cy = zv[2]; } else { state.z = 1; state.cx = state.cy = 0.5; }
+  clampView();
+  state.tilt = isFinite(+h.get('tilt')) ? cl(+h.get('tilt'), -1.5, 1.5) : 0;
+  state.p = {};
+  (h.get('p')||'').split(',').forEach(kv => { const [k,v] = kv.split(':'); if(k && isFinite(+v)) state.p[k] = +v; });
+}
+function writeHash(){
+  const p = Object.entries(state.p).map(([k,v]) => k+':'+v).join(',');
+  const s = `map=${state.map}&view=${state.view}&layout=${state.layout}&n=${state.n}&d=${state.d}&mode=${state.mode}` +
+    (state.src !== '30' ? '&src='+state.src : '') + (state.t0 ? '&t0='+state.t0 : '') +
+    (state.z > 1 ? `&zoom=${+state.z.toFixed(3)},${+state.cx.toFixed(4)},${+state.cy.toFixed(4)}` : '') +
+    (state.tilt ? '&tilt='+(+state.tilt.toFixed(3)) : '') + (p ? '&p='+p : '');
+  history.replaceState(null, '', '#'+s);
+}
+function params(m){ const o = {}; (m.ps||[]).forEach(p => { const v = state.p[p[0]]; o[p[0]] = v == null ? p[5] : cl(v, p[2], p[3]); }); return o; }
+const dragKey = m => (m.ps||[]).map(p => p[0]).find(k => k === 'rot' || k === 'head');
+function setMap(id){ state.map = id; state.p = {}; state.z = 1; state.cx = state.cy = 0.5; state.tilt = 0; stopSweep(); buildAll(); }
+
+function buildList(){
+  const q = $('#q').value.toLowerCase().trim(), groups = new Map();
+  MAPS.forEach(m => { if(q && !(m.name+' '+m.group+' '+(m.aka||'')).toLowerCase().includes(q)) return;
+    (groups.get(m.group) || groups.set(m.group, []).get(m.group)).push(m); });
+  $('#list').innerHTML = [...groups.entries()].map(([gname, ms]) => `<h3>${gname}</h3>` + ms.map(m =>
+    `<button role="option" data-id="${m.id}" aria-current="${m.id===state.map}">${m.name}</button>`).join('')).join('') || '<p style="padding:8px;font-size:13px;color:var(--ink-3)">No mapping matches.</p>';
+  $('#list').querySelectorAll('button').forEach(b => b.addEventListener('click', () => setMap(b.dataset.id)));
+}
+function buildControls(){
+  const m = byId.get(state.map), P = params(m), C = $('#controls');
+  const chip = (grp, val, label, cls) => `<button class="chip ${cls||''}" data-g="${grp}" data-v="${val}" aria-pressed="${String(state[grp])===String(val)}">${label}</button>`;
+  const slider = (id, label, min, max, step, val, attr) => `<div class="ctl"><label for="${id}">${label}</label><input id="${id}" ${attr||''} type="range" min="${min}" max="${max}" step="${step}" value="${val}"><span class="val" id="v${id}">${val}</span>`+
+    `<button class="mini" data-sweep="${id}" aria-pressed="${!!(sweep && sweep.id === id)}" title="Sweep this control back and forth" aria-label="Sweep ${label} back and forth">${sweep && sweep.id === id ? 'stop' : 'run'}</button></div>`;
+  C.innerHTML =
+    `<div class="ctl"><span class="k">Layout</span>${chip('layout','compare','Left · Centre · Right')}${chip('layout','single','one view')}${m.ov?chip('layout','overlay','overlaid'):''}</div>`+
+    `<div class="ctl" ${state.layout!=='single'?'hidden':''}><span class="k">View</span>${VIEWS.map(v => chip('view', v.k, v.name, v.cls)).join('')}</div>`+
+    `<div class="ctl"><label for="src">Source</label><select id="src">${SOURCES.map(s => `<option value="${s[0]}" ${s[0]===state.src?'selected':''}>${s[1]}</option>`).join('')}</select></div>`+
+    `<div class="ctl"><span class="k">Read along</span>${chip('mode','col','columns')}${chip('mode','diag','diagonals')}</div>`+
+    slider('cd','offset d',1,64,1,state.d) + slider('cn','bits',32,NMAX,16,state.n) + slider('ct','start step',0,T0MAX,16,state.t0) +
+    (m.ps||[]).map(p => slider('p-'+p[0], p[1], p[2], p[3], p[4], P[p[0]], `data-p="${p[0]}"`)).join('')+
+    `<div class="ctl"><span class="k">Zoom</span><button class="chip" id="zo" aria-label="Zoom out">-</button><span class="val" id="vz" style="min-width:2.6em;text-align:center"></span><button class="chip" id="zi" aria-label="Zoom in">+</button><button class="chip" id="zr">reset view</button></div>`+
+    `<div class="ctl"><button class="chip" id="save">save PNG</button><button class="chip" id="link">copy link</button></div>`;
+  C.querySelectorAll('[data-g]').forEach(b => b.addEventListener('click', () => { state[b.dataset.g] = b.dataset.v; buildAll(); }));
+  $('#src').addEventListener('change', e => { state.src = e.target.value; buildAll(); });
+  const bind = (el, set) => el.addEventListener('input', () => { set(+el.value); document.getElementById('v'+el.id).textContent = el.value; touch(); });
+  bind($('#cd'), v => state.d = v); bind($('#cn'), v => state.n = v); bind($('#ct'), v => state.t0 = v);
+  C.querySelectorAll('[data-p]').forEach(i => bind(i, v => state.p[i.dataset.p] = v));
+  C.querySelectorAll('[data-sweep]').forEach(b => b.addEventListener('click', () => toggleSweep(b.dataset.sweep)));
+  $('#zi').addEventListener('click', () => zoomAt(0.5, 0.5, 1.6));
+  $('#zo').addEventListener('click', () => zoomAt(0.5, 0.5, 1/1.6));
+  $('#zr').addEventListener('click', resetView);
+  $('#save').addEventListener('click', save);
+  $('#link').addEventListener('click', e => { writeHash(); const b = e.target; (navigator.clipboard ? navigator.clipboard.writeText(location.href) : Promise.reject()).then(() => { b.textContent = 'copied'; setTimeout(() => b.textContent = 'copy link', 1300); }, () => {}); });
+}
+let panes = [];
+function buildPanels(){
+  const m = byId.get(state.map), layout = (state.layout === 'overlay' && !m.ov) ? 'compare' : state.layout, th = theme();
+  const defs = layout === 'compare' ? [['L','Left',th.L],['C','Centre',th.C],['R','Right',th.R],['D', JOINT[m.id] ? 'Joint: ' + JOINT[m.id].name : 'Where Left and Right differ (pixels)', th.ink]]
+             : layout === 'overlay' ? [['O','Left, Centre and Right overlaid',th.ink]]
+             : [[state.view, VIEWS.find(v => v.k===state.view).name, th[state.view]||th.ink]];
+  const tag = state.src === '30' ? '' : ' &middot; ' + (state.src === 'coin' ? 'fair coin' : 'Rule ' + state.src);
+  const btn = k => layout === 'compare' ? (k === 'D' ? '' : `<button class="mini" data-expand="${k}" title="Show this view alone">enlarge</button>`) : `<button class="mini" data-expand="all" title="Back to the three views side by side">compare</button>`;
+  $('#panels').className = layout === 'compare' ? 'compare' : 'single';
+  $('#panels').innerHTML = defs.map(d => `<div class="pane"><h3><span class="sw" style="background:${d[2]}"></span><span>${d[1]}${tag}</span>${btn(d[0])}</h3><div class="cv"><canvas data-k="${d[0]}" role="img" aria-label="${d[1]}: ${m.name}"></canvas><i class="hx"></i><i class="hy"></i></div></div>`).join('');
+  panes = [...$('#panels').querySelectorAll('canvas')].map(c => ({k: c.dataset.k, c}));
+  panes.forEach(p => wire(p.c));
+  $('#panels').querySelectorAll('[data-expand]').forEach(b => b.addEventListener('click', () => {
+    if(b.dataset.expand === 'all') state.layout = 'compare'; else { state.layout = 'single'; state.view = b.dataset.expand; } buildAll(); }));
+}
+function sizePane(p, q){
+  const css = p.c.clientWidth || 300, dpr = Math.min(window.devicePixelRatio || 1, 2), px = Math.max(64, Math.round(css*dpr*(q || 1)));
+  if(p.c.width !== px){ p.c.width = px; p.c.height = px; } return px;
+}
+function drawInto(g, px, m, S, P, th, keep, unzoomed){
+  const z = unzoomed ? 1 : state.z, cx = unzoomed ? 0.5 : state.cx, cy = unzoomed ? 0.5 : state.cy, o = {px: px*z, z, p: P, stat: null, fg: S.color, ink: th.ink, bg: th.bg, dim: th.dim, bad: th.bad, tilt: state.tilt, report: [],
+             rgb: {bg: hex(th.bg), fg: hex(S.color), ink: hex(th.ink), bad: hex(th.bad)}};
+  g.setTransform(1,0,0,1,0,0); g.globalAlpha = 1;
+  if(!keep){ g.fillStyle = th.bg; g.fillRect(0,0,px,px); }
+  g.setTransform(px*z, 0, 0, px*z, px*(0.5 - cx*z), px*(0.5 - cy*z)); g.lineJoin = 'round'; g.lineCap = 'round'; lw(g,o,1.2); g.setLineDash([]);
+  g.fillStyle = S.color; g.strokeStyle = S.color;
+  m.draw(g, S, o);
+  g.setTransform(1,0,0,1,0,0); g.globalAlpha = 1; g.setLineDash([]);
+  o.report.stat = o.stat; return o.report;
+}
+function jointInto(g, px, m, st, P, th, unzoomed){
+  const z = unzoomed ? 1 : state.z, cx = unzoomed ? 0.5 : state.cx, cy = unzoomed ? 0.5 : state.cy, S = k => perspective(k, st, state.n);
+  const o = {px: px*z, z, p: P, stat: null, fg: th.ink, ink: th.ink, bg: th.bg, dim: th.dim, bad: th.bad, cL: th.L, cC: th.C, cR: th.R, tilt: state.tilt, report: [],
+             rgb: {bg: hex(th.bg), fg: hex(th.ink), ink: hex(th.ink), bad: hex(th.bad)}};
+  g.setTransform(1,0,0,1,0,0); g.globalAlpha = 1; g.fillStyle = th.bg; g.fillRect(0,0,px,px);
+  g.setTransform(px*z, 0, 0, px*z, px*(0.5 - cx*z), px*(0.5 - cy*z)); g.lineJoin = 'round'; g.lineCap = 'round'; lw(g,o,1.2); g.setLineDash([]);
+  g.fillStyle = th.ink; g.strokeStyle = th.ink;
+  JOINT[m.id].draw(g, S('L'), S('C'), S('R'), o);
+  g.setTransform(1,0,0,1,0,0); g.globalAlpha = 1; g.setLineDash([]);
+  o.report.stat = o.stat; return o.report;
+}
+const scratch = [0,1].map(() => document.createElement('canvas'));
+function diffInto(pd, m, st, P, th){
+  const px = pd.c.width, [a, b] = ['L','R'].map((k,i) => { const c = scratch[i]; if(c.width !== px){ c.width = px; c.height = px; }
+    const g = c.getContext('2d', {willReadFrequently: true}); drawInto(g, px, m, Object.assign(perspective(k, st, state.n), {color: th.ink}), P, th, false); return g.getImageData(0,0,px,px).data; });
+  const g = pd.c.getContext('2d'), im = g.createImageData(px,px), D = im.data, B = hex(th.bg), I = hex(th.ink); let n = 0;
+  for(let k = 0; k < D.length; k += 4){
+    const d = Math.max(Math.abs(a[k]-b[k]), Math.abs(a[k+1]-b[k+1]), Math.abs(a[k+2]-b[k+2])), v = d < 28 ? 0 : Math.min(1, d/170);
+    if(v) n++; D[k]=B[0]+(I[0]-B[0])*v; D[k+1]=B[1]+(I[1]-B[1])*v; D[k+2]=B[2]+(I[2]-B[2])*v; D[k+3]=255; }
+  g.setTransform(1,0,0,1,0,0); g.putImageData(im,0,0); return n/(px*px);
+}
+/* While a control is moving, a picture that costs more than a frame is drawn at reduced resolution and the
+   difference panel waits; the full picture is drawn once the control has been still for a moment. */
+let interacting = false, idle = 0, costFull = 0, lastDiff = null;
+function render(){
+  const tStart = performance.now(); generate(state.src);
+  const m = byId.get(state.map), P = params(m), th = theme(), st = {streams: streams(state.d, state.mode), t0: state.t0, d: state.d};
+  let usedS = null; const q = interacting && costFull > 45 ? cl(Math.sqrt(45/costFull), 0.34, 1) : 1, pd = panes.find(p => p.k === 'D'), skipDiff = !!pd && interacting && costFull > 90;
+  const reports = []; let err = '';
+  try {
+    for(const p of panes){ if(p.k === 'D') continue; const px = sizePane(p, q), g = p.c.getContext('2d');
+      if(p.k === 'O'){ ['L','C','R'].forEach((k,i) => { g.globalAlpha = 1; const r = drawInto(g, px, m, perspective(k, st, state.n), P, th, i > 0); r.forEach(x => reports.push(k+': '+x)); }); }
+      else { const S0 = perspective(p.k, st, state.n); if(!usedS) usedS = S0; const r = drawInto(g, px, m, S0, P, th, false); r.forEach(x => reports.push((panes.length > 1 ? p.k+': ' : '')+x)); } }
+    if(pd){ pd.c.style.opacity = skipDiff ? 0.3 : 1;
+      if(!skipDiff){ sizePane(pd, q); lastDiff = JOINT[m.id] ? jointInto(pd.c.getContext('2d'), pd.c.width, m, st, P, th).map(x => 'Joint: ' + x)
+        : [`Left and Right pictures differ on ${(100*diffInto(pd, m, st, P, th)).toFixed(1)}% of pixels`]; }
+      if(lastDiff) lastDiff.forEach(x => reports.push(x + (skipDiff ? ' (updates when the control is released)' : ''))); }
+  } catch(e){ err = String(e && e.message || e); }
+  $('#mGroup').textContent = m.group; $('#mName').textContent = m.name;
+  $('#mHow').innerHTML = m.how + (m.aka ? ` <span style="color:var(--ink-3)">Also filed under: ${m.aka}.</span>` : '');
+  $('#report').innerHTML = (err ? `<li class="err">${err}</li>` : '') + (reports.map(r => `<li>${r}</li>`).join('') || '<li>No numbers reported for this mapping.</li>');
+  stats(st.streams); writeHash(); usage(usedS);
+  if(!interacting) startEnvelope(); else envToken++;
+  const ms = performance.now() - tStart; costFull = (skipDiff ? ms*5/3 : ms)/(q*q);
+  $('#perf').textContent = `drawn in ${Math.round(ms)} ms` + (q < 1 || skipDiff ? ', draft while moving' : '');
+}
+function usage(S){
+  const u = S ? S.used.mb : 0, gridOnly = u < 0, el = $('#vcn');
+  if(el) el.textContent = state.n + (u >= 0 && u + 1 < state.n ? ' · reads ' + (u + 1) : '');
+  document.querySelectorAll('[data-g="mode"]').forEach(b => { b.disabled = gridOnly; b.title = gridOnly ? 'This mapping reads the grid blocks, not the column or diagonal streams' : ''; });
+}
+/* where the three streams fall among fair-coin streams under the same mapping and statistic */
+const ENV_N = 16, envCache = new Map(); let envToken = 0;
+const envKey = () => [state.map, JSON.stringify(params(byId.get(state.map))), state.n, state.d, state.mode, state.t0, state.src, state.layout === 'compare' ? 'j' : ''].join('|');
+function envMeasure(g, px, bg, r){ if(r.stat) return r.stat; const d = g.getImageData(0,0,px,px).data; let k = 0;
+  for(let i = 0; i < d.length; i += 4) if(Math.abs(d[i]-bg[0])+Math.abs(d[i+1]-bg[1])+Math.abs(d[i+2]-bg[2]) > 30) k++; return ['inked share of the picture', k/(px*px)]; }
+function envJobs(m, P, st, n, th){
+  const px = 96, c = document.createElement('canvas'); c.width = c.height = px; const g = c.getContext('2d', {willReadFrequently: true}), bg = hex(th.bg);
+  const single = S => { const v = envMeasure(g, px, bg, drawInto(g, px, m, S, P, th, false, true)); return [v[0], v[1], S.used.mb + 1]; };
+  const joint = (Ls, Cs, Rs) => envMeasure(g, px, bg, drawJointWith(g, px, m, Ls, Cs, Rs, P, th));
+  const res = {coins: {L: [], C: [], R: []}, jcoins: []}, jobs = [];
+  for(const k of ['L','C','R']) jobs.push(() => { const v = single(perspective(k, st, n)); res[k] = v[1]; res.label = v[0]; if(k === 'C') res.reads = v[2]; });
+  for(let s = 0; s < ENV_N; s++){ let N3 = null; const get = () => N3 || (N3 = nullSet(1000 + s, st, n));
+    for(const k of ['L','C','R']) jobs.push(() => { res.coins[k].push(single(get()(k))[1]); });
+    if(JOINT[m.id]) jobs.push(() => { const v = joint(get()('L'), get()('C'), get()('R')); res.jcoins.push(v[1]); res.jlabel = v[0]; }); }
+  if(JOINT[m.id]) jobs.push(() => { const v = joint(perspective('L', st, n), perspective('C', st, n), perspective('R', st, n)); res.J = v[1]; res.jlabel = v[0]; });
+  return {jobs, res};
+}
+function startEnvelope(){
+  const tok = ++envToken, key = envKey(), box = $('#env'); if(!box) return;
+  if(envCache.has(key)){ showEnv(envCache.get(key)); return; }
+  box.innerHTML = '<span class="envnote">Measuring against fair-coin planes...</span>';
+  const m = byId.get(state.map), {jobs, res} = envJobs(m, params(m), {streams: streams(state.d, state.mode), t0: state.t0, d: state.d, mode: state.mode}, state.n, theme()); let i = 0;
+  const step = () => { if(tok !== envToken) return; const t = performance.now();
+    try { while(i < jobs.length && performance.now() - t < 25) jobs[i++](); }
+    catch(e){ box.innerHTML = `<span class="err">${String(e && e.message || e)}</span>`; return; }
+    if(i < jobs.length) setTimeout(step, 0); else { envCache.set(key, res); if(envCache.size > 60) envCache.delete(envCache.keys().next().value); showEnv(res); } };
+  setTimeout(step, 80);
+}
+function drawJointWith(g, px, m, Ls, Cs, Rs, P, th){
+  const o = {px, z: 1, p: P, stat: null, fg: th.ink, ink: th.ink, bg: th.bg, dim: th.dim, bad: th.bad, cL: th.L, cC: th.C, cR: th.R, tilt: state.tilt, report: [],
+             rgb: {bg: hex(th.bg), fg: hex(th.ink), ink: hex(th.ink), bad: hex(th.bad)}};
+  g.setTransform(1,0,0,1,0,0); g.globalAlpha = 1; g.fillStyle = th.bg; g.fillRect(0,0,px,px); g.setTransform(px,0,0,px,0,0); lw(g,o,1.2); g.fillStyle = th.ink; g.strokeStyle = th.ink;
+  JOINT[m.id].draw(g, Ls, Cs, Rs, o); g.setTransform(1,0,0,1,0,0); g.globalAlpha = 1; g.setLineDash([]); o.report.stat = o.stat; return o.report;
+}
+const rank = (v, xs) => 1 + xs.filter(x => x < v).length + 0.5*xs.filter(x => x === v).length;
+const fmtv = v => Math.abs(v) >= 100 || Number.isInteger(v) ? String(Math.round(v*100)/100) : Math.abs(v) >= 1 ? v.toFixed(2) : v.toFixed(3);
+function strip(vals, marks, th){
+  const all = vals.concat(marks.map(m => m[1])), lo = Math.min(...all), hi = Math.max(...all), span = hi - lo || 1, X = v => 8 + 284*(v - lo)/span;
+  return `<svg viewBox="0 0 300 40" role="img" aria-label="${marks.map(m => m[0]).join(', ')} against ${vals.length} fair-coin values">`+
+    `<line x1="8" y1="20" x2="292" y2="20" stroke="${th.dim}" stroke-width="1"/>`+
+    vals.map(v => `<line x1="${X(v).toFixed(1)}" y1="13" x2="${X(v).toFixed(1)}" y2="27" stroke="${th.ink}" stroke-opacity=".45" stroke-width="1.2"/>`).join('')+
+    marks.map((m,i) => `<circle cx="${X(m[1]).toFixed(1)}" cy="20" r="4.2" fill="${m[2]}" stroke="${th.bg}" stroke-width="1.2"/><text x="${X(m[1]).toFixed(1)}" y="${i % 2 ? 38 : 9}" text-anchor="middle" font-size="8.5" font-family="IBM Plex Mono, monospace" fill="${m[2]}">${m[3]}</text>`).join('')+
+    `<text x="8" y="38" font-size="8" font-family="IBM Plex Mono, monospace" fill="${th.dim}">${fmtv(lo)}</text><text x="292" y="38" text-anchor="end" font-size="8" font-family="IBM Plex Mono, monospace" fill="${th.dim}">${fmtv(hi)}</text></svg>`;
+}
+function showEnv(r){
+  const th = theme(), box = $('#env'); if(!box) return; const N = ENV_N + 1;
+  let h = `<div class="envlab">${r.label}</div>`;
+  for(const [k, name] of [['L','Left'],['C','Centre'],['R','Right']]) h += strip(r.coins[k], [[name, r[k], th[k], k]], th);
+  h += `<div class="envnote">Rank among ${N} (1 lowest): Left ${rank(r.L, r.coins.L)}, Centre ${rank(r.C, r.coins.C)}, Right ${rank(r.R, r.coins.R)}. Values: ${fmtv(r.L)}, ${fmtv(r.C)}, ${fmtv(r.R)}.</div>`;
+  if(r.J != null) h += `<div class="envlab">Joint panel: ${r.jlabel}</div>` + strip(r.jcoins, [['Joint', r.J, th.ink, 'L+R']], th) +
+    `<div class="envnote">Rank ${rank(r.J, r.jcoins)} of ${N}; value ${fmtv(r.J)}.</div>`;
+  box.innerHTML = h + `<div class="envnote">Each tick is a fair-coin plane in the same light cone, cut into Left, Centre and Right by the same code at the same settings, so overlaps between the three cuts are reproduced. One value in ${N} lands at an end by chance, so a single extreme rank means little across ${MAPS.length} mappings. With columns at small <i>d</i>, Left, Centre and Right are tied by the rule itself, and a joint rank at an end can reflect that local identity rather than anything global.</div>`;
+}
+function stats(s){
+  const n = state.n, t0 = state.t0, dens = a => { let c = 0; for(let i = 0; i < n; i++) c += a[t0+i]; return c/n; };
+  const agree = (a,b) => { let c = 0; for(let i = 0; i < n; i++) c += (a[t0+i] === b[t0+i]) ? 1 : 0; return c/n; };
+  const run = a => { let best = 0, cur = 0; for(let i = 0; i < n; i++){ cur = (i && a[t0+i] === a[t0+i-1]) ? cur+1 : 1; if(cur > best) best = cur; } return best; };
+  const pc = v => (100*v).toFixed(1)+'%';
+  $('#stN').textContent = n.toLocaleString('en-US') + ' bits' + (t0 ? ' from step ' + t0.toLocaleString('en-US') : '');
+  $('#stats').innerHTML = `<table class="st"><tr><th></th><th>ones</th><th>longest run</th><th>agrees with Centre</th></tr>`+
+    [['Left',s.L],['Centre',s.C],['Right',s.R]].map(([k,a]) => `<tr><td>${k}</td><td>${pc(dens(a))}</td><td>${run(a)}</td><td>${a===s.C?'':pc(agree(a,s.C))}</td></tr>`).join('')+
+    `<tr><td>Left vs Right</td><td></td><td></td><td>${pc(agree(s.L,s.R))} agree</td></tr></table>`;
+  const srcNote = state.src === '30' ? '' : state.src === 'coin' ? ' Source: a fair coin with a fixed seed, as a control. These pictures are not Rule 30.'
+    : state.src === '86' ? ' Source: Rule 86, the mirror image of Rule 30, so Left and Right change places.' : ` Source: Rule ${state.src}, as a control. These pictures are not Rule 30.`;
+  $('#stNote').textContent = (state.mode === 'diag'
+    ? `Diagonals ${state.d} cell${state.d===1?'':'s'} inside each edge. Compare how regular the two are.`
+    : `Columns ${state.d} cell${state.d===1?'':'s'} either side of the centre` + (t0 < state.d && state.src !== 'coin' ? `; each is zero for its first ${state.d} step${state.d===1?'':'s'}.` : '.')) + srcNote;
+}
+let raf = 0; const schedule = () => { cancelAnimationFrame(raf); raf = requestAnimationFrame(render); };
+function touch(){ interacting = true; clearTimeout(idle); idle = setTimeout(() => { interacting = false; schedule(); }, 220); schedule(); }
+function showZoom(){
+  const el = $('#vz'); if(el) el.textContent = (state.z < 10 ? state.z.toFixed(1) : Math.round(state.z)) + 'x';
+  const grab = state.z > 1 || !!dragKey(byId.get(state.map)); panes.forEach(p => p.c.classList.toggle('grab', grab));
+}
+function zoomAt(fx, fy, f){
+  const z0 = state.z, z1 = cl(z0*f, 1, ZMAX); if(z1 === z0) return;
+  const wx = state.cx + (fx-0.5)/z0, wy = state.cy + (fy-0.5)/z0; state.z = z1; state.cx = wx - (fx-0.5)/z1; state.cy = wy - (fy-0.5)/z1;
+  clampView(); showZoom(); touch();
+}
+function resetView(){ state.z = 1; state.cx = state.cy = 0.5; state.tilt = 0; showZoom(); touch(); }
+function turn(m, key, deg){
+  const p = m.ps.find(q => q[0] === key), span = p[3]-p[2]; let v = (state.p[key] == null ? p[5] : state.p[key]) + deg;
+  v = p[2] + (((v - p[2]) % span) + span) % span; state.p[key] = Math.round(v*10)/10;
+  const el = document.getElementById('p-'+key); if(el){ el.value = state.p[key]; document.getElementById('vp-'+key).textContent = Math.round(state.p[key]); }
+}
+/* pointer: drag pans a zoomed picture or turns a 3D one, two fingers or Ctrl+wheel zoom, double-click zooms in */
+const ptrs = new Map(); let drag = null;
+function frac(c, e){ const r = c.getBoundingClientRect(); return [(e.clientX - r.left)/r.width, (e.clientY - r.top)/r.height, r.width]; }
+function hover(fx, fy){
+  const P = $('#panels'); P.style.setProperty('--hx', (100*fx).toFixed(2)+'%'); P.style.setProperty('--hy', (100*fy).toFixed(2)+'%'); P.classList.add('hover');
+  $('#pos').textContent = `x ${(state.cx + (fx-0.5)/state.z).toFixed(3)}  y ${(state.cy + (fy-0.5)/state.z).toFixed(3)}`;
+}
+function wire(c){
+  c.addEventListener('pointerdown', e => { if(e.button) return; try { c.setPointerCapture(e.pointerId); } catch(_){ }
+    ptrs.set(e.pointerId, [e.clientX, e.clientY]); drag = {x: e.clientX, y: e.clientY, key: state.z === 1 ? dragKey(byId.get(state.map)) : null}; c.classList.add('grabbing'); });
+  c.addEventListener('pointermove', e => { const [fx, fy, w] = frac(c, e); hover(fx, fy);
+    if(!ptrs.has(e.pointerId)) return;
+    if(ptrs.size === 2){ const a = [...ptrs.values()], d0 = Math.hypot(a[0][0]-a[1][0], a[0][1]-a[1][1]); ptrs.set(e.pointerId, [e.clientX, e.clientY]);
+      const b = [...ptrs.values()], d1 = Math.hypot(b[0][0]-b[1][0], b[0][1]-b[1][1]), r = c.getBoundingClientRect();
+      if(d0 > 0) zoomAt(((b[0][0]+b[1][0])/2 - r.left)/r.width, ((b[0][1]+b[1][1])/2 - r.top)/r.height, d1/d0); return; }
+    ptrs.set(e.pointerId, [e.clientX, e.clientY]); if(!drag) return;
+    const dx = e.clientX - drag.x, dy = e.clientY - drag.y; drag.x = e.clientX; drag.y = e.clientY; if(!dx && !dy) return;
+    const m = byId.get(state.map);
+    if(drag.key){ turn(m, drag.key, dx/w*360); if(m.tilt) state.tilt = cl(state.tilt + dy/w*3, -1.5, 1.5); touch(); }
+    else if(state.z > 1){ state.cx -= dx/(w*state.z); state.cy -= dy/(w*state.z); clampView(); touch(); } });
+  const end = e => { ptrs.delete(e.pointerId); if(!ptrs.size){ drag = null; c.classList.remove('grabbing'); } };
+  c.addEventListener('pointerup', end); c.addEventListener('pointercancel', end);
+  c.addEventListener('pointerleave', () => { if(!ptrs.size){ $('#panels').classList.remove('hover'); $('#pos').textContent = ''; } });
+  c.addEventListener('wheel', e => { if(!(e.ctrlKey || e.metaKey)) return; e.preventDefault(); const [fx, fy] = frac(c, e); zoomAt(fx, fy, Math.exp(-e.deltaY*0.012)); }, {passive: false});
+  c.addEventListener('dblclick', e => { const [fx, fy] = frac(c, e); zoomAt(fx, fy, e.shiftKey ? 0.5 : 2); });
+}
+/* sweep: any slider can be run back and forth; the speed is in real time, so a slow picture takes larger steps */
+let sweep = null;
+function markSweep(){ document.querySelectorAll('[data-sweep]').forEach(b => { const on = !!sweep && sweep.id === b.dataset.sweep; b.setAttribute('aria-pressed', on); b.textContent = on ? 'stop' : 'run'; }); }
+function stopSweep(){ if(sweep) cancelAnimationFrame(sweep.raf); sweep = null; markSweep(); }
+function toggleSweep(id){
+  const was = sweep && sweep.id; stopSweep(); if(was === id) return; const el = document.getElementById(id); if(!el) return;
+  sweep = {id, dir: +el.value >= +el.max ? -1 : 1, pos: +el.value, last: performance.now(), raf: 0}; markSweep(); sweep.raf = requestAnimationFrame(stepSweep);
+}
+function stepSweep(now){
+  if(!sweep) return; const el = document.getElementById(sweep.id); if(!el){ stopSweep(); return; }
+  const min = +el.min, max = +el.max, step = +el.step || 1, dt = Math.min(0.25, Math.max(0, (now - sweep.last)/1000)); sweep.last = now;
+  sweep.pos += sweep.dir*(max-min)*dt/8; if(sweep.pos >= max){ sweep.pos = max; sweep.dir = -1; } else if(sweep.pos <= min){ sweep.pos = min; sweep.dir = 1; }
+  const v = String(+(min + Math.round((sweep.pos-min)/step)*step).toFixed(6)); if(el.value !== v){ el.value = v; el.dispatchEvent(new Event('input')); }
+  sweep.raf = requestAnimationFrame(stepSweep);
+}
+function buildAll(){ if(sweep && !document.getElementById(sweep.id)) stopSweep(); buildList(); buildControls(); buildPanels(); showZoom(); lastDiff = null; costFull = 0; schedule(); }
+function save(){
+  const px = panes[0].c.width, out = document.createElement('canvas'); out.width = px*panes.length; out.height = px;
+  const g = out.getContext('2d'); panes.forEach((p,i) => g.drawImage(p.c, i*px, 0, px, px));
+  const a = document.createElement('a'); a.download = `rule30-${state.map}-n${state.n}.png`; a.href = out.toDataURL('image/png'); a.click();
+}
+addEventListener('keydown', e => {
+  if(e.altKey || e.ctrlKey || e.metaKey) return; const tag = e.target && e.target.tagName, k = e.key;
+  if(tag === 'INPUT' || tag === 'SELECT' || tag === 'TEXTAREA' || (tag === 'BUTTON' && (k === ' ' || k === 'Enter'))) return;
+  const ids = [...$('#list').querySelectorAll('button')].map(b => b.dataset.id), i = ids.indexOf(state.map);
+  const go = j => { if(!ids.length) return; setMap(ids[(j + ids.length) % ids.length]); const b = $('#list [aria-current="true"]'); if(b) b.scrollIntoView({block: 'nearest'}); };
+  if(k === 'ArrowDown' || k === 'j') go(i+1); else if(k === 'ArrowUp' || k === 'k') go(i < 0 ? 0 : i-1);
+  else if(k === 'l' || k === 'c' || k === 'r'){ state.layout = 'single'; state.view = k.toUpperCase(); buildAll(); }
+  else if(k === 'a'){ state.layout = 'compare'; buildAll(); }
+  else if(k === '+' || k === '=') zoomAt(0.5, 0.5, 1.6); else if(k === '-') zoomAt(0.5, 0.5, 1/1.6); else if(k === '0') resetView();
+  else if(k === ' ') toggleSweep('cn'); else if(k === '/') $('#q').focus(); else return;
+  e.preventDefault();
+});
+async function selftest(){
+  const th = theme(), st = {streams: streams(1,'col')}, c = document.createElement('canvas'), px = 200; c.width = c.height = px;
+  const g = c.getContext('2d', {willReadFrequently: true}), bg = hex(th.bg), out = [];
+  for(const m of MAPS){ for(const k of ['L','C','R']){ const row = {id: m.id, view: k, ok: true}; const t0 = performance.now();
+    try { const P = params(m); row.report = drawInto(g, px, m, perspective(k, st, 1024), P, th, false).length;
+      const d = g.getImageData(0,0,px,px).data; let n = 0; for(let i = 0; i < d.length; i += 4) if(Math.abs(d[i]-bg[0])+Math.abs(d[i+1]-bg[1])+Math.abs(d[i+2]-bg[2]) > 30) n++;
+      row.ink = +(n/(px*px)).toFixed(4); let bad = false; for(let i = 0; i < d.length; i += 400) if(d[i+3] !== 255) bad = true; row.opaque = !bad;
+    } catch(e){ row.ok = false; row.err = String(e && e.stack || e).slice(0,300); }
+    row.ms = Math.round(performance.now()-t0); out.push(row); }
+    if(JOINT[m.id]){ const row = {id: m.id, view: 'J', ok: true}, t0 = performance.now();
+      try { const r = drawJointWith(g, px, m, perspective('L', st, 1024), perspective('C', st, 1024), perspective('R', st, 1024), params(m), th); row.report = r.length; row.stat = r.stat;
+        const d = g.getImageData(0,0,px,px).data; let n = 0; for(let i = 0; i < d.length; i += 4) if(Math.abs(d[i]-bg[0])+Math.abs(d[i+1]-bg[1])+Math.abs(d[i+2]-bg[2]) > 30) n++; row.ink = +(n/(px*px)).toFixed(4); row.opaque = true;
+        if(!r.stat || !isFinite(r.stat[1])) { row.ok = false; row.err = 'joint view reports no finite statistic'; }
+      } catch(e){ row.ok = false; row.err = String(e && e.stack || e).slice(0,300); }
+      row.ms = Math.round(performance.now()-t0); out.push(row); } }
+  if(location.hash === '#calib'){ generate('coin'); const res = [], st0 = {streams: streams(1,'col'), t0: 0, d: 1, mode: 'col'};
+    for(const m of MAPS){ const e = envJobs(m, params(m), st0, 1024, th); e.jobs.forEach(f => f()); const r = e.res;
+      res.push({id: m.id, L: rank(r.L, r.coins.L), C: rank(r.C, r.coins.C), R: rank(r.R, r.coins.R), J: r.J == null ? null : rank(r.J, r.jcoins), reads: r.reads}); }
+    generate('30'); const el = $('#selftest'); el.hidden = false; el.textContent = 'CALIB' + JSON.stringify(res) + 'ENDCALIB'; return; }
+  if(location.hash === '#audit'){ const px2 = 120, cv = document.createElement('canvas'); cv.width = cv.height = px2; const gg = cv.getContext('2d', {willReadFrequently: true}), res = [];
+    const snap = (m, k, d, n, t0, src) => { generate(src); const st2 = {streams: streams(d,'col'), t0, d}; drawInto(gg, px2, m, perspective(k, st2, n), params(m), th, false); return gg.getImageData(0,0,px2,px2).data; };
+    const dif = (a, b) => { let c = 0; for(let i = 0; i < a.length; i += 4) if(Math.abs(a[i]-b[i])+Math.abs(a[i+1]-b[i+1])+Math.abs(a[i+2]-b[i+2]) > 40) c++; return +(c/(px2*px2)).toFixed(3); };
+    for(const m of MAPS){ const b = snap(m,'C',1,1024,0,'30'), L = snap(m,'L',1,1024,0,'30'), R = snap(m,'R',1,1024,0,'30');
+      res.push({id: m.id, n512: dif(b, snap(m,'C',1,512,0,'30')), d8: dif(snap(m,'L',1,1024,0,'30'), snap(m,'L',8,1024,0,'30')), t0: dif(b, snap(m,'C',1,1024,1024,'30')), coin: dif(b, snap(m,'C',1,1024,0,'coin')), LR: dif(L,R)}); }
+    generate('30'); const el = $('#selftest'); el.hidden = false; el.textContent = 'AUDIT' + JSON.stringify(res) + 'ENDAUDIT'; return; }
+  const ui = (id, ok, note) => out.push({id: 'ui:'+id, view: '-', ok: !!ok, err: ok ? '' : String(note).slice(0,300), ink: 1, opaque: true, ms: 0});
+  try {
+    let bad = 0; for(let t = 0; t < 400; t++) for(let i = -t-1; i <= t+1; i++) if(cell(t+1,i) !== (cell(t,i-1) ^ (cell(t,i) | cell(t,i+1)))) bad++;
+    ui('rule30-table', bad === 0, bad+' cells disagree with the XOR/OR form');
+    const keep = []; for(let t = 0; t < 300; t++) keep.push(cell(t,7), cell(t,-7));
+    generate('86'); bad = 0; for(let t = 0; t < 300; t++) if(cell(t,-7) !== keep[2*t] || cell(t,7) !== keep[2*t+1]) bad++; ui('rule86-mirror', bad === 0, bad);
+    generate('coin'); let ones = 0; for(let t = 1000; t < 1100; t++) for(let i = -500; i < 500; i++) ones += cell(t,i); ui('coin-density', Math.abs(ones/1e5 - 0.5) < 0.01, ones);
+    { let ones = 0; for(let k = 0; k < 20000; k++) ones += hb(5, -7, k); let f = 0; for(let r = 0; r < 100; r++) for(let c = 0; c < 100; c++) f += hb(5, r, c);
+      ui('null-hash', Math.abs(ones/20000 - 0.5) < 0.015 && Math.abs(f/1e4 - 0.5) < 0.02 && hb(5,-7,3) === hb(5,-7,3), ones+' '+f); }
+    { const st0 = {streams: streams(1,'col'), t0: 0, d: 1}, a = perspective('L', st0, 64), b = perspective('L', {streams: streams(5,'col'), t0: 0, d: 5}, 64); let same = 0; for(let c = 0; c < 40; c++) same += a.field(3,c) === b.field(3,c) ? 1 : 0; ui('offset-moves-grid', same < 40 && a.field(3,4) === cell(R0+3, -5) && b.field(3,0) === cell(R0+3, -5), same); }
+    generate('30');
+    const ev = (type, x, y, extra) => { const cv = panes[0].c, r = cv.getBoundingClientRect(), E = type.startsWith('pointer') ? PointerEvent : type === 'wheel' ? WheelEvent : MouseEvent;
+      cv.dispatchEvent(new E(type, Object.assign({bubbles: true, cancelable: true, clientX: r.left + x*r.width, clientY: r.top + y*r.height, pointerId: 7, button: 0}, extra || {}))); };
+    const clean = () => !$('#report .err');
+    buildAll(); render(); ui('panes', panes.length === 4 && panes[0].c.getBoundingClientRect().width > 50 && clean(), panes.length);
+    ev('wheel', 0.25, 0.25, {ctrlKey: true, deltaY: -60}); ui('wheel-zoom', state.z > 1.5 && state.cx < 0.5, state.z+' '+state.cx);
+    const cx0 = state.cx; ev('pointerdown', 0.5, 0.5); ev('pointermove', 0.4, 0.5); ev('pointerup', 0.4, 0.5); ui('drag-pan', state.cx > cx0 && !drag, cx0+' to '+state.cx);
+    const z0 = state.z; ev('dblclick', 0.5, 0.5); ui('dblclick-zoom', state.z > z0, state.z); render(); ui('zoom-render', clean(), $('#report').textContent);
+    ev('pointermove', 0.3, 0.7); ui('crosshair', $('#panels').classList.contains('hover') && $('#panels').style.getPropertyValue('--hx') === '30.00%', $('#panels').style.getPropertyValue('--hx'));
+    resetView(); ui('reset-view', state.z === 1 && state.cx === 0.5, state.z);
+    setMap('klein'); const rot0 = params(byId.get('klein')).rot; ev('pointerdown', 0.5, 0.5); ev('pointermove', 0.6, 0.6); ev('pointerup', 0.6, 0.6);
+    ui('drag-rotate', params(byId.get('klein')).rot !== rot0 && state.tilt > 0, params(byId.get('klein')).rot+' '+state.tilt); render(); ui('rotate-render', clean(), $('#report').textContent);
+    const before = state.map; document.body.dispatchEvent(new KeyboardEvent('keydown', {key: 'ArrowDown', bubbles: true})); ui('key-next', state.map !== before && state.tilt === 0, state.map);
+    document.body.dispatchEvent(new KeyboardEvent('keydown', {key: 'r', bubbles: true})); ui('key-view', state.layout === 'single' && state.view === 'R' && panes.length === 1, state.layout);
+    state.layout = 'compare'; state.n = 1024; buildAll(); toggleSweep('cn'); stepSweep(performance.now() + 500); ui('sweep', !!sweep && state.n !== 1024, state.n); stopSweep(); ui('sweep-stop', !sweep);
+    state.src = '90'; state.t0 = 512; setMap('grid'); render(); ui('source-and-start', clean() && $('#panels h3').textContent.includes('Rule 90') && $('#stN').textContent.includes('512'), $('#panels h3').textContent);
+    interacting = true; costFull = 400; render(); ui('draft', panes[0].c.width < panes[0].c.clientWidth * Math.min(devicePixelRatio || 1, 2) * 0.6 && panes[3].c.style.opacity === '0.3', panes[0].c.width);
+    interacting = false; render(); ui('full-after-draft', panes[3].c.style.opacity === '1' && clean(), panes[3].c.style.opacity);
+    state.src = '30'; state.t0 = 0; buildAll(); render();
+    usage(perspective('C', {streams: streams(1,'col'), t0: 0, d: 1}, 1024)); ui('bit-usage-grid', [...document.querySelectorAll('[data-g="mode"]')].every(b => b.disabled), 'grid mapping should disable read-along');
+    state.map = 'ising'; state.layout = 'compare'; buildAll(); render();
+    ui('joint-label', $('#panels .pane:last-child h3').textContent.includes('Joint'), $('#panels .pane:last-child h3').textContent);
+    await new Promise(res => { const t = performance.now(), w = () => (envCache.has(envKey()) || performance.now() - t > 30000) ? res() : setTimeout(w, 50); w(); });
+    const e = envCache.get(envKey()); ui('envelope', !!e && e.coins.C.length === ENV_N && e.jcoins.length === ENV_N && isFinite(e.L) && isFinite(e.J) && $('#env svg'), e ? JSON.stringify(e).slice(0,200) : 'no result');
+    state.map = 'penrose'; state.z = 4; buildAll(); render(); ui('zoom-detail', /\d+ triangles/.test($('#report').textContent) && +$('#report').textContent.match(/(\d+) triangles/)[1] > 1000, $('#report').textContent.slice(0,80));
+    resetView(); out.push({id: 'ui:generate-ms', view: '-', ok: true, ink: 1, opaque: true, ms: genMs});
+  } catch(e){ ui('exception', false, e && e.stack || e); }
+  const el = $('#selftest'); el.hidden = false; el.textContent = 'SELFTEST' + JSON.stringify(out) + 'ENDSELFTEST';
+}
+$('#q').addEventListener('input', buildList);
+$('#aboutLink').addEventListener('click', e => { e.preventDefault(); $('#about').scrollIntoView({behavior:'smooth'}); });
+if('ResizeObserver' in window) new ResizeObserver(schedule).observe($('#panels')); else addEventListener('resize', schedule);
+matchMedia('(prefers-color-scheme: dark)').addEventListener('change', buildAll);
+if(['#selftest','#audit','#calib'].includes(location.hash)){ selftest(); }
+else { readHash(); addEventListener('hashchange', () => { readHash(); buildAll(); }); buildAll(); }
+})();
+</script>
+</body>
+</html>

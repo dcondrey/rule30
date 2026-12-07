@@ -1,0 +1,27 @@
+E1 cell-1 trace of length n takes all 2^n values, n=1..14: PASS (h_top(F) >= log 2)
+E2 n=1: |im R1|=3 |im R2|=3 3^n=3 R1 YBE violations=0/8 R2 YBE violations=0/8
+E2 n=2: |im R1|=9 |im R2|=9 3^n=9 R1 YBE violations=24/64 R2 YBE violations=24/64
+E2 n=3: |im R1|=27 |im R2|=27 3^n=27 R1 YBE violations=384/512 R2 YBE violations=384/512
+E2 n=4: |im R1|=81 |im R2|=81 3^n=81 R1 YBE violations=3552/4096 R2 YBE violations=3552/4096
+E2 n=5: |im R1|=243 |im R2|=243 3^n=243 R1 YBE violations=30720/32768 R2 YBE violations=30720/32768
+E2 n=6: |im R1|=729 |im R2|=729 3^n=729 R1 YBE violations=253824/262144 R2 YBE violations=253824/262144
+E2 n=7: |im R1|=2187 |im R2|=2187 3^n=2187 R1 YBE violations=2064384/2097152 R2 YBE violations=2064384/2097152
+E2-local R1 YBE violation on non-cyclic columns of length 6: x=[0, 0, 0, 0, 0, 0] y=[0, 0, 0, 0, 0, 0] z=[0, 0, 0, 0, 1, 0]; every component read lies in t=0..5, so it embeds in every cyclic n >= 6
+E3-brute trace comparison to depth 14, n=0..5: [1, 2, 4, 7, 12, 21]
+E3 n=1: distinct sections = 2
+E3 n=2: distinct sections = 4
+E3 n=3: distinct sections = 7
+E3 n=4: distinct sections = 12
+E3 n=5: distinct sections = 21
+E3 n=6: distinct sections = 35
+E3 n=7: distinct sections = 60
+E3 n=8: distinct sections = 100
+E3 n=9: distinct sections = 168
+E3 n=10: distinct sections = 279
+E3 n=11: distinct sections = 465
+E3 n=12: distinct sections = 775
+E3 criterion vs brute trace comparison: PASS
+E3 counts n=0..12: [1, 2, 4, 7, 12, 21, 35, 60, 100, 168, 279, 465, 775]
+E4 integer recurrences order<=4, coef in [-2,2], const in [-3,3], fitting all terms: []
+E4 ratios n=5..: [1.75, 1.6667, 1.7143, 1.6667, 1.68, 1.6607, 1.6667, 1.6667]
+rc=0

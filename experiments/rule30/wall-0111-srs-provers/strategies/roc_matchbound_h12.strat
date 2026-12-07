@@ -1,0 +1,9 @@
+let { done = Worker No_Strict_Rules
+    ; barr h = Worker (Matchbound
+        { method = ROC
+        , implementation = Approximate {at_bound = Merge }
+        , max_height = Just h
+        , tracing = True
+        } )
+    }
+in Apply (barr 12) done

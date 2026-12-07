@@ -1,0 +1,38 @@
+rule 30 p= 2:   1 words, locked   0, NO LOCK   1   periods []   [0s]
+rule 30 p= 3:   2 words, locked   1, NO LOCK   1   periods [21]   [1s]
+rule 30 p= 4:   3 words, locked   3, NO LOCK   0   periods [4, 8]   [2s]
+rule 30 p= 5:   6 words, locked   0, NO LOCK   6   periods []   [4s]
+rule 30 p= 6:   9 words, locked   0, NO LOCK   9   periods []   [6s]
+rule 30 p= 7:  18 words, locked   0, NO LOCK  18   periods []   [12s]
+rule 30 p= 8:  30 words, locked   7, NO LOCK  23   periods [8]   [20s]
+
+TOTAL no-lock words: 58
+    {'p': 2, 'w': '01', 'period': None, 'qmax': 4096}
+    {'p': 3, 'w': '011', 'period': None, 'qmax': 4096}
+    {'p': 5, 'w': '00001', 'period': None, 'qmax': 4096}
+    {'p': 5, 'w': '00011', 'period': None, 'qmax': 4096}
+    {'p': 5, 'w': '00101', 'period': None, 'qmax': 4096}
+    {'p': 5, 'w': '00111', 'period': None, 'qmax': 4096}
+    {'p': 5, 'w': '01011', 'period': None, 'qmax': 4096}
+    {'p': 5, 'w': '01111', 'period': None, 'qmax': 4096}
+    {'p': 6, 'w': '000001', 'period': None, 'qmax': 4096}
+    {'p': 6, 'w': '000011', 'period': None, 'qmax': 4096}
+rule 90 p= 2:   1 words, locked   0, NO LOCK   1   periods []   [0s]
+rule 90 p= 3:   2 words, locked   0, NO LOCK   2   periods []   [1s]
+rule 90 p= 4:   3 words, locked   0, NO LOCK   3   periods []   [2s]
+rule 90 p= 5:   6 words, locked   0, NO LOCK   6   periods []   [3s]
+rule 90 p= 6:   9 words, locked   0, NO LOCK   9   periods []   [5s]
+rule 90 p= 7:  18 words, locked   0, NO LOCK  18   periods []   [10s]
+rule 90 p= 8:  30 words, locked   0, NO LOCK  30   periods []   [18s]
+
+TOTAL no-lock words: 69
+    {'p': 2, 'w': '01', 'period': None, 'qmax': 4096}
+    {'p': 3, 'w': '001', 'period': None, 'qmax': 4096}
+    {'p': 3, 'w': '011', 'period': None, 'qmax': 4096}
+    {'p': 4, 'w': '0001', 'period': None, 'qmax': 4096}
+    {'p': 4, 'w': '0011', 'period': None, 'qmax': 4096}
+    {'p': 4, 'w': '0111', 'period': None, 'qmax': 4096}
+    {'p': 5, 'w': '00001', 'period': None, 'qmax': 4096}
+    {'p': 5, 'w': '00011', 'period': None, 'qmax': 4096}
+    {'p': 5, 'w': '00101', 'period': None, 'qmax': 4096}
+    {'p': 5, 'w': '00111', 'period': None, 'qmax': 4096}

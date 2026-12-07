@@ -1,0 +1,51 @@
+== part 1: raw and reduced endpoint states ==
+ p   E(p)  E13(p)
+ 4     13      12
+ 5     23      20
+ 6     39      37
+ 7     73      69
+ 8    129     123
+ 9    232     219
+10    410     391
+11    742     701
+12   1329    1257
+13   2376    2255
+
+== part 2: membership along one-parameter families, m <= 3000 ==
+(12)^m       c=2: preperiod 0 period 28  head=0001001000010101000011000001000100100001
+(12)^m       c=3: preperiod 0 period 28  head=0110010101001000110100010110011001010100
+(21)^m       c=2: preperiod 0 period 28  head=0010000001000000100010010000001000000100
+(21)^m       c=3: preperiod 0 period 28  head=1101111110111011011101101110110111111011
+2^m          c=2: preperiod 0 period 2  head=0101010101010101010101010101010101010101
+2^m          c=3: preperiod 0 period 2  head=1010101010101010101010101010101010101010
+1^m          c=2: preperiod 0 period 1  head=0000000000000000000000000000000000000000
+1^m          c=3: preperiod 0 period 1  head=0000000000000000000000000000000000000000
+(122)^m      c=2: preperiod 0 period 84  head=0000000000000011011000111000000110000000
+(122)^m      c=3: preperiod 0 period 84  head=0110111110111100100110000110110000110110
+(1222)^m     c=2: preperiod 2 period 28  head=0001010100100011010101101010010101010010
+(1222)^m     c=3: preperiod 2 period 28  head=0110001001010100101010010101001000100101
+(112)^m      c=2: preperiod 0 period 84  head=0001110000000110001000011001010011010000
+(112)^m      c=3: preperiod 0 period 84  head=0010000111111001010011100110100000000010
+(12222)^m    c=2: preperiod 0 period 155  head=0001001001000011110000011011000010100111
+(12222)^m    c=3: preperiod 0 period 155  head=0110110110011100001101100100110101011000
+2^m 1        c=2: preperiod 0 period 1  head=0000000000000000000000000000000000000000
+2^m 1        c=3: preperiod 0 period 4  head=1100110011001100110011001100110011001100
+2^m 12       c=2: preperiod 0 period 16  head=1101101100100100110110110010010011011011
+2^m 12       c=3: preperiod 0 period 16  head=0010010011011011001001001101101100100100
+2^m 112      c=2: preperiod 0 period 16  head=1100000111111000110000011111100011000001
+2^m 112      c=3: preperiod 0 period 16  head=0011111000000111001111100000011100111110
+2^m 121      c=2: preperiod 0 period 32  head=0011011100000011100000000000000000110111
+2^m 121      c=3: preperiod 0 period 32  head=1000000000000000001101110000001110000000
+2^m 1121     c=2: preperiod 0 period 32  head=0000110000000110110100000000000100001100
+2^m 1121     c=3: preperiod 0 period 32  head=1101000000000001000011000000011011010000
+2^m 12212    c=2: preperiod 0 period 128  head=1100011100001111111111111101001000110001
+2^m 12212    c=3: preperiod 0 period 128  head=0011100011110000000000000010110111001110
+
+== part 3: single-defect family 2^a 1 2^(p-a-1) ==
+p=12 Q=12 c=2: pairs sharing a reduced state 10 (defect depths [0, 1, 2, 3, 4]); distinct reduced states unseparated within Q: 0; max shortest separator among the rest 3
+p=12 Q=12 c=3: pairs sharing a reduced state 10 (defect depths [0, 1, 2, 3, 4]); distinct reduced states unseparated within Q: 0; max shortest separator among the rest 3
+p=20 Q=12 c=2: pairs sharing a reduced state 21 (defect depths [0, 1, 2, 3, 4, 5, 6]); distinct reduced states unseparated within Q: 0; max shortest separator among the rest 3
+p=20 Q=12 c=3: pairs sharing a reduced state 21 (defect depths [0, 1, 2, 3, 4, 5, 6]); distinct reduced states unseparated within Q: 0; max shortest separator among the rest 3
+p=28 Q=12 c=2: pairs sharing a reduced state 36 (defect depths [0, 1, 2, 3, 4, 5, 6, 7, 8]); distinct reduced states unseparated within Q: 0; max shortest separator among the rest 3
+p=28 Q=12 c=3: pairs sharing a reduced state 36 (defect depths [0, 1, 2, 3, 4, 5, 6, 7, 8]); distinct reduced states unseparated within Q: 0; max shortest separator among the rest 3
+elapsed 29.5s

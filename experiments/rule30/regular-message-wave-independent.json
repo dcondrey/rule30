@@ -1,0 +1,2394 @@
+{
+  "schema": "rule30.regular-message-wave-independent.v1",
+  "complete": true,
+  "scope": {
+    "bounded_global_DP_crosscheck": true,
+    "all_length_proof_repeated_here": false,
+    "shared_local_channel_kernel": true,
+    "marked_subset_product_reused": false,
+    "original_frontiers_enumerated": false,
+    "original_counting_bound_proved": false,
+    "period_two_excluded": false
+  },
+  "cropped_profile_controls": 80,
+  "bag_mask_comparisons": 440,
+  "all_inclusions_passed": true,
+  "controls": [
+    {
+      "width": 2,
+      "transition": 0,
+      "temporal_depth": 2,
+      "universal_prefix": 2,
+      "input_masks": [
+        "0xffffffff"
+      ],
+      "desired_masks": [
+        "0xffffffff"
+      ],
+      "actual_robust_projection_masks": [
+        "0xffffffff"
+      ],
+      "maskwise_inclusion": true
+    },
+    {
+      "width": 2,
+      "transition": 0,
+      "temporal_depth": 3,
+      "universal_prefix": 2,
+      "input_masks": [
+        "0xffffffff",
+        "0xffffffff"
+      ],
+      "desired_masks": [
+        "0xffffffff",
+        "0xffffffff"
+      ],
+      "actual_robust_projection_masks": [
+        "0xffffffff",
+        "0xffffffff"
+      ],
+      "maskwise_inclusion": true
+    },
+    {
+      "width": 2,
+      "transition": 0,
+      "temporal_depth": 7,
+      "universal_prefix": 2,
+      "input_masks": [
+        "0xffffffff",
+        "0xffffffff",
+        "0xff0ff00f",
+        "0xff0",
+        "0xf000000",
+        "0xc0"
+      ],
+      "desired_masks": [
+        "0xffffffff",
+        "0xffffffff",
+        "0xfeefffff",
+        "0xfff00000",
+        "0xf0",
+        "0x3000000"
+      ],
+      "actual_robust_projection_masks": [
+        "0xffffffff",
+        "0xffffffff",
+        "0xfeefffff",
+        "0xfff00000",
+        "0xf0",
+        "0x3000000"
+      ],
+      "maskwise_inclusion": true
+    },
+    {
+      "width": 2,
+      "transition": 0,
+      "temporal_depth": 10,
+      "universal_prefix": 2,
+      "input_masks": [
+        "0xffffffff",
+        "0xffffffff",
+        "0xff0ff00f",
+        "0xff0",
+        "0xf000000",
+        "0xc0",
+        "0x3000000",
+        "0xc0",
+        "0x3000000"
+      ],
+      "desired_masks": [
+        "0xffffffff",
+        "0xffffffff",
+        "0xfeefffff",
+        "0xfff00000",
+        "0xf0",
+        "0x3000000",
+        "0xc0",
+        "0x3000000",
+        "0xc0"
+      ],
+      "actual_robust_projection_masks": [
+        "0xffffffff",
+        "0xffffffff",
+        "0xfeefffff",
+        "0xfff00000",
+        "0xf0",
+        "0x3000000",
+        "0xc0",
+        "0x3000000",
+        "0xc0"
+      ],
+      "maskwise_inclusion": true
+    },
+    {
+      "width": 2,
+      "transition": 0,
+      "temporal_depth": 12,
+      "universal_prefix": 2,
+      "input_masks": [
+        "0xffffffff",
+        "0xffffffff",
+        "0xff0ff00f",
+        "0xff0",
+        "0xf000000",
+        "0xc0",
+        "0x3000000",
+        "0xc0",
+        "0x3000000",
+        "0xc0",
+        "0x3000000"
+      ],
+      "desired_masks": [
+        "0xffffffff",
+        "0xffffffff",
+        "0xfeefffff",
+        "0xfff00000",
+        "0xf0",
+        "0x3000000",
+        "0xc0",
+        "0x3000000",
+        "0xc0",
+        "0x3000000",
+        "0xc0"
+      ],
+      "actual_robust_projection_masks": [
+        "0xffffffff",
+        "0xffffffff",
+        "0xfeefffff",
+        "0xfff00000",
+        "0xf0",
+        "0x3000000",
+        "0xc0",
+        "0x3000000",
+        "0xc0",
+        "0x3000000",
+        "0xc0"
+      ],
+      "maskwise_inclusion": true
+    },
+    {
+      "width": 2,
+      "transition": 4,
+      "temporal_depth": 2,
+      "universal_prefix": 4,
+      "input_masks": [
+        "0xffffffff"
+      ],
+      "desired_masks": [
+        "0xffffffff"
+      ],
+      "actual_robust_projection_masks": [
+        "0xffffffff"
+      ],
+      "maskwise_inclusion": true
+    },
+    {
+      "width": 2,
+      "transition": 4,
+      "temporal_depth": 3,
+      "universal_prefix": 4,
+      "input_masks": [
+        "0xffffffff",
+        "0xffffffff"
+      ],
+      "desired_masks": [
+        "0xffffffff",
+        "0xffffffff"
+      ],
+      "actual_robust_projection_masks": [
+        "0xffffffff",
+        "0xffffffff"
+      ],
+      "maskwise_inclusion": true
+    },
+    {
+      "width": 2,
+      "transition": 4,
+      "temporal_depth": 7,
+      "universal_prefix": 4,
+      "input_masks": [
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xffff0fff",
+        "0xff"
+      ],
+      "desired_masks": [
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xff0ff00f"
+      ],
+      "actual_robust_projection_masks": [
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xff0ff00f"
+      ],
+      "maskwise_inclusion": true
+    },
+    {
+      "width": 2,
+      "transition": 4,
+      "temporal_depth": 10,
+      "universal_prefix": 4,
+      "input_masks": [
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xffff0fff",
+        "0xff",
+        "0x3000000",
+        "0xc0",
+        "0x3000000"
+      ],
+      "desired_masks": [
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xff0ff00f",
+        "0xff0",
+        "0xf000000",
+        "0xc0"
+      ],
+      "actual_robust_projection_masks": [
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xff0ff00f",
+        "0xff0",
+        "0xf000000",
+        "0xc0"
+      ],
+      "maskwise_inclusion": true
+    },
+    {
+      "width": 2,
+      "transition": 4,
+      "temporal_depth": 12,
+      "universal_prefix": 4,
+      "input_masks": [
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xffff0fff",
+        "0xff",
+        "0x3000000",
+        "0xc0",
+        "0x3000000",
+        "0xc0",
+        "0x3000000"
+      ],
+      "desired_masks": [
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xff0ff00f",
+        "0xff0",
+        "0xf000000",
+        "0xc0",
+        "0x3000000",
+        "0xc0"
+      ],
+      "actual_robust_projection_masks": [
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xff0ff00f",
+        "0xff0",
+        "0xf000000",
+        "0xc0",
+        "0x3000000",
+        "0xc0"
+      ],
+      "maskwise_inclusion": true
+    },
+    {
+      "width": 2,
+      "transition": 5,
+      "temporal_depth": 2,
+      "universal_prefix": 5,
+      "input_masks": [
+        "0xffffffff"
+      ],
+      "desired_masks": [
+        "0xffffffff"
+      ],
+      "actual_robust_projection_masks": [
+        "0xffffffff"
+      ],
+      "maskwise_inclusion": true
+    },
+    {
+      "width": 2,
+      "transition": 5,
+      "temporal_depth": 2,
+      "universal_prefix": 7,
+      "input_masks": [
+        "0xffffffff"
+      ],
+      "desired_masks": [
+        "0xffffffff"
+      ],
+      "actual_robust_projection_masks": [
+        "0xffffffff"
+      ],
+      "maskwise_inclusion": true
+    },
+    {
+      "width": 2,
+      "transition": 5,
+      "temporal_depth": 3,
+      "universal_prefix": 5,
+      "input_masks": [
+        "0xffffffff",
+        "0xffffffff"
+      ],
+      "desired_masks": [
+        "0xffffffff",
+        "0xffffffff"
+      ],
+      "actual_robust_projection_masks": [
+        "0xffffffff",
+        "0xffffffff"
+      ],
+      "maskwise_inclusion": true
+    },
+    {
+      "width": 2,
+      "transition": 5,
+      "temporal_depth": 3,
+      "universal_prefix": 7,
+      "input_masks": [
+        "0xffffffff",
+        "0xffffffff"
+      ],
+      "desired_masks": [
+        "0xffffffff",
+        "0xffffffff"
+      ],
+      "actual_robust_projection_masks": [
+        "0xffffffff",
+        "0xffffffff"
+      ],
+      "maskwise_inclusion": true
+    },
+    {
+      "width": 2,
+      "transition": 5,
+      "temporal_depth": 7,
+      "universal_prefix": 5,
+      "input_masks": [
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xff0ff00f"
+      ],
+      "desired_masks": [
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff"
+      ],
+      "actual_robust_projection_masks": [
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff"
+      ],
+      "maskwise_inclusion": true
+    },
+    {
+      "width": 2,
+      "transition": 5,
+      "temporal_depth": 7,
+      "universal_prefix": 7,
+      "input_masks": [
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff"
+      ],
+      "desired_masks": [
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff"
+      ],
+      "actual_robust_projection_masks": [
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff"
+      ],
+      "maskwise_inclusion": true
+    },
+    {
+      "width": 2,
+      "transition": 5,
+      "temporal_depth": 10,
+      "universal_prefix": 5,
+      "input_masks": [
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xff0ff00f",
+        "0xff0",
+        "0xf000000",
+        "0xc0"
+      ],
+      "desired_masks": [
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xfff00000",
+        "0xf0",
+        "0x3000000"
+      ],
+      "actual_robust_projection_masks": [
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xfff00000",
+        "0xf0",
+        "0x3000000"
+      ],
+      "maskwise_inclusion": true
+    },
+    {
+      "width": 2,
+      "transition": 5,
+      "temporal_depth": 10,
+      "universal_prefix": 7,
+      "input_masks": [
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xff0ff00f",
+        "0xff0"
+      ],
+      "desired_masks": [
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xfff00000"
+      ],
+      "actual_robust_projection_masks": [
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xfff00000"
+      ],
+      "maskwise_inclusion": true
+    },
+    {
+      "width": 2,
+      "transition": 5,
+      "temporal_depth": 12,
+      "universal_prefix": 5,
+      "input_masks": [
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xff0ff00f",
+        "0xff0",
+        "0xf000000",
+        "0xc0",
+        "0x3000000",
+        "0xc0"
+      ],
+      "desired_masks": [
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xfff00000",
+        "0xf0",
+        "0x3000000",
+        "0xc0",
+        "0x3000000"
+      ],
+      "actual_robust_projection_masks": [
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xfff00000",
+        "0xf0",
+        "0x3000000",
+        "0xc0",
+        "0x3000000"
+      ],
+      "maskwise_inclusion": true
+    },
+    {
+      "width": 2,
+      "transition": 5,
+      "temporal_depth": 12,
+      "universal_prefix": 7,
+      "input_masks": [
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xff0ff00f",
+        "0xff0",
+        "0xf000000",
+        "0xc0"
+      ],
+      "desired_masks": [
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xfff00000",
+        "0xf0",
+        "0x3000000"
+      ],
+      "actual_robust_projection_masks": [
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xfff00000",
+        "0xf0",
+        "0x3000000"
+      ],
+      "maskwise_inclusion": true
+    },
+    {
+      "width": 2,
+      "transition": 7,
+      "temporal_depth": 2,
+      "universal_prefix": 5,
+      "input_masks": [
+        "0xffffffff"
+      ],
+      "desired_masks": [
+        "0xffffffff"
+      ],
+      "actual_robust_projection_masks": [
+        "0xffffffff"
+      ],
+      "maskwise_inclusion": true
+    },
+    {
+      "width": 2,
+      "transition": 7,
+      "temporal_depth": 2,
+      "universal_prefix": 7,
+      "input_masks": [
+        "0xffffffff"
+      ],
+      "desired_masks": [
+        "0xffffffff"
+      ],
+      "actual_robust_projection_masks": [
+        "0xffffffff"
+      ],
+      "maskwise_inclusion": true
+    },
+    {
+      "width": 2,
+      "transition": 7,
+      "temporal_depth": 3,
+      "universal_prefix": 5,
+      "input_masks": [
+        "0xffffffff",
+        "0xffffffff"
+      ],
+      "desired_masks": [
+        "0xffffffff",
+        "0xffffffff"
+      ],
+      "actual_robust_projection_masks": [
+        "0xffffffff",
+        "0xffffffff"
+      ],
+      "maskwise_inclusion": true
+    },
+    {
+      "width": 2,
+      "transition": 7,
+      "temporal_depth": 3,
+      "universal_prefix": 7,
+      "input_masks": [
+        "0xffffffff",
+        "0xffffffff"
+      ],
+      "desired_masks": [
+        "0xffffffff",
+        "0xffffffff"
+      ],
+      "actual_robust_projection_masks": [
+        "0xffffffff",
+        "0xffffffff"
+      ],
+      "maskwise_inclusion": true
+    },
+    {
+      "width": 2,
+      "transition": 7,
+      "temporal_depth": 7,
+      "universal_prefix": 5,
+      "input_masks": [
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xffff"
+      ],
+      "desired_masks": [
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xfffff00f"
+      ],
+      "actual_robust_projection_masks": [
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xfffff00f"
+      ],
+      "maskwise_inclusion": true
+    },
+    {
+      "width": 2,
+      "transition": 7,
+      "temporal_depth": 7,
+      "universal_prefix": 7,
+      "input_masks": [
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff"
+      ],
+      "desired_masks": [
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff"
+      ],
+      "actual_robust_projection_masks": [
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff"
+      ],
+      "maskwise_inclusion": true
+    },
+    {
+      "width": 2,
+      "transition": 7,
+      "temporal_depth": 10,
+      "universal_prefix": 5,
+      "input_masks": [
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xffff",
+        "0xf0f0000",
+        "0xf0",
+        "0x3000000"
+      ],
+      "desired_masks": [
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xfffff00f",
+        "0xf00f0ff0",
+        "0xff000000",
+        "0xc0"
+      ],
+      "actual_robust_projection_masks": [
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xfffff00f",
+        "0xf00f0ff0",
+        "0xff000000",
+        "0xc0"
+      ],
+      "maskwise_inclusion": true
+    },
+    {
+      "width": 2,
+      "transition": 7,
+      "temporal_depth": 10,
+      "universal_prefix": 7,
+      "input_masks": [
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xffff",
+        "0xf0f0000"
+      ],
+      "desired_masks": [
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xfffff00f",
+        "0xf00f0ff0"
+      ],
+      "actual_robust_projection_masks": [
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xfffff00f",
+        "0xf00f0ff0"
+      ],
+      "maskwise_inclusion": true
+    },
+    {
+      "width": 2,
+      "transition": 7,
+      "temporal_depth": 12,
+      "universal_prefix": 5,
+      "input_masks": [
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xffff",
+        "0xf0f0000",
+        "0xf0",
+        "0x3000000",
+        "0xc0",
+        "0x3000000"
+      ],
+      "desired_masks": [
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xfffff00f",
+        "0xf00f0ff0",
+        "0xff000000",
+        "0xc0",
+        "0x3000000",
+        "0xc0"
+      ],
+      "actual_robust_projection_masks": [
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xfffff00f",
+        "0xf00f0ff0",
+        "0xff000000",
+        "0xc0",
+        "0x3000000",
+        "0xc0"
+      ],
+      "maskwise_inclusion": true
+    },
+    {
+      "width": 2,
+      "transition": 7,
+      "temporal_depth": 12,
+      "universal_prefix": 7,
+      "input_masks": [
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xffff",
+        "0xf0f0000",
+        "0xf0",
+        "0x3000000"
+      ],
+      "desired_masks": [
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xfffff00f",
+        "0xf00f0ff0",
+        "0xff000000",
+        "0xc0"
+      ],
+      "actual_robust_projection_masks": [
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xfffff00f",
+        "0xf00f0ff0",
+        "0xff000000",
+        "0xc0"
+      ],
+      "maskwise_inclusion": true
+    },
+    {
+      "width": 2,
+      "transition": 9,
+      "temporal_depth": 2,
+      "universal_prefix": 5,
+      "input_masks": [
+        "0xffffffff"
+      ],
+      "desired_masks": [
+        "0xffffffff"
+      ],
+      "actual_robust_projection_masks": [
+        "0xffffffff"
+      ],
+      "maskwise_inclusion": true
+    },
+    {
+      "width": 2,
+      "transition": 9,
+      "temporal_depth": 2,
+      "universal_prefix": 7,
+      "input_masks": [
+        "0xffffffff"
+      ],
+      "desired_masks": [
+        "0xffffffff"
+      ],
+      "actual_robust_projection_masks": [
+        "0xffffffff"
+      ],
+      "maskwise_inclusion": true
+    },
+    {
+      "width": 2,
+      "transition": 9,
+      "temporal_depth": 3,
+      "universal_prefix": 5,
+      "input_masks": [
+        "0xffffffff",
+        "0xffffffff"
+      ],
+      "desired_masks": [
+        "0xffffffff",
+        "0xffffffff"
+      ],
+      "actual_robust_projection_masks": [
+        "0xffffffff",
+        "0xffffffff"
+      ],
+      "maskwise_inclusion": true
+    },
+    {
+      "width": 2,
+      "transition": 9,
+      "temporal_depth": 3,
+      "universal_prefix": 7,
+      "input_masks": [
+        "0xffffffff",
+        "0xffffffff"
+      ],
+      "desired_masks": [
+        "0xffffffff",
+        "0xffffffff"
+      ],
+      "actual_robust_projection_masks": [
+        "0xffffffff",
+        "0xffffffff"
+      ],
+      "maskwise_inclusion": true
+    },
+    {
+      "width": 2,
+      "transition": 9,
+      "temporal_depth": 7,
+      "universal_prefix": 5,
+      "input_masks": [
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xffff0fff"
+      ],
+      "desired_masks": [
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff"
+      ],
+      "actual_robust_projection_masks": [
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff"
+      ],
+      "maskwise_inclusion": true
+    },
+    {
+      "width": 2,
+      "transition": 9,
+      "temporal_depth": 7,
+      "universal_prefix": 7,
+      "input_masks": [
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff"
+      ],
+      "desired_masks": [
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff"
+      ],
+      "actual_robust_projection_masks": [
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff"
+      ],
+      "maskwise_inclusion": true
+    },
+    {
+      "width": 2,
+      "transition": 9,
+      "temporal_depth": 10,
+      "universal_prefix": 5,
+      "input_masks": [
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xffff0fff",
+        "0xff",
+        "0x3000000",
+        "0xc0"
+      ],
+      "desired_masks": [
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xff0ff00f",
+        "0xff0",
+        "0xf000000"
+      ],
+      "actual_robust_projection_masks": [
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xff0ff00f",
+        "0xff0",
+        "0xf000000"
+      ],
+      "maskwise_inclusion": true
+    },
+    {
+      "width": 2,
+      "transition": 9,
+      "temporal_depth": 10,
+      "universal_prefix": 7,
+      "input_masks": [
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xffff0fff",
+        "0xff"
+      ],
+      "desired_masks": [
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xff0ff00f"
+      ],
+      "actual_robust_projection_masks": [
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xff0ff00f"
+      ],
+      "maskwise_inclusion": true
+    },
+    {
+      "width": 2,
+      "transition": 9,
+      "temporal_depth": 12,
+      "universal_prefix": 5,
+      "input_masks": [
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xffff0fff",
+        "0xff",
+        "0x3000000",
+        "0xc0",
+        "0x3000000",
+        "0xc0"
+      ],
+      "desired_masks": [
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xff0ff00f",
+        "0xff0",
+        "0xf000000",
+        "0xc0",
+        "0x3000000"
+      ],
+      "actual_robust_projection_masks": [
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xff0ff00f",
+        "0xff0",
+        "0xf000000",
+        "0xc0",
+        "0x3000000"
+      ],
+      "maskwise_inclusion": true
+    },
+    {
+      "width": 2,
+      "transition": 9,
+      "temporal_depth": 12,
+      "universal_prefix": 7,
+      "input_masks": [
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xffff0fff",
+        "0xff",
+        "0x3000000",
+        "0xc0"
+      ],
+      "desired_masks": [
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xff0ff00f",
+        "0xff0",
+        "0xf000000"
+      ],
+      "actual_robust_projection_masks": [
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xff0ff00f",
+        "0xff0",
+        "0xf000000"
+      ],
+      "maskwise_inclusion": true
+    },
+    {
+      "width": 3,
+      "transition": 0,
+      "temporal_depth": 3,
+      "universal_prefix": 2,
+      "input_masks": [
+        "0xffffffffffffffffffffffffffffffff"
+      ],
+      "desired_masks": [
+        "0xffffffffffffffffffffffffffffffff"
+      ],
+      "actual_robust_projection_masks": [
+        "0xffffffffffffffffffffffffffffffff"
+      ],
+      "maskwise_inclusion": true
+    },
+    {
+      "width": 3,
+      "transition": 0,
+      "temporal_depth": 4,
+      "universal_prefix": 2,
+      "input_masks": [
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff"
+      ],
+      "desired_masks": [
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff"
+      ],
+      "actual_robust_projection_masks": [
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff"
+      ],
+      "maskwise_inclusion": true
+    },
+    {
+      "width": 3,
+      "transition": 0,
+      "temporal_depth": 7,
+      "universal_prefix": 2,
+      "input_masks": [
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffff0ff00fffffffffffffffffffff",
+        "0xf00fffff0fffff0f0000ff0ff00f0ff0",
+        "0xffff0fff"
+      ],
+      "desired_masks": [
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffefffffffff",
+        "0xffffffff0ffff00fffffffffffffffff",
+        "0xf00f0fff0000ff0cfff000000000f000"
+      ],
+      "actual_robust_projection_masks": [
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffefffffffff",
+        "0xffffffff0ffff00fffffffffffffffff",
+        "0xf00f0fff0000ff0cfff000000000f000"
+      ],
+      "maskwise_inclusion": true
+    },
+    {
+      "width": 3,
+      "transition": 0,
+      "temporal_depth": 10,
+      "universal_prefix": 2,
+      "input_masks": [
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffff0ff00fffffffffffffffffffff",
+        "0xf00fffff0fffff0f0000ff0ff00f0ff0",
+        "0xffff0fff",
+        "0xff000000000000000000000000",
+        "0x3000000",
+        "0xc0000000000000000000000000"
+      ],
+      "desired_masks": [
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffefffffffff",
+        "0xffffffff0ffff00fffffffffffffffff",
+        "0xf00f0fff0000ff0cfff000000000f000",
+        "0xf00cff0f0000",
+        "0xff0000000000000000000000000",
+        "0xf000000"
+      ],
+      "actual_robust_projection_masks": [
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffefffffffff",
+        "0xffffffff0ffff00fffffffffffffffff",
+        "0xf00f0fff0000ff0cfff000000000f000",
+        "0xf00cff0f0000",
+        "0xff0000000000000000000000000",
+        "0xf000000"
+      ],
+      "maskwise_inclusion": true
+    },
+    {
+      "width": 3,
+      "transition": 0,
+      "temporal_depth": 12,
+      "universal_prefix": 2,
+      "input_masks": [
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffff0ff00fffffffffffffffffffff",
+        "0xf00fffff0fffff0f0000ff0ff00f0ff0",
+        "0xffff0fff",
+        "0xff000000000000000000000000",
+        "0x3000000",
+        "0xc0000000000000000000000000",
+        "0x3000000",
+        "0xc0000000000000000000000000"
+      ],
+      "desired_masks": [
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffefffffffff",
+        "0xffffffff0ffff00fffffffffffffffff",
+        "0xf00f0fff0000ff0cfff000000000f000",
+        "0xf00cff0f0000",
+        "0xff0000000000000000000000000",
+        "0xf000000",
+        "0xc0000000000000000000000000",
+        "0x3000000"
+      ],
+      "actual_robust_projection_masks": [
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffefffffffff",
+        "0xffffffff0ffff00fffffffffffffffff",
+        "0xf00f0fff0000ff0cfff000000000f000",
+        "0xf00cff0f0000",
+        "0xff0000000000000000000000000",
+        "0xf000000",
+        "0xc0000000000000000000000000",
+        "0x3000000"
+      ],
+      "maskwise_inclusion": true
+    },
+    {
+      "width": 3,
+      "transition": 4,
+      "temporal_depth": 3,
+      "universal_prefix": 5,
+      "input_masks": [
+        "0xffffffffffffffffffffffffffffffff"
+      ],
+      "desired_masks": [
+        "0xffffffffffffffffffffffffffffffff"
+      ],
+      "actual_robust_projection_masks": [
+        "0xffffffffffffffffffffffffffffffff"
+      ],
+      "maskwise_inclusion": true
+    },
+    {
+      "width": 3,
+      "transition": 4,
+      "temporal_depth": 4,
+      "universal_prefix": 5,
+      "input_masks": [
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff"
+      ],
+      "desired_masks": [
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff"
+      ],
+      "actual_robust_projection_masks": [
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff"
+      ],
+      "maskwise_inclusion": true
+    },
+    {
+      "width": 3,
+      "transition": 4,
+      "temporal_depth": 7,
+      "universal_prefix": 5,
+      "input_masks": [
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff"
+      ],
+      "desired_masks": [
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff"
+      ],
+      "actual_robust_projection_masks": [
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff"
+      ],
+      "maskwise_inclusion": true
+    },
+    {
+      "width": 3,
+      "transition": 4,
+      "temporal_depth": 10,
+      "universal_prefix": 5,
+      "input_masks": [
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xf00fffffffffffffffff00000000f00f",
+        "0xfff0000000000000000f00fffff0000",
+        "0xf0000ff0000000000000000000000000"
+      ],
+      "desired_masks": [
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffff0ff00fffffffffffffffffffff",
+        "0xf00fffff0fffff0f0000ff0ff00f0ff0",
+        "0xffff0fff"
+      ],
+      "actual_robust_projection_masks": [
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffff0ff00fffffffffffffffffffff",
+        "0xf00fffff0fffff0f0000ff0ff00f0ff0",
+        "0xffff0fff"
+      ],
+      "maskwise_inclusion": true
+    },
+    {
+      "width": 3,
+      "transition": 4,
+      "temporal_depth": 12,
+      "universal_prefix": 5,
+      "input_masks": [
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xf00fffffffffffffffff00000000f00f",
+        "0xfff0000000000000000f00fffff0000",
+        "0xf0000ff0000000000000000000000000",
+        "0xcf000000",
+        "0xc0000000000000000000000000"
+      ],
+      "desired_masks": [
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffff0ff00fffffffffffffffffffff",
+        "0xf00fffff0fffff0f0000ff0ff00f0ff0",
+        "0xffff0fff",
+        "0xff000000000000000000000000",
+        "0x3000000"
+      ],
+      "actual_robust_projection_masks": [
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffff0ff00fffffffffffffffffffff",
+        "0xf00fffff0fffff0f0000ff0ff00f0ff0",
+        "0xffff0fff",
+        "0xff000000000000000000000000",
+        "0x3000000"
+      ],
+      "maskwise_inclusion": true
+    },
+    {
+      "width": 3,
+      "transition": 5,
+      "temporal_depth": 3,
+      "universal_prefix": 5,
+      "input_masks": [
+        "0xffffffffffffffffffffffffffffffff"
+      ],
+      "desired_masks": [
+        "0xffffffffffffffffffffffffffffffff"
+      ],
+      "actual_robust_projection_masks": [
+        "0xffffffffffffffffffffffffffffffff"
+      ],
+      "maskwise_inclusion": true
+    },
+    {
+      "width": 3,
+      "transition": 5,
+      "temporal_depth": 3,
+      "universal_prefix": 7,
+      "input_masks": [
+        "0xffffffffffffffffffffffffffffffff"
+      ],
+      "desired_masks": [
+        "0xffffffffffffffffffffffffffffffff"
+      ],
+      "actual_robust_projection_masks": [
+        "0xffffffffffffffffffffffffffffffff"
+      ],
+      "maskwise_inclusion": true
+    },
+    {
+      "width": 3,
+      "transition": 5,
+      "temporal_depth": 4,
+      "universal_prefix": 5,
+      "input_masks": [
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff"
+      ],
+      "desired_masks": [
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff"
+      ],
+      "actual_robust_projection_masks": [
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff"
+      ],
+      "maskwise_inclusion": true
+    },
+    {
+      "width": 3,
+      "transition": 5,
+      "temporal_depth": 4,
+      "universal_prefix": 7,
+      "input_masks": [
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff"
+      ],
+      "desired_masks": [
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff"
+      ],
+      "actual_robust_projection_masks": [
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff"
+      ],
+      "maskwise_inclusion": true
+    },
+    {
+      "width": 3,
+      "transition": 5,
+      "temporal_depth": 7,
+      "universal_prefix": 5,
+      "input_masks": [
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff"
+      ],
+      "desired_masks": [
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff"
+      ],
+      "actual_robust_projection_masks": [
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff"
+      ],
+      "maskwise_inclusion": true
+    },
+    {
+      "width": 3,
+      "transition": 5,
+      "temporal_depth": 7,
+      "universal_prefix": 7,
+      "input_masks": [
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff"
+      ],
+      "desired_masks": [
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff"
+      ],
+      "actual_robust_projection_masks": [
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff"
+      ],
+      "maskwise_inclusion": true
+    },
+    {
+      "width": 3,
+      "transition": 5,
+      "temporal_depth": 10,
+      "universal_prefix": 5,
+      "input_masks": [
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffff0ff00fffffffffffffffffffff",
+        "0xf00fffff0fffff0f0000ff0ff00f0ff0",
+        "0xffff0fff"
+      ],
+      "desired_masks": [
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffff0ffff00fffffffffffffffff",
+        "0xf00f0fff0000ff0cfff000000000f000"
+      ],
+      "actual_robust_projection_masks": [
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffff0ffff00fffffffffffffffff",
+        "0xf00f0fff0000ff0cfff000000000f000"
+      ],
+      "maskwise_inclusion": true
+    },
+    {
+      "width": 3,
+      "transition": 5,
+      "temporal_depth": 10,
+      "universal_prefix": 7,
+      "input_masks": [
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffff0ff00fffffffffffffffffffff"
+      ],
+      "desired_masks": [
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff"
+      ],
+      "actual_robust_projection_masks": [
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff"
+      ],
+      "maskwise_inclusion": true
+    },
+    {
+      "width": 3,
+      "transition": 5,
+      "temporal_depth": 12,
+      "universal_prefix": 5,
+      "input_masks": [
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffff0ff00fffffffffffffffffffff",
+        "0xf00fffff0fffff0f0000ff0ff00f0ff0",
+        "0xffff0fff",
+        "0xff000000000000000000000000",
+        "0x3000000"
+      ],
+      "desired_masks": [
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffff0ffff00fffffffffffffffff",
+        "0xf00f0fff0000ff0cfff000000000f000",
+        "0xf00cff0f0000",
+        "0xff0000000000000000000000000"
+      ],
+      "actual_robust_projection_masks": [
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffff0ffff00fffffffffffffffff",
+        "0xf00f0fff0000ff0cfff000000000f000",
+        "0xf00cff0f0000",
+        "0xff0000000000000000000000000"
+      ],
+      "maskwise_inclusion": true
+    },
+    {
+      "width": 3,
+      "transition": 5,
+      "temporal_depth": 12,
+      "universal_prefix": 7,
+      "input_masks": [
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffff0ff00fffffffffffffffffffff",
+        "0xf00fffff0fffff0f0000ff0ff00f0ff0",
+        "0xffff0fff"
+      ],
+      "desired_masks": [
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffff0ffff00fffffffffffffffff",
+        "0xf00f0fff0000ff0cfff000000000f000"
+      ],
+      "actual_robust_projection_masks": [
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffff0ffff00fffffffffffffffff",
+        "0xf00f0fff0000ff0cfff000000000f000"
+      ],
+      "maskwise_inclusion": true
+    },
+    {
+      "width": 3,
+      "transition": 7,
+      "temporal_depth": 3,
+      "universal_prefix": 5,
+      "input_masks": [
+        "0xffffffffffffffffffffffffffffffff"
+      ],
+      "desired_masks": [
+        "0xffffffffffffffffffffffffffffffff"
+      ],
+      "actual_robust_projection_masks": [
+        "0xffffffffffffffffffffffffffffffff"
+      ],
+      "maskwise_inclusion": true
+    },
+    {
+      "width": 3,
+      "transition": 7,
+      "temporal_depth": 3,
+      "universal_prefix": 7,
+      "input_masks": [
+        "0xffffffffffffffffffffffffffffffff"
+      ],
+      "desired_masks": [
+        "0xffffffffffffffffffffffffffffffff"
+      ],
+      "actual_robust_projection_masks": [
+        "0xffffffffffffffffffffffffffffffff"
+      ],
+      "maskwise_inclusion": true
+    },
+    {
+      "width": 3,
+      "transition": 7,
+      "temporal_depth": 4,
+      "universal_prefix": 5,
+      "input_masks": [
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff"
+      ],
+      "desired_masks": [
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff"
+      ],
+      "actual_robust_projection_masks": [
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff"
+      ],
+      "maskwise_inclusion": true
+    },
+    {
+      "width": 3,
+      "transition": 7,
+      "temporal_depth": 4,
+      "universal_prefix": 7,
+      "input_masks": [
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff"
+      ],
+      "desired_masks": [
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff"
+      ],
+      "actual_robust_projection_masks": [
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff"
+      ],
+      "maskwise_inclusion": true
+    },
+    {
+      "width": 3,
+      "transition": 7,
+      "temporal_depth": 7,
+      "universal_prefix": 5,
+      "input_masks": [
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff"
+      ],
+      "desired_masks": [
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff"
+      ],
+      "actual_robust_projection_masks": [
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff"
+      ],
+      "maskwise_inclusion": true
+    },
+    {
+      "width": 3,
+      "transition": 7,
+      "temporal_depth": 7,
+      "universal_prefix": 7,
+      "input_masks": [
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff"
+      ],
+      "desired_masks": [
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff"
+      ],
+      "actual_robust_projection_masks": [
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff"
+      ],
+      "maskwise_inclusion": true
+    },
+    {
+      "width": 3,
+      "transition": 7,
+      "temporal_depth": 10,
+      "universal_prefix": 5,
+      "input_masks": [
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xfffff0f0000ffff0ffff00fffff0fff",
+        "0xf00cffff0f0f00000000000000000000",
+        "0xfff00000"
+      ],
+      "desired_masks": [
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffff0fffffffff",
+        "0xf00fffffffff0fff",
+        "0xfff0000ff000000000000000000"
+      ],
+      "actual_robust_projection_masks": [
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffff0fffffffff",
+        "0xf00fffffffff0fff",
+        "0xfff0000ff000000000000000000"
+      ],
+      "maskwise_inclusion": true
+    },
+    {
+      "width": 3,
+      "transition": 7,
+      "temporal_depth": 10,
+      "universal_prefix": 7,
+      "input_masks": [
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xfffff0f0000ffff0ffff00fffff0fff"
+      ],
+      "desired_masks": [
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffff0fffffffff"
+      ],
+      "actual_robust_projection_masks": [
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffff0fffffffff"
+      ],
+      "maskwise_inclusion": true
+    },
+    {
+      "width": 3,
+      "transition": 7,
+      "temporal_depth": 12,
+      "universal_prefix": 5,
+      "input_masks": [
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xfffff0f0000ffff0ffff00fffff0fff",
+        "0xf00cffff0f0f00000000000000000000",
+        "0xfff00000",
+        "0xf0000000000000000000000000",
+        "0x3000000"
+      ],
+      "desired_masks": [
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffff0fffffffff",
+        "0xf00fffffffff0fff",
+        "0xfff0000ff000000000000000000",
+        "0xf0c0000",
+        "0xf0000000000000000000000000"
+      ],
+      "actual_robust_projection_masks": [
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffff0fffffffff",
+        "0xf00fffffffff0fff",
+        "0xfff0000ff000000000000000000",
+        "0xf0c0000",
+        "0xf0000000000000000000000000"
+      ],
+      "maskwise_inclusion": true
+    },
+    {
+      "width": 3,
+      "transition": 7,
+      "temporal_depth": 12,
+      "universal_prefix": 7,
+      "input_masks": [
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xfffff0f0000ffff0ffff00fffff0fff",
+        "0xf00cffff0f0f00000000000000000000",
+        "0xfff00000"
+      ],
+      "desired_masks": [
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffff0fffffffff",
+        "0xf00fffffffff0fff",
+        "0xfff0000ff000000000000000000"
+      ],
+      "actual_robust_projection_masks": [
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffff0fffffffff",
+        "0xf00fffffffff0fff",
+        "0xfff0000ff000000000000000000"
+      ],
+      "maskwise_inclusion": true
+    },
+    {
+      "width": 3,
+      "transition": 9,
+      "temporal_depth": 3,
+      "universal_prefix": 5,
+      "input_masks": [
+        "0xffffffffffffffffffffffffffffffff"
+      ],
+      "desired_masks": [
+        "0xffffffffffffffffffffffffffffffff"
+      ],
+      "actual_robust_projection_masks": [
+        "0xffffffffffffffffffffffffffffffff"
+      ],
+      "maskwise_inclusion": true
+    },
+    {
+      "width": 3,
+      "transition": 9,
+      "temporal_depth": 3,
+      "universal_prefix": 7,
+      "input_masks": [
+        "0xffffffffffffffffffffffffffffffff"
+      ],
+      "desired_masks": [
+        "0xffffffffffffffffffffffffffffffff"
+      ],
+      "actual_robust_projection_masks": [
+        "0xffffffffffffffffffffffffffffffff"
+      ],
+      "maskwise_inclusion": true
+    },
+    {
+      "width": 3,
+      "transition": 9,
+      "temporal_depth": 4,
+      "universal_prefix": 5,
+      "input_masks": [
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff"
+      ],
+      "desired_masks": [
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff"
+      ],
+      "actual_robust_projection_masks": [
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff"
+      ],
+      "maskwise_inclusion": true
+    },
+    {
+      "width": 3,
+      "transition": 9,
+      "temporal_depth": 4,
+      "universal_prefix": 7,
+      "input_masks": [
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff"
+      ],
+      "desired_masks": [
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff"
+      ],
+      "actual_robust_projection_masks": [
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff"
+      ],
+      "maskwise_inclusion": true
+    },
+    {
+      "width": 3,
+      "transition": 9,
+      "temporal_depth": 7,
+      "universal_prefix": 5,
+      "input_masks": [
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff"
+      ],
+      "desired_masks": [
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff"
+      ],
+      "actual_robust_projection_masks": [
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff"
+      ],
+      "maskwise_inclusion": true
+    },
+    {
+      "width": 3,
+      "transition": 9,
+      "temporal_depth": 7,
+      "universal_prefix": 7,
+      "input_masks": [
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff"
+      ],
+      "desired_masks": [
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff"
+      ],
+      "actual_robust_projection_masks": [
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff"
+      ],
+      "maskwise_inclusion": true
+    },
+    {
+      "width": 3,
+      "transition": 9,
+      "temporal_depth": 10,
+      "universal_prefix": 5,
+      "input_masks": [
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xf00fffffffffffffffff00000000f00f",
+        "0xfff0000000000000000f00fffff0000",
+        "0xf0000ff0000000000000000000000000"
+      ],
+      "desired_masks": [
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffff0ff00fffffffffffffffffffff",
+        "0xf00fffff0fffff0f0000ff0ff00f0ff0",
+        "0xffff0fff"
+      ],
+      "actual_robust_projection_masks": [
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffff0ff00fffffffffffffffffffff",
+        "0xf00fffff0fffff0f0000ff0ff00f0ff0",
+        "0xffff0fff"
+      ],
+      "maskwise_inclusion": true
+    },
+    {
+      "width": 3,
+      "transition": 9,
+      "temporal_depth": 10,
+      "universal_prefix": 7,
+      "input_masks": [
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xf00fffffffffffffffff00000000f00f"
+      ],
+      "desired_masks": [
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffff0ff00fffffffffffffffffffff"
+      ],
+      "actual_robust_projection_masks": [
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffff0ff00fffffffffffffffffffff"
+      ],
+      "maskwise_inclusion": true
+    },
+    {
+      "width": 3,
+      "transition": 9,
+      "temporal_depth": 12,
+      "universal_prefix": 5,
+      "input_masks": [
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xf00fffffffffffffffff00000000f00f",
+        "0xfff0000000000000000f00fffff0000",
+        "0xf0000ff0000000000000000000000000",
+        "0xcf000000",
+        "0xc0000000000000000000000000"
+      ],
+      "desired_masks": [
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffff0ff00fffffffffffffffffffff",
+        "0xf00fffff0fffff0f0000ff0ff00f0ff0",
+        "0xffff0fff",
+        "0xff000000000000000000000000",
+        "0x3000000"
+      ],
+      "actual_robust_projection_masks": [
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffff0ff00fffffffffffffffffffff",
+        "0xf00fffff0fffff0f0000ff0ff00f0ff0",
+        "0xffff0fff",
+        "0xff000000000000000000000000",
+        "0x3000000"
+      ],
+      "maskwise_inclusion": true
+    },
+    {
+      "width": 3,
+      "transition": 9,
+      "temporal_depth": 12,
+      "universal_prefix": 7,
+      "input_masks": [
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xf00fffffffffffffffff00000000f00f",
+        "0xfff0000000000000000f00fffff0000",
+        "0xf0000ff0000000000000000000000000"
+      ],
+      "desired_masks": [
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffff0ff00fffffffffffffffffffff",
+        "0xf00fffff0fffff0f0000ff0ff00f0ff0",
+        "0xffff0fff"
+      ],
+      "actual_robust_projection_masks": [
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffffffffffffffffffffffffffffff",
+        "0xffffff0ff00fffffffffffffffffffff",
+        "0xf00fffff0fffff0f0000ff0ff00f0ff0",
+        "0xffff0fff"
+      ],
+      "maskwise_inclusion": true
+    }
+  ],
+  "DP_budget": {
+    "queries": 0,
+    "layers": 0,
+    "candidate_vectors": 0,
+    "peak_total_pareto_vectors_in_one_layer": 0,
+    "boolean_edges": 248500,
+    "boolean_peak_contexts": 352,
+    "per_query_frontier_cap": 5000
+  },
+  "wall_cap_seconds": 15,
+  "seconds": 0.2691772500111256,
+  "source_sha256": {
+    "regular_message_wave_independent.py": "6d2a05df5653d7151ba8a159cb7fde0b25abd6bce3284856f7d71824f03979aa",
+    "message_channel_dp.py": "f5a2ec734bcaf08362814fdd4cdee31eb08cc3ffe2276f843f8c13c22fa2f403",
+    "regular-message-wave.json": "10ecec6184ca5654fdbe06c421363552cfbe82f2db37a67eb746ef9271e83523"
+  }
+}

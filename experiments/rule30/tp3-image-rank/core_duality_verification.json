@@ -1,0 +1,206 @@
+{
+  "status": "PASS",
+  "scope": "all local inverse/section and boundary-flush cases; written induction supplies arbitrary word length",
+  "inverse_letter_cases": [
+    {
+      "symbol": 0,
+      "input": 0,
+      "output": 0,
+      "section": 0
+    },
+    {
+      "symbol": 0,
+      "input": 1,
+      "output": 7,
+      "section": 0
+    },
+    {
+      "symbol": 0,
+      "input": 2,
+      "output": 6,
+      "section": 1
+    },
+    {
+      "symbol": 0,
+      "input": 3,
+      "output": 5,
+      "section": 1
+    },
+    {
+      "symbol": 0,
+      "input": 4,
+      "output": 4,
+      "section": 2
+    },
+    {
+      "symbol": 0,
+      "input": 5,
+      "output": 3,
+      "section": 2
+    },
+    {
+      "symbol": 0,
+      "input": 6,
+      "output": 2,
+      "section": 2
+    },
+    {
+      "symbol": 0,
+      "input": 7,
+      "output": 1,
+      "section": 2
+    },
+    {
+      "symbol": 1,
+      "input": 0,
+      "output": 1,
+      "section": 0
+    },
+    {
+      "symbol": 1,
+      "input": 1,
+      "output": 6,
+      "section": 0
+    },
+    {
+      "symbol": 1,
+      "input": 2,
+      "output": 7,
+      "section": 1
+    },
+    {
+      "symbol": 1,
+      "input": 3,
+      "output": 4,
+      "section": 1
+    },
+    {
+      "symbol": 1,
+      "input": 4,
+      "output": 5,
+      "section": 2
+    },
+    {
+      "symbol": 1,
+      "input": 5,
+      "output": 2,
+      "section": 2
+    },
+    {
+      "symbol": 1,
+      "input": 6,
+      "output": 3,
+      "section": 2
+    },
+    {
+      "symbol": 1,
+      "input": 7,
+      "output": 0,
+      "section": 2
+    },
+    {
+      "symbol": 2,
+      "input": 0,
+      "output": 3,
+      "section": 0
+    },
+    {
+      "symbol": 2,
+      "input": 1,
+      "output": 6,
+      "section": 0
+    },
+    {
+      "symbol": 2,
+      "input": 2,
+      "output": 5,
+      "section": 1
+    },
+    {
+      "symbol": 2,
+      "input": 3,
+      "output": 4,
+      "section": 1
+    },
+    {
+      "symbol": 2,
+      "input": 4,
+      "output": 7,
+      "section": 2
+    },
+    {
+      "symbol": 2,
+      "input": 5,
+      "output": 2,
+      "section": 2
+    },
+    {
+      "symbol": 2,
+      "input": 6,
+      "output": 1,
+      "section": 2
+    },
+    {
+      "symbol": 2,
+      "input": 7,
+      "output": 0,
+      "section": 2
+    }
+  ],
+  "boundary_cases": [
+    {
+      "input": 0,
+      "suffix": [
+        0,
+        0,
+        2
+      ]
+    },
+    {
+      "input": 1,
+      "suffix": null
+    },
+    {
+      "input": 2,
+      "suffix": null
+    },
+    {
+      "input": 3,
+      "suffix": null
+    },
+    {
+      "input": 4,
+      "suffix": null
+    },
+    {
+      "input": 5,
+      "suffix": null
+    },
+    {
+      "input": 6,
+      "suffix": null
+    },
+    {
+      "input": 7,
+      "suffix": [
+        2,
+        0,
+        2
+      ]
+    }
+  ],
+  "finite_word_controls": 121,
+  "accepted_macro_controls": 31,
+  "negative_controls": [
+    "wrong reversal rejected",
+    "wrong branch prefix rejected",
+    "omitted final pin rejected"
+  ],
+  "checker_sha256": "2651ccae510c812fc0659dc8af454020554f865727bb9e0fa942edd3f94d9322",
+  "dependencies": {
+    "period3_011_zero_tail_dual.py": "6d1e678e3390c6055e899ed1ce5f197b11a48e7524f71a1a12b5c0a8dc25ce84",
+    "period3_active_core.py": "db8c422aeb72cb17f3ed0ccecac49f7f5d9ee1a96d52eac7b1b767f1d61f1e63",
+    "period3_signature.py": "3511960660580cfdf37ac153c0140c3a300e44ca5e7f713a5437b392f3b4cb4f",
+    "period3_survival_automaton.py": "7d77983b2990a55eec056803965ded40b268d4905ed0138ab0faeee512f25a72"
+  }
+}

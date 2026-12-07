@@ -1,0 +1,54 @@
+=== two_scale_general.py R=1 Rp=0
+R=1: 2 of 4 column pairs satisfy the pointwise failure condition
+no closed walk: C' holds at run position 1 for every period
+R=1 Rp=0: 2 failure-ok upper column pairs, 4 lower states, 3 parity bits, lifted graph 128 nodes
+  SCCs 112; no failing walk: C' holds at upper run position 1 for every period when the preceding run has length exactly 0
+exit=0
+=== two_scale_general.py R=2 Rp=0
+R=2: 10 of 16 column pairs satisfy the pointwise failure condition
+no closed walk: C' holds at run position 2 for every period
+R=2 Rp=0: 10 failure-ok upper column pairs, 4 lower states, 4 parity bits, lifted graph 6400 nodes
+  SCCs 6304; no failing walk: C' holds at upper run position 2 for every period when the preceding run has length exactly 0
+exit=0
+=== two_scale_general.py R=3 Rp=0
+R=3: 40 of 64 column pairs satisfy the pointwise failure condition
+C' FAILURE WITNESS (start columns): (2, 5) for every period
+R=3 Rp=0: 40 failure-ok upper column pairs, 4 lower states, 5 parity bits, lifted graph 204800 nodes
+  SCCs 204416; no failing walk: C' holds at upper run position 3 for every period when the preceding run has length exactly 0
+exit=0
+=== two_scale_general.py R=1 Rp=1
+R=1: 2 of 4 column pairs satisfy the pointwise failure condition
+no closed walk: C' holds at run position 1 for every period
+R=1 Rp=1: 2 failure-ok upper column pairs, 16 lower states, 4 parity bits, lifted graph 1024 nodes
+  SCCs 1024; no failing walk: C' holds at upper run position 1 for every period when the preceding run has length exactly 1
+exit=0
+=== two_scale_general.py R=2 Rp=1
+R=2: 10 of 16 column pairs satisfy the pointwise failure condition
+no closed walk: C' holds at run position 2 for every period
+R=2 Rp=1: 10 failure-ok upper column pairs, 16 lower states, 5 parity bits, lifted graph 51200 nodes
+  SCCs 51200; no failing walk: C' holds at upper run position 2 for every period when the preceding run has length exactly 1
+exit=0
+=== two_scale_general.py R=3 Rp=1
+R=3: 40 of 64 column pairs satisfy the pointwise failure condition
+C' FAILURE WITNESS (start columns): (2, 5) for every period
+R=3 Rp=1: 40 failure-ok upper column pairs, 16 lower states, 6 parity bits, lifted graph 1638400 nodes
+  SCCs 1636608; C' FAILURE WALK EXISTS at upper position 3 with lower run length 1: 16 starts, e.g. [((2, 5), (4, 5), 8), ((2, 5), (6, 2), 1), ((4, 2), (4, 5), 8)]
+exit=0
+=== two_scale_general.py R=1 Rp=2
+R=1: 2 of 4 column pairs satisfy the pointwise failure condition
+no closed walk: C' holds at run position 1 for every period
+R=1 Rp=2: 2 failure-ok upper column pairs, 64 lower states, 5 parity bits, lifted graph 8192 nodes
+  SCCs 8192; no failing walk: C' holds at upper run position 1 for every period when the preceding run has length exactly 2
+exit=0
+=== two_scale_general.py R=2 Rp=2
+R=2: 10 of 16 column pairs satisfy the pointwise failure condition
+no closed walk: C' holds at run position 2 for every period
+R=2 Rp=2: 10 failure-ok upper column pairs, 64 lower states, 6 parity bits, lifted graph 409600 nodes
+  SCCs 409600; no failing walk: C' holds at upper run position 2 for every period when the preceding run has length exactly 2
+exit=0
+=== two_scale_general.py R=3 Rp=2
+R=3: 40 of 64 column pairs satisfy the pointwise failure condition
+C' FAILURE WITNESS (start columns): (2, 5) for every period
+R=3 Rp=2: 40 failure-ok upper column pairs, 64 lower states, 7 parity bits, lifted graph 13107200 nodes
+  SCCs 13107200; no failing walk: C' holds at upper run position 3 for every period when the preceding run has length exactly 2
+exit=0

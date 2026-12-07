@@ -1,0 +1,16 @@
+{
+  "status": "not run",
+  "solver_started": false,
+  "solver_result": null,
+  "intended_solver_seconds": 180,
+  "solver_seconds_consumed": 0,
+  "states": 5,
+  "period": 4,
+  "spatial": 14,
+  "gate_and_observation_source": "direct-dfa-lean-path-R30-N5-T4-q14-shared-900.json.gz",
+  "pre_solve_failure": "A seeded all-diagonal composed observation clause already occurred in the old pool, so an assertion requiring a fresh clause failed.",
+  "bookkeeping_fix": "Retain the exact semantic record while allowing an empty fresh-clause list for imported duplicate clauses.",
+  "regression": "direct-dfa-composed-checkpoint-import-regression.json",
+  "restart_decision": "Superseded before restart by the complete predicate allowing any eventual centre period, with only ordinary gate cuts imported.",
+  "scope": "No SAT, UNSAT, or resource-limited solver conclusion was produced by this attempted baseline."
+}

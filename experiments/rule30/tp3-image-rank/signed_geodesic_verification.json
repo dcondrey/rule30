@@ -1,0 +1,135 @@
+{
+  "status": "passed",
+  "scope": "Finite independent controls for a written all-word signed-generator height bound; no mortality or general P3 lower bound.",
+  "proof_source": "experiments/rule30/tp3-image-rank/RESULTS-SIGNED-GEODESIC.md",
+  "inverse_local_edges": 6,
+  "counts": {
+    "signed_words": 1555,
+    "finite_outputs": 818,
+    "nonzero_finite_outputs": 597
+  },
+  "max_height_by_forward_count": {
+    "0": 0,
+    "1": 2,
+    "2": 4,
+    "3": 6,
+    "4": 8
+  },
+  "positive_word_controls": 121,
+  "accepted_macro_controls": 31,
+  "nonzero_macro_height_controls": 26,
+  "macro_growth_witnesses": {
+    "1": {
+      "dual_word": "01",
+      "signature": 7,
+      "next_signature": 50,
+      "distance_before": 2,
+      "distance_after": 3
+    },
+    "2": {
+      "dual_word": "212",
+      "signature": 55,
+      "next_signature": 400,
+      "distance_before": 3,
+      "distance_after": 5
+    }
+  },
+  "sharp_examples": [
+    {
+      "forward_letters": 1,
+      "value": 3,
+      "bit_length": 2
+    },
+    {
+      "forward_letters": 2,
+      "value": 13,
+      "bit_length": 4
+    },
+    {
+      "forward_letters": 3,
+      "value": 51,
+      "bit_length": 6
+    },
+    {
+      "forward_letters": 4,
+      "value": 221,
+      "bit_length": 8
+    },
+    {
+      "forward_letters": 5,
+      "value": 803,
+      "bit_length": 10
+    },
+    {
+      "forward_letters": 6,
+      "value": 3565,
+      "bit_length": 12
+    }
+  ],
+  "exceptional_controls": {
+    "negative_intermediate": {
+      "word": [
+        [
+          -1,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "output": 1
+    },
+    "negative_p": {
+      "word": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          -1,
+          1
+        ]
+      ],
+      "indices": [
+        0,
+        -1,
+        -1
+      ],
+      "output": 1
+    },
+    "negative_q_nonfinite": {
+      "word": [
+        [
+          -1,
+          1
+        ]
+      ],
+      "indices": [
+        -1
+      ]
+    },
+    "zero_macro": [
+      0,
+      3,
+      null
+    ]
+  },
+  "negative_controls": {
+    "strictly_smaller_height_bound_rejected": true,
+    "degree_as_point_bound_rejected": true,
+    "changed_inverse_section_rejected": true
+  },
+  "source_hashes": {
+    "experiments/rule30/tp3-image-rank/RESULTS-SIGNED-GEODESIC.md": "3c39bc809047289466252b2ce20140509a19b8d43c0c102dbd2b6a805090e8b8",
+    "docs/rule30/RESULTS-p3/RESULTS-p3-automaton-group-identification.md": "f8a59ba7ea64cdf59484b583c0433bcc83a49dc59765d4e9bcd58faa6c798248",
+    "experiments/rule30/signature-wall-audit/RESULTS.md": "8d7d10849a97810383232826daf99f413c5bfde810e83f9f7eaf688f3b2e7f55",
+    "experiments/rule30/tp3-image-rank/RESULTS-CORE-DUALITY.md": "151fd30002cf8449ca6e33afcbbffe03491c0ecd2e18510eab2fc1f24e3a86f6",
+    "experiments/rule30/tp3-run-energy/RESULTS.md": "2e00ef75718ad7487bad17537682131562db97e541f130215fdb92bc1df5542c"
+  },
+  "checker_sha256": "0c2d2244b66a84deb3f622b2e50b1178d8aefc54d9eb68cc4de6f3a2039d41f5"
+}

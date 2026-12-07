@@ -1,0 +1,9 @@
+width 10, 1024 seeds, horizon 6000 even-time samples, first 1000 discarded: classes {'linear-like': 984, 'periodic': 40}
+  linear-like: most common (p(8), p(12), p(16), p(20)) profiles -> count: [((10, 15, 23, 31), 805), ((10, 14, 18, 22), 148), ((10, 15, 23, 32), 29), ((18, 31, 44, 56), 2)]
+  periodic: most common (p(8), p(12), p(16), p(20)) profiles -> count: [((2, 2, 2, 2), 28), ((7, 7, 7, 7), 12)]
+  reference: 3n = (24, 36, 48, 60); no-11 maximum F(n+2) = (89, 610, 4181, 28657)
+h_0 to 400000 samples; k-kernel sizes (distinct subsequences h(k^d n + r) compared on their first 3 terms):
+  k = 2: kernel sizes by depth d = 1..6: [2, 4, 8, 16, 32, 64] (q = k^d residues: [2, 4, 8, 16, 32, 64])
+  k = 3: kernel sizes by depth d = 1..6: [3, 9, 27, 81, 243, 729] (q = k^d residues: [3, 9, 27, 81, 243, 729])
+  k = 5: kernel sizes by depth d = 1..5: [5, 25, 125, 625, 3125] (q = k^d residues: [5, 25, 125, 625, 3125])
+  k = 7: kernel sizes by depth d = 1..4: [7, 49, 343, 2401] (q = k^d residues: [7, 49, 343, 2401])

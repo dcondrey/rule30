@@ -1,0 +1,32 @@
+{
+  "status": "kernel_checked",
+  "source": "experiments/rule30/activation-delay-defects/DelayMetric.lean",
+  "source_sha256": "dfd90f0641dc0ef101ffe61a3ad9608406b331d03da038931c2749900eb283d2",
+  "command": "lean experiments/rule30/activation-delay-defects/DelayMetric.lean",
+  "lean_version": "Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "exit_code": 0,
+  "stdout": "'DelayMetric.hamming_delay' depends on axioms: [propext, Quot.sound]\n'DelayMetric.hamming_delay_unordered' depends on axioms: [propext, Quot.sound]\n'DelayMetric.two_endpoints' depends on axioms: [propext, Quot.sound]\n'DelayMetric.two_event_count' depends on axioms: [propext, Quot.sound]\n'DelayMetric.two_transitions' depends on axioms: [propext, Quot.sound]\n",
+  "axioms": {
+    "hamming_delay": [
+      "propext",
+      "Quot.sound"
+    ],
+    "hamming_delay_unordered": [
+      "propext",
+      "Quot.sound"
+    ],
+    "two_endpoints": [
+      "propext",
+      "Quot.sound"
+    ],
+    "two_event_count": [
+      "propext",
+      "Quot.sound"
+    ],
+    "two_transitions": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "scope": "All-length threshold Hamming counts, exact derivative endpoints, two-event counts, and the zero-endpoint transition bound. Rule 30 extraction, the finite-origin interval application, and glue budget are written proofs in RESULTS.md."
+}

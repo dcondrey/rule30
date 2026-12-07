@@ -1,0 +1,342 @@
+{
+  "status": "PASS",
+  "evidence": "written all-length proof with focused finite controls",
+  "scope": "Fixed-source scenario-deletion relation only; no queue mortality or repeat bound",
+  "controls": {
+    "collision_pairs": [
+      {
+        "words": [
+          "12122222",
+          "12222222"
+        ],
+        "tail": 2,
+        "row": 1,
+        "collision_layer": "anchored",
+        "survival_lengths": [
+          3,
+          3
+        ],
+        "rank_before": 7,
+        "rank_after": 6,
+        "different_successor_defects": [
+          [
+            [
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              1,
+              1
+            ],
+            [
+              1,
+              1,
+              1
+            ],
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              1
+            ],
+            [
+              0,
+              1,
+              1
+            ]
+          ],
+          [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              1
+            ],
+            [
+              1,
+              1,
+              1
+            ],
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              1
+            ],
+            [
+              0,
+              1,
+              1
+            ]
+          ]
+        ]
+      },
+      {
+        "words": [
+          "121212222",
+          "122212222"
+        ],
+        "tail": 2,
+        "row": 0,
+        "collision_layer": "boundary",
+        "survival_lengths": [
+          2,
+          1
+        ],
+        "rank_before": 9,
+        "rank_after": 8,
+        "different_successor_defects": [
+          [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              1
+            ],
+            [
+              1,
+              1,
+              1
+            ],
+            [
+              1,
+              0,
+              1
+            ]
+          ],
+          [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              1
+            ],
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              1
+            ],
+            [
+              1,
+              1,
+              1
+            ],
+            [
+              1,
+              0,
+              1
+            ]
+          ]
+        ]
+      },
+      {
+        "words": [
+          "1212221222122",
+          "1221221222122"
+        ],
+        "tail": 3,
+        "row": 0,
+        "collision_layer": "two-ended-1",
+        "survival_lengths": [
+          3,
+          3
+        ],
+        "rank_before": 13,
+        "rank_after": 12,
+        "different_successor_defects": [
+          [
+            [
+              0,
+              1,
+              1
+            ],
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              1,
+              1
+            ],
+            [
+              0,
+              1,
+              1
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              1
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              1,
+              0
+            ],
+            [
+              1,
+              1,
+              0
+            ],
+            [
+              1,
+              0,
+              1
+            ],
+            [
+              0,
+              1,
+              0
+            ]
+          ],
+          [
+            [
+              0,
+              1,
+              1
+            ],
+            [
+              1,
+              1,
+              1
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              1
+            ],
+            [
+              0,
+              1,
+              1
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              1
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              1,
+              0
+            ],
+            [
+              1,
+              1,
+              0
+            ],
+            [
+              1,
+              0,
+              1
+            ],
+            [
+              0,
+              1,
+              0
+            ]
+          ]
+        ]
+      }
+    ],
+    "projected_rank_checks": 30,
+    "retained_queue_growth_checks": 58
+  },
+  "source_sha256": {
+    "experiments/rule30/p1-period2-invariant/RESULTS-HOLONOMY-DEFECT-CLOSURE.md": "1ca9a37e6a73b09f1f074fe74ff99ff00dbceca6b9cdecc858f7899cabc0eda3",
+    "experiments/rule30/p1-period2-invariant/verify_holonomy_rank_scope.py": "28229441197d29777098902bd38b0a015ec581e6be7e44dfba1af089094b6a17",
+    "experiments/rule30/p1-period2-invariant/constant_tail_holonomy_defect_closure.py": "53566b8d0f1646766087ecfe7fc0404611a30c20aad00e01c354cbe6bd22d18d",
+    "experiments/rule30/p1-period2-invariant/constant_tail_scale.py": "ea52cb49ed7e8d43c48b6413ebdbd8ca2646411a334dd0c013208ff7d3f99c00",
+    "experiments/rule30/p1-period2-invariant/dyadic_periodicity_analyzer.py": "09c28d575f8067ddea73bf3591b8669318df6159a1edb36259a91d4c5a73a1d9",
+    "experiments/rule30/p1-period2-invariant/rank_zero_separator.py": "b904f3e2f743a431e1ab9ca00b27cb8aa2efad9507773edd59705ec835aab424"
+  }
+}

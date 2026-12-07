@@ -1,0 +1,5 @@
+Input of run_all.sh and the slope and battery scripts that read the centre column
+
+c_payload.bin: 125,000,106 bytes, the Wolfram Data Repository billion-bit Rule 30 centre column with the first 239 header bytes removed (bits MSB first). sha256 18381b0354f4755aa2c9783c4f54acb83b28438d037c4d021a49141e8bfe9364. It is not stored in the repository (125 MB). run_all.sh names the scratch location it was read from; point it at a re-extracted copy with the same hash.
+Independent check: the first 2^20 bits of the centre column equal the j = 0 line of slopes/slopes.c and ../berzai-review/replication front-free simulation (M = 37 at 2^20, 44 at 2^22, 50 at 2^24 agree between the two routes).
+Not stored: berzai-review/replication/front_30M.bin, front_60M.bin, rec_100k_800k.bin (regenerable, listed in berzai-review/kit/LARGE-FILES.sha256 where applicable) and untried-battery/out/dec/*.bin (regenerable with decim.py).

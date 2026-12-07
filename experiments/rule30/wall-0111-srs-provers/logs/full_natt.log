@@ -1,0 +1,66 @@
+# tool=natt image=akihisayamada/natt:termcomp2025.1 digest=akihisayamada/natt@sha256:4a478987d0412c0cb92104b982b2a68990458c33fd90332d6f372c219b804c3b
+# problem=experiments/rule30/wall-0111-srs-provers/srs/wall0111_rule30.ari sha256=ec036d4be1001fabe99ec59cd7fab257c76f83e19262f18fd1c2991bb421dfb1 timeout=3600 cert=no
+# start=2026-10-07T08:17:54Z
+Input TRS:
+    1: L3(z(z(x))) -> M3(o(c0(z(x))))
+    2: L0(z(z(x))) ->= M0(z(c0(z(x))))
+    3: L0(z(o(x))) ->= M0(o(c0(o(x))))
+    4: L0(o(z(x))) ->= M0(o(c1(z(x))))
+    5: L0(o(o(x))) ->= M0(o(c1(o(x))))
+    6: L1(z(z(x))) ->= M1(o(c0(z(x))))
+    7: L1(z(o(x))) ->= M1(z(c0(o(x))))
+    8: L1(o(z(x))) ->= M1(z(c1(z(x))))
+    9: L1(o(o(x))) ->= M1(z(c1(o(x))))
+    10: L2(z(z(x))) ->= M2(o(c0(z(x))))
+    11: L2(z(o(x))) ->= M2(z(c0(o(x))))
+    12: L2(o(z(x))) ->= M2(z(c1(z(x))))
+    13: L2(o(o(x))) ->= M2(z(c1(o(x))))
+    14: L3(z(o(x))) ->= M3(z(c0(o(x))))
+    15: L3(o(z(x))) ->= M3(z(c1(z(x))))
+    16: L3(o(o(x))) ->= M3(z(c1(o(x))))
+    17: c0(z(z(x))) ->= z(c0(z(x)))
+    18: c0(z(o(x))) ->= o(c0(o(x)))
+    19: c0(z(E(x))) ->= z(r(z(E(x))))
+    20: c0(o(z(x))) ->= o(c1(z(x)))
+    21: c0(o(o(x))) ->= o(c1(o(x)))
+    22: c0(o(E(x))) ->= o(r(o(E(x))))
+    23: c1(z(z(x))) ->= o(c0(z(x)))
+    24: c1(z(o(x))) ->= z(c0(o(x)))
+    25: c1(z(E(x))) ->= o(r(z(E(x))))
+    26: c1(o(z(x))) ->= z(c1(z(x)))
+    27: c1(o(o(x))) ->= z(c1(o(x)))
+    28: c1(o(E(x))) ->= z(r(o(E(x))))
+    29: z(r(x)) ->= r(z(x))
+    30: o(r(x)) ->= r(o(x))
+    31: M0(r(x)) ->= L1(x)
+    32: M1(r(x)) ->= L2(x)
+    33: M2(r(x)) ->= L3(x)
+    34: M3(r(x)) ->= L0(x)
+Number of strict rules: 1
+Direct Order(PosReal,>,Poly) ... failed.
+Freezing ... failed.
+Dependency Pairs:
+   #1: #L0(z(z(x))) ->? #M0(z(c0(z(x))))
+   #2: #L1(z(z(x))) ->? #M1(o(c0(z(x))))
+   #3: #L2(o(o(x))) ->? #M2(z(c1(o(x))))
+   #4: #L1(o(o(x))) ->? #M1(z(c1(o(x))))
+   #5: #L2(z(o(x))) ->? #M2(z(c0(o(x))))
+   #6: #L2(o(z(x))) ->? #M2(z(c1(z(x))))
+   #7: #M0(r(x)) ->? #L1(x)
+   #8: #L3(z(o(x))) ->? #M3(z(c0(o(x))))
+   #9: #L1(z(o(x))) ->? #M1(z(c0(o(x))))
+   #10: #L2(z(z(x))) ->? #M2(o(c0(z(x))))
+   #11: #M2(r(x)) ->? #L3(x)
+   #12: #L0(o(o(x))) ->? #M0(o(c1(o(x))))
+   #13: #M3(r(x)) ->? #L0(x)
+   #14: #M1(r(x)) ->? #L2(x)
+   #15: #L3(o(o(x))) ->? #M3(z(c1(o(x))))
+   #16: #L0(z(o(x))) ->? #M0(o(c0(o(x))))
+   #17: #L3(z(z(x))) -> #M3(o(c0(z(x))))
+   #18: #L1(o(z(x))) ->? #M1(z(c1(z(x))))
+   #19: #L3(o(z(x))) ->? #M3(z(c1(z(x))))
+   #20: #L0(o(z(x))) ->? #M0(o(c1(z(x))))
+Number of SCCs: 1, DPs: 20, edges: 32
+	SCC { #1..20 }
+Removing DPs: Order(PosReal,>,Sum)... Order(PosReal,>,Max)... QLPOpS... Order(PosReal,>,MaxSum)... QWPOpS(PosReal,>,MaxSum)... Order(PosReal,>,Sum-Sum; PosReal,≥,Sum-Sum)..../run_prover.sh: line 29: experiments/rule30/wall-0111-srs-provers/srs: Is a directory
+# note: runner script was edited while this run was in flight; its trailer failed (line above). The run reached the runner's 3660 s client timeout at about 2026-10-07T09:19Z with no verdict; container natt-a0360 removed by hand at 2026-10-07T09:24:07Z.

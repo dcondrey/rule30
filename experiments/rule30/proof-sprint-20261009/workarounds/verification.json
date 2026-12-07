@@ -1,0 +1,147 @@
+{
+  "schema": "rule30.period4.workarounds-verification.v1",
+  "origin": {
+    "RUP": [
+      {
+        "word": "0001",
+        "horizon": 7,
+        "added_RUP_clauses": 1,
+        "deletions": 0,
+        "empty_clause_checked": true
+      },
+      {
+        "word": "0001",
+        "horizon": 8,
+        "added_RUP_clauses": 1,
+        "deletions": 0,
+        "empty_clause_checked": true
+      },
+      {
+        "word": "0011",
+        "horizon": 9,
+        "added_RUP_clauses": 1,
+        "deletions": 0,
+        "empty_clause_checked": true
+      },
+      {
+        "word": "0011",
+        "horizon": 10,
+        "added_RUP_clauses": 1,
+        "deletions": 0,
+        "empty_clause_checked": true
+      },
+      {
+        "word": "0111",
+        "horizon": 8,
+        "added_RUP_clauses": 1,
+        "deletions": 0,
+        "empty_clause_checked": true
+      },
+      {
+        "word": "0111",
+        "horizon": 9,
+        "added_RUP_clauses": 1,
+        "deletions": 0,
+        "empty_clause_checked": true
+      }
+    ],
+    "negative_controls": [
+      {
+        "control": "onset disjunction removed",
+        "rejected": true
+      },
+      {
+        "control": "empty clause removed",
+        "rejected": true
+      },
+      {
+        "control": "onset disjunction removed",
+        "rejected": true
+      },
+      {
+        "control": "empty clause removed",
+        "rejected": true
+      },
+      {
+        "control": "onset disjunction removed",
+        "rejected": true
+      },
+      {
+        "control": "empty clause removed",
+        "rejected": true
+      },
+      {
+        "control": "onset disjunction removed",
+        "rejected": true
+      },
+      {
+        "control": "empty clause removed",
+        "rejected": true
+      },
+      {
+        "control": "onset disjunction removed",
+        "rejected": true
+      },
+      {
+        "control": "empty clause removed",
+        "rejected": true
+      },
+      {
+        "control": "onset disjunction removed",
+        "rejected": true
+      },
+      {
+        "control": "empty clause removed",
+        "rejected": true
+      }
+    ]
+  },
+  "returns": {
+    "edges": 384,
+    "collision_verified": true,
+    "actual_origin_collision": true
+  },
+  "abstraction": {
+    "independent_Kosaraju": [
+      {
+        "height": 1,
+        "states": 16,
+        "J_fixed_sccs": 0
+      },
+      {
+        "height": 2,
+        "states": 400,
+        "J_fixed_sccs": 0
+      },
+      {
+        "height": 3,
+        "states": 6400,
+        "J_fixed_sccs": 0
+      },
+      {
+        "height": 4,
+        "states": 102400,
+        "J_fixed_sccs": 0
+      }
+    ],
+    "height_five_witness": true,
+    "refinement_separates_witness": true
+  },
+  "actual_cascade": {
+    "certified_runs": 43,
+    "actual_transitions": 2752,
+    "pointwise_failure_ok_cuts": 817,
+    "full_origin_checked": true
+  },
+  "verified": true,
+  "scope": "Independent finite checks and RUP replay; no all-onset exclusion or all-height induction.",
+  "source_sha256": {
+    "experiments/rule30/proof-sprint-20261009/workarounds/abstraction.py": "beaaf259ecaeda011351b6710f9181848a3123dc9ff7e7c34f476fc46386511b",
+    "experiments/rule30/proof-sprint-20261009/workarounds/actual_cascade.py": "38e28a940eef6c6a6b2412a78c8191e5c0e639f5240215b9132b2963669ec39c",
+    "experiments/rule30/proof-sprint-20261009/workarounds/core.py": "6ce7f4e5683e2396fc29e8738d017897548055dac0ab63c8fca4aab02d64aff2",
+    "experiments/rule30/proof-sprint-20261009/workarounds/origins.py": "5ec30f6b493630dae34341229a23b6b7566156883c96435c71a6ebad356e8c1a",
+    "experiments/rule30/proof-sprint-20261009/workarounds/returns.py": "80ad3f92fc441e0a914b40b2bbbfcaa439b62205b282c9e852de844ef875266f",
+    "experiments/rule30/proof-sprint-20261009/workarounds/verify.py": "ea3d34a20ae2cc19391693cfdbcd85f9ccbd3f5a640bdcac98231ca2bf12d627",
+    "experiments/rule30/long-zero-basin-entry/verify_entry.py": "f4d0387954bbe3ef83f05041253cf743f2670de2d62e8e3fb78ef801881beab6"
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "artifacts": {
+    "RESULTS.md": "7ece7f4e6b1c0ae61b6d2e8ece2108552e42a7dcd5aead88735d4613aaf007af",
+    "build_certificate.py": "d5537c156c9a7299eb5dd952c36f8e01c331c265ad44929ff527e8f1093e52cb",
+    "certificate.json": "bffceefe02ffa282104118d4fa7eb5da3fb4233ffba3d7526d3e707806457c75",
+    "verify_certificate.py": "0f8f0121ce4c1ccc1d3335bfa10474f5d2301d16c80d585c841339a542d56310"
+  },
+  "graphs": [
+    {
+      "constant_zero_cycle": true,
+      "construction_power_checked": 19,
+      "edges": 98,
+      "inequalities_checked": 64,
+      "lag": 1,
+      "maximum_exact_weighted_ratio": "18053151/12955346",
+      "maximum_weight_bits": 28,
+      "minimum_integer_margin": 7,
+      "states": 64
+    },
+    {
+      "constant_zero_cycle": true,
+      "construction_power_checked": 490,
+      "edges": 392,
+      "inequalities_checked": 256,
+      "lag": 2,
+      "maximum_exact_weighted_ratio": "192773526807592707596141198162472945223703765693478902242244036751751712820207926077123969251115930254800045405066531779603434171290817542651865154639966003239813557611572136257820859976110/137695801046037568142661766642466566883319488688450680275214244280089834501176488177682444556372185393894949970431546321316875805836364314449657123952619358379028058527236526420029817456237",
+      "maximum_weight_bits": 627,
+      "minimum_integer_margin": 7,
+      "states": 256
+    }
+  ],
+  "inverse_pair_maps": [
+    [
+      0,
+      2,
+      3,
+      3
+    ],
+    [
+      2,
+      0,
+      1,
+      1
+    ]
+  ],
+  "negative_controls": [
+    {
+      "corrupted_edge_rejected": true,
+      "lag": 1,
+      "unit_weights_rejected": true,
+      "wrong_rule_150_rejected": true
+    },
+    {
+      "corrupted_edge_rejected": true,
+      "lag": 2,
+      "unit_weights_rejected": true,
+      "wrong_rule_150_rejected": true
+    }
+  ],
+  "periodic_two_step_return_controls": 16,
+  "productive_triple_transitions": [
+    [
+      [
+        0,
+        1,
+        2
+      ],
+      1,
+      [
+        0,
+        1,
+        2
+      ]
+    ],
+    [
+      [
+        0,
+        2,
+        3
+      ],
+      0,
+      [
+        0,
+        1,
+        2
+      ]
+    ]
+  ],
+  "proof_scope": {
+    "certificate": "Every independently reconstructed graph row satisfies the exact positive-weight inequality 5 A v < 7 v. This certifies all-length path-count bounds for these two finite graphs.",
+    "inverse_graphs": "The complete finite inverse graphs supply the pair-core and eventual-one triple language used by the written fiber argument.",
+    "measure_reduction": "The tail-event partition, entropy mixture and invariant-law reduction are written proofs, not consequences of bounded trajectory measurements.",
+    "periodic_controls": "Sixteen finite periodic examples check that the two-step return language is nonempty; no general return classification follows from them.",
+    "singleton": "No entropy lower bound for an actual singleton empirical accumulation law is proved by this verifier."
+  },
+  "rule90_inverse_rank_control": true,
+  "status": "passed"
+}

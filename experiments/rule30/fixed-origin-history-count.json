@@ -1,0 +1,325 @@
+{
+  "passed": true,
+  "domain": "All legal Z-frontiers of each EXACT initial length 1..7",
+  "candidate_definition": "Original starts surviving every chronological tape guard",
+  "seed_reachability_claimed": false,
+  "legal_starts_checked": 10922,
+  "attempted_updates_independently_cross_checked": 21576,
+  "by_length": [
+    {
+      "initial_length": 1,
+      "legal_starts": 2,
+      "maximum_lifetime": 2,
+      "repeat_edges": 0,
+      "plateau_repeat_edges": []
+    },
+    {
+      "initial_length": 2,
+      "legal_starts": 8,
+      "maximum_lifetime": 1,
+      "repeat_edges": 0,
+      "plateau_repeat_edges": []
+    },
+    {
+      "initial_length": 3,
+      "legal_starts": 32,
+      "maximum_lifetime": 3,
+      "repeat_edges": 1,
+      "plateau_repeat_edges": [
+        {
+          "before": "0",
+          "after": "00",
+          "count": 8
+        }
+      ]
+    },
+    {
+      "initial_length": 4,
+      "legal_starts": 128,
+      "maximum_lifetime": 3,
+      "repeat_edges": 1,
+      "plateau_repeat_edges": [
+        {
+          "before": "1",
+          "after": "11",
+          "count": 24
+        }
+      ]
+    },
+    {
+      "initial_length": 5,
+      "legal_starts": 512,
+      "maximum_lifetime": 7,
+      "repeat_edges": 3,
+      "plateau_repeat_edges": [
+        {
+          "before": "001010",
+          "after": "0010100",
+          "count": 6
+        }
+      ]
+    },
+    {
+      "initial_length": 6,
+      "legal_starts": 2048,
+      "maximum_lifetime": 7,
+      "repeat_edges": 8,
+      "plateau_repeat_edges": [
+        {
+          "before": "101",
+          "after": "1011",
+          "count": 36
+        },
+        {
+          "before": "1011",
+          "after": "10111",
+          "count": 36
+        },
+        {
+          "before": "01010",
+          "after": "010100",
+          "count": 36
+        },
+        {
+          "before": "101110",
+          "after": "1011100",
+          "count": 36
+        }
+      ]
+    },
+    {
+      "initial_length": 7,
+      "legal_starts": 8192,
+      "maximum_lifetime": 10,
+      "repeat_edges": 13,
+      "plateau_repeat_edges": [
+        {
+          "before": "0001",
+          "after": "00011",
+          "count": 60
+        },
+        {
+          "before": "0101",
+          "after": "01011",
+          "count": 36
+        },
+        {
+          "before": "1010",
+          "after": "10100",
+          "count": 36
+        },
+        {
+          "before": "01110",
+          "after": "011100",
+          "count": 108
+        },
+        {
+          "before": "000110101",
+          "after": "0001101011",
+          "count": 60
+        }
+      ]
+    }
+  ],
+  "minimal_repeat_plateau": {
+    "initial_length": 3,
+    "before": "0",
+    "after": "00",
+    "count_before": 8,
+    "count_after": 8,
+    "initial_states": [
+      "201",
+      "211",
+      "220",
+      "221",
+      "230",
+      "231",
+      "302",
+      "312"
+    ],
+    "sector_counts_before_and_after": {
+      "0": 6,
+      "1": 2
+    },
+    "two_update_replays": {
+      "201": [
+        [
+          "201",
+          0,
+          "2103"
+        ],
+        [
+          "2103",
+          0,
+          "21303"
+        ]
+      ],
+      "211": [
+        [
+          "211",
+          0,
+          "2103"
+        ],
+        [
+          "2103",
+          0,
+          "21303"
+        ]
+      ],
+      "220": [
+        [
+          "220",
+          0,
+          "2103"
+        ],
+        [
+          "2103",
+          0,
+          "21303"
+        ]
+      ],
+      "221": [
+        [
+          "221",
+          0,
+          "2103"
+        ],
+        [
+          "2103",
+          0,
+          "21303"
+        ]
+      ],
+      "230": [
+        [
+          "230",
+          0,
+          "2103"
+        ],
+        [
+          "2103",
+          0,
+          "21303"
+        ]
+      ],
+      "231": [
+        [
+          "231",
+          0,
+          "2103"
+        ],
+        [
+          "2103",
+          0,
+          "21303"
+        ]
+      ],
+      "302": [
+        [
+          "302",
+          0,
+          "3203"
+        ],
+        [
+          "3203",
+          0,
+          "30303"
+        ]
+      ],
+      "312": [
+        [
+          "312",
+          0,
+          "3203"
+        ],
+        [
+          "3203",
+          0,
+          "30303"
+        ]
+      ]
+    }
+  },
+  "two_repeat_plateau": {
+    "initial_length": 6,
+    "tapes": [
+      "101",
+      "1011",
+      "10111"
+    ],
+    "counts": [
+      36,
+      36,
+      36
+    ],
+    "initial_states": [
+      "200110",
+      "200112",
+      "200120",
+      "200121",
+      "200122",
+      "200123",
+      "202010",
+      "202012",
+      "202020",
+      "202021",
+      "202022",
+      "202023",
+      "202110",
+      "202112",
+      "202120",
+      "202121",
+      "202122",
+      "202123",
+      "210110",
+      "210112",
+      "210120",
+      "210121",
+      "210122",
+      "210123",
+      "212010",
+      "212012",
+      "212020",
+      "212021",
+      "212022",
+      "212023",
+      "212110",
+      "212112",
+      "212120",
+      "212121",
+      "212122",
+      "212123"
+    ],
+    "example_replay": [
+      [
+        "200110",
+        1,
+        "2132132"
+      ],
+      [
+        "2132132",
+        0,
+        "21210303"
+      ],
+      [
+        "21210303",
+        1,
+        "213221032"
+      ],
+      [
+        "213221032",
+        1,
+        "2121213032"
+      ],
+      [
+        "2121213032",
+        1,
+        "21320303032"
+      ]
+    ]
+  },
+  "source_sha256": {
+    "fixed_origin_history_count.py": "23bfeab07901101c5d11a30e600d766c8b9d82bedfb8aaca364c45d00004e399",
+    "cert33.py": "fc723bdceb17641934264d158c49952d89400e207312a11d9ab4007e63e4637f"
+  }
+}

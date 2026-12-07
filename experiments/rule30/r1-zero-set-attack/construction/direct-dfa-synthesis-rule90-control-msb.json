@@ -1,0 +1,82 @@
+{
+  "evidence": "U+C",
+  "rule": 90,
+  "period": 2,
+  "spatial": 1,
+  "core_states": 5,
+  "bound_mode": "msb",
+  "canonical_state_numbering": true,
+  "sat": true,
+  "variables": 3311,
+  "clauses": 37332,
+  "aperiodicity_witness": {
+    "coarse_time": 618970019642690137449562111,
+    "phase": 1,
+    "actual_times": [
+      1237940039285380274899124223,
+      1237940039285380274899128063
+    ],
+    "automatic_state_bound": 5,
+    "bound_automaton": "MSB",
+    "onset_bound": 32,
+    "period_bound": 1920,
+    "witness_bits": 111
+  },
+  "actual_time_formula_values": [
+    1,
+    0
+  ],
+  "exact_core_model_reproduced": true,
+  "exact_gate_states": 113,
+  "reversed_subsequence_machines": [
+    {
+      "delta": [
+        [
+          0,
+          0
+        ]
+      ],
+      "output": [
+        0
+      ],
+      "exact_test": {
+        "eventually_periodic": true,
+        "H": 2,
+        "P": 2,
+        "witness": null,
+        "product_states": 5
+      },
+      "formula_checks": 4096
+    },
+    {
+      "delta": [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "output": [
+        1,
+        1,
+        0
+      ],
+      "exact_test": {
+        "eventually_periodic": false,
+        "H": 8,
+        "P": 48,
+        "witness": 79,
+        "product_states": 31,
+        "witness_digits": 7
+      },
+      "formula_checks": 4096
+    }
+  ]
+}

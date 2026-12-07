@@ -1,0 +1,50 @@
+{
+  "threshold": 6.466951087240516,
+  "gumbel_expected_max": 6.4378980788680416,
+  "ks_critical_alpha_0_05": 6.0821048987994284e-05,
+  "lags": 500000000,
+  "rule30": {
+    "max_z": 6.028582308004925,
+    "argmax_lag": 373859558,
+    "min_z": -6.145640522494685,
+    "argmin_lag": 464684387,
+    "max_abs_z": 6.145640522494685,
+    "n_lags_at_or_above_threshold": 0,
+    "frac_abs_z_gt_1_96": 0.049988894,
+    "frac_abs_z_gt_2_58": 0.009884108,
+    "ks_vs_normal": 4.01515431460997e-05
+  },
+  "nulls": [
+    {
+      "max_abs_z": 6.399739774444448,
+      "n_over": 0,
+      "ks": 2.8801685525658982e-05
+    },
+    {
+      "max_abs_z": 5.898734762905898,
+      "n_over": 0,
+      "ks": 3.095041079831384e-05
+    },
+    {
+      "max_abs_z": 6.046217843942517,
+      "n_over": 0,
+      "ks": 4.263575425184074e-05
+    }
+  ],
+  "null_max_abs_z_band": [
+    5.898734762905898,
+    6.399739774444448
+  ],
+  "rule30_below_every_null": false,
+  "power_control": {
+    "stream": "ac_boundary",
+    "planted_period": 499999993,
+    "max_z": 9.242608034858923,
+    "argmax_lag": 499999993,
+    "argmax_is_planted_lag": true,
+    "n_over": 1,
+    "fires": true
+  },
+  "exact_integer_at_every_lag": true,
+  "verdict": "NO DISTINGUISHER"
+}

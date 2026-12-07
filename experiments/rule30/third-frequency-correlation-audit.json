@@ -1,0 +1,151 @@
+{
+  "status": "PASS",
+  "words_checked": 2046,
+  "maximum_word_length": 10,
+  "translation_scales_m": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "exact_energy_identities_and_inequalities": 8184,
+  "diagonal_upper_bound_equality_words": 176,
+  "controls": [
+    {
+      "name": "constant_minus_one",
+      "N": 96,
+      "lag": 3,
+      "ordinary_mean": -1.0,
+      "fourier_eisenstein_pair": [
+        0,
+        0
+      ],
+      "twice_filtered_correlation": 0
+    },
+    {
+      "name": "period_three_minus_plus_plus",
+      "N": 96,
+      "lag": 3,
+      "ordinary_mean": 0.3333333333333333,
+      "fourier_eisenstein_pair": [
+        -64,
+        0
+      ],
+      "twice_filtered_correlation": 744
+    },
+    {
+      "name": "alternating",
+      "N": 96,
+      "lag": 12,
+      "ordinary_mean": 0.0,
+      "fourier_eisenstein_pair": [
+        0,
+        0
+      ],
+      "twice_filtered_correlation": 672
+    },
+    {
+      "name": "rule90_singleton_center",
+      "N": 96,
+      "lag": 3,
+      "ordinary_mean": 0.9791666666666666,
+      "fourier_eisenstein_pair": [
+        -2,
+        0
+      ],
+      "twice_filtered_correlation": 0
+    },
+    {
+      "name": "constant_minus_one",
+      "N": 384,
+      "lag": 3,
+      "ordinary_mean": -1.0,
+      "fourier_eisenstein_pair": [
+        0,
+        0
+      ],
+      "twice_filtered_correlation": 0
+    },
+    {
+      "name": "period_three_minus_plus_plus",
+      "N": 384,
+      "lag": 3,
+      "ordinary_mean": 0.3333333333333333,
+      "fourier_eisenstein_pair": [
+        -256,
+        0
+      ],
+      "twice_filtered_correlation": 3048
+    },
+    {
+      "name": "alternating",
+      "N": 384,
+      "lag": 12,
+      "ordinary_mean": 0.0,
+      "fourier_eisenstein_pair": [
+        0,
+        0
+      ],
+      "twice_filtered_correlation": 2976
+    },
+    {
+      "name": "rule90_singleton_center",
+      "N": 384,
+      "lag": 3,
+      "ordinary_mean": 0.9947916666666666,
+      "fourier_eisenstein_pair": [
+        -2,
+        0
+      ],
+      "twice_filtered_correlation": 0
+    }
+  ],
+  "aggregate_periodic_control": {
+    "center_bit_period": "111000000",
+    "center_one_density": "1/3",
+    "fourier_sum_over_one_period": [
+      0,
+      0
+    ],
+    "anchor_residue_cycle_modulo_9": [
+      0,
+      3,
+      6
+    ],
+    "aggregate_checks": [
+      {
+        "m": 3,
+        "cyclic_diagonal_numerator": 16,
+        "twice_cyclic_aggregate_numerator": -48,
+        "normalizing_period": 9
+      },
+      {
+        "m": 6,
+        "cyclic_diagonal_numerator": 16,
+        "twice_cyclic_aggregate_numerator": -96,
+        "normalizing_period": 9
+      },
+      {
+        "m": 9,
+        "cyclic_diagonal_numerator": 16,
+        "twice_cyclic_aggregate_numerator": -144,
+        "normalizing_period": 9
+      },
+      {
+        "m": 12,
+        "cyclic_diagonal_numerator": 16,
+        "twice_cyclic_aggregate_numerator": -192,
+        "normalizing_period": 9
+      }
+    ],
+    "pointwise_failing_lag": 63,
+    "pointwise_filtered_correlation_limit": "16/9",
+    "scope": "Aggregate hypothesis permits this periodic biased control; pointwise hypothesis does not."
+  },
+  "translation_offsets": "4^j-1+r, 0<=j<m, r=0,1,2",
+  "correlation_definition": "C_N(h)=sum_(0<=t<N-h) s_t*s_(t+h), zero if h>=N",
+  "filtered_correlation_definition": "K_N(h)=3*C_N(h)-C_N(h-1)-C_N(h+1)-(C_N(h-2)+C_N(h+2))/2",
+  "exact_inequality": "9*m^2*|S_N|^2 <= (N+4^(m-1)+1)*(m*(3*N-2*C_N(1)-C_N(2))+2*sum_(i<j)K_N(4^j-4^i))",
+  "script_sha256": "a23740f379f82519f1cb24acf4166a8f8fc85e1d34f072f6d2e57dfd7808d8ba",
+  "scope": "Finite proof controls; no actual-seed filtered-correlation bound or enlarged data scan."
+}

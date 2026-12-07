@@ -1,0 +1,81 @@
+{
+ "date": "2026-09-29",
+ "status": "pass",
+ "checks": {
+  "triangular": {
+   "A": true,
+   "A^-1": true,
+   "B": true,
+   "B^-1": true,
+   "C": true,
+   "C^-1": true,
+   "D": true,
+   "D^-1": true
+  },
+  "orders": [
+   {
+    "depth": 1,
+    "A": 2,
+    "B": 4,
+    "D": 2
+   },
+   {
+    "depth": 2,
+    "A": 4,
+    "B": 8,
+    "D": 8
+   },
+   {
+    "depth": 3,
+    "A": 8,
+    "B": 32,
+    "D": 16
+   },
+   {
+    "depth": 4,
+    "A": 32,
+    "B": 64,
+    "D": 32
+   },
+   {
+    "depth": 5,
+    "A": 64,
+    "B": 64,
+    "D": 64
+   },
+   {
+    "depth": 6,
+    "A": 64,
+    "B": 256,
+    "D": 128
+   },
+   {
+    "depth": 7,
+    "A": 256,
+    "B": 512,
+    "D": 256
+   }
+  ],
+  "frontier_columns": 2730,
+  "zero_continuation_mismatches": 0,
+  "seam34_period_depth5": {
+   "order_D": 64,
+   "order_A": 64,
+   "ok": true
+  },
+  "controls": {
+   "pair_3cycle_not_unitriangular": true,
+   "pair_3cycle_order_not_2power": true,
+   "birth_3t_breaks_zero_continuation": true,
+   "reversed_letter_order_breaks_columns": true,
+   "tampered_order_detected": true
+  }
+ },
+ "sha256": {
+  "RESULTS.md": "4f4666b35d2c8ac2f6f10a9615047ba391d5909c9cf7a0f7e502fc77a41b3fdd",
+  "combination_checks.json": "4ab59894c0e700098c0a11c861d0d67ceab99edb6ffe2c4aafd0cd2a84687655",
+  "build_combination.py": "914ae14d96423bb77ce667bca35f94022e9ab676c3502d92dc9b671913df4ad9",
+  "verify_combination.py": "a7f2bc1334416d3a167c4e8a70f0319b363f6de14916dbf98f77cd917844985c",
+  "SCOPE.md": "e6ea02736bcc32845ed5ab8dac41e76c3f504e0158c955adc5fb2f928461d6d3"
+ }
+}

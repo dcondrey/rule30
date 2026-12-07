@@ -1,0 +1,38 @@
+{
+ "status": "PASS",
+ "checks": {
+  "macro_inversion": {
+   "011": "reproduced",
+   "001_blocks": [
+    4,
+    6,
+    3,
+    5
+   ],
+   "001_prefixes": [
+    "222",
+    "212",
+    "221",
+    "212"
+   ]
+  },
+  "blocks_distinct": true,
+  "sigma_absorption": true,
+  "witnesses_rechecked": 16,
+  "census_rechecked_through_length": 12,
+  "controls": {
+   "prefix_222_replaced_by_220": "failed as required",
+   "011_prefix_on_001_block_4": "failed as required",
+   "witness_gain_tampered": "failed as required",
+   "blocks_swapped_census": "failed as required"
+  }
+ },
+ "sha256": {
+  "RESULTS.md": "d79ba56d172de3997d71839c77d82150d659643421e69b132a10cfb46d2cd746",
+  "dual-certificate.json": "06d9c95a23abd302a9192cdd9830d23cdbbcdc5c381c56c0c29208f3d432efd5",
+  "residual-certificate.json": "5ad5daee6c7e35c0b4d02a1677d099acef7e7e9914809d4583f94babc9e63c09",
+  "tp3_001_dual.py": "fade9846bbb3dee62f47a8fb862940f90e7ada159370998970f5f13bdb879a00",
+  "residual_001.py": "681fc9c19945b5d84d01761036e310d9937b56f7eedd9acb6ed24940ac35cda2",
+  "SCOPE.md": "96cdb1f22a925b0385b49ed4bad8fca4a2689f792989957d97b7748e8396012a"
+ }
+}

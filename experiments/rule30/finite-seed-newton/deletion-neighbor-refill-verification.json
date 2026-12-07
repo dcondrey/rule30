@@ -1,0 +1,135 @@
+{
+  "substance": "certified finite computation; cylinder and increment theorem proved separately",
+  "base": 74890,
+  "original": 81034,
+  "peeled": 78986,
+  "removed_bit": 11,
+  "created_neighbor_bit": 12,
+  "unit_table": [
+    1,
+    1,
+    1,
+    0
+  ],
+  "world_states": [
+    [
+      [
+        0,
+        "81034"
+      ],
+      [
+        1,
+        "9550"
+      ]
+    ],
+    [
+      [
+        0,
+        "78986"
+      ],
+      [
+        1,
+        "9370"
+      ]
+    ],
+    [
+      [
+        0,
+        "76938"
+      ],
+      [
+        1,
+        "10222"
+      ]
+    ],
+    [
+      [
+        0,
+        "74890"
+      ],
+      [
+        2,
+        "76"
+      ]
+    ]
+  ],
+  "neighbors_before": [
+    1,
+    3,
+    7
+  ],
+  "neighbors_after": [
+    1,
+    3,
+    7,
+    12
+  ],
+  "new_neighbors": [
+    12
+  ],
+  "lost_neighbors": [],
+  "edge_increment_at_created_bit": 1,
+  "neighbor_count_increment": 1,
+  "initial_ones_before": 8,
+  "initial_ones_after": 7,
+  "common_initial_guard": 38,
+  "histories": [
+    {
+      "seed": 81034,
+      "first_game_exit": 6,
+      "physical_stop": {
+        "seed": "81034",
+        "stop_kind": "cap",
+        "stop": 6,
+        "explicit_stop_width": 14,
+        "initial_guard": 38,
+        "forced_initial_ones": 8,
+        "units_through_stop": 1,
+        "unit_indices": [
+          0
+        ],
+        "charge_inequality": true,
+        "final_first_difference": 4
+      },
+      "unit_sources": [
+        0
+      ],
+      "debt_record": [
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "seed": 78986,
+      "first_game_exit": 3,
+      "physical_stop": {
+        "seed": "78986",
+        "stop_kind": "cap",
+        "stop": 3,
+        "explicit_stop_width": 21,
+        "initial_guard": 33,
+        "forced_initial_ones": 7,
+        "units_through_stop": 1,
+        "unit_indices": [
+          0
+        ],
+        "charge_inequality": true,
+        "final_first_difference": 11
+      },
+      "unit_sources": [
+        0
+      ],
+      "debt_record": [
+        0,
+        1,
+        1,
+        1
+      ]
+    }
+  ]
+}

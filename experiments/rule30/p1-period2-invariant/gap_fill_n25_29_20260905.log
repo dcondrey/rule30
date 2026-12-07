@@ -1,0 +1,631 @@
+=== n=25 c=2 ===
+  prefix_len=  1 distinct_states=        2 total_words=           2
+  prefix_len=  2 distinct_states=        4 total_words=           4
+  prefix_len=  3 distinct_states=        8 total_words=           8
+  prefix_len=  4 distinct_states=       16 total_words=          16
+  prefix_len=  5 distinct_states=       32 total_words=          32
+  prefix_len=  6 distinct_states=       64 total_words=          64
+  prefix_len=  7 distinct_states=      128 total_words=         128
+  prefix_len=  8 distinct_states=      256 total_words=         256
+  prefix_len=  9 distinct_states=      512 total_words=         512
+  prefix_len= 10 distinct_states=     1024 total_words=        1024
+  prefix_len= 11 distinct_states=     2047 total_words=        2048
+  prefix_len= 12 distinct_states=     4081 total_words=        4096
+  prefix_len= 13 distinct_states=     8120 total_words=        8192
+  prefix_len= 14 distinct_states=    15945 total_words=       16384
+  prefix_len= 15 distinct_states=    30982 total_words=       32768
+  prefix_len= 16 distinct_states=    59329 total_words=       65536
+  prefix_len= 17 distinct_states=   110601 total_words=      131072
+  prefix_len= 18 distinct_states=   198850 total_words=      262144
+  prefix_len= 19 distinct_states=   340898 total_words=      524288
+  prefix_len= 20 distinct_states=   552788 total_words=     1048576
+  prefix_len= 21 distinct_states=   842721 total_words=     2097152
+  prefix_len= 22 distinct_states=  1212593 total_words=     4194304
+  prefix_len= 23 distinct_states=  1672281 total_words=     8388608
+  prefix_len= 24 distinct_states=  2251256 total_words=    16777216
+  prefix_len= 25 distinct_states=  3000958 total_words=    33554432
+n=25 c=2 r=0 rows=27
+ k   Fib(k+1)   D_k   surjective?
+  1          2       2   yes
+  2          3       3   yes
+  3          5       5   yes
+  4          8       8   yes
+  5         13      13   yes
+  6         21      21   yes
+  7         34      34   yes
+  8         55      55   yes
+  9         89      85   no
+ 10        144      95   no
+ 11        233      50   no
+ 12        377      30   no
+ 13        610      16   no
+ 14        987       7   no
+ 15       1597       3   no
+ 16       2584       1   no
+ 17       4181       0   no
+ 18       6765       0   no
+ 19      10946       0   no
+ 20      17711       0   no
+ 21      28657       0   no
+ 22      46368       0   no
+ 23      75025       0   no
+ 24     121393       0   no
+ 25     196418       0   no
+ 26     317811       0   no
+ 27     514229       0   no
+
+k_star = 9
+max_survival_row = 16 (rows=n+r+2=27)
+gamma(n) = (n+r+2) - max_survival_row = 11
+=== n=25 c=3 ===
+  prefix_len=  1 distinct_states=        2 total_words=           2
+  prefix_len=  2 distinct_states=        4 total_words=           4
+  prefix_len=  3 distinct_states=        8 total_words=           8
+  prefix_len=  4 distinct_states=       16 total_words=          16
+  prefix_len=  5 distinct_states=       32 total_words=          32
+  prefix_len=  6 distinct_states=       64 total_words=          64
+  prefix_len=  7 distinct_states=      128 total_words=         128
+  prefix_len=  8 distinct_states=      256 total_words=         256
+  prefix_len=  9 distinct_states=      512 total_words=         512
+  prefix_len= 10 distinct_states=     1024 total_words=        1024
+  prefix_len= 11 distinct_states=     2047 total_words=        2048
+  prefix_len= 12 distinct_states=     4081 total_words=        4096
+  prefix_len= 13 distinct_states=     8120 total_words=        8192
+  prefix_len= 14 distinct_states=    15945 total_words=       16384
+  prefix_len= 15 distinct_states=    30982 total_words=       32768
+  prefix_len= 16 distinct_states=    59329 total_words=       65536
+  prefix_len= 17 distinct_states=   110601 total_words=      131072
+  prefix_len= 18 distinct_states=   198850 total_words=      262144
+  prefix_len= 19 distinct_states=   340898 total_words=      524288
+  prefix_len= 20 distinct_states=   552788 total_words=     1048576
+  prefix_len= 21 distinct_states=   842721 total_words=     2097152
+  prefix_len= 22 distinct_states=  1212593 total_words=     4194304
+  prefix_len= 23 distinct_states=  1672281 total_words=     8388608
+  prefix_len= 24 distinct_states=  2251256 total_words=    16777216
+  prefix_len= 25 distinct_states=  3000958 total_words=    33554432
+n=25 c=3 r=0 rows=27
+ k   Fib(k+1)   D_k   surjective?
+  1          2       2   yes
+  2          3       3   yes
+  3          5       5   yes
+  4          8       8   yes
+  5         13      13   yes
+  6         21      21   yes
+  7         34      34   yes
+  8         55      55   yes
+  9         89      88   no
+ 10        144     108   no
+ 11        233      73   no
+ 12        377      34   no
+ 13        610      15   no
+ 14        987       4   no
+ 15       1597       1   no
+ 16       2584       1   no
+ 17       4181       0   no
+ 18       6765       0   no
+ 19      10946       0   no
+ 20      17711       0   no
+ 21      28657       0   no
+ 22      46368       0   no
+ 23      75025       0   no
+ 24     121393       0   no
+ 25     196418       0   no
+ 26     317811       0   no
+ 27     514229       0   no
+
+k_star = 9
+max_survival_row = 16 (rows=n+r+2=27)
+gamma(n) = (n+r+2) - max_survival_row = 11
+=== n=26 c=2 ===
+  prefix_len=  1 distinct_states=        2 total_words=           2
+  prefix_len=  2 distinct_states=        4 total_words=           4
+  prefix_len=  3 distinct_states=        8 total_words=           8
+  prefix_len=  4 distinct_states=       16 total_words=          16
+  prefix_len=  5 distinct_states=       32 total_words=          32
+  prefix_len=  6 distinct_states=       64 total_words=          64
+  prefix_len=  7 distinct_states=      128 total_words=         128
+  prefix_len=  8 distinct_states=      256 total_words=         256
+  prefix_len=  9 distinct_states=      512 total_words=         512
+  prefix_len= 10 distinct_states=     1024 total_words=        1024
+  prefix_len= 11 distinct_states=     2048 total_words=        2048
+  prefix_len= 12 distinct_states=     4092 total_words=        4096
+  prefix_len= 13 distinct_states=     8148 total_words=        8192
+  prefix_len= 14 distinct_states=    16135 total_words=       16384
+  prefix_len= 15 distinct_states=    31595 total_words=       32768
+  prefix_len= 16 distinct_states=    61053 total_words=       65536
+  prefix_len= 17 distinct_states=   115934 total_words=      131072
+  prefix_len= 18 distinct_states=   213695 total_words=      262144
+  prefix_len= 19 distinct_states=   378279 total_words=      524288
+  prefix_len= 20 distinct_states=   637257 total_words=     1048576
+  prefix_len= 21 distinct_states=  1014058 total_words=     2097152
+  prefix_len= 22 distinct_states=  1519898 total_words=     4194304
+  prefix_len= 23 distinct_states=  2161142 total_words=     8388608
+  prefix_len= 24 distinct_states=  2960376 total_words=    16777216
+  prefix_len= 25 distinct_states=  3972952 total_words=    33554432
+  prefix_len= 26 distinct_states=  5291320 total_words=    67108864
+n=26 c=2 r=0 rows=28
+ k   Fib(k+1)   D_k   surjective?
+  1          2       2   yes
+  2          3       3   yes
+  3          5       5   yes
+  4          8       8   yes
+  5         13      13   yes
+  6         21      21   yes
+  7         34      34   yes
+  8         55      55   yes
+  9         89      89   yes
+ 10        144     122   no
+ 11        233      93   no
+ 12        377      51   no
+ 13        610      20   no
+ 14        987       8   no
+ 15       1597       4   no
+ 16       2584       0   no
+ 17       4181       0   no
+ 18       6765       0   no
+ 19      10946       0   no
+ 20      17711       0   no
+ 21      28657       0   no
+ 22      46368       0   no
+ 23      75025       0   no
+ 24     121393       0   no
+ 25     196418       0   no
+ 26     317811       0   no
+ 27     514229       0   no
+ 28     832040       0   no
+
+k_star = 10
+max_survival_row = 15 (rows=n+r+2=28)
+gamma(n) = (n+r+2) - max_survival_row = 13
+=== n=26 c=3 ===
+  prefix_len=  1 distinct_states=        2 total_words=           2
+  prefix_len=  2 distinct_states=        4 total_words=           4
+  prefix_len=  3 distinct_states=        8 total_words=           8
+  prefix_len=  4 distinct_states=       16 total_words=          16
+  prefix_len=  5 distinct_states=       32 total_words=          32
+  prefix_len=  6 distinct_states=       64 total_words=          64
+  prefix_len=  7 distinct_states=      128 total_words=         128
+  prefix_len=  8 distinct_states=      256 total_words=         256
+  prefix_len=  9 distinct_states=      512 total_words=         512
+  prefix_len= 10 distinct_states=     1024 total_words=        1024
+  prefix_len= 11 distinct_states=     2048 total_words=        2048
+  prefix_len= 12 distinct_states=     4092 total_words=        4096
+  prefix_len= 13 distinct_states=     8148 total_words=        8192
+  prefix_len= 14 distinct_states=    16135 total_words=       16384
+  prefix_len= 15 distinct_states=    31595 total_words=       32768
+  prefix_len= 16 distinct_states=    61053 total_words=       65536
+  prefix_len= 17 distinct_states=   115934 total_words=      131072
+  prefix_len= 18 distinct_states=   213695 total_words=      262144
+  prefix_len= 19 distinct_states=   378279 total_words=      524288
+  prefix_len= 20 distinct_states=   637257 total_words=     1048576
+  prefix_len= 21 distinct_states=  1014058 total_words=     2097152
+  prefix_len= 22 distinct_states=  1519898 total_words=     4194304
+  prefix_len= 23 distinct_states=  2161142 total_words=     8388608
+  prefix_len= 24 distinct_states=  2960376 total_words=    16777216
+  prefix_len= 25 distinct_states=  3972952 total_words=    33554432
+  prefix_len= 26 distinct_states=  5291320 total_words=    67108864
+n=26 c=3 r=0 rows=28
+ k   Fib(k+1)   D_k   surjective?
+  1          2       2   yes
+  2          3       3   yes
+  3          5       5   yes
+  4          8       8   yes
+  5         13      13   yes
+  6         21      21   yes
+  7         34      34   yes
+  8         55      55   yes
+  9         89      89   yes
+ 10        144     127   no
+ 11        233     108   no
+ 12        377      53   no
+ 13        610      24   no
+ 14        987       5   no
+ 15       1597       2   no
+ 16       2584       0   no
+ 17       4181       0   no
+ 18       6765       0   no
+ 19      10946       0   no
+ 20      17711       0   no
+ 21      28657       0   no
+ 22      46368       0   no
+ 23      75025       0   no
+ 24     121393       0   no
+ 25     196418       0   no
+ 26     317811       0   no
+ 27     514229       0   no
+ 28     832040       0   no
+
+k_star = 10
+max_survival_row = 15 (rows=n+r+2=28)
+gamma(n) = (n+r+2) - max_survival_row = 13
+=== n=27 c=2 ===
+  prefix_len=  1 distinct_states=        2 total_words=           2
+  prefix_len=  2 distinct_states=        4 total_words=           4
+  prefix_len=  3 distinct_states=        8 total_words=           8
+  prefix_len=  4 distinct_states=       16 total_words=          16
+  prefix_len=  5 distinct_states=       32 total_words=          32
+  prefix_len=  6 distinct_states=       64 total_words=          64
+  prefix_len=  7 distinct_states=      128 total_words=         128
+  prefix_len=  8 distinct_states=      256 total_words=         256
+  prefix_len=  9 distinct_states=      512 total_words=         512
+  prefix_len= 10 distinct_states=     1024 total_words=        1024
+  prefix_len= 11 distinct_states=     2048 total_words=        2048
+  prefix_len= 12 distinct_states=     4096 total_words=        4096
+  prefix_len= 13 distinct_states=     8170 total_words=        8192
+  prefix_len= 14 distinct_states=    16236 total_words=       16384
+  prefix_len= 15 distinct_states=    32045 total_words=       32768
+  prefix_len= 16 distinct_states=    62484 total_words=       65536
+  prefix_len= 17 distinct_states=   119961 total_words=      131072
+  prefix_len= 18 distinct_states=   225862 total_words=      262144
+  prefix_len= 19 distinct_states=   410704 total_words=      524288
+  prefix_len= 20 distinct_states=   715541 total_words=     1048576
+  prefix_len= 21 distinct_states=  1184074 total_words=     2097152
+  prefix_len= 22 distinct_states=  1850786 total_words=     4194304
+  prefix_len= 23 distinct_states=  2731885 total_words=     8388608
+  prefix_len= 24 distinct_states=  3842376 total_words=    16777216
+  prefix_len= 25 distinct_states=  5234326 total_words=    33554432
+  prefix_len= 26 distinct_states=  7009091 total_words=    67108864
+  prefix_len= 27 distinct_states=  9326215 total_words=   134217728
+n=27 c=2 r=0 rows=29
+ k   Fib(k+1)   D_k   surjective?
+  1          2       2   yes
+  2          3       3   yes
+  3          5       5   yes
+  4          8       8   yes
+  5         13      13   yes
+  6         21      21   yes
+  7         34      34   yes
+  8         55      55   yes
+  9         89      89   yes
+ 10        144     142   no
+ 11        233     154   no
+ 12        377      88   no
+ 13        610      44   no
+ 14        987      13   no
+ 15       1597       7   no
+ 16       2584       3   no
+ 17       4181       2   no
+ 18       6765       0   no
+ 19      10946       0   no
+ 20      17711       0   no
+ 21      28657       0   no
+ 22      46368       0   no
+ 23      75025       0   no
+ 24     121393       0   no
+ 25     196418       0   no
+ 26     317811       0   no
+ 27     514229       0   no
+ 28     832040       0   no
+ 29    1346269       0   no
+
+k_star = 10
+max_survival_row = 17 (rows=n+r+2=29)
+gamma(n) = (n+r+2) - max_survival_row = 12
+=== n=27 c=3 ===
+  prefix_len=  1 distinct_states=        2 total_words=           2
+  prefix_len=  2 distinct_states=        4 total_words=           4
+  prefix_len=  3 distinct_states=        8 total_words=           8
+  prefix_len=  4 distinct_states=       16 total_words=          16
+  prefix_len=  5 distinct_states=       32 total_words=          32
+  prefix_len=  6 distinct_states=       64 total_words=          64
+  prefix_len=  7 distinct_states=      128 total_words=         128
+  prefix_len=  8 distinct_states=      256 total_words=         256
+  prefix_len=  9 distinct_states=      512 total_words=         512
+  prefix_len= 10 distinct_states=     1024 total_words=        1024
+  prefix_len= 11 distinct_states=     2048 total_words=        2048
+  prefix_len= 12 distinct_states=     4096 total_words=        4096
+  prefix_len= 13 distinct_states=     8170 total_words=        8192
+  prefix_len= 14 distinct_states=    16236 total_words=       16384
+  prefix_len= 15 distinct_states=    32045 total_words=       32768
+  prefix_len= 16 distinct_states=    62484 total_words=       65536
+  prefix_len= 17 distinct_states=   119961 total_words=      131072
+  prefix_len= 18 distinct_states=   225862 total_words=      262144
+  prefix_len= 19 distinct_states=   410704 total_words=      524288
+  prefix_len= 20 distinct_states=   715541 total_words=     1048576
+  prefix_len= 21 distinct_states=  1184074 total_words=     2097152
+  prefix_len= 22 distinct_states=  1850786 total_words=     4194304
+  prefix_len= 23 distinct_states=  2731885 total_words=     8388608
+  prefix_len= 24 distinct_states=  3842376 total_words=    16777216
+  prefix_len= 25 distinct_states=  5234326 total_words=    33554432
+  prefix_len= 26 distinct_states=  7009091 total_words=    67108864
+  prefix_len= 27 distinct_states=  9326215 total_words=   134217728
+n=27 c=3 r=0 rows=29
+ k   Fib(k+1)   D_k   surjective?
+  1          2       2   yes
+  2          3       3   yes
+  3          5       5   yes
+  4          8       8   yes
+  5         13      13   yes
+  6         21      21   yes
+  7         34      34   yes
+  8         55      55   yes
+  9         89      89   yes
+ 10        144     142   no
+ 11        233     153   no
+ 12        377      97   no
+ 13        610      40   no
+ 14        987      18   no
+ 15       1597       7   no
+ 16       2584       3   no
+ 17       4181       2   no
+ 18       6765       2   no
+ 19      10946       1   no
+ 20      17711       0   no
+ 21      28657       0   no
+ 22      46368       0   no
+ 23      75025       0   no
+ 24     121393       0   no
+ 25     196418       0   no
+ 26     317811       0   no
+ 27     514229       0   no
+ 28     832040       0   no
+ 29    1346269       0   no
+
+k_star = 10
+max_survival_row = 19 (rows=n+r+2=29)
+gamma(n) = (n+r+2) - max_survival_row = 10
+=== n=28 c=2 ===
+  prefix_len=  1 distinct_states=        2 total_words=           2
+  prefix_len=  2 distinct_states=        4 total_words=           4
+  prefix_len=  3 distinct_states=        8 total_words=           8
+  prefix_len=  4 distinct_states=       16 total_words=          16
+  prefix_len=  5 distinct_states=       32 total_words=          32
+  prefix_len=  6 distinct_states=       64 total_words=          64
+  prefix_len=  7 distinct_states=      128 total_words=         128
+  prefix_len=  8 distinct_states=      256 total_words=         256
+  prefix_len=  9 distinct_states=      512 total_words=         512
+  prefix_len= 10 distinct_states=     1024 total_words=        1024
+  prefix_len= 11 distinct_states=     2048 total_words=        2048
+  prefix_len= 12 distinct_states=     4096 total_words=        4096
+  prefix_len= 13 distinct_states=     8186 total_words=        8192
+  prefix_len= 14 distinct_states=    16305 total_words=       16384
+  prefix_len= 15 distinct_states=    32332 total_words=       32768
+  prefix_len= 16 distinct_states=    63576 total_words=       65536
+  prefix_len= 17 distinct_states=   123280 total_words=      131072
+  prefix_len= 18 distinct_states=   235167 total_words=      262144
+  prefix_len= 19 distinct_states=   437735 total_words=      524288
+  prefix_len= 20 distinct_states=   785343 total_words=     1048576
+  prefix_len= 21 distinct_states=  1345983 total_words=     2097152
+  prefix_len= 22 distinct_states=  2188409 total_words=     4194304
+  prefix_len= 23 distinct_states=  3361334 total_words=     8388608
+  prefix_len= 24 distinct_states=  4893745 total_words=    16777216
+  prefix_len= 25 distinct_states=  6820807 total_words=    33554432
+  prefix_len= 26 distinct_states=  9246227 total_words=    67108864
+  prefix_len= 27 distinct_states= 12359495 total_words=   134217728
+  prefix_len= 28 distinct_states= 16432156 total_words=   268435456
+n=28 c=2 r=0 rows=30
+ k   Fib(k+1)   D_k   surjective?
+  1          2       2   yes
+  2          3       3   yes
+  3          5       5   yes
+  4          8       8   yes
+  5         13      13   yes
+  6         21      21   yes
+  7         34      34   yes
+  8         55      55   yes
+  9         89      89   yes
+ 10        144     144   yes
+ 11        233     193   no
+ 12        377     150   no
+ 13        610      69   no
+ 14        987      31   no
+ 15       1597      14   no
+ 16       2584       4   no
+ 17       4181       1   no
+ 18       6765       1   no
+ 19      10946       1   no
+ 20      17711       1   no
+ 21      28657       1   no
+ 22      46368       0   no
+ 23      75025       0   no
+ 24     121393       0   no
+ 25     196418       0   no
+ 26     317811       0   no
+ 27     514229       0   no
+ 28     832040       0   no
+ 29    1346269       0   no
+ 30    2178309       0   no
+
+k_star = 11
+max_survival_row = 21 (rows=n+r+2=30)
+gamma(n) = (n+r+2) - max_survival_row = 9
+=== n=28 c=3 ===
+  prefix_len=  1 distinct_states=        2 total_words=           2
+  prefix_len=  2 distinct_states=        4 total_words=           4
+  prefix_len=  3 distinct_states=        8 total_words=           8
+  prefix_len=  4 distinct_states=       16 total_words=          16
+  prefix_len=  5 distinct_states=       32 total_words=          32
+  prefix_len=  6 distinct_states=       64 total_words=          64
+  prefix_len=  7 distinct_states=      128 total_words=         128
+  prefix_len=  8 distinct_states=      256 total_words=         256
+  prefix_len=  9 distinct_states=      512 total_words=         512
+  prefix_len= 10 distinct_states=     1024 total_words=        1024
+  prefix_len= 11 distinct_states=     2048 total_words=        2048
+  prefix_len= 12 distinct_states=     4096 total_words=        4096
+  prefix_len= 13 distinct_states=     8186 total_words=        8192
+  prefix_len= 14 distinct_states=    16305 total_words=       16384
+  prefix_len= 15 distinct_states=    32332 total_words=       32768
+  prefix_len= 16 distinct_states=    63576 total_words=       65536
+  prefix_len= 17 distinct_states=   123280 total_words=      131072
+  prefix_len= 18 distinct_states=   235167 total_words=      262144
+  prefix_len= 19 distinct_states=   437735 total_words=      524288
+  prefix_len= 20 distinct_states=   785343 total_words=     1048576
+  prefix_len= 21 distinct_states=  1345983 total_words=     2097152
+  prefix_len= 22 distinct_states=  2188409 total_words=     4194304
+  prefix_len= 23 distinct_states=  3361334 total_words=     8388608
+  prefix_len= 24 distinct_states=  4893745 total_words=    16777216
+  prefix_len= 25 distinct_states=  6820807 total_words=    33554432
+  prefix_len= 26 distinct_states=  9246227 total_words=    67108864
+  prefix_len= 27 distinct_states= 12359495 total_words=   134217728
+  prefix_len= 28 distinct_states= 16432156 total_words=   268435456
+n=28 c=3 r=0 rows=30
+ k   Fib(k+1)   D_k   surjective?
+  1          2       2   yes
+  2          3       3   yes
+  3          5       5   yes
+  4          8       8   yes
+  5         13      13   yes
+  6         21      21   yes
+  7         34      34   yes
+  8         55      55   yes
+  9         89      89   yes
+ 10        144     140   no
+ 11        233     194   no
+ 12        377     134   no
+ 13        610      67   no
+ 14        987      36   no
+ 15       1597      16   no
+ 16       2584       7   no
+ 17       4181       1   no
+ 18       6765       0   no
+ 19      10946       0   no
+ 20      17711       0   no
+ 21      28657       0   no
+ 22      46368       0   no
+ 23      75025       0   no
+ 24     121393       0   no
+ 25     196418       0   no
+ 26     317811       0   no
+ 27     514229       0   no
+ 28     832040       0   no
+ 29    1346269       0   no
+ 30    2178309       0   no
+
+k_star = 10
+max_survival_row = 17 (rows=n+r+2=30)
+gamma(n) = (n+r+2) - max_survival_row = 13
+=== n=29 c=2 ===
+  prefix_len=  1 distinct_states=        2 total_words=           2
+  prefix_len=  2 distinct_states=        4 total_words=           4
+  prefix_len=  3 distinct_states=        8 total_words=           8
+  prefix_len=  4 distinct_states=       16 total_words=          16
+  prefix_len=  5 distinct_states=       32 total_words=          32
+  prefix_len=  6 distinct_states=       64 total_words=          64
+  prefix_len=  7 distinct_states=      128 total_words=         128
+  prefix_len=  8 distinct_states=      256 total_words=         256
+  prefix_len=  9 distinct_states=      512 total_words=         512
+  prefix_len= 10 distinct_states=     1024 total_words=        1024
+  prefix_len= 11 distinct_states=     2048 total_words=        2048
+  prefix_len= 12 distinct_states=     4096 total_words=        4096
+  prefix_len= 13 distinct_states=     8189 total_words=        8192
+  prefix_len= 14 distinct_states=    16353 total_words=       16384
+  prefix_len= 15 distinct_states=    32519 total_words=       32768
+  prefix_len= 16 distinct_states=    64315 total_words=       65536
+  prefix_len= 17 distinct_states=   125841 total_words=      131072
+  prefix_len= 18 distinct_states=   242716 total_words=      262144
+  prefix_len= 19 distinct_states=   459242 total_words=      524288
+  prefix_len= 20 distinct_states=   844804 total_words=     1048576
+  prefix_len= 21 distinct_states=  1493602 total_words=     2097152
+  prefix_len= 22 distinct_states=  2517182 total_words=     4194304
+  prefix_len= 23 distinct_states=  4021945 total_words=     8388608
+  prefix_len= 24 distinct_states=  6080767 total_words=    16777216
+  prefix_len= 25 distinct_states=  8740745 total_words=    33554432
+  prefix_len= 26 distinct_states= 12089424 total_words=    67108864
+  prefix_len= 27 distinct_states= 16321421 total_words=   134217728
+  prefix_len= 28 distinct_states= 21781506 total_words=   268435456
+  prefix_len= 29 distinct_states= 28944331 total_words=   536870912
+n=29 c=2 r=0 rows=31
+ k   Fib(k+1)   D_k   surjective?
+  1          2       2   yes
+  2          3       3   yes
+  3          5       5   yes
+  4          8       8   yes
+  5         13      13   yes
+  6         21      21   yes
+  7         34      34   yes
+  8         55      55   yes
+  9         89      89   yes
+ 10        144     144   yes
+ 11        233     221   no
+ 12        377     215   no
+ 13        610     112   no
+ 14        987      52   no
+ 15       1597      18   no
+ 16       2584      10   no
+ 17       4181       4   no
+ 18       6765       2   no
+ 19      10946       1   no
+ 20      17711       0   no
+ 21      28657       0   no
+ 22      46368       0   no
+ 23      75025       0   no
+ 24     121393       0   no
+ 25     196418       0   no
+ 26     317811       0   no
+ 27     514229       0   no
+ 28     832040       0   no
+ 29    1346269       0   no
+ 30    2178309       0   no
+ 31    3524578       0   no
+
+k_star = 11
+max_survival_row = 19 (rows=n+r+2=31)
+gamma(n) = (n+r+2) - max_survival_row = 12
+=== n=29 c=3 ===
+  prefix_len=  1 distinct_states=        2 total_words=           2
+  prefix_len=  2 distinct_states=        4 total_words=           4
+  prefix_len=  3 distinct_states=        8 total_words=           8
+  prefix_len=  4 distinct_states=       16 total_words=          16
+  prefix_len=  5 distinct_states=       32 total_words=          32
+  prefix_len=  6 distinct_states=       64 total_words=          64
+  prefix_len=  7 distinct_states=      128 total_words=         128
+  prefix_len=  8 distinct_states=      256 total_words=         256
+  prefix_len=  9 distinct_states=      512 total_words=         512
+  prefix_len= 10 distinct_states=     1024 total_words=        1024
+  prefix_len= 11 distinct_states=     2048 total_words=        2048
+  prefix_len= 12 distinct_states=     4096 total_words=        4096
+  prefix_len= 13 distinct_states=     8189 total_words=        8192
+  prefix_len= 14 distinct_states=    16353 total_words=       16384
+  prefix_len= 15 distinct_states=    32519 total_words=       32768
+  prefix_len= 16 distinct_states=    64315 total_words=       65536
+  prefix_len= 17 distinct_states=   125841 total_words=      131072
+  prefix_len= 18 distinct_states=   242716 total_words=      262144
+  prefix_len= 19 distinct_states=   459242 total_words=      524288
+  prefix_len= 20 distinct_states=   844804 total_words=     1048576
+  prefix_len= 21 distinct_states=  1493602 total_words=     2097152
+  prefix_len= 22 distinct_states=  2517182 total_words=     4194304
+  prefix_len= 23 distinct_states=  4021945 total_words=     8388608
+  prefix_len= 24 distinct_states=  6080767 total_words=    16777216
+  prefix_len= 25 distinct_states=  8740745 total_words=    33554432
+  prefix_len= 26 distinct_states= 12089424 total_words=    67108864
+  prefix_len= 27 distinct_states= 16321421 total_words=   134217728
+  prefix_len= 28 distinct_states= 21781506 total_words=   268435456
+  prefix_len= 29 distinct_states= 28944331 total_words=   536870912
+n=29 c=3 r=0 rows=31
+ k   Fib(k+1)   D_k   surjective?
+  1          2       2   yes
+  2          3       3   yes
+  3          5       5   yes
+  4          8       8   yes
+  5         13      13   yes
+  6         21      21   yes
+  7         34      34   yes
+  8         55      55   yes
+  9         89      89   yes
+ 10        144     144   yes
+ 11        233     216   no
+ 12        377     194   no
+ 13        610     110   no
+ 14        987      41   no
+ 15       1597      19   no
+ 16       2584       8   no
+ 17       4181       0   no
+ 18       6765       0   no
+ 19      10946       0   no
+ 20      17711       0   no
+ 21      28657       0   no
+ 22      46368       0   no
+ 23      75025       0   no
+ 24     121393       0   no
+ 25     196418       0   no
+ 26     317811       0   no
+ 27     514229       0   no
+ 28     832040       0   no
+ 29    1346269       0   no
+ 30    2178309       0   no
+ 31    3524578       0   no
+
+k_star = 11
+max_survival_row = 16 (rows=n+r+2=31)
+gamma(n) = (n+r+2) - max_survival_row = 15
+ALL DONE

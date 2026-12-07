@@ -1,0 +1,28 @@
+# tool=mint image=tspn/mint-termcomp:2026 digest=tspn/mint-termcomp@sha256:61b2adda922d2d16c943b9c8bb4cd0415649a375bba4695eb967c8f768a6ea76
+# problem=experiments/rule30/wall-0111-srs-provers/srs/toy_relative_yes.ari sha256=732c22be701b07f88f2d4d59ff207e5147b873c2ae31d6542d1b01b3819d2969 timeout=60 cert=no
+# start=2026-10-07T07:14:54Z
+YES
+We show the termination of the relative TRS R/S by the DP method of Iborra et al. (2016):
+
+  R:
+  a(b(x)) -> b(x)
+
+  S:
+  b(x) -> b(b(x))
+
+-- SCC decomposition.
+
+Consider the non-minimal dependency pair problem (P, R), where P consists of
+
+  (no rules)
+
+and R consists of:
+
+r1: a(b(x)) -> b(x)
+r2: b(x) -> b(b(x))
+
+The estimated dependency graph contains the following SCCs:
+
+  (no SCCs)
+
+# exit=0 wall_seconds=2 end=2026-10-07T07:14:56Z

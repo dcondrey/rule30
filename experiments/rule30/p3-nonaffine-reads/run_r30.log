@@ -1,0 +1,14 @@
+rule 30 n=65536 h=32768 L=32769 T=65535
+pass 1 done 100s
+  t=8192/65535 8s
+  t=16384/65535 23s
+  t=24576/65535 43s
+  t=32768/65535 70s
+  t=40960/65535 100s
+  t=49152/65535 125s
+  t=57344/65535 139s
+pass 2 done 146s
+ordered {'A': 80151687, 'B': 79653394, 'C': 159976809} C density 0.5002685080133837
+disordered {'A': 188524845, 'B': 188518208, 'C': 376949649} C density 0.49993806040844146
+ordered fraction 0.2978110046396032
+wrote experiments/rule30/p3-nonaffine-reads/reads_r30.json

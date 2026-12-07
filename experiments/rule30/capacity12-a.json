@@ -1,0 +1,72 @@
+{
+  "prefix": "21213",
+  "body": "13",
+  "suffix": "032",
+  "initial_scalar_tape": "11",
+  "uniform_family_mortality_proved": true,
+  "rows": [
+    {
+      "depth": 1,
+      "closed": true,
+      "reason": "exact_return",
+      "period_or_steps": 2,
+      "initial_column": 3,
+      "final_column": 3,
+      "candidates": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          4
+        ]
+      ],
+      "seconds": 6.875e-06,
+      "accepted_residues": {
+        "0": "0"
+      },
+      "max_total_repeats": 1
+    },
+    {
+      "depth": 2,
+      "closed": true,
+      "reason": "exact_return",
+      "period_or_steps": 4,
+      "initial_column": 3,
+      "final_column": 3,
+      "candidates": [
+        [
+          0,
+          16
+        ],
+        [
+          2,
+          8
+        ]
+      ],
+      "seconds": 5.041e-06,
+      "accepted_residues": {},
+      "max_total_repeats": null
+    }
+  ],
+  "max_original_successful_updates": 3,
+  "max_original_repeats": 1,
+  "scope": "All k>=0 in this spatial family; not general Z mortality or P1.",
+  "limits": {
+    "depth": 28,
+    "period_cap": 16777216,
+    "seconds": 120,
+    "prefix": "21213",
+    "body": "13",
+    "suffix": "032",
+    "initial_tape": "11",
+    "output": "experiments/rule30/capacity12-a.json"
+  },
+  "sources": {
+    "six_ancestor_family_certificate.py": "6bce30653c725accdea92a3c999da066ba70d859265e86cdcc8bb8897e48b307",
+    "six_ancestor_family_orbit.cpp": "49bbef2fb000084b55a34d3584754df05bcea4d81be40d41c239961e3222e950",
+    "cumulative_history_transfer.py": "63fbc2090b863a47feca1f8e995ea2d2e88ebfd0b4029434f8b8cf1199edb1c2"
+  },
+  "seconds": 0.4128017909824848
+}

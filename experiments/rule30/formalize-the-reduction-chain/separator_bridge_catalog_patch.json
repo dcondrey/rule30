@@ -1,0 +1,414 @@
+{
+  "schema": "rule30.separator-bridge-catalog-patch.v1",
+  "review": "2026-09-26-separator-bridges",
+  "proof_inputs": {
+    "lean-toolchain": "3aac669c7a910ec2389f4e4f921b605adf6ebf2d1e0c9b9cd0be4d33f3f5db71",
+    "experiments/rule30/formalize-the-reduction-chain/Rule30WedgeBridge.lean": "2f102b777b50f0f5d90a14f498e688280d33b54a79ab88ad03efc425cc0692fd",
+    "experiments/rule30/formalize-the-reduction-chain/Rule30AlternatingTraceBridge.lean": "053b15fc3b502b57714e5eaf5d46526e340cc3659fa96a3ccbcb27ec3c8663f1",
+    "experiments/rule30/formalize-the-reduction-chain/Rule30SeparatorBridge.lean": "cfc18af86fe1d9713bc757c89dcedabc0215e5607c267861e7dc3e0423da2c2f",
+    "experiments/rule30/formalize-the-reduction-chain/Rule30SeparatorEquivalences.lean": "16334fc71d08596e451fb659d5087ae41fdc00cb8b0afe632fc6a96aea18b9bf",
+    "experiments/rule30/formalize-the-reduction-chain/Rule30SEPToPeriodTwo.lean": "d7b9ed77848548082dc2c167ded7fb996406391b613d33f36a863f06aa67a920",
+    "experiments/rule30/formalize-the-reduction-chain/replay-Rule30SeparatorBridge.txt": "ebd1b2d712da9722a91633d9c61695ff89c928eaf643e7e712e2c85dcf8c1fc8",
+    "experiments/rule30/formalize-the-reduction-chain/replay-Rule30SeparatorEquivalences.txt": "154794eab2c8ebfd4b0afbc1170c447b949ef0d582d78367b180968d5192c44e",
+    "experiments/rule30/formalize-the-reduction-chain/replay-Rule30SEPToPeriodTwo.txt": "95403a7db6fd1abb52adeda34ad2af49778f608e33f268868aec4843c7889c77",
+    "experiments/rule30/formalize-the-reduction-chain/replay-separator-wrong-time-control.txt": "6c0067e7695e9a03971a511b237184d32bf1caa243e1625c39ebb75da04de7cf",
+    "experiments/rule30/formalize-the-reduction-chain/RESULTS-formalize-the-reduction-chain.md": "46ca21c22750ea949683b60c0bb22dd78d5505eb0f9bf60dab4600d38a61450d",
+    "experiments/rule30/formalize-the-reduction-chain/separator_bridge_verification.json": "6db16dbf4550adde4e4be35e49f79bce0eb21d61ac63cf23c4a577c182f56da0"
+  },
+  "records": [
+    {
+      "id": "r30-lean-rw-implies-sep",
+      "title": "RW implies the exact endpoint separator, kernel-checked",
+      "statement": "For the concrete four-state wedge, the all-length RW exclusion implies ConstantTailSeparator and OrbitSeparator: no hard-core endpoint inverse cut is eventually 2 or 3, and no finite normalized lift word from either constant stream reaches a hard-core inverse cut. Every late 12 at position m gives a guarded RW witness with n=floor(m/3), r=m mod 3; no late pulls forces eventual twos, whose inverse cut alternates.",
+      "scope": "Uniform conditional implication RW -> SEP, including every binary, junction and terminal guard. The full finite label word is retained. The no-pull step fails without the no-11 condition, witnessed by 1^infinity. Does not prove RW or SEP and does not newly formalize RW/DLP coordinate equivalence.",
+      "depends_on": [
+        "r30-lean-bwh-implies-rw",
+        "r30-rw-open"
+      ],
+      "type": "lemma",
+      "status": "proved",
+      "problems": [
+        "P1"
+      ],
+      "source_file": "experiments/rule30/formalize-the-reduction-chain/RESULTS-formalize-the-reduction-chain.md",
+      "source_line": 279,
+      "verified_by": {
+        "method": "analytical"
+      },
+      "evidence": {
+        "kind": "machine_checked_certificate",
+        "basis": "source_review",
+        "independently_reproduced": true
+      },
+      "formalization": {
+        "kernel_checked": true,
+        "status": "lean_kernel_checked",
+        "artifact": "experiments/rule30/formalize-the-reduction-chain/Rule30SeparatorBridge.lean",
+        "artifact_sha256": "cfc18af86fe1d9713bc757c89dcedabc0215e5607c267861e7dc3e0423da2c2f"
+      },
+      "proof_and_checker_artifacts": [
+        {
+          "path": "experiments/rule30/formalize-the-reduction-chain/Rule30WedgeBridge.lean",
+          "sha256": "2f102b777b50f0f5d90a14f498e688280d33b54a79ab88ad03efc425cc0692fd",
+          "kind": "checker_source"
+        },
+        {
+          "path": "experiments/rule30/formalize-the-reduction-chain/Rule30AlternatingTraceBridge.lean",
+          "sha256": "053b15fc3b502b57714e5eaf5d46526e340cc3659fa96a3ccbcb27ec3c8663f1",
+          "kind": "checker_source"
+        },
+        {
+          "path": "experiments/rule30/formalize-the-reduction-chain/Rule30SeparatorBridge.lean",
+          "sha256": "cfc18af86fe1d9713bc757c89dcedabc0215e5607c267861e7dc3e0423da2c2f",
+          "kind": "checker_source"
+        },
+        {
+          "path": "experiments/rule30/formalize-the-reduction-chain/Rule30SeparatorEquivalences.lean",
+          "sha256": "16334fc71d08596e451fb659d5087ae41fdc00cb8b0afe632fc6a96aea18b9bf",
+          "kind": "checker_source"
+        },
+        {
+          "path": "experiments/rule30/formalize-the-reduction-chain/Rule30SEPToPeriodTwo.lean",
+          "sha256": "d7b9ed77848548082dc2c167ded7fb996406391b613d33f36a863f06aa67a920",
+          "kind": "checker_source"
+        },
+        {
+          "path": "experiments/rule30/formalize-the-reduction-chain/replay-Rule30SeparatorBridge.txt",
+          "sha256": "ebd1b2d712da9722a91633d9c61695ff89c928eaf643e7e712e2c85dcf8c1fc8",
+          "kind": "certificate_data"
+        },
+        {
+          "path": "experiments/rule30/formalize-the-reduction-chain/replay-Rule30SeparatorEquivalences.txt",
+          "sha256": "154794eab2c8ebfd4b0afbc1170c447b949ef0d582d78367b180968d5192c44e",
+          "kind": "certificate_data"
+        },
+        {
+          "path": "experiments/rule30/formalize-the-reduction-chain/replay-Rule30SEPToPeriodTwo.txt",
+          "sha256": "95403a7db6fd1abb52adeda34ad2af49778f608e33f268868aec4843c7889c77",
+          "kind": "certificate_data"
+        },
+        {
+          "path": "experiments/rule30/formalize-the-reduction-chain/replay-separator-wrong-time-control.txt",
+          "sha256": "6c0067e7695e9a03971a511b237184d32bf1caa243e1625c39ebb75da04de7cf",
+          "kind": "certificate_data"
+        },
+        {
+          "path": "experiments/rule30/formalize-the-reduction-chain/separator_bridge_verification.json",
+          "sha256": "6db16dbf4550adde4e4be35e49f79bce0eb21d61ac63cf23c4a577c182f56da0",
+          "kind": "saved_artifact"
+        }
+      ],
+      "provenance": {
+        "path": "experiments/rule30/formalize-the-reduction-chain/RESULTS-formalize-the-reduction-chain.md",
+        "line": 279,
+        "sha256": "46ca21c22750ea949683b60c0bb22dd78d5505eb0f9bf60dab4600d38a61450d",
+        "line_exists": true,
+        "anchor_verified": true,
+        "basis": "Lean_kernel_checked_source"
+      },
+      "notes": "2026-09-26: Lean 4.33.1 replay with only propext and Quot.sound; no trajectory or horizon census repeated."
+    },
+    {
+      "id": "r30-lean-separator-equivalence",
+      "title": "Exact orbit and constant-tail separators are equivalent, kernel-checked",
+      "statement": "OrbitSeparator on all finite labels in {0,1,2} is equivalent to exclusion of eventually 2 or 3 inverse cuts on infinite hard-core endpoints. A complete dependency-frontier factorization and the table normalization 3->1 prove the reverse direction. Either separator excludes an eventually zero P^d I(e) for every finite d; a decreasing zero-cutoff argument proves this without assuming a least infinite shift.",
+      "scope": "Uniform equivalence on the exact four-state recurrence; retains the complete label word. Uses hard-core endpoints and explicit normalized lift maps, not a bounded-state surrogate. SEP itself remains an open hypothesis. The equivalent formulations do not assert a converse from actual finite-row period-two exclusion.",
+      "depends_on": [
+        "r30-lean-rw-implies-sep"
+      ],
+      "type": "lemma",
+      "status": "proved",
+      "problems": [
+        "P1"
+      ],
+      "source_file": "experiments/rule30/formalize-the-reduction-chain/RESULTS-formalize-the-reduction-chain.md",
+      "source_line": 327,
+      "verified_by": {
+        "method": "analytical"
+      },
+      "evidence": {
+        "kind": "machine_checked_certificate",
+        "basis": "source_review",
+        "independently_reproduced": true
+      },
+      "formalization": {
+        "kernel_checked": true,
+        "status": "lean_kernel_checked",
+        "artifact": "experiments/rule30/formalize-the-reduction-chain/Rule30SeparatorEquivalences.lean",
+        "artifact_sha256": "16334fc71d08596e451fb659d5087ae41fdc00cb8b0afe632fc6a96aea18b9bf"
+      },
+      "proof_and_checker_artifacts": [
+        {
+          "path": "experiments/rule30/formalize-the-reduction-chain/Rule30WedgeBridge.lean",
+          "sha256": "2f102b777b50f0f5d90a14f498e688280d33b54a79ab88ad03efc425cc0692fd",
+          "kind": "checker_source"
+        },
+        {
+          "path": "experiments/rule30/formalize-the-reduction-chain/Rule30AlternatingTraceBridge.lean",
+          "sha256": "053b15fc3b502b57714e5eaf5d46526e340cc3659fa96a3ccbcb27ec3c8663f1",
+          "kind": "checker_source"
+        },
+        {
+          "path": "experiments/rule30/formalize-the-reduction-chain/Rule30SeparatorBridge.lean",
+          "sha256": "cfc18af86fe1d9713bc757c89dcedabc0215e5607c267861e7dc3e0423da2c2f",
+          "kind": "checker_source"
+        },
+        {
+          "path": "experiments/rule30/formalize-the-reduction-chain/Rule30SeparatorEquivalences.lean",
+          "sha256": "16334fc71d08596e451fb659d5087ae41fdc00cb8b0afe632fc6a96aea18b9bf",
+          "kind": "checker_source"
+        },
+        {
+          "path": "experiments/rule30/formalize-the-reduction-chain/Rule30SEPToPeriodTwo.lean",
+          "sha256": "d7b9ed77848548082dc2c167ded7fb996406391b613d33f36a863f06aa67a920",
+          "kind": "checker_source"
+        },
+        {
+          "path": "experiments/rule30/formalize-the-reduction-chain/replay-Rule30SeparatorBridge.txt",
+          "sha256": "ebd1b2d712da9722a91633d9c61695ff89c928eaf643e7e712e2c85dcf8c1fc8",
+          "kind": "certificate_data"
+        },
+        {
+          "path": "experiments/rule30/formalize-the-reduction-chain/replay-Rule30SeparatorEquivalences.txt",
+          "sha256": "154794eab2c8ebfd4b0afbc1170c447b949ef0d582d78367b180968d5192c44e",
+          "kind": "certificate_data"
+        },
+        {
+          "path": "experiments/rule30/formalize-the-reduction-chain/replay-Rule30SEPToPeriodTwo.txt",
+          "sha256": "95403a7db6fd1abb52adeda34ad2af49778f608e33f268868aec4843c7889c77",
+          "kind": "certificate_data"
+        },
+        {
+          "path": "experiments/rule30/formalize-the-reduction-chain/replay-separator-wrong-time-control.txt",
+          "sha256": "6c0067e7695e9a03971a511b237184d32bf1caa243e1625c39ebb75da04de7cf",
+          "kind": "certificate_data"
+        },
+        {
+          "path": "experiments/rule30/formalize-the-reduction-chain/separator_bridge_verification.json",
+          "sha256": "6db16dbf4550adde4e4be35e49f79bce0eb21d61ac63cf23c4a577c182f56da0",
+          "kind": "saved_artifact"
+        }
+      ],
+      "provenance": {
+        "path": "experiments/rule30/formalize-the-reduction-chain/RESULTS-formalize-the-reduction-chain.md",
+        "line": 327,
+        "sha256": "46ca21c22750ea949683b60c0bb22dd78d5505eb0f9bf60dab4600d38a61450d",
+        "line_exists": true,
+        "anchor_verified": true,
+        "basis": "Lean_kernel_checked_source"
+      },
+      "notes": "2026-09-26: Lean 4.33.1 replay with only propext and Quot.sound; no trajectory or horizon census repeated."
+    },
+    {
+      "id": "r30-lean-sep-implies-pt2",
+      "title": "SEP excludes a finite-row nonconstant period-two center, kernel-checked",
+      "statement": "OrbitSeparator implies PeriodTwoExcluded on the actual Rule 30 evolution. For a center-zero phase o, the endpoint e_j=D_y(o+2j+2,-1) is hard-core and P^d I(e)_t=D_y(o+t+1,-(2d+t+2)), where D_y(t,i)=2x_i(t)+x_(i-1)(t). With a leftmost one at -a, d=|a|+o+2 makes this cut identically zero, contradicting SEP. The composition BWH+ and SmallRW -> RW -> SEP -> PeriodTwoExcluded is also checked.",
+      "scope": "Every nonzero finite row, and in fact every left-finite row, with a nonconstant period-two center from time zero. No diagram-to-endpoint hypothesis is left unproved. The seven-periodic infinite row controls finite-origin necessity; a one-step chart-time mutation is rejected by Lean. SEP, BWH+, period-two exclusion and the prize problems remain open.",
+      "depends_on": [
+        "r30-lean-separator-equivalence",
+        "r30-lean-alternating-trace-mortality-implies-pt2"
+      ],
+      "type": "lemma",
+      "status": "proved",
+      "problems": [
+        "P1"
+      ],
+      "source_file": "experiments/rule30/formalize-the-reduction-chain/RESULTS-formalize-the-reduction-chain.md",
+      "source_line": 360,
+      "verified_by": {
+        "method": "analytical"
+      },
+      "evidence": {
+        "kind": "machine_checked_certificate",
+        "basis": "source_review",
+        "independently_reproduced": true
+      },
+      "formalization": {
+        "kernel_checked": true,
+        "status": "lean_kernel_checked",
+        "artifact": "experiments/rule30/formalize-the-reduction-chain/Rule30SEPToPeriodTwo.lean",
+        "artifact_sha256": "d7b9ed77848548082dc2c167ded7fb996406391b613d33f36a863f06aa67a920"
+      },
+      "proof_and_checker_artifacts": [
+        {
+          "path": "experiments/rule30/formalize-the-reduction-chain/Rule30WedgeBridge.lean",
+          "sha256": "2f102b777b50f0f5d90a14f498e688280d33b54a79ab88ad03efc425cc0692fd",
+          "kind": "checker_source"
+        },
+        {
+          "path": "experiments/rule30/formalize-the-reduction-chain/Rule30AlternatingTraceBridge.lean",
+          "sha256": "053b15fc3b502b57714e5eaf5d46526e340cc3659fa96a3ccbcb27ec3c8663f1",
+          "kind": "checker_source"
+        },
+        {
+          "path": "experiments/rule30/formalize-the-reduction-chain/Rule30SeparatorBridge.lean",
+          "sha256": "cfc18af86fe1d9713bc757c89dcedabc0215e5607c267861e7dc3e0423da2c2f",
+          "kind": "checker_source"
+        },
+        {
+          "path": "experiments/rule30/formalize-the-reduction-chain/Rule30SeparatorEquivalences.lean",
+          "sha256": "16334fc71d08596e451fb659d5087ae41fdc00cb8b0afe632fc6a96aea18b9bf",
+          "kind": "checker_source"
+        },
+        {
+          "path": "experiments/rule30/formalize-the-reduction-chain/Rule30SEPToPeriodTwo.lean",
+          "sha256": "d7b9ed77848548082dc2c167ded7fb996406391b613d33f36a863f06aa67a920",
+          "kind": "checker_source"
+        },
+        {
+          "path": "experiments/rule30/formalize-the-reduction-chain/replay-Rule30SeparatorBridge.txt",
+          "sha256": "ebd1b2d712da9722a91633d9c61695ff89c928eaf643e7e712e2c85dcf8c1fc8",
+          "kind": "certificate_data"
+        },
+        {
+          "path": "experiments/rule30/formalize-the-reduction-chain/replay-Rule30SeparatorEquivalences.txt",
+          "sha256": "154794eab2c8ebfd4b0afbc1170c447b949ef0d582d78367b180968d5192c44e",
+          "kind": "certificate_data"
+        },
+        {
+          "path": "experiments/rule30/formalize-the-reduction-chain/replay-Rule30SEPToPeriodTwo.txt",
+          "sha256": "95403a7db6fd1abb52adeda34ad2af49778f608e33f268868aec4843c7889c77",
+          "kind": "certificate_data"
+        },
+        {
+          "path": "experiments/rule30/formalize-the-reduction-chain/replay-separator-wrong-time-control.txt",
+          "sha256": "6c0067e7695e9a03971a511b237184d32bf1caa243e1625c39ebb75da04de7cf",
+          "kind": "certificate_data"
+        },
+        {
+          "path": "experiments/rule30/formalize-the-reduction-chain/separator_bridge_verification.json",
+          "sha256": "6db16dbf4550adde4e4be35e49f79bce0eb21d61ac63cf23c4a577c182f56da0",
+          "kind": "saved_artifact"
+        }
+      ],
+      "provenance": {
+        "path": "experiments/rule30/formalize-the-reduction-chain/RESULTS-formalize-the-reduction-chain.md",
+        "line": 360,
+        "sha256": "46ca21c22750ea949683b60c0bb22dd78d5505eb0f9bf60dab4600d38a61450d",
+        "line_exists": true,
+        "anchor_verified": true,
+        "basis": "Lean_kernel_checked_source"
+      },
+      "notes": "2026-09-26: Lean 4.33.1 replay with only propext and Quot.sound; no trajectory or horizon census repeated."
+    }
+  ],
+  "reanchor": [
+    {
+      "id": "r30-lean-p2-bridge-equivalences",
+      "source_file": "experiments/rule30/formalize-the-reduction-chain/RESULTS-formalize-the-reduction-chain.md",
+      "opening": "**PROVED (Lean kernel, every sequence `c : Nat \u2192 Bool`):** the P2 target and"
+    },
+    {
+      "id": "r30-lean-capacity-bridge-not-pigeonhole-shape",
+      "source_file": "experiments/rule30/formalize-the-reduction-chain/RESULTS-formalize-the-reduction-chain.md",
+      "opening": "**CORRECTION (capacity -> mortality):** `capacity_bounds_length` in"
+    },
+    {
+      "id": "r30-lean-survival-inequality-budget-capacity-mortality",
+      "source_file": "experiments/rule30/formalize-the-reduction-chain/RESULTS-formalize-the-reduction-chain.md",
+      "opening": "**PROVED (Lean kernel, every legal Z-frontier):** the survival inequality and"
+    },
+    {
+      "id": "r30-lean-alternating-trace-mortality-implies-pt2",
+      "source_file": "experiments/rule30/formalize-the-reduction-chain/RESULTS-formalize-the-reduction-chain.md",
+      "opening": "**PROVED (Lean kernel, every left-finite Rule 30 row):** an alternating centre"
+    },
+    {
+      "id": "r30-lean-bwh-implies-rw",
+      "source_file": "experiments/rule30/formalize-the-reduction-chain/RESULTS-formalize-the-reduction-chain.md",
+      "opening": "## 10. The binary-wedge to rotated-wedge bridge"
+    }
+  ],
+  "node_updates": [
+    {
+      "id": "formal_reductions",
+      "expected_status": "conjectured",
+      "status": "proved",
+      "success": "A named bridge fails kernel replay, its concrete predicates differ from the claimed reduction, or a required control fails. Completed 2026-09-26: all six named reduction bridges have Lean kernel proofs and controls: P2 energy equivalences; capacity/budget -> mortality; mortality -> nonconstant period two; BWH+ together with explicit finite SmallRW -> RW; RW -> SEP; SEP -> nonconstant period two. The last two use the unchanged four-state wedge and actual Rule 30 definitions, complete lift words, normalized labels, and a proved finite-origin coordinate dictionary. The proofs have no sorry or additional axioms. Controls include the P2 weakened-energy witnesses, the missing-run-bound witness, the small junction witness, the no-11 control, and the infinite-support alternating torus; an incorrect chart time is rejected by Lean. This closes only the formalization obligation, not BWH+/PSI, RW, SEP, mortality, period-two exclusion, LE, R1 or any prize problem. SmallRW remains an explicit finite-certificate premise and was not rerun. The separate abstract pigeonhole shape and FiniteOrigin mismatch theorem are not counted among the six.",
+      "records": [
+        "r30-lean-rw-implies-sep",
+        "r30-lean-separator-equivalence",
+        "r30-lean-sep-implies-pt2"
+      ]
+    },
+    {
+      "id": "rw",
+      "records": [
+        "r30-lean-rw-implies-sep"
+      ],
+      "success_append": " Update 2026-09-26: RW -> SEP is now kernel-checked on the exact wedge definitions, including all guards and the full dependency frontier. The all-length exclusion RW remains open."
+    },
+    {
+      "id": "sep",
+      "records": [
+        "r30-lean-rw-implies-sep",
+        "r30-lean-separator-equivalence",
+        "r30-lean-sep-implies-pt2"
+      ],
+      "success_replace": [
+        [
+          "plus a formal statement of the reduction SEP implies nonconstant period-two exclusion, which the capsule records as proved and the formalization ledger lists as source-reviewed and unformalized.",
+          "with the reduction SEP implies nonconstant period-two exclusion now proved in Lean (2026-09-26)."
+        ]
+      ],
+      "success_append": " Update 2026-09-26: the normalized orbit formulation is kernel-proved equivalent to the constant-tail separator via the complete frontier factorization and the 3->1 normalization. The actual diagram-to-endpoint and finite-rank implication to period two are checked. Proving the uniform separator remains the mathematical obligation."
+    },
+    {
+      "id": "pt2",
+      "records": [
+        "r30-lean-sep-implies-pt2"
+      ],
+      "success_replace": [
+        [
+          "through an arrow that is itself source-reviewed and unformalized.",
+          "through the Lean-kernel-checked arrow sep_implies_period_two (2026-09-26)."
+        ]
+      ]
+    }
+  ],
+  "edge_updates": [
+    {
+      "from_id": "rw",
+      "to_id": "sep",
+      "basis": "lean_kernel_checked",
+      "logic_verified": true,
+      "formalization_status": "Lean_kernel_checked",
+      "statement": "The all-length guarded RW exclusion implies the exact normalized orbit separator via late-pull placement, hard-core eventual twos, and the complete lift-word identity; kernel-checked. This does not newly formalize the separately named RW/DLP coordinate equivalence.",
+      "sources": [
+        "experiments/rule30/formalize-the-reduction-chain/Rule30SeparatorBridge.lean",
+        "experiments/rule30/formalize-the-reduction-chain/Rule30SeparatorEquivalences.lean",
+        "experiments/rule30/formalize-the-reduction-chain/RESULTS-formalize-the-reduction-chain.md"
+      ]
+    },
+    {
+      "from_id": "sep",
+      "to_id": "pt2",
+      "basis": "lean_kernel_checked",
+      "logic_verified": true,
+      "formalization_status": "Lean_kernel_checked",
+      "statement": "The exact normalized orbit separator implies nonconstant period-two exclusion for every nonzero finite Rule 30 row. A kernel-proved diagram-to-endpoint dictionary and explicit left-edge cutoff give finite Peel rank, which SEP excludes.",
+      "sources": [
+        "experiments/rule30/formalize-the-reduction-chain/Rule30SeparatorEquivalences.lean",
+        "experiments/rule30/formalize-the-reduction-chain/Rule30SEPToPeriodTwo.lean",
+        "experiments/rule30/formalize-the-reduction-chain/RESULTS-formalize-the-reduction-chain.md"
+      ]
+    },
+    {
+      "from_id": "formal_reductions",
+      "to_id": "pt2",
+      "basis": "lean_kernel_checked",
+      "logic_verified": true,
+      "formalization_status": "Lean_kernel_checked",
+      "statement": "All six scoped reduction bridges are kernel-checked. This discharges the formalization gate only; the dynamical hypotheses and period-two exclusion remain open.",
+      "sources": [
+        "experiments/rule30/formalize-the-reduction-chain/RESULTS-formalize-the-reduction-chain.md"
+      ]
+    }
+  ],
+  "pattern_lesson": "All six named reduction bridges are kernel-checked. The final RW -> SEP proof keeps the exact guards and full lift word; SEP -> period two uses an explicit actual-diagram dictionary and finite left edge. This completes formal_reductions only; all dynamical hypotheses and prize problems remain open.",
+  "old_bwh_scope_update": {
+    "id": "r30-lean-bwh-implies-rw",
+    "from": "Four of the six named reduction bridges now have proofs; RW/DLP->SEP and SEP->period two remain unchecked.",
+    "to": "At its initial registration four bridges were checked. The 2026-09-26 separator proofs complete the remaining RW->SEP and SEP->period-two bridges."
+  }
+}

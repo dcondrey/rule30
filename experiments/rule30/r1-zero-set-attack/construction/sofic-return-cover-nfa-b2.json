@@ -1,0 +1,175 @@
+{
+  "evidence": "C exact spatial automata and U conditional covering theorem",
+  "calibration": {
+    "exact_scalar_image_prefix_checks": 9072,
+    "examples": 6,
+    "rules": [
+      30,
+      90
+    ],
+    "longest_prefix": 6,
+    "productive_intersection_trap_rejected": true,
+    "inclusion_witness_pairs": 36
+  },
+  "rule90_same_operator": {
+    "drive": "0101",
+    "rule": 90,
+    "status": "nonempty fixed point",
+    "failure": null,
+    "interrupted_stage": null,
+    "records": [
+      {
+        "iteration": 1,
+        "source": {
+          "roots": [
+            0
+          ],
+          "rows": [
+            [
+              [
+                0
+              ],
+              [
+                0
+              ]
+            ]
+          ]
+        },
+        "branches": [
+          {
+            "roots": [
+              0
+            ],
+            "rows": [
+              [
+                [
+                  0
+                ],
+                [
+                  0
+                ]
+              ]
+            ]
+          },
+          {
+            "roots": [
+              0
+            ],
+            "rows": [
+              [
+                [
+                  0
+                ],
+                [
+                  0
+                ]
+              ]
+            ]
+          }
+        ],
+        "inclusions": [
+          {
+            "included": true,
+            "states": 1
+          },
+          {
+            "included": true,
+            "states": 1
+          }
+        ],
+        "image_microstates": [
+          [
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            1
+          ]
+        ],
+        "source_states": 1,
+        "branch_states": [
+          1,
+          1
+        ],
+        "target": {
+          "roots": [
+            0
+          ],
+          "rows": [
+            [
+              [
+                0
+              ],
+              [
+                0
+              ]
+            ]
+          ]
+        },
+        "target_states": 1
+      }
+    ],
+    "caps": {
+      "iterations": 1,
+      "states": 5000,
+      "seconds": 60
+    },
+    "largest_graph": 4,
+    "seconds": 0.0001176249934360385
+  },
+  "unchanged_rule90_control": [
+    {
+      "T": 2,
+      "L90_bijective": true,
+      "max_col_m1_period": 2,
+      "V": "00",
+      "spatial_period": 6,
+      "torus_ok": true,
+      "msg": "ok",
+      "col_m1": "10"
+    },
+    {
+      "T": 4,
+      "L90_bijective": true,
+      "max_col_m1_period": 4,
+      "V": "1000",
+      "spatial_period": 12,
+      "torus_ok": true,
+      "msg": "ok",
+      "col_m1": "0010"
+    },
+    {
+      "T": 6,
+      "L90_bijective": true,
+      "max_col_m1_period": 6,
+      "V": "100000",
+      "spatial_period": 30,
+      "torus_ok": true,
+      "msg": "ok",
+      "col_m1": "001010"
+    }
+  ],
+  "result": {
+    "drive": "0101",
+    "rule": 30,
+    "status": "resource cap",
+    "failure": "deterministic state cap 5000",
+    "interrupted_stage": {
+      "iteration": 1,
+      "operation": "intersection"
+    },
+    "records": [],
+    "caps": {
+      "iterations": 4,
+      "states": 5000,
+      "seconds": 60
+    },
+    "largest_graph": 5002,
+    "seconds": 0.007426584023050964
+  }
+}

@@ -1,0 +1,101 @@
+{
+  "status": "passed",
+  "scope": "Alternating driven right half-line; exact local decoder only.",
+  "complete_cones": 128,
+  "maximum_time": 6,
+  "decoder": "q[k] = rho[k] OR NOT(rho[k+1] OR rho[k+3])",
+  "realizable_four_sample_profiles": {
+    "0000": 1,
+    "0001": 0,
+    "0010": 1,
+    "0100": 0,
+    "0101": 0,
+    "1000": 1,
+    "1001": 1,
+    "1010": 1
+  },
+  "anticipation_two_counterexample": [
+    {
+      "initial_right_prefix": [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "full_trace_through_6": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      "even_samples": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "odd_sample_at_1": 0
+    },
+    {
+      "initial_right_prefix": [
+        0,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      "full_trace_through_6": [
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      "even_samples": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "odd_sample_at_1": 1
+    }
+  ],
+  "negative_controls": {
+    "replace_k_plus_3_by_k_plus_2": {
+      "rejected_cones": 36,
+      "first_witness": [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "omit_rho_k_disjunct": {
+      "rejected_cones": 12,
+      "first_witness": [
+        1,
+        1,
+        1,
+        0,
+        1,
+        0,
+        0
+      ]
+    }
+  },
+  "source_sha256": "a7e9c0a908d61768412bdaabd1cc4a8ecea4f0cf8e1ef9326415de4c833a03d5",
+  "prize_problem_solved": false
+}

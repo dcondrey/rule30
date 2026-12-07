@@ -1,0 +1,12 @@
+grid a=2..45, b=0..70: 3266 words; max kE = 13
+kE histogram (max over c): [(1, 1656), (2, 789), (3, 414), (4, 211), (5, 101), (6, 44), (7, 28), (8, 13), (9, 2), (10, 5), (11, 2), (13, 1)]
+argmax: [(1, 7)]
+prepend breaks: count 991 | all satisfy 1<=b<a: False | all (a,b) with 1<=b<a break: True
+Traceback (most recent call last):
+  File "experiments/rule30/p1-period2-invariant/alternating-family/one_defect2_a0.py", line 53, in <module>
+    seq = [D[i] for i in range(min(D), max(D) + 1)]
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "experiments/rule30/p1-period2-invariant/alternating-family/one_defect2_a0.py", line 53, in <listcomp>
+    seq = [D[i] for i in range(min(D), max(D) + 1)]
+           ~^^^
+KeyError: 1

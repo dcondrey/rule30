@@ -1,0 +1,142 @@
+{
+  "verified": true,
+  "claim_scope": "Exact local identities and finite counterexamples; late observability remains open",
+  "local_secant_cases": 64,
+  "matrix_cases": 512,
+  "matrix_idempotence_cases": 8,
+  "matrix_commutator_cases": 64,
+  "adjacent_minor_evolution_cases": 4096,
+  "common_conjugacy_cases": 8,
+  "independent_singleton_rows": 15,
+  "variation": [
+    0,
+    2
+  ],
+  "opposite_path_edges": [
+    [
+      -1,
+      -1
+    ],
+    [
+      1,
+      -1
+    ]
+  ],
+  "gauge_cases": 16,
+  "extreme_mode": {
+    "lag": 4,
+    "support": [
+      -4,
+      -3,
+      2
+    ],
+    "center_through_time_8": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1
+    ]
+  },
+  "idempotence_failure": {
+    "lag": 3,
+    "initial_support": [
+      -3
+    ],
+    "next_support": [
+      -4,
+      -3,
+      -2
+    ],
+    "initial_matrices_idempotent": true,
+    "next_nonidempotent_sites": [
+      -2
+    ],
+    "matrix_at_minus_two": [
+      0,
+      1,
+      0,
+      0
+    ],
+    "center_agreement_times": [
+      0,
+      1
+    ]
+  },
+  "adjacent_minor_closure_failure": {
+    "lag": 8,
+    "initial_discrepancy_support": [
+      -8,
+      -7,
+      -4,
+      1,
+      2,
+      8
+    ],
+    "next_discrepancy_support": [
+      -9,
+      -8,
+      -6,
+      -5,
+      -4,
+      -3,
+      1,
+      3,
+      7,
+      8,
+      9
+    ],
+    "initial_test_support": [
+      -8,
+      -7
+    ],
+    "next_test_support": [
+      -9,
+      -8,
+      -6
+    ],
+    "nonzero_adjacent_minor_left_sites": [
+      [],
+      [
+        -6
+      ]
+    ],
+    "next_minor_at_minus_six_terms": [
+      0,
+      0,
+      1,
+      0,
+      0,
+      0
+    ],
+    "source_pair": [
+      -7,
+      -4
+    ],
+    "individual_idempotence_at_both_times": true,
+    "same_initial_adjacent_state_as_zero_solution": true,
+    "actual_center_words": [
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        1
+      ]
+    ],
+    "test_center_word": [
+      0,
+      0
+    ]
+  },
+  "rule90_reflection_control_steps": 33,
+  "sha256": {
+    "RESULTS.md": "2cf0d075d049f6808302d0c34c8a2c574860faa56a109617b3f9ae9aed115ee5",
+    "verify.py": "168a409ae6d0ab1c29c757e5bea5e1ba1a150906295a2634bf19c0a6cb48cc81"
+  }
+}

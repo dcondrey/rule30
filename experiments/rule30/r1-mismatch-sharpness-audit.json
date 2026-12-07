@@ -1,0 +1,105 @@
+{
+  "status": "PASS",
+  "orbit_controls": {
+    "packed_rule90_time_range": [
+      0,
+      4096
+    ],
+    "binomial_parity_time_range": [
+      0,
+      399
+    ]
+  },
+  "mismatch_controls": {
+    "P_range": [
+      1,
+      64
+    ],
+    "N_range": [
+      1,
+      1024
+    ],
+    "exact_count_checks": 65536,
+    "paired_gap_checks": 512,
+    "examples": [
+      {
+        "P": 1,
+        "overlap_time": null,
+        "mismatches_before_32": [
+          0,
+          1,
+          2,
+          3,
+          6,
+          7,
+          14,
+          15,
+          30,
+          31
+        ],
+        "mismatches_before_1024": 20
+      },
+      {
+        "P": 2,
+        "overlap_time": 1,
+        "mismatches_before_32": [
+          3,
+          5,
+          7,
+          13,
+          15,
+          29,
+          31
+        ],
+        "mismatches_before_1024": 17
+      },
+      {
+        "P": 3,
+        "overlap_time": null,
+        "mismatches_before_32": [
+          0,
+          1,
+          3,
+          4,
+          7,
+          12,
+          15,
+          28,
+          31
+        ],
+        "mismatches_before_1024": 19
+      },
+      {
+        "P": 6,
+        "overlap_time": 1,
+        "mismatches_before_32": [
+          3,
+          7,
+          9,
+          15,
+          25,
+          31
+        ],
+        "mismatches_before_1024": 16
+      },
+      {
+        "P": 12,
+        "overlap_time": 3,
+        "mismatches_before_32": [
+          1,
+          7,
+          15,
+          19,
+          31
+        ],
+        "mismatches_before_1024": 15
+      }
+    ]
+  },
+  "rule30_pin_defect_controls": {
+    "pin_compatible_local_assignments": 40,
+    "failures": 0
+  },
+  "scope": "Rule 90 order/gap control; no Rule 30 strengthening or P1 proof.",
+  "script_sha256": "a4cf7ef23d98d63e03a412e07e01743e0714f9cf03135c67707b3994fcf09ce1"
+}

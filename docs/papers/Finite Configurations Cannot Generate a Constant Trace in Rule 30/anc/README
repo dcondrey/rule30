@@ -1,0 +1,71 @@
+# Ancillary files
+
+Supporting code for *Finite Configurations Cannot Generate a Constant Trace in
+Rule 30*.
+
+Python 3.11 or later. Standard library only, no third-party dependencies. Run
+every command from inside this directory.
+
+## Entry points
+
+```
+python constant_trace_audit.py 7
+```
+
+Independent numerical audit of the triangular-uniqueness lemma, the two
+constant-trace fibers, and both sharp horizons with their extremizer counts.
+Results are referred to by name rather than by number, so this file does not go
+stale when the manuscript is renumbered. Reproduces the appendix table for
+support radius `w = 1..7`. Ends with `FAILURES: none`.
+
+```
+python period_two_horizon.py 10
+```
+
+Exhaustive period-two horizon over all rows of support radius `w <= 10`: the
+longest alternating center prefix and its extremiser count. Prints lengths
+`7 7 7 7 9 10 10 15 17 17` and counts `1 1 1 2 7 11 67 3 1 2`; about two seconds.
+
+```
+python -m unittest test_zero_tail_probe
+```
+
+Focused tests of the forced-left-half reconstruction. Ends with `Ran 11 tests`
+and `OK`.
+
+```
+python figures.py --check
+```
+
+Verifies the properties the two figures claim, without writing files. Prints
+`figures: all claimed properties hold`. Running it without `--check`
+regenerates the TikZ fragments.
+
+## Files
+
+| File | Contents |
+| --- | --- |
+| `constant_trace_audit.py` | The audit above. Evolves rows from equation (1) directly, over a dictionary of cells. |
+| `zero_tail_probe.py` | Forced left halves, radius certificates, exhaustive small-radius checks. Set-based rows. |
+| `inverse_trace_probe.py` | Trace inversion and reconstruction, over packed integer rows. |
+| `periodicity_bridge_probe.py` | Generic ECA evolution by bitwise sum-of-products over the eight neighborhoods. |
+| `figures.py` | TikZ generation and the figure property check. |
+| `test_zero_tail_probe.py` | Unit tests. |
+| `Rule30ZeroTail.lean` | Partial Lean formalization. The paper's appendix states exactly what it does and does not establish. |
+
+## On the repeated evolution code
+
+Rule 30 evolution is implemented three times here, deliberately, and the
+implementations share no code:
+
+- `constant_trace_audit.py` applies `x(i) -> x(i-1) XOR (x(i) OR x(i+1))`
+  literally, over a dict keyed by position.
+- `zero_tail_probe.py` looks the rule number up by neighborhood index, over a
+  set of live positions.
+- `periodicity_bridge_probe.py` expands the rule table into bitwise operations
+  on packed integers.
+
+The audit is only independent if it shares no code with what it audits, so
+these are three separate derivations in three data representations rather than
+one helper called from three places. A defect in any one of them would not
+reproduce in the other two. **Please do not consolidate them.**

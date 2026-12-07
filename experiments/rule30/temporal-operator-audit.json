@@ -1,0 +1,1640 @@
+{
+  "schema": "rule30.temporal-operator-audit.v1",
+  "complete": true,
+  "scope": {
+    "proposed_matrix_arithmetic_verified": true,
+    "two_actual_scan_bits_suffice_refuted": true,
+    "synchronization_fixes_frontier_length_refuted": true,
+    "exact_temporal_operators_are_rectangular": true,
+    "unrestricted_mortality_proved": false,
+    "period_two_excluded": false
+  },
+  "proposed_four_state_machine": {
+    "transitions": [
+      {
+        "state": [
+          0,
+          0
+        ],
+        "input": 0,
+        "output": 0,
+        "following": [
+          0,
+          0
+        ]
+      },
+      {
+        "state": [
+          0,
+          0
+        ],
+        "input": 1,
+        "output": 1,
+        "following": [
+          1,
+          1
+        ]
+      },
+      {
+        "state": [
+          0,
+          1
+        ],
+        "input": 0,
+        "output": 1,
+        "following": [
+          0,
+          1
+        ]
+      },
+      {
+        "state": [
+          0,
+          1
+        ],
+        "input": 1,
+        "output": 1,
+        "following": [
+          1,
+          1
+        ]
+      },
+      {
+        "state": [
+          1,
+          0
+        ],
+        "input": 0,
+        "output": 1,
+        "following": [
+          0,
+          1
+        ]
+      },
+      {
+        "state": [
+          1,
+          0
+        ],
+        "input": 1,
+        "output": 0,
+        "following": [
+          1,
+          0
+        ]
+      },
+      {
+        "state": [
+          1,
+          1
+        ],
+        "input": 0,
+        "output": 0,
+        "following": [
+          0,
+          0
+        ]
+      },
+      {
+        "state": [
+          1,
+          1
+        ],
+        "input": 1,
+        "output": 0,
+        "following": [
+          1,
+          0
+        ]
+      }
+    ],
+    "A0": [
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        1,
+        0,
+        1,
+        0
+      ]
+    ],
+    "A1": [
+      [
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "A0A1": [
+      [
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        1
+      ]
+    ],
+    "square": [
+      [
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        1
+      ]
+    ],
+    "cube_equals_square": true,
+    "these_labels_are_chronological_Z_scalars": false
+  },
+  "actual_scan_memory_certificate": {
+    "legal_prefix_witnesses": [
+      {
+        "prefix": "201",
+        "bulk_output": "210",
+        "memory": [
+          0,
+          0,
+          0
+        ],
+        "signed_vector": [
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "prefix": "32",
+        "bulk_output": "30",
+        "memory": [
+          0,
+          0,
+          1
+        ],
+        "signed_vector": [
+          1,
+          1,
+          1,
+          -1
+        ]
+      },
+      {
+        "prefix": "20",
+        "bulk_output": "21",
+        "memory": [
+          0,
+          1,
+          0
+        ],
+        "signed_vector": [
+          1,
+          1,
+          -1,
+          -1
+        ]
+      },
+      {
+        "prefix": "22",
+        "bulk_output": "21",
+        "memory": [
+          0,
+          1,
+          1
+        ],
+        "signed_vector": [
+          1,
+          1,
+          -1,
+          1
+        ]
+      },
+      {
+        "prefix": "30",
+        "bulk_output": "32",
+        "memory": [
+          1,
+          0,
+          0
+        ],
+        "signed_vector": [
+          1,
+          -1,
+          -1,
+          -1
+        ]
+      },
+      {
+        "prefix": "2",
+        "bulk_output": "2",
+        "memory": [
+          1,
+          0,
+          1
+        ],
+        "signed_vector": [
+          1,
+          -1,
+          -1,
+          1
+        ]
+      },
+      {
+        "prefix": "200",
+        "bulk_output": "213",
+        "memory": [
+          1,
+          1,
+          0
+        ],
+        "signed_vector": [
+          1,
+          -1,
+          1,
+          1
+        ]
+      },
+      {
+        "prefix": "3",
+        "bulk_output": "3",
+        "memory": [
+          1,
+          1,
+          1
+        ],
+        "signed_vector": [
+          1,
+          -1,
+          1,
+          -1
+        ]
+      }
+    ],
+    "transitions": [
+      {
+        "memory": [
+          0,
+          0,
+          0
+        ],
+        "symbol": 0,
+        "following": [
+          0,
+          0,
+          0
+        ],
+        "bulk_output": 0,
+        "success": true,
+        "scalar": 0,
+        "following_signed_vector": [
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "memory": [
+          0,
+          0,
+          0
+        ],
+        "symbol": 1,
+        "following": [
+          1,
+          1,
+          0
+        ],
+        "bulk_output": 3,
+        "success": true,
+        "scalar": 1,
+        "following_signed_vector": [
+          1,
+          -1,
+          1,
+          1
+        ]
+      },
+      {
+        "memory": [
+          0,
+          0,
+          0
+        ],
+        "symbol": 2,
+        "following": [
+          1,
+          0,
+          1
+        ],
+        "bulk_output": 2,
+        "success": false,
+        "scalar": null,
+        "following_signed_vector": [
+          1,
+          -1,
+          -1,
+          1
+        ]
+      },
+      {
+        "memory": [
+          0,
+          0,
+          0
+        ],
+        "symbol": 3,
+        "following": [
+          1,
+          1,
+          1
+        ],
+        "bulk_output": 3,
+        "success": true,
+        "scalar": 1,
+        "following_signed_vector": [
+          1,
+          -1,
+          1,
+          -1
+        ]
+      },
+      {
+        "memory": [
+          0,
+          0,
+          1
+        ],
+        "symbol": 0,
+        "following": [
+          1,
+          1,
+          0
+        ],
+        "bulk_output": 3,
+        "success": true,
+        "scalar": 1,
+        "following_signed_vector": [
+          1,
+          -1,
+          1,
+          1
+        ]
+      },
+      {
+        "memory": [
+          0,
+          0,
+          1
+        ],
+        "symbol": 1,
+        "following": [
+          1,
+          1,
+          0
+        ],
+        "bulk_output": 3,
+        "success": true,
+        "scalar": 1,
+        "following_signed_vector": [
+          1,
+          -1,
+          1,
+          1
+        ]
+      },
+      {
+        "memory": [
+          0,
+          0,
+          1
+        ],
+        "symbol": 2,
+        "following": [
+          1,
+          1,
+          1
+        ],
+        "bulk_output": 3,
+        "success": true,
+        "scalar": 1,
+        "following_signed_vector": [
+          1,
+          -1,
+          1,
+          -1
+        ]
+      },
+      {
+        "memory": [
+          0,
+          0,
+          1
+        ],
+        "symbol": 3,
+        "following": [
+          1,
+          1,
+          1
+        ],
+        "bulk_output": 3,
+        "success": true,
+        "scalar": 1,
+        "following_signed_vector": [
+          1,
+          -1,
+          1,
+          -1
+        ]
+      },
+      {
+        "memory": [
+          0,
+          1,
+          0
+        ],
+        "symbol": 0,
+        "following": [
+          1,
+          1,
+          0
+        ],
+        "bulk_output": 3,
+        "success": true,
+        "scalar": 1,
+        "following_signed_vector": [
+          1,
+          -1,
+          1,
+          1
+        ]
+      },
+      {
+        "memory": [
+          0,
+          1,
+          0
+        ],
+        "symbol": 1,
+        "following": [
+          0,
+          0,
+          0
+        ],
+        "bulk_output": 0,
+        "success": true,
+        "scalar": 0,
+        "following_signed_vector": [
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "memory": [
+          0,
+          1,
+          0
+        ],
+        "symbol": 2,
+        "following": [
+          1,
+          1,
+          1
+        ],
+        "bulk_output": 3,
+        "success": true,
+        "scalar": 1,
+        "following_signed_vector": [
+          1,
+          -1,
+          1,
+          -1
+        ]
+      },
+      {
+        "memory": [
+          0,
+          1,
+          0
+        ],
+        "symbol": 3,
+        "following": [
+          1,
+          0,
+          1
+        ],
+        "bulk_output": 2,
+        "success": false,
+        "scalar": null,
+        "following_signed_vector": [
+          1,
+          -1,
+          -1,
+          1
+        ]
+      },
+      {
+        "memory": [
+          0,
+          1,
+          1
+        ],
+        "symbol": 0,
+        "following": [
+          0,
+          0,
+          0
+        ],
+        "bulk_output": 0,
+        "success": true,
+        "scalar": 0,
+        "following_signed_vector": [
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "memory": [
+          0,
+          1,
+          1
+        ],
+        "symbol": 1,
+        "following": [
+          0,
+          0,
+          0
+        ],
+        "bulk_output": 0,
+        "success": true,
+        "scalar": 0,
+        "following_signed_vector": [
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "memory": [
+          0,
+          1,
+          1
+        ],
+        "symbol": 2,
+        "following": [
+          1,
+          0,
+          1
+        ],
+        "bulk_output": 2,
+        "success": false,
+        "scalar": null,
+        "following_signed_vector": [
+          1,
+          -1,
+          -1,
+          1
+        ]
+      },
+      {
+        "memory": [
+          0,
+          1,
+          1
+        ],
+        "symbol": 3,
+        "following": [
+          1,
+          0,
+          1
+        ],
+        "bulk_output": 2,
+        "success": false,
+        "scalar": null,
+        "following_signed_vector": [
+          1,
+          -1,
+          -1,
+          1
+        ]
+      },
+      {
+        "memory": [
+          1,
+          0,
+          0
+        ],
+        "symbol": 0,
+        "following": [
+          1,
+          0,
+          0
+        ],
+        "bulk_output": 2,
+        "success": false,
+        "scalar": null,
+        "following_signed_vector": [
+          1,
+          -1,
+          -1,
+          -1
+        ]
+      },
+      {
+        "memory": [
+          1,
+          0,
+          0
+        ],
+        "symbol": 1,
+        "following": [
+          0,
+          1,
+          0
+        ],
+        "bulk_output": 1,
+        "success": false,
+        "scalar": null,
+        "following_signed_vector": [
+          1,
+          1,
+          -1,
+          -1
+        ]
+      },
+      {
+        "memory": [
+          1,
+          0,
+          0
+        ],
+        "symbol": 2,
+        "following": [
+          0,
+          0,
+          1
+        ],
+        "bulk_output": 0,
+        "success": true,
+        "scalar": 0,
+        "following_signed_vector": [
+          1,
+          1,
+          1,
+          -1
+        ]
+      },
+      {
+        "memory": [
+          1,
+          0,
+          0
+        ],
+        "symbol": 3,
+        "following": [
+          0,
+          1,
+          1
+        ],
+        "bulk_output": 1,
+        "success": false,
+        "scalar": null,
+        "following_signed_vector": [
+          1,
+          1,
+          -1,
+          1
+        ]
+      },
+      {
+        "memory": [
+          1,
+          0,
+          1
+        ],
+        "symbol": 0,
+        "following": [
+          0,
+          1,
+          0
+        ],
+        "bulk_output": 1,
+        "success": false,
+        "scalar": null,
+        "following_signed_vector": [
+          1,
+          1,
+          -1,
+          -1
+        ]
+      },
+      {
+        "memory": [
+          1,
+          0,
+          1
+        ],
+        "symbol": 1,
+        "following": [
+          0,
+          1,
+          0
+        ],
+        "bulk_output": 1,
+        "success": false,
+        "scalar": null,
+        "following_signed_vector": [
+          1,
+          1,
+          -1,
+          -1
+        ]
+      },
+      {
+        "memory": [
+          1,
+          0,
+          1
+        ],
+        "symbol": 2,
+        "following": [
+          0,
+          1,
+          1
+        ],
+        "bulk_output": 1,
+        "success": false,
+        "scalar": null,
+        "following_signed_vector": [
+          1,
+          1,
+          -1,
+          1
+        ]
+      },
+      {
+        "memory": [
+          1,
+          0,
+          1
+        ],
+        "symbol": 3,
+        "following": [
+          0,
+          1,
+          1
+        ],
+        "bulk_output": 1,
+        "success": false,
+        "scalar": null,
+        "following_signed_vector": [
+          1,
+          1,
+          -1,
+          1
+        ]
+      },
+      {
+        "memory": [
+          1,
+          1,
+          0
+        ],
+        "symbol": 0,
+        "following": [
+          0,
+          1,
+          0
+        ],
+        "bulk_output": 1,
+        "success": false,
+        "scalar": null,
+        "following_signed_vector": [
+          1,
+          1,
+          -1,
+          -1
+        ]
+      },
+      {
+        "memory": [
+          1,
+          1,
+          0
+        ],
+        "symbol": 1,
+        "following": [
+          1,
+          0,
+          0
+        ],
+        "bulk_output": 2,
+        "success": false,
+        "scalar": null,
+        "following_signed_vector": [
+          1,
+          -1,
+          -1,
+          -1
+        ]
+      },
+      {
+        "memory": [
+          1,
+          1,
+          0
+        ],
+        "symbol": 2,
+        "following": [
+          0,
+          1,
+          1
+        ],
+        "bulk_output": 1,
+        "success": false,
+        "scalar": null,
+        "following_signed_vector": [
+          1,
+          1,
+          -1,
+          1
+        ]
+      },
+      {
+        "memory": [
+          1,
+          1,
+          0
+        ],
+        "symbol": 3,
+        "following": [
+          0,
+          0,
+          1
+        ],
+        "bulk_output": 0,
+        "success": true,
+        "scalar": 0,
+        "following_signed_vector": [
+          1,
+          1,
+          1,
+          -1
+        ]
+      },
+      {
+        "memory": [
+          1,
+          1,
+          1
+        ],
+        "symbol": 0,
+        "following": [
+          1,
+          0,
+          0
+        ],
+        "bulk_output": 2,
+        "success": false,
+        "scalar": null,
+        "following_signed_vector": [
+          1,
+          -1,
+          -1,
+          -1
+        ]
+      },
+      {
+        "memory": [
+          1,
+          1,
+          1
+        ],
+        "symbol": 1,
+        "following": [
+          1,
+          0,
+          0
+        ],
+        "bulk_output": 2,
+        "success": false,
+        "scalar": null,
+        "following_signed_vector": [
+          1,
+          -1,
+          -1,
+          -1
+        ]
+      },
+      {
+        "memory": [
+          1,
+          1,
+          1
+        ],
+        "symbol": 2,
+        "following": [
+          0,
+          0,
+          1
+        ],
+        "bulk_output": 0,
+        "success": true,
+        "scalar": 0,
+        "following_signed_vector": [
+          1,
+          1,
+          1,
+          -1
+        ]
+      },
+      {
+        "memory": [
+          1,
+          1,
+          1
+        ],
+        "symbol": 3,
+        "following": [
+          0,
+          0,
+          1
+        ],
+        "bulk_output": 0,
+        "success": true,
+        "scalar": 0,
+        "following_signed_vector": [
+          1,
+          1,
+          1,
+          -1
+        ]
+      }
+    ],
+    "guard_vectors": [
+      {
+        "memory": [
+          0,
+          0,
+          0
+        ],
+        "vector": [
+          1,
+          1,
+          0,
+          1
+        ]
+      },
+      {
+        "memory": [
+          0,
+          0,
+          1
+        ],
+        "vector": [
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "memory": [
+          0,
+          1,
+          0
+        ],
+        "vector": [
+          1,
+          1,
+          1,
+          0
+        ]
+      },
+      {
+        "memory": [
+          0,
+          1,
+          1
+        ],
+        "vector": [
+          1,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "memory": [
+          1,
+          0,
+          0
+        ],
+        "vector": [
+          0,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "memory": [
+          1,
+          0,
+          1
+        ],
+        "vector": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "memory": [
+          1,
+          1,
+          0
+        ],
+        "vector": [
+          0,
+          0,
+          0,
+          1
+        ]
+      },
+      {
+        "memory": [
+          1,
+          1,
+          1
+        ],
+        "vector": [
+          0,
+          0,
+          1,
+          1
+        ]
+      }
+    ],
+    "all_28_pairs_distinguished": [
+      {
+        "first": [
+          0,
+          0,
+          0
+        ],
+        "second": [
+          0,
+          0,
+          1
+        ],
+        "distinguishing_symbol": 2
+      },
+      {
+        "first": [
+          0,
+          0,
+          0
+        ],
+        "second": [
+          0,
+          1,
+          0
+        ],
+        "distinguishing_symbol": 2
+      },
+      {
+        "first": [
+          0,
+          0,
+          0
+        ],
+        "second": [
+          0,
+          1,
+          1
+        ],
+        "distinguishing_symbol": 3
+      },
+      {
+        "first": [
+          0,
+          0,
+          0
+        ],
+        "second": [
+          1,
+          0,
+          0
+        ],
+        "distinguishing_symbol": 0
+      },
+      {
+        "first": [
+          0,
+          0,
+          0
+        ],
+        "second": [
+          1,
+          0,
+          1
+        ],
+        "distinguishing_symbol": 0
+      },
+      {
+        "first": [
+          0,
+          0,
+          0
+        ],
+        "second": [
+          1,
+          1,
+          0
+        ],
+        "distinguishing_symbol": 0
+      },
+      {
+        "first": [
+          0,
+          0,
+          0
+        ],
+        "second": [
+          1,
+          1,
+          1
+        ],
+        "distinguishing_symbol": 0
+      },
+      {
+        "first": [
+          0,
+          0,
+          1
+        ],
+        "second": [
+          0,
+          1,
+          0
+        ],
+        "distinguishing_symbol": 3
+      },
+      {
+        "first": [
+          0,
+          0,
+          1
+        ],
+        "second": [
+          0,
+          1,
+          1
+        ],
+        "distinguishing_symbol": 2
+      },
+      {
+        "first": [
+          0,
+          0,
+          1
+        ],
+        "second": [
+          1,
+          0,
+          0
+        ],
+        "distinguishing_symbol": 0
+      },
+      {
+        "first": [
+          0,
+          0,
+          1
+        ],
+        "second": [
+          1,
+          0,
+          1
+        ],
+        "distinguishing_symbol": 0
+      },
+      {
+        "first": [
+          0,
+          0,
+          1
+        ],
+        "second": [
+          1,
+          1,
+          0
+        ],
+        "distinguishing_symbol": 0
+      },
+      {
+        "first": [
+          0,
+          0,
+          1
+        ],
+        "second": [
+          1,
+          1,
+          1
+        ],
+        "distinguishing_symbol": 0
+      },
+      {
+        "first": [
+          0,
+          1,
+          0
+        ],
+        "second": [
+          0,
+          1,
+          1
+        ],
+        "distinguishing_symbol": 2
+      },
+      {
+        "first": [
+          0,
+          1,
+          0
+        ],
+        "second": [
+          1,
+          0,
+          0
+        ],
+        "distinguishing_symbol": 0
+      },
+      {
+        "first": [
+          0,
+          1,
+          0
+        ],
+        "second": [
+          1,
+          0,
+          1
+        ],
+        "distinguishing_symbol": 0
+      },
+      {
+        "first": [
+          0,
+          1,
+          0
+        ],
+        "second": [
+          1,
+          1,
+          0
+        ],
+        "distinguishing_symbol": 0
+      },
+      {
+        "first": [
+          0,
+          1,
+          0
+        ],
+        "second": [
+          1,
+          1,
+          1
+        ],
+        "distinguishing_symbol": 0
+      },
+      {
+        "first": [
+          0,
+          1,
+          1
+        ],
+        "second": [
+          1,
+          0,
+          0
+        ],
+        "distinguishing_symbol": 0
+      },
+      {
+        "first": [
+          0,
+          1,
+          1
+        ],
+        "second": [
+          1,
+          0,
+          1
+        ],
+        "distinguishing_symbol": 0
+      },
+      {
+        "first": [
+          0,
+          1,
+          1
+        ],
+        "second": [
+          1,
+          1,
+          0
+        ],
+        "distinguishing_symbol": 0
+      },
+      {
+        "first": [
+          0,
+          1,
+          1
+        ],
+        "second": [
+          1,
+          1,
+          1
+        ],
+        "distinguishing_symbol": 0
+      },
+      {
+        "first": [
+          1,
+          0,
+          0
+        ],
+        "second": [
+          1,
+          0,
+          1
+        ],
+        "distinguishing_symbol": 2
+      },
+      {
+        "first": [
+          1,
+          0,
+          0
+        ],
+        "second": [
+          1,
+          1,
+          0
+        ],
+        "distinguishing_symbol": 2
+      },
+      {
+        "first": [
+          1,
+          0,
+          0
+        ],
+        "second": [
+          1,
+          1,
+          1
+        ],
+        "distinguishing_symbol": 3
+      },
+      {
+        "first": [
+          1,
+          0,
+          1
+        ],
+        "second": [
+          1,
+          1,
+          0
+        ],
+        "distinguishing_symbol": 3
+      },
+      {
+        "first": [
+          1,
+          0,
+          1
+        ],
+        "second": [
+          1,
+          1,
+          1
+        ],
+        "distinguishing_symbol": 2
+      },
+      {
+        "first": [
+          1,
+          1,
+          0
+        ],
+        "second": [
+          1,
+          1,
+          1
+        ],
+        "distinguishing_symbol": 2
+      }
+    ],
+    "deterministic_cell_scan_needs_eight_states": true,
+    "arbitrary_linear_representations_need_eight_dimensions": false,
+    "four_dimensional_signed_guard_representation_verified": true
+  },
+  "independently_checked_controls": [
+    {
+      "original": "200",
+      "bulk_output": "213",
+      "terminal_memory": [
+        1,
+        1,
+        0
+      ],
+      "result": [
+        "2132",
+        1
+      ]
+    },
+    {
+      "original": "220",
+      "bulk_output": "210",
+      "terminal_memory": [
+        0,
+        0,
+        0
+      ],
+      "result": [
+        "2103",
+        0
+      ]
+    },
+    {
+      "original": "202",
+      "bulk_output": "213",
+      "terminal_memory": [
+        1,
+        1,
+        1
+      ],
+      "result": [
+        "2132",
+        1
+      ]
+    },
+    {
+      "original": "222",
+      "bulk_output": "212",
+      "terminal_memory": [
+        1,
+        0,
+        1
+      ],
+      "result": null
+    },
+    {
+      "original": "2",
+      "bulk_output": "2",
+      "terminal_memory": [
+        1,
+        0,
+        1
+      ],
+      "result": null
+    },
+    {
+      "original": "3",
+      "bulk_output": "3",
+      "terminal_memory": [
+        1,
+        1,
+        1
+      ],
+      "result": [
+        "32",
+        1
+      ]
+    },
+    {
+      "original": "32",
+      "bulk_output": "30",
+      "terminal_memory": [
+        0,
+        0,
+        1
+      ],
+      "result": [
+        "303",
+        0
+      ]
+    },
+    {
+      "original": "303",
+      "bulk_output": "321",
+      "terminal_memory": [
+        0,
+        1,
+        1
+      ],
+      "result": null
+    }
+  ],
+  "synchronized_original_length_one_path": [
+    "3",
+    "32",
+    "303",
+    "failure"
+  ],
+  "operator_definition": {
+    "source_basis": "legal length-L words, cardinality2^(2L-1)",
+    "target_basis": "legal length-(L+1) words, cardinality2^(2L+1)",
+    "entry": "U_L^(s)[w,z]=1 iff the actual guarded update of w is(z,s)",
+    "chronological_product": "U_r^(a1) U_(r+1)^(a2) ... U_(r+N-1)^(aN)",
+    "zero_for_all_scalars_at_fixed_r": "Equivalent to mortality for all original length-r frontiers, not proved here"
+  },
+  "independent_oracle_checked_attempts": 40,
+  "source_sha256": {
+    "temporal_operator_audit.py": "a71b5c63ca5889d3f6edbfd0b2b4864f09bb8a5cfe44648fc2e5549195609314",
+    "aperiodic_mortality_audit.py": "957317a0548dbcae9f55ed4a033cda0044be4d654517027019316ce634d2d5e4",
+    "lower_multiplicity_certificate.py": "eeca86e26866dbe771a0f1c1eb7820d074fb2d8a5d2d62c108cf3d907c8725a4",
+    "panel/cert33.py": "fc723bdceb17641934264d158c49952d89400e207312a11d9ab4007e63e4637f"
+  }
+}

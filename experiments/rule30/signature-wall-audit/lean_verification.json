@@ -1,0 +1,20 @@
+{
+  "source": "SignatureWall.lean",
+  "source_sha256": "21bf834b1ca60606530dd014499b5de18323a1b205d409773993690a08cbaf29",
+  "compiler": "Lean 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6",
+  "command": "lean experiments/rule30/signature-wall-audit/SignatureWall.lean",
+  "exit_code": 0,
+  "compiler_output": "'SignatureWall.two_memory' depends on axioms: [propext]\n'SignatureWall.signature_is_wall' depends on axioms: [propext, Quot.sound]\n'SignatureWall.highest_bit_advance' depends on axioms: [propext, Quot.sound]\n'SignatureWall.signature_highest_bit_advance' depends on axioms: [propext, Quot.sound]\n'SignatureWall.generator_highest_bit_advance' depends on axioms: [propext, Quot.sound]\n",
+  "scope": "All-stream identity between the symbol-cascade signature step and the driven Rule 30 left-half-line update; highest-bit index advances by exactly one for the driven update, and by exactly two for each carry generator on a nonzero finite bit stream.",
+  "not_formalized": [
+    "Existing quotient-core to carry-signature semiconjugacy",
+    "Encoding bit streams as ordinary integers and the stated bitwise integer formulas",
+    "Word-length formula derived from the existing cascade identity",
+    "Period-three mortality"
+  ],
+  "axioms": [
+    "propext",
+    "Quot.sound"
+  ],
+  "admissions": false
+}

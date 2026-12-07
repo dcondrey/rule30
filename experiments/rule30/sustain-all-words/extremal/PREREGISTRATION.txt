@@ -1,0 +1,7 @@
+Extremal rows of the sustain time, 2026-10-16 (written before any run)
+
+Question. For a periodic centre word c, phase f and half-width W, T*(W,f) is the sustain time of finite_row_sustain/sustain_sat.py. The solver returns one arbitrary witness, so the earlier comparison of witnesses across widths (longest common substring 9 to 58 cells) carries no information about structure. This run enumerates ALL rows of half-width W (cells -W..W) whose centre column equals c(t+f) for t = 0..T*(W,f) (cap 20000 rows per case, counted exactly below the cap), for all primitive words of period 2 to 6 (1+2+3+6+9 = 21 words... 30 words with period 6 counted as 9), W = 0..16 (extend by cost), all phases.
+Statistics. N*(W,f) = number of extremal rows; the set of cores (extremal rows with leading and trailing zeros trimmed); the number of distinct cores over all W for the word and phase; for each core the least W at which it appears and whether it persists (appears at every larger W, shifted).
+Readings (not predictions): (a) few cores that persist: extremal rows have a finite skeleton and T*(W) - W is explained by it; (b) cores keep appearing new with W: no skeleton at this range; (c) N*(W) grows exponentially: the extremal set is not describable by a short list.
+Kill: none fires an exclusion; the control is that the enumerated count for W <= 3 equals brute-force enumeration over all 2^(2W+1) rows (the finite-row-sustain brute force).
+Scope. Finite enumeration, no exclusion of any word.

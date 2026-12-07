@@ -1,0 +1,48 @@
+{
+  "status": "pass",
+  "rule30_pair_gate_assignments": 8,
+  "zero_phase_five_cell_assignments": 16,
+  "zero_phase_path_counts_by_number_of_zero_samples": [
+    4,
+    4,
+    2,
+    1,
+    0
+  ],
+  "front_and_checkerboard_gate_assignments": 7,
+  "realizable_switch_pairs": [
+    [
+      1,
+      0
+    ],
+    [
+      0,
+      1
+    ],
+    [
+      1,
+      1
+    ]
+  ],
+  "gated_mask_phase_cases": 6,
+  "left_reconstruction_identity_cases": 8,
+  "five_cell_reset_exterior_cases": 10,
+  "five_cell_reset": [
+    "10101",
+    "00101",
+    "11101",
+    "00001",
+    "10011",
+    "01110"
+  ],
+  "rule90_fixed_period_three_gate_assignments": 3,
+  "negative_controls": [
+    "Boundary switch 1 to 0 sends the captured pair 01 to 11.",
+    "Rule90 constant-one wall has fixed right row (101)^infinity.",
+    "Rule90 pair 01 is not invariant over all exterior bits.",
+    "Dropping the long-one reset fails at time2 for zero initialization and drive01."
+  ],
+  "scope": "Complete local gates and a finite path graph verify the capture lemma ingredients. The report supplies the all-length invasion induction and the separately audited moving-to-fixed proof. No finite trajectory census establishes an asymptotic claim.",
+  "checker_sha256": "93a1d9479932405d6b5b5789ecde25b6dce5d269f4a7ef0b5140e8a47c343ca7",
+  "report_sha256": "df5771d2e930568d187b1687244434d6f480a870281ae32ce637e6294e55be9e"
+}

@@ -1,0 +1,801 @@
+{
+  "evidence": "C",
+  "scope": "Specified finite Fibonacci-gap prefixes only; no infinite SAT claim.",
+  "drive": "011",
+  "morphism": {
+    "A": "AB",
+    "B": "A"
+  },
+  "cases": [
+    {
+      "name": "a2b3-shift0",
+      "gaps": {
+        "A": 2,
+        "B": 3
+      },
+      "bit_shift": 0,
+      "queries": [
+        {
+          "sat": true,
+          "samples": 16,
+          "initial_cells": 46,
+          "variables": 1081,
+          "clauses": 8116,
+          "seconds": 0.009885082952678204,
+          "initial_right_row": "0100100001000011110001000110011000111001100000",
+          "forward_verified": true
+        },
+        {
+          "sat": false,
+          "samples": 32,
+          "initial_cells": 94,
+          "variables": 4465,
+          "clauses": 34628,
+          "seconds": 0.027395208016969264
+        },
+        {
+          "sat": false,
+          "samples": 24,
+          "initial_cells": 70,
+          "variables": 2485,
+          "clauses": 19068,
+          "seconds": 0.02071912493556738
+        },
+        {
+          "sat": false,
+          "samples": 20,
+          "initial_cells": 58,
+          "variables": 1711,
+          "clauses": 13016,
+          "seconds": 0.012169583002105355
+        },
+        {
+          "sat": false,
+          "samples": 18,
+          "initial_cells": 52,
+          "variables": 1378,
+          "clauses": 10422,
+          "seconds": 0.009488124982453883
+        },
+        {
+          "sat": true,
+          "samples": 17,
+          "initial_cells": 49,
+          "variables": 1225,
+          "clauses": 9233,
+          "seconds": 0.010838125017471611,
+          "initial_right_row": "0100101110100101001001100110100010111010001100001",
+          "forward_verified": true
+        }
+      ],
+      "sat_lower_bound": 17,
+      "unsat_upper_bound": 18,
+      "status": "shortest_prefix_unsat",
+      "shortest_infeasible_prefix": 18,
+      "forbidden_prefix": "011011101101101110",
+      "predecessor": {
+        "sat": true,
+        "samples": 17,
+        "initial_cells": 49,
+        "variables": 1225,
+        "clauses": 9233,
+        "seconds": 0.010838125017471611,
+        "initial_right_row": "0100101110100101001001100110100010111010001100001",
+        "forward_verified": true
+      },
+      "proof_verified": true,
+      "certificate": {
+        "sat": false,
+        "samples": 18,
+        "initial_cells": 52,
+        "variables": 1378,
+        "clauses": 10422,
+        "seconds": 0.018933958024717867
+      },
+      "files": {
+        "fibonacci-gap-certificates/a2b3-shift0.cnf": "ae9206d2b099df34a7d76e4283547d95174673516f4f9f9c0928539d71b0ccac",
+        "fibonacci-gap-certificates/a2b3-shift0.drup": "8d12b098bf3f79642c0bccf56fb3a61393dcffaa6e5ef3b50e408195d5ee60bf",
+        "fibonacci-gap-certificates/a2b3-shift0.drat-trim.log": "497e9eb96034aa9e2f3d729b9f595abb06a1ca0ea5cdc3fd9f29b1dbc607b1fa"
+      },
+      "rule90_control": {
+        "sat": true,
+        "samples": 18,
+        "initial_cells": 52,
+        "variables": 1378,
+        "clauses": 10422,
+        "seconds": 0.013430874911136925,
+        "initial_right_row": "0000010111100001110010101101000000101101000011100101",
+        "forward_verified": true
+      }
+    },
+    {
+      "name": "a2b3-shift1",
+      "gaps": {
+        "A": 2,
+        "B": 3
+      },
+      "bit_shift": 1,
+      "queries": [
+        {
+          "sat": true,
+          "samples": 16,
+          "initial_cells": 46,
+          "variables": 1081,
+          "clauses": 8116,
+          "seconds": 0.011988749960437417,
+          "initial_right_row": "1000010000101000101111000110111111011110110110",
+          "forward_verified": true
+        },
+        {
+          "sat": false,
+          "samples": 32,
+          "initial_cells": 94,
+          "variables": 4465,
+          "clauses": 34628,
+          "seconds": 0.02443583309650421
+        },
+        {
+          "sat": false,
+          "samples": 24,
+          "initial_cells": 70,
+          "variables": 2485,
+          "clauses": 19068,
+          "seconds": 0.01170362497214228
+        },
+        {
+          "sat": true,
+          "samples": 20,
+          "initial_cells": 58,
+          "variables": 1711,
+          "clauses": 13016,
+          "seconds": 0.01564241701271385,
+          "initial_right_row": "1000010000110010000000000110101000101001000010111000000000",
+          "forward_verified": true
+        },
+        {
+          "sat": true,
+          "samples": 22,
+          "initial_cells": 64,
+          "variables": 2080,
+          "clauses": 15898,
+          "seconds": 0.021702083060517907,
+          "initial_right_row": "1000010000110011001100101000110111101101001110010101001100011100",
+          "forward_verified": true
+        },
+        {
+          "sat": true,
+          "samples": 23,
+          "initial_cells": 67,
+          "variables": 2278,
+          "clauses": 17447,
+          "seconds": 0.020841791993007064,
+          "initial_right_row": "1000010000101001110101101011110000100000001101101100100000011110110",
+          "forward_verified": true
+        }
+      ],
+      "sat_lower_bound": 23,
+      "unsat_upper_bound": 24,
+      "status": "shortest_prefix_unsat",
+      "shortest_infeasible_prefix": 24,
+      "forbidden_prefix": "110111011011011101101110",
+      "predecessor": {
+        "sat": true,
+        "samples": 23,
+        "initial_cells": 67,
+        "variables": 2278,
+        "clauses": 17447,
+        "seconds": 0.020841791993007064,
+        "initial_right_row": "1000010000101001110101101011110000100000001101101100100000011110110",
+        "forward_verified": true
+      },
+      "proof_verified": true,
+      "certificate": {
+        "sat": false,
+        "samples": 24,
+        "initial_cells": 70,
+        "variables": 2485,
+        "clauses": 19068,
+        "seconds": 0.011120917042717338
+      },
+      "files": {
+        "fibonacci-gap-certificates/a2b3-shift1.cnf": "409a3404023c0f08932a2a832e56454d8187c662428e0ff063e54a762e1977b2",
+        "fibonacci-gap-certificates/a2b3-shift1.drup": "7772567b4582d71fcb615af6856c58c09756eea880001ec09c1619f0fc4478ba",
+        "fibonacci-gap-certificates/a2b3-shift1.drat-trim.log": "4b4604d48d8465671b1d0e625abd19df9ef86467699d5df08cbd45b183bc34e3"
+      },
+      "rule90_control": {
+        "sat": true,
+        "samples": 24,
+        "initial_cells": 70,
+        "variables": 2485,
+        "clauses": 19068,
+        "seconds": 0.029156040982343256,
+        "initial_right_row": "1110001111111011101010110101010111011101100000011001010101000100000111",
+        "forward_verified": true
+      }
+    },
+    {
+      "name": "a2b3-shift2",
+      "gaps": {
+        "A": 2,
+        "B": 3
+      },
+      "bit_shift": 2,
+      "queries": [
+        {
+          "sat": true,
+          "samples": 16,
+          "initial_cells": 46,
+          "variables": 1081,
+          "clauses": 8116,
+          "seconds": 0.009853333001956344,
+          "initial_right_row": "1110011100111101101000110000011100001000000000",
+          "forward_verified": true
+        },
+        {
+          "sat": false,
+          "samples": 32,
+          "initial_cells": 94,
+          "variables": 4465,
+          "clauses": 34628,
+          "seconds": 0.027254665968939662
+        },
+        {
+          "sat": false,
+          "samples": 24,
+          "initial_cells": 70,
+          "variables": 2485,
+          "clauses": 19068,
+          "seconds": 0.01020862499717623
+        },
+        {
+          "sat": true,
+          "samples": 20,
+          "initial_cells": 58,
+          "variables": 1711,
+          "clauses": 13016,
+          "seconds": 0.01672687497921288,
+          "initial_right_row": "1110011100111110000011101101001100101011010010011011101010",
+          "forward_verified": true
+        },
+        {
+          "sat": true,
+          "samples": 22,
+          "initial_cells": 64,
+          "variables": 2080,
+          "clauses": 15898,
+          "seconds": 0.021714750095270574,
+          "initial_right_row": "1110011100111101110111010011101110111101101100000111001101000110",
+          "forward_verified": true
+        },
+        {
+          "sat": false,
+          "samples": 23,
+          "initial_cells": 67,
+          "variables": 2278,
+          "clauses": 17447,
+          "seconds": 0.011231667012907565
+        }
+      ],
+      "sat_lower_bound": 22,
+      "unsat_upper_bound": 23,
+      "status": "shortest_prefix_unsat",
+      "shortest_infeasible_prefix": 23,
+      "forbidden_prefix": "10111011011011101101110",
+      "predecessor": {
+        "sat": true,
+        "samples": 22,
+        "initial_cells": 64,
+        "variables": 2080,
+        "clauses": 15898,
+        "seconds": 0.021714750095270574,
+        "initial_right_row": "1110011100111101110111010011101110111101101100000111001101000110",
+        "forward_verified": true
+      },
+      "proof_verified": true,
+      "certificate": {
+        "sat": false,
+        "samples": 23,
+        "initial_cells": 67,
+        "variables": 2278,
+        "clauses": 17447,
+        "seconds": 0.010809458908624947
+      },
+      "files": {
+        "fibonacci-gap-certificates/a2b3-shift2.cnf": "7fdfff8f20e11324d1c05f4aee0981925e12354f60458899f0b7b512b3eae04d",
+        "fibonacci-gap-certificates/a2b3-shift2.drup": "3bbf7b6910db0c8bf79ee4bb33bd0ace604aaa245d434fb4e5ea6f7b4cc252a1",
+        "fibonacci-gap-certificates/a2b3-shift2.drat-trim.log": "0c7ad48fb10318d7159085fa87114191e25094eef4d35338c1f8a7cfbc84b1a0"
+      },
+      "rule90_control": {
+        "sat": true,
+        "samples": 23,
+        "initial_cells": 67,
+        "variables": 2278,
+        "clauses": 17447,
+        "seconds": 0.014009834034368396,
+        "initial_right_row": "1101110000010100110101000010011110100000110111001111101101000000100",
+        "forward_verified": true
+      }
+    },
+    {
+      "name": "a2b3-shift3",
+      "gaps": {
+        "A": 2,
+        "B": 3
+      },
+      "bit_shift": 3,
+      "queries": [
+        {
+          "sat": true,
+          "samples": 16,
+          "initial_cells": 46,
+          "variables": 1081,
+          "clauses": 8116,
+          "seconds": 0.00883062498178333,
+          "initial_right_row": "0100110100010001100101001011011111000000000010",
+          "forward_verified": true
+        },
+        {
+          "sat": false,
+          "samples": 32,
+          "initial_cells": 94,
+          "variables": 4465,
+          "clauses": 34628,
+          "seconds": 0.020964124938473105
+        },
+        {
+          "sat": false,
+          "samples": 24,
+          "initial_cells": 70,
+          "variables": 2485,
+          "clauses": 19068,
+          "seconds": 0.012752624927088618
+        },
+        {
+          "sat": true,
+          "samples": 20,
+          "initial_cells": 58,
+          "variables": 1711,
+          "clauses": 13016,
+          "seconds": 0.015230041928589344,
+          "initial_right_row": "0100111001111101100100100111101101001111010001010001001001",
+          "forward_verified": true
+        },
+        {
+          "sat": false,
+          "samples": 22,
+          "initial_cells": 64,
+          "variables": 2080,
+          "clauses": 15898,
+          "seconds": 0.009258083067834377
+        },
+        {
+          "sat": true,
+          "samples": 21,
+          "initial_cells": 61,
+          "variables": 1891,
+          "clauses": 14421,
+          "seconds": 0.01755041698925197,
+          "initial_right_row": "0100111001111101010000111101000101101001100000111000100100111",
+          "forward_verified": true
+        }
+      ],
+      "sat_lower_bound": 21,
+      "unsat_upper_bound": 22,
+      "status": "shortest_prefix_unsat",
+      "shortest_infeasible_prefix": 22,
+      "forbidden_prefix": "0111011011011101101110",
+      "predecessor": {
+        "sat": true,
+        "samples": 21,
+        "initial_cells": 61,
+        "variables": 1891,
+        "clauses": 14421,
+        "seconds": 0.01755041698925197,
+        "initial_right_row": "0100111001111101010000111101000101101001100000111000100100111",
+        "forward_verified": true
+      },
+      "proof_verified": true,
+      "certificate": {
+        "sat": false,
+        "samples": 22,
+        "initial_cells": 64,
+        "variables": 2080,
+        "clauses": 15898,
+        "seconds": 0.01063112507108599
+      },
+      "files": {
+        "fibonacci-gap-certificates/a2b3-shift3.cnf": "d2a14dedbe84670766710025bf734bb920050ef878c2146ba46965bbc96a6821",
+        "fibonacci-gap-certificates/a2b3-shift3.drup": "44e3629b00b91e36374cda116a675c88ae1dfb2cd2c68fc1f651f34c2251fd71",
+        "fibonacci-gap-certificates/a2b3-shift3.drat-trim.log": "2acc138c5944ddb8e2041a9812a106d1aa7f96ad070d5e1772890acb1ccf4b23"
+      },
+      "rule90_control": {
+        "sat": true,
+        "samples": 22,
+        "initial_cells": 64,
+        "variables": 2080,
+        "clauses": 15898,
+        "seconds": 0.015242750057950616,
+        "initial_right_row": "0000000111111101010011000100010001101100100100111101100110111001",
+        "forward_verified": true
+      }
+    },
+    {
+      "name": "a3b2-shift0",
+      "gaps": {
+        "A": 3,
+        "B": 2
+      },
+      "bit_shift": 0,
+      "queries": [
+        {
+          "sat": false,
+          "samples": 16,
+          "initial_cells": 46,
+          "variables": 1081,
+          "clauses": 8116,
+          "seconds": 0.006081041996367276
+        },
+        {
+          "sat": true,
+          "samples": 8,
+          "initial_cells": 22,
+          "variables": 253,
+          "clauses": 1772,
+          "seconds": 0.0012145839864388108,
+          "initial_right_row": "0100111001001001001000",
+          "forward_verified": true
+        },
+        {
+          "sat": false,
+          "samples": 12,
+          "initial_cells": 34,
+          "variables": 595,
+          "clauses": 4368,
+          "seconds": 0.002794082975015044
+        },
+        {
+          "sat": true,
+          "samples": 10,
+          "initial_cells": 28,
+          "variables": 406,
+          "clauses": 2926,
+          "seconds": 0.0021710830042138696,
+          "initial_right_row": "0100110100110100110011111000",
+          "forward_verified": true
+        },
+        {
+          "sat": true,
+          "samples": 11,
+          "initial_cells": 31,
+          "variables": 496,
+          "clauses": 3611,
+          "seconds": 0.00328662502579391,
+          "initial_right_row": "0100110101001101101001100111111",
+          "forward_verified": true
+        }
+      ],
+      "sat_lower_bound": 11,
+      "unsat_upper_bound": 12,
+      "status": "shortest_prefix_unsat",
+      "shortest_infeasible_prefix": 12,
+      "forbidden_prefix": "011101101110",
+      "predecessor": {
+        "sat": true,
+        "samples": 11,
+        "initial_cells": 31,
+        "variables": 496,
+        "clauses": 3611,
+        "seconds": 0.00328662502579391,
+        "initial_right_row": "0100110101001101101001100111111",
+        "forward_verified": true
+      },
+      "proof_verified": true,
+      "certificate": {
+        "sat": false,
+        "samples": 12,
+        "initial_cells": 34,
+        "variables": 595,
+        "clauses": 4368,
+        "seconds": 0.0037143330555409193
+      },
+      "files": {
+        "fibonacci-gap-certificates/a3b2-shift0.cnf": "54cc70b841d791492c8c7125f4aaa994a703b352d59dc212f77cf0eb9d65a9be",
+        "fibonacci-gap-certificates/a3b2-shift0.drup": "1895281a3a191b6f1afe7cd4714d191c3386b2804120251a5be9491218265358",
+        "fibonacci-gap-certificates/a3b2-shift0.drat-trim.log": "bccf4a07c78f76c4b3ffd3cd433211f6b5c8264e584e825eaadcaa397c352d3d"
+      },
+      "rule90_control": {
+        "sat": true,
+        "samples": 12,
+        "initial_cells": 34,
+        "variables": 595,
+        "clauses": 4368,
+        "seconds": 0.00450866692699492,
+        "initial_right_row": "0100101111001111110111100100011010",
+        "forward_verified": true
+      }
+    },
+    {
+      "name": "a3b2-shift1",
+      "gaps": {
+        "A": 3,
+        "B": 2
+      },
+      "bit_shift": 1,
+      "queries": [
+        {
+          "sat": false,
+          "samples": 16,
+          "initial_cells": 46,
+          "variables": 1081,
+          "clauses": 8116,
+          "seconds": 0.0043452499667182565
+        },
+        {
+          "sat": true,
+          "samples": 8,
+          "initial_cells": 22,
+          "variables": 253,
+          "clauses": 1772,
+          "seconds": 0.0010997499339282513,
+          "initial_right_row": "1000111010010100000010",
+          "forward_verified": true
+        },
+        {
+          "sat": true,
+          "samples": 12,
+          "initial_cells": 34,
+          "variables": 595,
+          "clauses": 4368,
+          "seconds": 0.004215375054627657,
+          "initial_right_row": "1000100010000001011100001100110100",
+          "forward_verified": true
+        },
+        {
+          "sat": true,
+          "samples": 14,
+          "initial_cells": 40,
+          "variables": 820,
+          "clauses": 6098,
+          "seconds": 0.005546833039261401,
+          "initial_right_row": "1000100010101100100100011011101110010011",
+          "forward_verified": true
+        },
+        {
+          "sat": false,
+          "samples": 15,
+          "initial_cells": 43,
+          "variables": 946,
+          "clauses": 7071,
+          "seconds": 0.003721333108842373
+        }
+      ],
+      "sat_lower_bound": 14,
+      "unsat_upper_bound": 15,
+      "status": "shortest_prefix_unsat",
+      "shortest_infeasible_prefix": 15,
+      "forbidden_prefix": "111011011101110",
+      "predecessor": {
+        "sat": true,
+        "samples": 14,
+        "initial_cells": 40,
+        "variables": 820,
+        "clauses": 6098,
+        "seconds": 0.005546833039261401,
+        "initial_right_row": "1000100010101100100100011011101110010011",
+        "forward_verified": true
+      },
+      "proof_verified": true,
+      "certificate": {
+        "sat": false,
+        "samples": 15,
+        "initial_cells": 43,
+        "variables": 946,
+        "clauses": 7071,
+        "seconds": 0.004178541945293546
+      },
+      "files": {
+        "fibonacci-gap-certificates/a3b2-shift1.cnf": "5ecb88146aa707a2c6499aee26dedca65dab353d3cabe74aa764b94b40647bb6",
+        "fibonacci-gap-certificates/a3b2-shift1.drup": "52f1a3f34c9fe795516ec791802222eb401e23a0d54d3d07530ee9312f834a8e",
+        "fibonacci-gap-certificates/a3b2-shift1.drat-trim.log": "b4913cf2db065681dbee01137c0355e55b6980aa80b1970d590d9b322de9040e"
+      },
+      "rule90_control": {
+        "sat": true,
+        "samples": 15,
+        "initial_cells": 43,
+        "variables": 946,
+        "clauses": 7071,
+        "seconds": 0.004847459029406309,
+        "initial_right_row": "1010010001010111001011001110110001010100000",
+        "forward_verified": true
+      }
+    },
+    {
+      "name": "a3b2-shift2",
+      "gaps": {
+        "A": 3,
+        "B": 2
+      },
+      "bit_shift": 2,
+      "queries": [
+        {
+          "sat": false,
+          "samples": 16,
+          "initial_cells": 46,
+          "variables": 1081,
+          "clauses": 8116,
+          "seconds": 0.005116500076837838
+        },
+        {
+          "sat": true,
+          "samples": 8,
+          "initial_cells": 22,
+          "variables": 253,
+          "clauses": 1772,
+          "seconds": 0.0011504590511322021,
+          "initial_right_row": "1010111000101000010000",
+          "forward_verified": true
+        },
+        {
+          "sat": true,
+          "samples": 12,
+          "initial_cells": 34,
+          "variables": 595,
+          "clauses": 4368,
+          "seconds": 0.0031738750403746963,
+          "initial_right_row": "1100000111100011101011100111101000",
+          "forward_verified": true
+        },
+        {
+          "sat": false,
+          "samples": 14,
+          "initial_cells": 40,
+          "variables": 820,
+          "clauses": 6098,
+          "seconds": 0.0032441249350085855
+        },
+        {
+          "sat": true,
+          "samples": 13,
+          "initial_cells": 37,
+          "variables": 703,
+          "clauses": 5197,
+          "seconds": 0.004454083042219281,
+          "initial_right_row": "1011101011001111110001100110100101101",
+          "forward_verified": true
+        }
+      ],
+      "sat_lower_bound": 13,
+      "unsat_upper_bound": 14,
+      "status": "shortest_prefix_unsat",
+      "shortest_infeasible_prefix": 14,
+      "forbidden_prefix": "11011011101110",
+      "predecessor": {
+        "sat": true,
+        "samples": 13,
+        "initial_cells": 37,
+        "variables": 703,
+        "clauses": 5197,
+        "seconds": 0.004454083042219281,
+        "initial_right_row": "1011101011001111110001100110100101101",
+        "forward_verified": true
+      },
+      "proof_verified": true,
+      "certificate": {
+        "sat": false,
+        "samples": 14,
+        "initial_cells": 40,
+        "variables": 820,
+        "clauses": 6098,
+        "seconds": 0.003849332919344306
+      },
+      "files": {
+        "fibonacci-gap-certificates/a3b2-shift2.cnf": "417a37242952657a5502778a0428ab2a76def9d45b656553cec17ec9f4eb94dc",
+        "fibonacci-gap-certificates/a3b2-shift2.drup": "477bf14ec8b616b58ccaa0f480b9d5d8888bcd83c34c4e7b01c76aaaa409595c",
+        "fibonacci-gap-certificates/a3b2-shift2.drat-trim.log": "f28857bcb7eb5d48cd17896f9351d2a7a9cc1e16dcd48286aeec14b43ee457e4"
+      },
+      "rule90_control": {
+        "sat": true,
+        "samples": 14,
+        "initial_cells": 40,
+        "variables": 820,
+        "clauses": 6098,
+        "seconds": 0.0059798749862238765,
+        "initial_right_row": "1100111010101100000010001110000100011001",
+        "forward_verified": true
+      }
+    },
+    {
+      "name": "a3b2-shift3",
+      "gaps": {
+        "A": 3,
+        "B": 2
+      },
+      "bit_shift": 3,
+      "queries": [
+        {
+          "sat": false,
+          "samples": 16,
+          "initial_cells": 46,
+          "variables": 1081,
+          "clauses": 8116,
+          "seconds": 0.004973249975591898
+        },
+        {
+          "sat": true,
+          "samples": 8,
+          "initial_cells": 22,
+          "variables": 253,
+          "clauses": 1772,
+          "seconds": 0.0016873340355232358,
+          "initial_right_row": "1110010010100001001110",
+          "forward_verified": true
+        },
+        {
+          "sat": true,
+          "samples": 12,
+          "initial_cells": 34,
+          "variables": 595,
+          "clauses": 4368,
+          "seconds": 0.0032926250714808702,
+          "initial_right_row": "1110011001100101101000000110011000",
+          "forward_verified": true
+        },
+        {
+          "sat": false,
+          "samples": 14,
+          "initial_cells": 40,
+          "variables": 820,
+          "clauses": 6098,
+          "seconds": 0.0034884579945355654
+        },
+        {
+          "sat": false,
+          "samples": 13,
+          "initial_cells": 37,
+          "variables": 703,
+          "clauses": 5197,
+          "seconds": 0.003157416940666735
+        }
+      ],
+      "sat_lower_bound": 12,
+      "unsat_upper_bound": 13,
+      "status": "shortest_prefix_unsat",
+      "shortest_infeasible_prefix": 13,
+      "forbidden_prefix": "1011011101110",
+      "predecessor": {
+        "sat": true,
+        "samples": 12,
+        "initial_cells": 34,
+        "variables": 595,
+        "clauses": 4368,
+        "seconds": 0.0032926250714808702,
+        "initial_right_row": "1110011001100101101000000110011000",
+        "forward_verified": true
+      },
+      "proof_verified": true,
+      "certificate": {
+        "sat": false,
+        "samples": 13,
+        "initial_cells": 37,
+        "variables": 703,
+        "clauses": 5197,
+        "seconds": 0.0038054590113461018
+      },
+      "files": {
+        "fibonacci-gap-certificates/a3b2-shift3.cnf": "1dddc5d89c119fee10662ea17336b154f9fc4e93328c6439b1478309e264ba90",
+        "fibonacci-gap-certificates/a3b2-shift3.drup": "81f7fa0748f83908f0c75a77d888fc24a805900299a9b77058257012f2deec09",
+        "fibonacci-gap-certificates/a3b2-shift3.drat-trim.log": "1bacb439816c5b971cf45febcab9bdd5ea145f2b56ac49251065a8cc036bb65a"
+      },
+      "rule90_control": {
+        "sat": true,
+        "samples": 13,
+        "initial_cells": 37,
+        "variables": 703,
+        "clauses": 5197,
+        "seconds": 0.0034775410313159227,
+        "initial_right_row": "1011010000011011110000000001111111101",
+        "forward_verified": true
+      }
+    }
+  ]
+}

@@ -1,0 +1,7430 @@
+{
+  "scope": "universal preservation after exactly T steps on four named torus rows",
+  "frozen_source_sha256": {
+    "ladder-rung2/periodic_neighbor_probe.py": "700cce8cc53cafd311eb848b7aa00785bd7b031538739c9c15b43c690afa9d50",
+    "p1-period2-invariant/right_trace_forbidden.py": "a2fe949e93c967cd1430ed6c38cd442b909014365726ead7853d02b9c678dea1",
+    "p1-period2-invariant/verify_drup.py": "15d436f5995e06de2141ace50b3c6980d5df639e234dbfb450f59560e1aa5320",
+    "ladder-rung3/construction_substitution_probe.py": "4132b4a09cefe42e3da62e71d262317ccd56ca4de05f16469ae42a1f2909ae00",
+    "ladder-rung2/controls.py": "3e5da3ab9db71aaccc44cefda80cb5f08f780b3ae3fb11bff78f98d5efd3301a",
+    "ladder-rung2/torus.py": "b377d0042b605a667c06c34cfb2654760d757f90ce9a8a261b12a2d63fb515b7",
+    "ladder/ladder.py": "589ab8443e8e61a604561823335d1066eeac5d6b093800a70e8d4a1f943ff96e"
+  },
+  "unmodified_rule90_control": [
+    {
+      "T": 2,
+      "L90_bijective": true,
+      "max_col_m1_period": 2,
+      "V": "00",
+      "spatial_period": 6,
+      "torus_ok": true,
+      "msg": "ok",
+      "col_m1": "10"
+    },
+    {
+      "T": 4,
+      "L90_bijective": true,
+      "max_col_m1_period": 4,
+      "V": "1000",
+      "spatial_period": 12,
+      "torus_ok": true,
+      "msg": "ok",
+      "col_m1": "0010"
+    },
+    {
+      "T": 6,
+      "L90_bijective": true,
+      "max_col_m1_period": 6,
+      "V": "100000",
+      "spatial_period": 30,
+      "torus_ok": true,
+      "msg": "ok",
+      "col_m1": "001010"
+    },
+    {
+      "T": 8,
+      "L90_bijective": true,
+      "max_col_m1_period": 8,
+      "V": "10000000",
+      "spatial_period": 24,
+      "torus_ok": true,
+      "msg": "ok",
+      "col_m1": "00101010"
+    },
+    {
+      "T": 10,
+      "L90_bijective": true,
+      "max_col_m1_period": 10,
+      "V": "1000000000",
+      "spatial_period": 102,
+      "torus_ok": true,
+      "msg": "ok",
+      "col_m1": "0010101010"
+    }
+  ],
+  "witnesses": [
+    {
+      "T": 4,
+      "space": 7,
+      "V": "1100",
+      "torus_forward_cells_checked_twice": 28,
+      "unmodified_ladder_FWD_cells_checked": 28,
+      "initial_row": "0100110",
+      "small_prefixes": [
+        {
+          "N": 1,
+          "safe": false,
+          "tail": "0000",
+          "got": "0",
+          "expected": "1"
+        },
+        {
+          "N": 2,
+          "safe": false,
+          "tail": "0000",
+          "got": "01",
+          "expected": "10"
+        },
+        {
+          "N": 3,
+          "safe": false,
+          "tail": "0000",
+          "got": "010",
+          "expected": "100"
+        },
+        {
+          "N": 4,
+          "safe": false,
+          "tail": "1100",
+          "got": "1011",
+          "expected": "1001"
+        },
+        {
+          "N": 5,
+          "safe": false,
+          "tail": "1000",
+          "got": "10110",
+          "expected": "10011"
+        },
+        {
+          "N": 6,
+          "safe": false,
+          "tail": "1000",
+          "got": "101101",
+          "expected": "100110"
+        },
+        {
+          "N": 7,
+          "safe": false,
+          "tail": "0010",
+          "got": "1001101",
+          "expected": "1001100"
+        }
+      ],
+      "periodic_cuts": [
+        {
+          "cut_residue": 0,
+          "safe": false,
+          "tail": "0010",
+          "got": "1101",
+          "expected": "1100"
+        },
+        {
+          "cut_residue": 1,
+          "safe": false,
+          "tail": "0000",
+          "got": "1000",
+          "expected": "1001"
+        },
+        {
+          "cut_residue": 2,
+          "safe": false,
+          "tail": "0000",
+          "got": "0001",
+          "expected": "0010"
+        },
+        {
+          "cut_residue": 3,
+          "safe": false,
+          "tail": "0000",
+          "got": "0010",
+          "expected": "0100"
+        },
+        {
+          "cut_residue": 4,
+          "safe": false,
+          "tail": "1100",
+          "got": "1011",
+          "expected": "1001"
+        },
+        {
+          "cut_residue": 5,
+          "safe": false,
+          "tail": "1000",
+          "got": "0110",
+          "expected": "0011"
+        },
+        {
+          "cut_residue": 6,
+          "safe": false,
+          "tail": "1000",
+          "got": "1101",
+          "expected": "0110"
+        }
+      ],
+      "safe_small_prefixes": [],
+      "safe_cut_residues": [],
+      "initial_tail_assignments": 224,
+      "full_blocker": null
+    },
+    {
+      "T": 6,
+      "space": 84,
+      "V": "110100",
+      "torus_forward_cells_checked_twice": 504,
+      "unmodified_ladder_FWD_cells_checked": 504,
+      "initial_row": "011101111000111001100100000100001101111101111010001001010010111011010111000100010110",
+      "small_prefixes": [
+        {
+          "N": 1,
+          "safe": false,
+          "tail": "000000",
+          "got": "0",
+          "expected": "1"
+        },
+        {
+          "N": 2,
+          "safe": false,
+          "tail": "000000",
+          "got": "00",
+          "expected": "11"
+        },
+        {
+          "N": 3,
+          "safe": false,
+          "tail": "000000",
+          "got": "010",
+          "expected": "111"
+        },
+        {
+          "N": 4,
+          "safe": false,
+          "tail": "000000",
+          "got": "0100",
+          "expected": "1110"
+        },
+        {
+          "N": 5,
+          "safe": false,
+          "tail": "110000",
+          "got": "11100",
+          "expected": "11101"
+        },
+        {
+          "N": 6,
+          "safe": false,
+          "tail": "000000",
+          "got": "111010",
+          "expected": "111011"
+        },
+        {
+          "N": 7,
+          "safe": false,
+          "tail": "000000",
+          "got": "1110010",
+          "expected": "1110111"
+        },
+        {
+          "N": 8,
+          "safe": false,
+          "tail": "100000",
+          "got": "11101011",
+          "expected": "11101111"
+        },
+        {
+          "N": 9,
+          "safe": false,
+          "tail": "100000",
+          "got": "111010110",
+          "expected": "111011110"
+        },
+        {
+          "N": 10,
+          "safe": false,
+          "tail": "100000",
+          "got": "1110111111",
+          "expected": "1110111100"
+        },
+        {
+          "N": 11,
+          "safe": false,
+          "tail": "100000",
+          "got": "11101111001",
+          "expected": "11101111000"
+        }
+      ],
+      "periodic_cuts": [
+        {
+          "cut_residue": 0,
+          "safe": false,
+          "tail": "001000",
+          "got": "101101",
+          "expected": "101100"
+        },
+        {
+          "cut_residue": 1,
+          "safe": false,
+          "tail": "000000",
+          "got": "011000",
+          "expected": "011001"
+        },
+        {
+          "cut_residue": 2,
+          "safe": false,
+          "tail": "000000",
+          "got": "110000",
+          "expected": "110011"
+        },
+        {
+          "cut_residue": 3,
+          "safe": false,
+          "tail": "000000",
+          "got": "100010",
+          "expected": "100111"
+        },
+        {
+          "cut_residue": 4,
+          "safe": false,
+          "tail": "000000",
+          "got": "000100",
+          "expected": "001110"
+        },
+        {
+          "cut_residue": 5,
+          "safe": false,
+          "tail": "110000",
+          "got": "011100",
+          "expected": "011101"
+        },
+        {
+          "cut_residue": 6,
+          "safe": false,
+          "tail": "000000",
+          "got": "111010",
+          "expected": "111011"
+        },
+        {
+          "cut_residue": 7,
+          "safe": false,
+          "tail": "000000",
+          "got": "110010",
+          "expected": "110111"
+        },
+        {
+          "cut_residue": 8,
+          "safe": false,
+          "tail": "100000",
+          "got": "101011",
+          "expected": "101111"
+        },
+        {
+          "cut_residue": 9,
+          "safe": false,
+          "tail": "100000",
+          "got": "010110",
+          "expected": "011110"
+        },
+        {
+          "cut_residue": 10,
+          "safe": false,
+          "tail": "100000",
+          "got": "111111",
+          "expected": "111100"
+        },
+        {
+          "cut_residue": 11,
+          "safe": false,
+          "tail": "100000",
+          "got": "111001",
+          "expected": "111000"
+        },
+        {
+          "cut_residue": 12,
+          "safe": false,
+          "tail": "000000",
+          "got": "110011",
+          "expected": "110001"
+        },
+        {
+          "cut_residue": 13,
+          "safe": false,
+          "tail": "000000",
+          "got": "100111",
+          "expected": "100011"
+        },
+        {
+          "cut_residue": 14,
+          "safe": false,
+          "tail": "100000",
+          "got": "000110",
+          "expected": "000111"
+        },
+        {
+          "cut_residue": 15,
+          "safe": false,
+          "tail": "000000",
+          "got": "001111",
+          "expected": "001110"
+        },
+        {
+          "cut_residue": 16,
+          "safe": false,
+          "tail": "000000",
+          "got": "011111",
+          "expected": "011100"
+        },
+        {
+          "cut_residue": 17,
+          "safe": false,
+          "tail": "110000",
+          "got": "111011",
+          "expected": "111001"
+        },
+        {
+          "cut_residue": 18,
+          "safe": false,
+          "tail": "100000",
+          "got": "110110",
+          "expected": "110011"
+        },
+        {
+          "cut_residue": 19,
+          "safe": false,
+          "tail": "100000",
+          "got": "101100",
+          "expected": "100110"
+        },
+        {
+          "cut_residue": 20,
+          "safe": false,
+          "tail": "001000",
+          "got": "001101",
+          "expected": "001100"
+        },
+        {
+          "cut_residue": 21,
+          "safe": false,
+          "tail": "110000",
+          "got": "011011",
+          "expected": "011001"
+        },
+        {
+          "cut_residue": 22,
+          "safe": false,
+          "tail": "010000",
+          "got": "110000",
+          "expected": "110010"
+        },
+        {
+          "cut_residue": 23,
+          "safe": false,
+          "tail": "100000",
+          "got": "100000",
+          "expected": "100100"
+        },
+        {
+          "cut_residue": 24,
+          "safe": false,
+          "tail": "100000",
+          "got": "000111",
+          "expected": "001000"
+        },
+        {
+          "cut_residue": 25,
+          "safe": false,
+          "tail": "100000",
+          "got": "010011",
+          "expected": "010000"
+        },
+        {
+          "cut_residue": 26,
+          "safe": false,
+          "tail": "010000",
+          "got": "100101",
+          "expected": "100000"
+        },
+        {
+          "cut_residue": 27,
+          "safe": false,
+          "tail": "110000",
+          "got": "000010",
+          "expected": "000001"
+        },
+        {
+          "cut_residue": 28,
+          "safe": false,
+          "tail": "010000",
+          "got": "000011",
+          "expected": "000010"
+        },
+        {
+          "cut_residue": 29,
+          "safe": false,
+          "tail": "100000",
+          "got": "000111",
+          "expected": "000100"
+        },
+        {
+          "cut_residue": 30,
+          "safe": false,
+          "tail": "000000",
+          "got": "001001",
+          "expected": "001000"
+        },
+        {
+          "cut_residue": 31,
+          "safe": false,
+          "tail": "000000",
+          "got": "010010",
+          "expected": "010000"
+        },
+        {
+          "cut_residue": 32,
+          "safe": false,
+          "tail": "000000",
+          "got": "100011",
+          "expected": "100001"
+        },
+        {
+          "cut_residue": 33,
+          "safe": false,
+          "tail": "000000",
+          "got": "000111",
+          "expected": "000011"
+        },
+        {
+          "cut_residue": 34,
+          "safe": false,
+          "tail": "000000",
+          "got": "001110",
+          "expected": "000110"
+        },
+        {
+          "cut_residue": 35,
+          "safe": false,
+          "tail": "110000",
+          "got": "001111",
+          "expected": "001101"
+        },
+        {
+          "cut_residue": 36,
+          "safe": false,
+          "tail": "100000",
+          "got": "011111",
+          "expected": "011011"
+        },
+        {
+          "cut_residue": 37,
+          "safe": false,
+          "tail": "000000",
+          "got": "111111",
+          "expected": "110111"
+        },
+        {
+          "cut_residue": 38,
+          "safe": false,
+          "tail": "000000",
+          "got": "111001",
+          "expected": "101111"
+        },
+        {
+          "cut_residue": 39,
+          "safe": false,
+          "tail": "000000",
+          "got": "011010",
+          "expected": "011111"
+        },
+        {
+          "cut_residue": 40,
+          "safe": false,
+          "tail": "000000",
+          "got": "110100",
+          "expected": "111110"
+        },
+        {
+          "cut_residue": 41,
+          "safe": false,
+          "tail": "001000",
+          "got": "111100",
+          "expected": "111101"
+        },
+        {
+          "cut_residue": 42,
+          "safe": false,
+          "tail": "100000",
+          "got": "111010",
+          "expected": "111011"
+        },
+        {
+          "cut_residue": 43,
+          "safe": false,
+          "tail": "000000",
+          "got": "110100",
+          "expected": "110111"
+        },
+        {
+          "cut_residue": 44,
+          "safe": false,
+          "tail": "000000",
+          "got": "101011",
+          "expected": "101111"
+        },
+        {
+          "cut_residue": 45,
+          "safe": false,
+          "tail": "000000",
+          "got": "010110",
+          "expected": "011110"
+        },
+        {
+          "cut_residue": 46,
+          "safe": false,
+          "tail": "000000",
+          "got": "111100",
+          "expected": "111101"
+        },
+        {
+          "cut_residue": 47,
+          "safe": false,
+          "tail": "000000",
+          "got": "111001",
+          "expected": "111010"
+        },
+        {
+          "cut_residue": 48,
+          "safe": false,
+          "tail": "000000",
+          "got": "110010",
+          "expected": "110100"
+        },
+        {
+          "cut_residue": 49,
+          "safe": false,
+          "tail": "000000",
+          "got": "100101",
+          "expected": "101000"
+        },
+        {
+          "cut_residue": 50,
+          "safe": false,
+          "tail": "000000",
+          "got": "010010",
+          "expected": "010001"
+        },
+        {
+          "cut_residue": 51,
+          "safe": false,
+          "tail": "000000",
+          "got": "100100",
+          "expected": "100010"
+        },
+        {
+          "cut_residue": 52,
+          "safe": false,
+          "tail": "000000",
+          "got": "001001",
+          "expected": "000100"
+        },
+        {
+          "cut_residue": 53,
+          "safe": false,
+          "tail": "110000",
+          "got": "001010",
+          "expected": "001001"
+        },
+        {
+          "cut_residue": 54,
+          "safe": false,
+          "tail": "010000",
+          "got": "010011",
+          "expected": "010010"
+        },
+        {
+          "cut_residue": 55,
+          "safe": false,
+          "tail": "110000",
+          "got": "100111",
+          "expected": "100101"
+        },
+        {
+          "cut_residue": 56,
+          "safe": false,
+          "tail": "001000",
+          "got": "001011",
+          "expected": "001010"
+        },
+        {
+          "cut_residue": 57,
+          "safe": false,
+          "tail": "010000",
+          "got": "010110",
+          "expected": "010100"
+        },
+        {
+          "cut_residue": 58,
+          "safe": false,
+          "tail": "110000",
+          "got": "101010",
+          "expected": "101001"
+        },
+        {
+          "cut_residue": 59,
+          "safe": false,
+          "tail": "000000",
+          "got": "010011",
+          "expected": "010010"
+        },
+        {
+          "cut_residue": 60,
+          "safe": false,
+          "tail": "000000",
+          "got": "100111",
+          "expected": "100101"
+        },
+        {
+          "cut_residue": 61,
+          "safe": false,
+          "tail": "000000",
+          "got": "001110",
+          "expected": "001011"
+        },
+        {
+          "cut_residue": 62,
+          "safe": false,
+          "tail": "000000",
+          "got": "010110",
+          "expected": "010111"
+        },
+        {
+          "cut_residue": 63,
+          "safe": false,
+          "tail": "000000",
+          "got": "101100",
+          "expected": "101110"
+        },
+        {
+          "cut_residue": 64,
+          "safe": false,
+          "tail": "000000",
+          "got": "011100",
+          "expected": "011101"
+        },
+        {
+          "cut_residue": 65,
+          "safe": false,
+          "tail": "000000",
+          "got": "111000",
+          "expected": "111011"
+        },
+        {
+          "cut_residue": 66,
+          "safe": false,
+          "tail": "000000",
+          "got": "110000",
+          "expected": "110110"
+        },
+        {
+          "cut_residue": 67,
+          "safe": false,
+          "tail": "110000",
+          "got": "101110",
+          "expected": "101101"
+        },
+        {
+          "cut_residue": 68,
+          "safe": false,
+          "tail": "010000",
+          "got": "011001",
+          "expected": "011010"
+        },
+        {
+          "cut_residue": 69,
+          "safe": false,
+          "tail": "000100",
+          "got": "110100",
+          "expected": "110101"
+        },
+        {
+          "cut_residue": 70,
+          "safe": false,
+          "tail": "110000",
+          "got": "101010",
+          "expected": "101011"
+        },
+        {
+          "cut_residue": 71,
+          "safe": false,
+          "tail": "100000",
+          "got": "010100",
+          "expected": "010111"
+        },
+        {
+          "cut_residue": 72,
+          "safe": false,
+          "tail": "100000",
+          "got": "101000",
+          "expected": "101110"
+        },
+        {
+          "cut_residue": 73,
+          "safe": false,
+          "tail": "100000",
+          "got": "010111",
+          "expected": "011100"
+        },
+        {
+          "cut_residue": 74,
+          "safe": false,
+          "tail": "000000",
+          "got": "111001",
+          "expected": "111000"
+        },
+        {
+          "cut_residue": 75,
+          "safe": false,
+          "tail": "110000",
+          "got": "110011",
+          "expected": "110001"
+        },
+        {
+          "cut_residue": 76,
+          "safe": false,
+          "tail": "000000",
+          "got": "100011",
+          "expected": "100010"
+        },
+        {
+          "cut_residue": 77,
+          "safe": false,
+          "tail": "000000",
+          "got": "000111",
+          "expected": "000100"
+        },
+        {
+          "cut_residue": 78,
+          "safe": false,
+          "tail": "000000",
+          "got": "001111",
+          "expected": "001000"
+        },
+        {
+          "cut_residue": 79,
+          "safe": false,
+          "tail": "110000",
+          "got": "010000",
+          "expected": "010001"
+        },
+        {
+          "cut_residue": 80,
+          "safe": false,
+          "tail": "010000",
+          "got": "100000",
+          "expected": "100010"
+        },
+        {
+          "cut_residue": 81,
+          "safe": false,
+          "tail": "110000",
+          "got": "000111",
+          "expected": "000101"
+        },
+        {
+          "cut_residue": 82,
+          "safe": false,
+          "tail": "100000",
+          "got": "001110",
+          "expected": "001011"
+        },
+        {
+          "cut_residue": 83,
+          "safe": false,
+          "tail": "100000",
+          "got": "011100",
+          "expected": "010110"
+        }
+      ],
+      "safe_small_prefixes": [],
+      "safe_cut_residues": [],
+      "initial_tail_assignments": 6080,
+      "full_blocker": null
+    },
+    {
+      "T": 10,
+      "space": 155,
+      "V": "1101000100",
+      "torus_forward_cells_checked_twice": 1550,
+      "unmodified_ladder_FWD_cells_checked": 1550,
+      "initial_row": "01110011000001100100101010000010000101111111010001011000100101001010110110110010000010001010100011101011101000100110010101010011100011011001000000101010110",
+      "small_prefixes": [
+        {
+          "N": 1,
+          "safe": false,
+          "tail": "0000000000",
+          "got": "0",
+          "expected": "1"
+        },
+        {
+          "N": 2,
+          "safe": false,
+          "tail": "0000000000",
+          "got": "00",
+          "expected": "11"
+        },
+        {
+          "N": 3,
+          "safe": false,
+          "tail": "0000000000",
+          "got": "100",
+          "expected": "111"
+        },
+        {
+          "N": 4,
+          "safe": false,
+          "tail": "0000000000",
+          "got": "1001",
+          "expected": "1110"
+        },
+        {
+          "N": 5,
+          "safe": false,
+          "tail": "0000000000",
+          "got": "10011",
+          "expected": "11100"
+        },
+        {
+          "N": 6,
+          "safe": false,
+          "tail": "1100000000",
+          "got": "111010",
+          "expected": "111001"
+        },
+        {
+          "N": 7,
+          "safe": false,
+          "tail": "0000000000",
+          "got": "1110010",
+          "expected": "1110011"
+        },
+        {
+          "N": 8,
+          "safe": false,
+          "tail": "0000000000",
+          "got": "11100101",
+          "expected": "11100110"
+        },
+        {
+          "N": 9,
+          "safe": false,
+          "tail": "0000000000",
+          "got": "111001011",
+          "expected": "111001100"
+        },
+        {
+          "N": 10,
+          "safe": false,
+          "tail": "0000000000",
+          "got": "1110010110",
+          "expected": "1110011000"
+        },
+        {
+          "N": 11,
+          "safe": false,
+          "tail": "0000000000",
+          "got": "11100101101",
+          "expected": "11100110000"
+        },
+        {
+          "N": 12,
+          "safe": false,
+          "tail": "0000000000",
+          "got": "111001011011",
+          "expected": "111001100000"
+        },
+        {
+          "N": 13,
+          "safe": false,
+          "tail": "1100000000",
+          "got": "1110011001111",
+          "expected": "1110011000001"
+        },
+        {
+          "N": 14,
+          "safe": false,
+          "tail": "1000000000",
+          "got": "11100110011111",
+          "expected": "11100110000011"
+        },
+        {
+          "N": 15,
+          "safe": false,
+          "tail": "1000000000",
+          "got": "111001100111111",
+          "expected": "111001100000110"
+        },
+        {
+          "N": 16,
+          "safe": false,
+          "tail": "0000000000",
+          "got": "1110011000001101",
+          "expected": "1110011000001100"
+        },
+        {
+          "N": 17,
+          "safe": false,
+          "tail": "0000000000",
+          "got": "11100110000000000",
+          "expected": "11100110000011001"
+        },
+        {
+          "N": 18,
+          "safe": false,
+          "tail": "0000000000",
+          "got": "111001100000000000",
+          "expected": "111001100000110010"
+        },
+        {
+          "N": 19,
+          "safe": false,
+          "tail": "0000000000",
+          "got": "1110011000000000000",
+          "expected": "1110011000001100100"
+        }
+      ],
+      "periodic_cuts": [
+        {
+          "cut_residue": 0,
+          "safe": true
+        },
+        {
+          "cut_residue": 1,
+          "safe": true
+        },
+        {
+          "cut_residue": 2,
+          "safe": false,
+          "tail": "0000000000",
+          "got": "1010110010",
+          "expected": "1010110011"
+        },
+        {
+          "cut_residue": 3,
+          "safe": false,
+          "tail": "0000000000",
+          "got": "0101100100",
+          "expected": "0101100111"
+        },
+        {
+          "cut_residue": 4,
+          "safe": false,
+          "tail": "0000000000",
+          "got": "1011001001",
+          "expected": "1011001110"
+        },
+        {
+          "cut_residue": 5,
+          "safe": false,
+          "tail": "0000000000",
+          "got": "0110010011",
+          "expected": "0110011100"
+        },
+        {
+          "cut_residue": 6,
+          "safe": false,
+          "tail": "1100000000",
+          "got": "1100111010",
+          "expected": "1100111001"
+        },
+        {
+          "cut_residue": 7,
+          "safe": false,
+          "tail": "0000000000",
+          "got": "1001110010",
+          "expected": "1001110011"
+        },
+        {
+          "cut_residue": 8,
+          "safe": false,
+          "tail": "0000000000",
+          "got": "0011100101",
+          "expected": "0011100110"
+        },
+        {
+          "cut_residue": 9,
+          "safe": false,
+          "tail": "0000000000",
+          "got": "0111001011",
+          "expected": "0111001100"
+        },
+        {
+          "cut_residue": 10,
+          "safe": false,
+          "tail": "0000000000",
+          "got": "1110010110",
+          "expected": "1110011000"
+        },
+        {
+          "cut_residue": 11,
+          "safe": false,
+          "tail": "0000000000",
+          "got": "1100101101",
+          "expected": "1100110000"
+        },
+        {
+          "cut_residue": 12,
+          "safe": false,
+          "tail": "0000000000",
+          "got": "1001011011",
+          "expected": "1001100000"
+        },
+        {
+          "cut_residue": 13,
+          "safe": false,
+          "tail": "1100000000",
+          "got": "0011001111",
+          "expected": "0011000001"
+        },
+        {
+          "cut_residue": 14,
+          "safe": false,
+          "tail": "1000000000",
+          "got": "0110011111",
+          "expected": "0110000011"
+        },
+        {
+          "cut_residue": 15,
+          "safe": false,
+          "tail": "1000000000",
+          "got": "1100111111",
+          "expected": "1100000110"
+        },
+        {
+          "cut_residue": 16,
+          "safe": false,
+          "tail": "0000000000",
+          "got": "1000001101",
+          "expected": "1000001100"
+        },
+        {
+          "cut_residue": 17,
+          "safe": false,
+          "tail": "0000000000",
+          "got": "0000000000",
+          "expected": "0000011001"
+        },
+        {
+          "cut_residue": 18,
+          "safe": false,
+          "tail": "0000000000",
+          "got": "0000000000",
+          "expected": "0000110010"
+        },
+        {
+          "cut_residue": 19,
+          "safe": false,
+          "tail": "0000000000",
+          "got": "0000000000",
+          "expected": "0001100100"
+        },
+        {
+          "cut_residue": 20,
+          "safe": false,
+          "tail": "1100000000",
+          "got": "0011010110",
+          "expected": "0011001001"
+        },
+        {
+          "cut_residue": 21,
+          "safe": false,
+          "tail": "0100000000",
+          "got": "0110100110",
+          "expected": "0110010010"
+        },
+        {
+          "cut_residue": 22,
+          "safe": false,
+          "tail": "1100000000",
+          "got": "1100101011",
+          "expected": "1100100101"
+        },
+        {
+          "cut_residue": 23,
+          "safe": false,
+          "tail": "0100000000",
+          "got": "1001001011",
+          "expected": "1001001010"
+        },
+        {
+          "cut_residue": 24,
+          "safe": false,
+          "tail": "1110000000",
+          "got": "0010010110",
+          "expected": "0010010101"
+        },
+        {
+          "cut_residue": 25,
+          "safe": false,
+          "tail": "0111000000",
+          "got": "0100101000",
+          "expected": "0100101010"
+        },
+        {
+          "cut_residue": 26,
+          "safe": false,
+          "tail": "1110000000",
+          "got": "1001010000",
+          "expected": "1001010100"
+        },
+        {
+          "cut_residue": 27,
+          "safe": false,
+          "tail": "0100000000",
+          "got": "0010101001",
+          "expected": "0010101000"
+        },
+        {
+          "cut_residue": 28,
+          "safe": false,
+          "tail": "1000000000",
+          "got": "0101010011",
+          "expected": "0101010000"
+        },
+        {
+          "cut_residue": 29,
+          "safe": false,
+          "tail": "0100000000",
+          "got": "1010100001",
+          "expected": "1010100000"
+        },
+        {
+          "cut_residue": 30,
+          "safe": false,
+          "tail": "1111000000",
+          "got": "0101000010",
+          "expected": "0101000001"
+        },
+        {
+          "cut_residue": 31,
+          "safe": false,
+          "tail": "0111100000",
+          "got": "1010000011",
+          "expected": "1010000010"
+        },
+        {
+          "cut_residue": 32,
+          "safe": false,
+          "tail": "0000000000",
+          "got": "0100000101",
+          "expected": "0100000100"
+        },
+        {
+          "cut_residue": 33,
+          "safe": false,
+          "tail": "0000000000",
+          "got": "1000001010",
+          "expected": "1000001000"
+        },
+        {
+          "cut_residue": 34,
+          "safe": false,
+          "tail": "0000000000",
+          "got": "0000010100",
+          "expected": "0000010000"
+        },
+        {
+          "cut_residue": 35,
+          "safe": false,
+          "tail": "1100000000",
+          "got": "0000101101",
+          "expected": "0000100001"
+        },
+        {
+          "cut_residue": 36,
+          "safe": false,
+          "tail": "0100000000",
+          "got": "0001000011",
+          "expected": "0001000010"
+        },
+        {
+          "cut_residue": 37,
+          "safe": false,
+          "tail": "1100000000",
+          "got": "0010000110",
+          "expected": "0010000101"
+        },
+        {
+          "cut_residue": 38,
+          "safe": false,
+          "tail": "0000000000",
+          "got": "0100001010",
+          "expected": "0100001011"
+        },
+        {
+          "cut_residue": 39,
+          "safe": false,
+          "tail": "0000000000",
+          "got": "1000011001",
+          "expected": "1000010111"
+        },
+        {
+          "cut_residue": 40,
+          "safe": false,
+          "tail": "0000000000",
+          "got": "0000111101",
+          "expected": "0000101111"
+        },
+        {
+          "cut_residue": 41,
+          "safe": false,
+          "tail": "1000000000",
+          "got": "0001010111",
+          "expected": "0001011111"
+        },
+        {
+          "cut_residue": 42,
+          "safe": false,
+          "tail": "0000000000",
+          "got": "0010101111",
+          "expected": "0010111111"
+        },
+        {
+          "cut_residue": 43,
+          "safe": false,
+          "tail": "0000000000",
+          "got": "0101111001",
+          "expected": "0101111111"
+        },
+        {
+          "cut_residue": 44,
+          "safe": false,
+          "tail": "0000000000",
+          "got": "1011110010",
+          "expected": "1011111110"
+        },
+        {
+          "cut_residue": 45,
+          "safe": false,
+          "tail": "0000000000",
+          "got": "0111101101",
+          "expected": "0111111101"
+        },
+        {
+          "cut_residue": 46,
+          "safe": false,
+          "tail": "0000000000",
+          "got": "1111011011",
+          "expected": "1111111010"
+        },
+        {
+          "cut_residue": 47,
+          "safe": false,
+          "tail": "0000000000",
+          "got": "1110110110",
+          "expected": "1111110100"
+        },
+        {
+          "cut_residue": 48,
+          "safe": false,
+          "tail": "0000000000",
+          "got": "1101101101",
+          "expected": "1111101000"
+        },
+        {
+          "cut_residue": 49,
+          "safe": false,
+          "tail": "1100000000",
+          "got": "1111111111",
+          "expected": "1111010001"
+        },
+        {
+          "cut_residue": 50,
+          "safe": false,
+          "tail": "0100000000",
+          "got": "1111111111",
+          "expected": "1110100010"
+        },
+        {
+          "cut_residue": 51,
+          "safe": false,
+          "tail": "1100000000",
+          "got": "1101000000",
+          "expected": "1101000101"
+        },
+        {
+          "cut_residue": 52,
+          "safe": false,
+          "tail": "1000000000",
+          "got": "1010000001",
+          "expected": "1010001011"
+        },
+        {
+          "cut_residue": 53,
+          "safe": false,
+          "tail": "1000000000",
+          "got": "0100000011",
+          "expected": "0100010110"
+        },
+        {
+          "cut_residue": 54,
+          "safe": false,
+          "tail": "0010000000",
+          "got": "1000111010",
+          "expected": "1000101100"
+        },
+        {
+          "cut_residue": 55,
+          "safe": false,
+          "tail": "0100000000",
+          "got": "0001110100",
+          "expected": "0001011000"
+        },
+        {
+          "cut_residue": 56,
+          "safe": false,
+          "tail": "0111000000",
+          "got": "0010110010",
+          "expected": "0010110001"
+        },
+        {
+          "cut_residue": 57,
+          "safe": false,
+          "tail": "1110000000",
+          "got": "0101100100",
+          "expected": "0101100010"
+        },
+        {
+          "cut_residue": 58,
+          "safe": false,
+          "tail": "0000000000",
+          "got": "1011000101",
+          "expected": "1011000100"
+        },
+        {
+          "cut_residue": 59,
+          "safe": false,
+          "tail": "1100000000",
+          "got": "0110001010",
+          "expected": "0110001001"
+        },
+        {
+          "cut_residue": 60,
+          "safe": false,
+          "tail": "0100000000",
+          "got": "1100010011",
+          "expected": "1100010010"
+        },
+        {
+          "cut_residue": 61,
+          "safe": false,
+          "tail": "1100000000",
+          "got": "1000100111",
+          "expected": "1000100101"
+        },
+        {
+          "cut_residue": 62,
+          "safe": false,
+          "tail": "0011100000",
+          "got": "0001001011",
+          "expected": "0001001010"
+        },
+        {
+          "cut_residue": 63,
+          "safe": false,
+          "tail": "0100000000",
+          "got": "0010010101",
+          "expected": "0010010100"
+        },
+        {
+          "cut_residue": 64,
+          "safe": false,
+          "tail": "1100000000",
+          "got": "0100101010",
+          "expected": "0100101001"
+        },
+        {
+          "cut_residue": 65,
+          "safe": false,
+          "tail": "0100000000",
+          "got": "1001010111",
+          "expected": "1001010010"
+        },
+        {
+          "cut_residue": 66,
+          "safe": false,
+          "tail": "1100000000",
+          "got": "0010101110",
+          "expected": "0010100101"
+        },
+        {
+          "cut_residue": 67,
+          "safe": false,
+          "tail": "0100000000",
+          "got": "0101001011",
+          "expected": "0101001010"
+        },
+        {
+          "cut_residue": 68,
+          "safe": false,
+          "tail": "1110000000",
+          "got": "1010010111",
+          "expected": "1010010101"
+        },
+        {
+          "cut_residue": 69,
+          "safe": false,
+          "tail": "1100000000",
+          "got": "0100101110",
+          "expected": "0100101011"
+        },
+        {
+          "cut_residue": 70,
+          "safe": false,
+          "tail": "1001000000",
+          "got": "1001011100",
+          "expected": "1001010110"
+        },
+        {
+          "cut_residue": 71,
+          "safe": false,
+          "tail": "0010000000",
+          "got": "0010111000",
+          "expected": "0010101101"
+        },
+        {
+          "cut_residue": 72,
+          "safe": false,
+          "tail": "1100000000",
+          "got": "0101011000",
+          "expected": "0101011011"
+        },
+        {
+          "cut_residue": 73,
+          "safe": false,
+          "tail": "0000000000",
+          "got": "1010110111",
+          "expected": "1010110110"
+        },
+        {
+          "cut_residue": 74,
+          "safe": false,
+          "tail": "0000000000",
+          "got": "0101101100",
+          "expected": "0101101101"
+        },
+        {
+          "cut_residue": 75,
+          "safe": false,
+          "tail": "0000000000",
+          "got": "1011011000",
+          "expected": "1011011011"
+        },
+        {
+          "cut_residue": 76,
+          "safe": false,
+          "tail": "0000000000",
+          "got": "0110110000",
+          "expected": "0110110110"
+        },
+        {
+          "cut_residue": 77,
+          "safe": false,
+          "tail": "0000000000",
+          "got": "1101100000",
+          "expected": "1101101100"
+        },
+        {
+          "cut_residue": 78,
+          "safe": false,
+          "tail": "0010000000",
+          "got": "1011000000",
+          "expected": "1011011001"
+        },
+        {
+          "cut_residue": 79,
+          "safe": false,
+          "tail": "0100000000",
+          "got": "0110000000",
+          "expected": "0110110010"
+        },
+        {
+          "cut_residue": 80,
+          "safe": false,
+          "tail": "1000000000",
+          "got": "1100000000",
+          "expected": "1101100100"
+        },
+        {
+          "cut_residue": 81,
+          "safe": false,
+          "tail": "1000000000",
+          "got": "1000011101",
+          "expected": "1011001000"
+        },
+        {
+          "cut_residue": 82,
+          "safe": false,
+          "tail": "1000000000",
+          "got": "0110111001",
+          "expected": "0110010000"
+        },
+        {
+          "cut_residue": 83,
+          "safe": false,
+          "tail": "0100000000",
+          "got": "1101110000",
+          "expected": "1100100000"
+        },
+        {
+          "cut_residue": 84,
+          "safe": false,
+          "tail": "1100000000",
+          "got": "1001001010",
+          "expected": "1001000001"
+        },
+        {
+          "cut_residue": 85,
+          "safe": false,
+          "tail": "0000000000",
+          "got": "0010000011",
+          "expected": "0010000010"
+        },
+        {
+          "cut_residue": 86,
+          "safe": false,
+          "tail": "0000000000",
+          "got": "0100000110",
+          "expected": "0100000100"
+        },
+        {
+          "cut_residue": 87,
+          "safe": false,
+          "tail": "0000000000",
+          "got": "1000001100",
+          "expected": "1000001000"
+        },
+        {
+          "cut_residue": 88,
+          "safe": false,
+          "tail": "1100000000",
+          "got": "0000010000",
+          "expected": "0000010001"
+        },
+        {
+          "cut_residue": 89,
+          "safe": false,
+          "tail": "0100000000",
+          "got": "0000100011",
+          "expected": "0000100010"
+        },
+        {
+          "cut_residue": 90,
+          "safe": false,
+          "tail": "1100000000",
+          "got": "0001000110",
+          "expected": "0001000101"
+        },
+        {
+          "cut_residue": 91,
+          "safe": false,
+          "tail": "0100000000",
+          "got": "0010001011",
+          "expected": "0010001010"
+        },
+        {
+          "cut_residue": 92,
+          "safe": false,
+          "tail": "1110000000",
+          "got": "0100010110",
+          "expected": "0100010101"
+        },
+        {
+          "cut_residue": 93,
+          "safe": false,
+          "tail": "0111000000",
+          "got": "1000101011",
+          "expected": "1000101010"
+        },
+        {
+          "cut_residue": 94,
+          "safe": false,
+          "tail": "0100000000",
+          "got": "0001010101",
+          "expected": "0001010100"
+        },
+        {
+          "cut_residue": 95,
+          "safe": false,
+          "tail": "0000000000",
+          "got": "0010101001",
+          "expected": "0010101000"
+        },
+        {
+          "cut_residue": 96,
+          "safe": false,
+          "tail": "0000000000",
+          "got": "0101010111",
+          "expected": "0101010001"
+        },
+        {
+          "cut_residue": 97,
+          "safe": false,
+          "tail": "0000000000",
+          "got": "1010101110",
+          "expected": "1010100011"
+        },
+        {
+          "cut_residue": 98,
+          "safe": false,
+          "tail": "0000000000",
+          "got": "0101000011",
+          "expected": "0101000111"
+        },
+        {
+          "cut_residue": 99,
+          "safe": false,
+          "tail": "0000000000",
+          "got": "1010000111",
+          "expected": "1010001110"
+        },
+        {
+          "cut_residue": 100,
+          "safe": false,
+          "tail": "1110000000",
+          "got": "0100011100",
+          "expected": "0100011101"
+        },
+        {
+          "cut_residue": 101,
+          "safe": false,
+          "tail": "1000100000",
+          "got": "1000111001",
+          "expected": "1000111010"
+        },
+        {
+          "cut_residue": 102,
+          "safe": false,
+          "tail": "0000000000",
+          "got": "0001110100",
+          "expected": "0001110101"
+        },
+        {
+          "cut_residue": 103,
+          "safe": false,
+          "tail": "0000000000",
+          "got": "0011101000",
+          "expected": "0011101011"
+        },
+        {
+          "cut_residue": 104,
+          "safe": false,
+          "tail": "0000000000",
+          "got": "0111010001",
+          "expected": "0111010111"
+        },
+        {
+          "cut_residue": 105,
+          "safe": false,
+          "tail": "0000000000",
+          "got": "1110100010",
+          "expected": "1110101110"
+        },
+        {
+          "cut_residue": 106,
+          "safe": false,
+          "tail": "0000000000",
+          "got": "1101001111",
+          "expected": "1101011101"
+        },
+        {
+          "cut_residue": 107,
+          "safe": false,
+          "tail": "0000000000",
+          "got": "1010011110",
+          "expected": "1010111010"
+        },
+        {
+          "cut_residue": 108,
+          "safe": false,
+          "tail": "0000000000",
+          "got": "0100111101",
+          "expected": "0101110100"
+        },
+        {
+          "cut_residue": 109,
+          "safe": false,
+          "tail": "0000000000",
+          "got": "1001111011",
+          "expected": "1011101000"
+        },
+        {
+          "cut_residue": 110,
+          "safe": false,
+          "tail": "0000000000",
+          "got": "0111111111",
+          "expected": "0111010001"
+        },
+        {
+          "cut_residue": 111,
+          "safe": false,
+          "tail": "0000000000",
+          "got": "1111111111",
+          "expected": "1110100010"
+        },
+        {
+          "cut_residue": 112,
+          "safe": false,
+          "tail": "0000000000",
+          "got": "1111111111",
+          "expected": "1101000100"
+        },
+        {
+          "cut_residue": 113,
+          "safe": false,
+          "tail": "1100000000",
+          "got": "1010000100",
+          "expected": "1010001001"
+        },
+        {
+          "cut_residue": 114,
+          "safe": false,
+          "tail": "1000000000",
+          "got": "0100001001",
+          "expected": "0100010011"
+        },
+        {
+          "cut_residue": 115,
+          "safe": false,
+          "tail": "1000000000",
+          "got": "1000010011",
+          "expected": "1000100110"
+        },
+        {
+          "cut_residue": 116,
+          "safe": false,
+          "tail": "0010000000",
+          "got": "0001011000",
+          "expected": "0001001100"
+        },
+        {
+          "cut_residue": 117,
+          "safe": false,
+          "tail": "1100000000",
+          "got": "0010011011",
+          "expected": "0010011001"
+        },
+        {
+          "cut_residue": 118,
+          "safe": false,
+          "tail": "0010000000",
+          "got": "0100110001",
+          "expected": "0100110010"
+        },
+        {
+          "cut_residue": 119,
+          "safe": false,
+          "tail": "0011100000",
+          "got": "1001100100",
+          "expected": "1001100101"
+        },
+        {
+          "cut_residue": 120,
+          "safe": false,
+          "tail": "0100000000",
+          "got": "0011001011",
+          "expected": "0011001010"
+        },
+        {
+          "cut_residue": 121,
+          "safe": false,
+          "tail": "1110000000",
+          "got": "0110010111",
+          "expected": "0110010101"
+        },
+        {
+          "cut_residue": 122,
+          "safe": false,
+          "tail": "0100000000",
+          "got": "1100101011",
+          "expected": "1100101010"
+        },
+        {
+          "cut_residue": 123,
+          "safe": false,
+          "tail": "1100100000",
+          "got": "1001010111",
+          "expected": "1001010101"
+        },
+        {
+          "cut_residue": 124,
+          "safe": true
+        },
+        {
+          "cut_residue": 125,
+          "safe": true
+        },
+        {
+          "cut_residue": 126,
+          "safe": false,
+          "tail": "0010000000",
+          "got": "1010101000",
+          "expected": "1010101001"
+        },
+        {
+          "cut_residue": 127,
+          "safe": false,
+          "tail": "1100000000",
+          "got": "0101010000",
+          "expected": "0101010011"
+        },
+        {
+          "cut_residue": 128,
+          "safe": false,
+          "tail": "1000000000",
+          "got": "1010100000",
+          "expected": "1010100111"
+        },
+        {
+          "cut_residue": 129,
+          "safe": false,
+          "tail": "1000000000",
+          "got": "0101000000",
+          "expected": "0101001110"
+        },
+        {
+          "cut_residue": 130,
+          "safe": false,
+          "tail": "1000000000",
+          "got": "1010010111",
+          "expected": "1010011100"
+        },
+        {
+          "cut_residue": 131,
+          "safe": false,
+          "tail": "0100000000",
+          "got": "0100111100",
+          "expected": "0100111000"
+        },
+        {
+          "cut_residue": 132,
+          "safe": false,
+          "tail": "1111000000",
+          "got": "1001110011",
+          "expected": "1001110001"
+        },
+        {
+          "cut_residue": 133,
+          "safe": false,
+          "tail": "1100000000",
+          "got": "0011100010",
+          "expected": "0011100011"
+        },
+        {
+          "cut_residue": 134,
+          "safe": false,
+          "tail": "0000000000",
+          "got": "0111000111",
+          "expected": "0111000110"
+        },
+        {
+          "cut_residue": 135,
+          "safe": false,
+          "tail": "0000000000",
+          "got": "1110001100",
+          "expected": "1110001101"
+        },
+        {
+          "cut_residue": 136,
+          "safe": false,
+          "tail": "0000000000",
+          "got": "1100011000",
+          "expected": "1100011011"
+        },
+        {
+          "cut_residue": 137,
+          "safe": false,
+          "tail": "0000000000",
+          "got": "1000110000",
+          "expected": "1000110110"
+        },
+        {
+          "cut_residue": 138,
+          "safe": false,
+          "tail": "0000000000",
+          "got": "0001100001",
+          "expected": "0001101100"
+        },
+        {
+          "cut_residue": 139,
+          "safe": false,
+          "tail": "0000000000",
+          "got": "0011011011",
+          "expected": "0011011001"
+        },
+        {
+          "cut_residue": 140,
+          "safe": false,
+          "tail": "0000000000",
+          "got": "0110110111",
+          "expected": "0110110010"
+        },
+        {
+          "cut_residue": 141,
+          "safe": false,
+          "tail": "0000000000",
+          "got": "1101101110",
+          "expected": "1101100100"
+        },
+        {
+          "cut_residue": 142,
+          "safe": false,
+          "tail": "0000000000",
+          "got": "1011011100",
+          "expected": "1011001000"
+        },
+        {
+          "cut_residue": 143,
+          "safe": false,
+          "tail": "0000000000",
+          "got": "0110111000",
+          "expected": "0110010000"
+        },
+        {
+          "cut_residue": 144,
+          "safe": false,
+          "tail": "0000000000",
+          "got": "1101110000",
+          "expected": "1100100000"
+        },
+        {
+          "cut_residue": 145,
+          "safe": false,
+          "tail": "0000000000",
+          "got": "1011100001",
+          "expected": "1001000000"
+        },
+        {
+          "cut_residue": 146,
+          "safe": false,
+          "tail": "1100000000",
+          "got": "0010001010",
+          "expected": "0010000001"
+        },
+        {
+          "cut_residue": 147,
+          "safe": false,
+          "tail": "0100000000",
+          "got": "0100000100",
+          "expected": "0100000010"
+        },
+        {
+          "cut_residue": 148,
+          "safe": false,
+          "tail": "1110000000",
+          "got": "1000000110",
+          "expected": "1000000101"
+        },
+        {
+          "cut_residue": 149,
+          "safe": false,
+          "tail": "0010000000",
+          "got": "0000001001",
+          "expected": "0000001010"
+        },
+        {
+          "cut_residue": 150,
+          "safe": false,
+          "tail": "1110000000",
+          "got": "0000010100",
+          "expected": "0000010101"
+        },
+        {
+          "cut_residue": 151,
+          "safe": false,
+          "tail": "0100000000",
+          "got": "0000101011",
+          "expected": "0000101010"
+        },
+        {
+          "cut_residue": 152,
+          "safe": false,
+          "tail": "1100100000",
+          "got": "0001010111",
+          "expected": "0001010101"
+        },
+        {
+          "cut_residue": 153,
+          "safe": false,
+          "tail": "1001000000",
+          "got": "0010101110",
+          "expected": "0010101011"
+        },
+        {
+          "cut_residue": 154,
+          "safe": false,
+          "tail": "1001000000",
+          "got": "0101011100",
+          "expected": "0101010110"
+        }
+      ],
+      "safe_small_prefixes": [],
+      "safe_cut_residues": [
+        0,
+        1,
+        124,
+        125
+      ],
+      "initial_tail_assignments": 178176,
+      "full_blocker": {
+        "width": 124,
+        "prefix_x1_to_xN": "1110011000001100100101010000010000101111111010001011000100101001010110110110010000010001010100011101011101000100110010101010",
+        "block_time": 10,
+        "initial_tails_exhausted": 1024,
+        "full_prefix_return_mismatches": 0,
+        "trace_mismatches": 0,
+        "r_trace": "1101000100",
+        "r_on_c_zero_phases": "10000",
+        "unmodified_numeric_rho_replays": [
+          {
+            "tail": "zero_tail",
+            "rho_samples": 4096,
+            "mismatches": 0
+          },
+          {
+            "tail": "64_ones_then_zeros",
+            "rho_samples": 4096,
+            "mismatches": 0
+          },
+          {
+            "tail": "64_alternating_bits_then_zeros",
+            "rho_samples": 4096,
+            "mismatches": 0
+          }
+        ],
+        "scope": "invariant cylinder; periodic neighbour, not an R1 counterexample"
+      }
+    },
+    {
+      "T": 14,
+      "space": 728,
+      "V": "11001101000100",
+      "torus_forward_cells_checked_twice": 10192,
+      "unmodified_ladder_FWD_cells_checked": 10192,
+      "initial_row": "01000110010111100101100011100100100011101010010010011111000010010000111101111000001111101100000101010110011100000010111010100101011111000110010111101000001100001001110110101100010111011111001011111101000101010001011000100111111011100101001110000010010011101010010111110011000110101000111111000101001111001000000100000001010111001110100110100010100110110001100111101110010001010010110110000100101110000010010101000001000010010001101100010101011100000001010110100000000010011111000001110100111011101101000110110110010101010011110011001101101000010110011010010001100110101100111100001011111010101001101110011000110000110010010100100101010000100001111100010001111011000000010110100001100110001010111010010100011010010001011000100110",
+      "small_prefixes": [
+        {
+          "N": 1,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "0",
+          "expected": "1"
+        },
+        {
+          "N": 2,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "01",
+          "expected": "10"
+        },
+        {
+          "N": 3,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "011",
+          "expected": "100"
+        },
+        {
+          "N": 4,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "0111",
+          "expected": "1000"
+        },
+        {
+          "N": 5,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "11101",
+          "expected": "10001"
+        },
+        {
+          "N": 6,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "111010",
+          "expected": "100011"
+        },
+        {
+          "N": 7,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "1110101",
+          "expected": "1000110"
+        },
+        {
+          "N": 8,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "11101011",
+          "expected": "10001100"
+        },
+        {
+          "N": 9,
+          "safe": false,
+          "tail": "11000000000000",
+          "got": "100110011",
+          "expected": "100011001"
+        },
+        {
+          "N": 10,
+          "safe": false,
+          "tail": "01000000000000",
+          "got": "1110101101",
+          "expected": "1000110010"
+        },
+        {
+          "N": 11,
+          "safe": false,
+          "tail": "11000000000000",
+          "got": "10001100100",
+          "expected": "10001100101"
+        },
+        {
+          "N": 12,
+          "safe": false,
+          "tail": "10000000000000",
+          "got": "100011001001",
+          "expected": "100011001011"
+        },
+        {
+          "N": 13,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "1000110010010",
+          "expected": "1000110010111"
+        },
+        {
+          "N": 14,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "10001100100000",
+          "expected": "10001100101111"
+        },
+        {
+          "N": 15,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "100011001000000",
+          "expected": "100011001011110"
+        },
+        {
+          "N": 16,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "1000110010000000",
+          "expected": "1000110010111100"
+        },
+        {
+          "N": 17,
+          "safe": false,
+          "tail": "00100000000000",
+          "got": "10001100101111010",
+          "expected": "10001100101111001"
+        },
+        {
+          "N": 18,
+          "safe": false,
+          "tail": "01000000000000",
+          "got": "100011001011110100",
+          "expected": "100011001011110010"
+        },
+        {
+          "N": 19,
+          "safe": false,
+          "tail": "11000000000000",
+          "got": "1000110010111100111",
+          "expected": "1000110010111100101"
+        },
+        {
+          "N": 20,
+          "safe": false,
+          "tail": "10000000000000",
+          "got": "10001100101111001110",
+          "expected": "10001100101111001011"
+        },
+        {
+          "N": 21,
+          "safe": false,
+          "tail": "10000000000000",
+          "got": "100011001011110011100",
+          "expected": "100011001011110010110"
+        },
+        {
+          "N": 22,
+          "safe": false,
+          "tail": "10000000000000",
+          "got": "1000110010111100101111",
+          "expected": "1000110010111100101100"
+        },
+        {
+          "N": 23,
+          "safe": false,
+          "tail": "01000000000000",
+          "got": "10001100101111010000010",
+          "expected": "10001100101111001011000"
+        },
+        {
+          "N": 24,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "100011001011110010110000",
+          "expected": "100011001011110010110001"
+        },
+        {
+          "N": 25,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "1000110010111100101100001",
+          "expected": "1000110010111100101100011"
+        },
+        {
+          "N": 26,
+          "safe": false,
+          "tail": "00111000000000",
+          "got": "10001100101111001011000011",
+          "expected": "10001100101111001011000111"
+        },
+        {
+          "N": 27,
+          "safe": false,
+          "tail": "01110000000000",
+          "got": "100011001011110010110000110",
+          "expected": "100011001011110010110001110"
+        }
+      ],
+      "periodic_cuts": [
+        {
+          "cut_residue": 0,
+          "safe": false,
+          "tail": "00111000000000",
+          "got": "10110001011001",
+          "expected": "10110001001100"
+        },
+        {
+          "cut_residue": 1,
+          "safe": true
+        },
+        {
+          "cut_residue": 2,
+          "safe": false,
+          "tail": "00100000000000",
+          "got": "11000100110011",
+          "expected": "11000100110010"
+        },
+        {
+          "cut_residue": 3,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "10001001100101",
+          "expected": "10001001100100"
+        },
+        {
+          "cut_residue": 4,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "00010011001010",
+          "expected": "00010011001000"
+        },
+        {
+          "cut_residue": 5,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "00100110011101",
+          "expected": "00100110010001"
+        },
+        {
+          "cut_residue": 6,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "01001100111010",
+          "expected": "01001100100011"
+        },
+        {
+          "cut_residue": 7,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "10011001110101",
+          "expected": "10011001000110"
+        },
+        {
+          "cut_residue": 8,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "00110011101011",
+          "expected": "00110010001100"
+        },
+        {
+          "cut_residue": 9,
+          "safe": false,
+          "tail": "11000000000000",
+          "got": "01100100110011",
+          "expected": "01100100011001"
+        },
+        {
+          "cut_residue": 10,
+          "safe": false,
+          "tail": "01000000000000",
+          "got": "11001110101101",
+          "expected": "11001000110010"
+        },
+        {
+          "cut_residue": 11,
+          "safe": false,
+          "tail": "11000000000000",
+          "got": "10010001100100",
+          "expected": "10010001100101"
+        },
+        {
+          "cut_residue": 12,
+          "safe": false,
+          "tail": "10000000000000",
+          "got": "00100011001001",
+          "expected": "00100011001011"
+        },
+        {
+          "cut_residue": 13,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "01000110010010",
+          "expected": "01000110010111"
+        },
+        {
+          "cut_residue": 14,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "10001100100000",
+          "expected": "10001100101111"
+        },
+        {
+          "cut_residue": 15,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "00011001000000",
+          "expected": "00011001011110"
+        },
+        {
+          "cut_residue": 16,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "00110010000000",
+          "expected": "00110010111100"
+        },
+        {
+          "cut_residue": 17,
+          "safe": false,
+          "tail": "00100000000000",
+          "got": "01100101111010",
+          "expected": "01100101111001"
+        },
+        {
+          "cut_residue": 18,
+          "safe": false,
+          "tail": "01000000000000",
+          "got": "11001011110100",
+          "expected": "11001011110010"
+        },
+        {
+          "cut_residue": 19,
+          "safe": false,
+          "tail": "11000000000000",
+          "got": "10010111100111",
+          "expected": "10010111100101"
+        },
+        {
+          "cut_residue": 20,
+          "safe": false,
+          "tail": "10000000000000",
+          "got": "00101111001110",
+          "expected": "00101111001011"
+        },
+        {
+          "cut_residue": 21,
+          "safe": false,
+          "tail": "10000000000000",
+          "got": "01011110011100",
+          "expected": "01011110010110"
+        },
+        {
+          "cut_residue": 22,
+          "safe": false,
+          "tail": "10000000000000",
+          "got": "10111100101111",
+          "expected": "10111100101100"
+        },
+        {
+          "cut_residue": 23,
+          "safe": false,
+          "tail": "01000000000000",
+          "got": "01111010000010",
+          "expected": "01111001011000"
+        },
+        {
+          "cut_residue": 24,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "11110010110000",
+          "expected": "11110010110001"
+        },
+        {
+          "cut_residue": 25,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "11100101100001",
+          "expected": "11100101100011"
+        },
+        {
+          "cut_residue": 26,
+          "safe": false,
+          "tail": "00111000000000",
+          "got": "11001011000011",
+          "expected": "11001011000111"
+        },
+        {
+          "cut_residue": 27,
+          "safe": false,
+          "tail": "01110000000000",
+          "got": "10010110000110",
+          "expected": "10010110001110"
+        },
+        {
+          "cut_residue": 28,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "00101100011101",
+          "expected": "00101100011100"
+        },
+        {
+          "cut_residue": 29,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "01011000111010",
+          "expected": "01011000111001"
+        },
+        {
+          "cut_residue": 30,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "10110001110101",
+          "expected": "10110001110010"
+        },
+        {
+          "cut_residue": 31,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "01100011101011",
+          "expected": "01100011100100"
+        },
+        {
+          "cut_residue": 32,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "11000111010000",
+          "expected": "11000111001001"
+        },
+        {
+          "cut_residue": 33,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "10001110100000",
+          "expected": "10001110010010"
+        },
+        {
+          "cut_residue": 34,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "00011101000000",
+          "expected": "00011100100100"
+        },
+        {
+          "cut_residue": 35,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "00111010000000",
+          "expected": "00111001001000"
+        },
+        {
+          "cut_residue": 36,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "01110010010111",
+          "expected": "01110010010001"
+        },
+        {
+          "cut_residue": 37,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "11100100101111",
+          "expected": "11100100100011"
+        },
+        {
+          "cut_residue": 38,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "11001001010101",
+          "expected": "11001001000111"
+        },
+        {
+          "cut_residue": 39,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "10010010101010",
+          "expected": "10010010001110"
+        },
+        {
+          "cut_residue": 40,
+          "safe": false,
+          "tail": "11000000000000",
+          "got": "00100100011111",
+          "expected": "00100100011101"
+        },
+        {
+          "cut_residue": 41,
+          "safe": false,
+          "tail": "01000000000000",
+          "got": "01001000111101",
+          "expected": "01001000111010"
+        },
+        {
+          "cut_residue": 42,
+          "safe": false,
+          "tail": "11000000000000",
+          "got": "10010001110100",
+          "expected": "10010001110101"
+        },
+        {
+          "cut_residue": 43,
+          "safe": false,
+          "tail": "01000000000000",
+          "got": "00100011101100",
+          "expected": "00100011101010"
+        },
+        {
+          "cut_residue": 44,
+          "safe": false,
+          "tail": "10000000000000",
+          "got": "01000111011001",
+          "expected": "01000111010100"
+        },
+        {
+          "cut_residue": 45,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "10001110110011",
+          "expected": "10001110101001"
+        },
+        {
+          "cut_residue": 46,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "00011101100110",
+          "expected": "00011101010010"
+        },
+        {
+          "cut_residue": 47,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "00111011001101",
+          "expected": "00111010100100"
+        },
+        {
+          "cut_residue": 48,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "01110100011001",
+          "expected": "01110101001001"
+        },
+        {
+          "cut_residue": 49,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "11101000110011",
+          "expected": "11101010010010"
+        },
+        {
+          "cut_residue": 50,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "11010001100110",
+          "expected": "11010100100100"
+        },
+        {
+          "cut_residue": 51,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "10101011100100",
+          "expected": "10101001001001"
+        },
+        {
+          "cut_residue": 52,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "01010111001001",
+          "expected": "01010010010011"
+        },
+        {
+          "cut_residue": 53,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "10100100100110",
+          "expected": "10100100100111"
+        },
+        {
+          "cut_residue": 54,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "01001001001101",
+          "expected": "01001001001111"
+        },
+        {
+          "cut_residue": 55,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "10010010011000",
+          "expected": "10010010011111"
+        },
+        {
+          "cut_residue": 56,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "00100100110001",
+          "expected": "00100100111110"
+        },
+        {
+          "cut_residue": 57,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "01001001100011",
+          "expected": "01001001111100"
+        },
+        {
+          "cut_residue": 58,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "10010011000111",
+          "expected": "10010011111000"
+        },
+        {
+          "cut_residue": 59,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "00100110001110",
+          "expected": "00100111110000"
+        },
+        {
+          "cut_residue": 60,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "01001110111000",
+          "expected": "01001111100001"
+        },
+        {
+          "cut_residue": 61,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "10011101110001",
+          "expected": "10011111000010"
+        },
+        {
+          "cut_residue": 62,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "00111011100011",
+          "expected": "00111110000100"
+        },
+        {
+          "cut_residue": 63,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "01111100001000",
+          "expected": "01111100001001"
+        },
+        {
+          "cut_residue": 64,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "11111000010001",
+          "expected": "11111000010010"
+        },
+        {
+          "cut_residue": 65,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "11110000100010",
+          "expected": "11110000100100"
+        },
+        {
+          "cut_residue": 66,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "11100001000100",
+          "expected": "11100001001000"
+        },
+        {
+          "cut_residue": 67,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "11000010001001",
+          "expected": "11000010010000"
+        },
+        {
+          "cut_residue": 68,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "10000100100000",
+          "expected": "10000100100001"
+        },
+        {
+          "cut_residue": 69,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "00001001000001",
+          "expected": "00001001000011"
+        },
+        {
+          "cut_residue": 70,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "00010010000100",
+          "expected": "00010010000111"
+        },
+        {
+          "cut_residue": 71,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "00100100001100",
+          "expected": "00100100001111"
+        },
+        {
+          "cut_residue": 72,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "01001000011001",
+          "expected": "01001000011110"
+        },
+        {
+          "cut_residue": 73,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "10010000111111",
+          "expected": "10010000111101"
+        },
+        {
+          "cut_residue": 74,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "00100001111111",
+          "expected": "00100001111011"
+        },
+        {
+          "cut_residue": 75,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "01000011111110",
+          "expected": "01000011110111"
+        },
+        {
+          "cut_residue": 76,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "10000111111110",
+          "expected": "10000111101111"
+        },
+        {
+          "cut_residue": 77,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "00001111111101",
+          "expected": "00001111011110"
+        },
+        {
+          "cut_residue": 78,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "00011111111011",
+          "expected": "00011110111100"
+        },
+        {
+          "cut_residue": 79,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "00111111110110",
+          "expected": "00111101111000"
+        },
+        {
+          "cut_residue": 80,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "01111111101101",
+          "expected": "01111011110000"
+        },
+        {
+          "cut_residue": 81,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "11111111011010",
+          "expected": "11110111100000"
+        },
+        {
+          "cut_residue": 82,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "11101111001010",
+          "expected": "11101111000001"
+        },
+        {
+          "cut_residue": 83,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "11011110010101",
+          "expected": "11011110000011"
+        },
+        {
+          "cut_residue": 84,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "10111100100100",
+          "expected": "10111100000111"
+        },
+        {
+          "cut_residue": 85,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "01111001101110",
+          "expected": "01111000001111"
+        },
+        {
+          "cut_residue": 86,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "11110000000001",
+          "expected": "11110000011111"
+        },
+        {
+          "cut_residue": 87,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "11100000000010",
+          "expected": "11100000111110"
+        },
+        {
+          "cut_residue": 88,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "11000001111111",
+          "expected": "11000001111101"
+        },
+        {
+          "cut_residue": 89,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "10000011111110",
+          "expected": "10000011111011"
+        },
+        {
+          "cut_residue": 90,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "00000111111100",
+          "expected": "00000111110110"
+        },
+        {
+          "cut_residue": 91,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "00001111111001",
+          "expected": "00001111101100"
+        },
+        {
+          "cut_residue": 92,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "00011111110011",
+          "expected": "00011111011000"
+        },
+        {
+          "cut_residue": 93,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "00111111100110",
+          "expected": "00111110110000"
+        },
+        {
+          "cut_residue": 94,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "01111111001100",
+          "expected": "01111101100000"
+        },
+        {
+          "cut_residue": 95,
+          "safe": false,
+          "tail": "11000000000000",
+          "got": "11111110101100",
+          "expected": "11111011000001"
+        },
+        {
+          "cut_residue": 96,
+          "safe": false,
+          "tail": "01000000000000",
+          "got": "11110110010110",
+          "expected": "11110110000010"
+        },
+        {
+          "cut_residue": 97,
+          "safe": false,
+          "tail": "00100000000000",
+          "got": "11101100000110",
+          "expected": "11101100000101"
+        },
+        {
+          "cut_residue": 98,
+          "safe": false,
+          "tail": "01000000000000",
+          "got": "11011000001101",
+          "expected": "11011000001010"
+        },
+        {
+          "cut_residue": 99,
+          "safe": false,
+          "tail": "11000000000000",
+          "got": "10110000010100",
+          "expected": "10110000010101"
+        },
+        {
+          "cut_residue": 100,
+          "safe": false,
+          "tail": "01000000000000",
+          "got": "01100000101000",
+          "expected": "01100000101010"
+        },
+        {
+          "cut_residue": 101,
+          "safe": false,
+          "tail": "00100000000000",
+          "got": "11000001010111",
+          "expected": "11000001010101"
+        },
+        {
+          "cut_residue": 102,
+          "safe": false,
+          "tail": "11000000000000",
+          "got": "10000010101110",
+          "expected": "10000010101011"
+        },
+        {
+          "cut_residue": 103,
+          "safe": false,
+          "tail": "11100000000000",
+          "got": "00000101011101",
+          "expected": "00000101010110"
+        },
+        {
+          "cut_residue": 104,
+          "safe": true
+        },
+        {
+          "cut_residue": 105,
+          "safe": false,
+          "tail": "00100000000000",
+          "got": "00010101011000",
+          "expected": "00010101011001"
+        },
+        {
+          "cut_residue": 106,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "00101010110010",
+          "expected": "00101010110011"
+        },
+        {
+          "cut_residue": 107,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "01010101100100",
+          "expected": "01010101100111"
+        },
+        {
+          "cut_residue": 108,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "10101011001001",
+          "expected": "10101011001110"
+        },
+        {
+          "cut_residue": 109,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "01010110010011",
+          "expected": "01010110011100"
+        },
+        {
+          "cut_residue": 110,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "10101100100110",
+          "expected": "10101100111000"
+        },
+        {
+          "cut_residue": 111,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "01011001001101",
+          "expected": "01011001110000"
+        },
+        {
+          "cut_residue": 112,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "10110010011010",
+          "expected": "10110011100000"
+        },
+        {
+          "cut_residue": 113,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "01100100110100",
+          "expected": "01100111000000"
+        },
+        {
+          "cut_residue": 114,
+          "safe": false,
+          "tail": "11000000000000",
+          "got": "11001110000010",
+          "expected": "11001110000001"
+        },
+        {
+          "cut_residue": 115,
+          "safe": false,
+          "tail": "01001000000000",
+          "got": "10011100000100",
+          "expected": "10011100000010"
+        },
+        {
+          "cut_residue": 116,
+          "safe": false,
+          "tail": "11000000000000",
+          "got": "00111000000100",
+          "expected": "00111000000101"
+        },
+        {
+          "cut_residue": 117,
+          "safe": false,
+          "tail": "10000000000000",
+          "got": "01110000001001",
+          "expected": "01110000001011"
+        },
+        {
+          "cut_residue": 118,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "11100000010011",
+          "expected": "11100000010111"
+        },
+        {
+          "cut_residue": 119,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "11000000100111",
+          "expected": "11000000101110"
+        },
+        {
+          "cut_residue": 120,
+          "safe": false,
+          "tail": "11100000000000",
+          "got": "10000001001101",
+          "expected": "10000001011101"
+        },
+        {
+          "cut_residue": 121,
+          "safe": false,
+          "tail": "00010000000000",
+          "got": "00000010111101",
+          "expected": "00000010111010"
+        },
+        {
+          "cut_residue": 122,
+          "safe": false,
+          "tail": "11000000000000",
+          "got": "00000101110100",
+          "expected": "00000101110101"
+        },
+        {
+          "cut_residue": 123,
+          "safe": false,
+          "tail": "00100000000000",
+          "got": "00001001000101",
+          "expected": "00001011101010"
+        },
+        {
+          "cut_residue": 124,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "00010111010101",
+          "expected": "00010111010100"
+        },
+        {
+          "cut_residue": 125,
+          "safe": false,
+          "tail": "11000000000000",
+          "got": "00100100111010",
+          "expected": "00101110101001"
+        },
+        {
+          "cut_residue": 126,
+          "safe": false,
+          "tail": "01000000000000",
+          "got": "01011101001011",
+          "expected": "01011101010010"
+        },
+        {
+          "cut_residue": 127,
+          "safe": false,
+          "tail": "11000000000000",
+          "got": "10111010101001",
+          "expected": "10111010100101"
+        },
+        {
+          "cut_residue": 128,
+          "safe": false,
+          "tail": "01000000000000",
+          "got": "01110101001101",
+          "expected": "01110101001010"
+        },
+        {
+          "cut_residue": 129,
+          "safe": false,
+          "tail": "11100000000000",
+          "got": "11101010011011",
+          "expected": "11101010010101"
+        },
+        {
+          "cut_residue": 130,
+          "safe": false,
+          "tail": "10000000000000",
+          "got": "11010100101010",
+          "expected": "11010100101011"
+        },
+        {
+          "cut_residue": 131,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "10101001010101",
+          "expected": "10101001010111"
+        },
+        {
+          "cut_residue": 132,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "01010011011000",
+          "expected": "01010010101111"
+        },
+        {
+          "cut_residue": 133,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "10100101011110",
+          "expected": "10100101011111"
+        },
+        {
+          "cut_residue": 134,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "01001010111101",
+          "expected": "01001010111110"
+        },
+        {
+          "cut_residue": 135,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "10010101111010",
+          "expected": "10010101111100"
+        },
+        {
+          "cut_residue": 136,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "00101011110101",
+          "expected": "00101011111000"
+        },
+        {
+          "cut_residue": 137,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "01010111110000",
+          "expected": "01010111110001"
+        },
+        {
+          "cut_residue": 138,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "10101111100000",
+          "expected": "10101111100011"
+        },
+        {
+          "cut_residue": 139,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "01011111000000",
+          "expected": "01011111000110"
+        },
+        {
+          "cut_residue": 140,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "10111110000000",
+          "expected": "10111110001100"
+        },
+        {
+          "cut_residue": 141,
+          "safe": false,
+          "tail": "11000000000000",
+          "got": "01111100110010",
+          "expected": "01111100011001"
+        },
+        {
+          "cut_residue": 142,
+          "safe": false,
+          "tail": "01000000000000",
+          "got": "11111000001100",
+          "expected": "11111000110010"
+        },
+        {
+          "cut_residue": 143,
+          "safe": false,
+          "tail": "11100000000000",
+          "got": "11110001100111",
+          "expected": "11110001100101"
+        },
+        {
+          "cut_residue": 144,
+          "safe": false,
+          "tail": "11000000000000",
+          "got": "11100011001111",
+          "expected": "11100011001011"
+        },
+        {
+          "cut_residue": 145,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "11000110010110",
+          "expected": "11000110010111"
+        },
+        {
+          "cut_residue": 146,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "10001100111101",
+          "expected": "10001100101111"
+        },
+        {
+          "cut_residue": 147,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "00011001111010",
+          "expected": "00011001011110"
+        },
+        {
+          "cut_residue": 148,
+          "safe": false,
+          "tail": "11000000000000",
+          "got": "00110010110001",
+          "expected": "00110010111101"
+        },
+        {
+          "cut_residue": 149,
+          "safe": false,
+          "tail": "01000000000000",
+          "got": "01100101010000",
+          "expected": "01100101111010"
+        },
+        {
+          "cut_residue": 150,
+          "safe": false,
+          "tail": "10000000000000",
+          "got": "11001010100001",
+          "expected": "11001011110100"
+        },
+        {
+          "cut_residue": 151,
+          "safe": false,
+          "tail": "10000000000000",
+          "got": "10010101000001",
+          "expected": "10010111101000"
+        },
+        {
+          "cut_residue": 152,
+          "safe": false,
+          "tail": "10000000000000",
+          "got": "00101111011100",
+          "expected": "00101111010000"
+        },
+        {
+          "cut_residue": 153,
+          "safe": false,
+          "tail": "10000000000000",
+          "got": "01011110100011",
+          "expected": "01011110100000"
+        },
+        {
+          "cut_residue": 154,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "10111101000110",
+          "expected": "10111101000001"
+        },
+        {
+          "cut_residue": 155,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "01111010001101",
+          "expected": "01111010000011"
+        },
+        {
+          "cut_residue": 156,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "11110100011010",
+          "expected": "11110100000110"
+        },
+        {
+          "cut_residue": 157,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "11101000110100",
+          "expected": "11101000001100"
+        },
+        {
+          "cut_residue": 158,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "11010001101001",
+          "expected": "11010000011000"
+        },
+        {
+          "cut_residue": 159,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "10100011010011",
+          "expected": "10100000110000"
+        },
+        {
+          "cut_residue": 160,
+          "safe": false,
+          "tail": "11000000000000",
+          "got": "01000000110101",
+          "expected": "01000001100001"
+        },
+        {
+          "cut_residue": 161,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "10000011000011",
+          "expected": "10000011000010"
+        },
+        {
+          "cut_residue": 162,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "00000110000111",
+          "expected": "00000110000100"
+        },
+        {
+          "cut_residue": 163,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "00001100110001",
+          "expected": "00001100001001"
+        },
+        {
+          "cut_residue": 164,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "00011001100011",
+          "expected": "00011000010011"
+        },
+        {
+          "cut_residue": 165,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "00110000111000",
+          "expected": "00110000100111"
+        },
+        {
+          "cut_residue": 166,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "01100001110001",
+          "expected": "01100001001110"
+        },
+        {
+          "cut_residue": 167,
+          "safe": false,
+          "tail": "11100000000000",
+          "got": "11000010011000",
+          "expected": "11000010011101"
+        },
+        {
+          "cut_residue": 168,
+          "safe": false,
+          "tail": "11000000000000",
+          "got": "10000100110001",
+          "expected": "10000100111011"
+        },
+        {
+          "cut_residue": 169,
+          "safe": false,
+          "tail": "01000000000000",
+          "got": "00001001101001",
+          "expected": "00001001110110"
+        },
+        {
+          "cut_residue": 170,
+          "safe": false,
+          "tail": "11000000000000",
+          "got": "00010011101100",
+          "expected": "00010011101101"
+        },
+        {
+          "cut_residue": 171,
+          "safe": false,
+          "tail": "01000000000000",
+          "got": "00100111011001",
+          "expected": "00100111011010"
+        },
+        {
+          "cut_residue": 172,
+          "safe": false,
+          "tail": "00100000000000",
+          "got": "01001110110111",
+          "expected": "01001110110101"
+        },
+        {
+          "cut_residue": 173,
+          "safe": false,
+          "tail": "11000000000000",
+          "got": "10011101101110",
+          "expected": "10011101101011"
+        },
+        {
+          "cut_residue": 174,
+          "safe": false,
+          "tail": "10000000000000",
+          "got": "00111011010111",
+          "expected": "00111011010110"
+        },
+        {
+          "cut_residue": 175,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "01110110101101",
+          "expected": "01110110101100"
+        },
+        {
+          "cut_residue": 176,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "11101101011010",
+          "expected": "11101101011000"
+        },
+        {
+          "cut_residue": 177,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "11011010110100",
+          "expected": "11011010110001"
+        },
+        {
+          "cut_residue": 178,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "10110101101001",
+          "expected": "10110101100010"
+        },
+        {
+          "cut_residue": 179,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "01101011010011",
+          "expected": "01101011000101"
+        },
+        {
+          "cut_residue": 180,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "11010110100110",
+          "expected": "11010110001011"
+        },
+        {
+          "cut_residue": 181,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "10101100011100",
+          "expected": "10101100010111"
+        },
+        {
+          "cut_residue": 182,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "01011000111001",
+          "expected": "01011000101110"
+        },
+        {
+          "cut_residue": 183,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "10110001011010",
+          "expected": "10110001011101"
+        },
+        {
+          "cut_residue": 184,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "01100010110100",
+          "expected": "01100010111011"
+        },
+        {
+          "cut_residue": 185,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "11000101101010",
+          "expected": "11000101110111"
+        },
+        {
+          "cut_residue": 186,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "10001011111000",
+          "expected": "10001011101111"
+        },
+        {
+          "cut_residue": 187,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "00010111111011",
+          "expected": "00010111011111"
+        },
+        {
+          "cut_residue": 188,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "00101111110110",
+          "expected": "00101110111110"
+        },
+        {
+          "cut_residue": 189,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "01011111101100",
+          "expected": "01011101111100"
+        },
+        {
+          "cut_residue": 190,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "10111011111010",
+          "expected": "10111011111001"
+        },
+        {
+          "cut_residue": 191,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "01110111110101",
+          "expected": "01110111110010"
+        },
+        {
+          "cut_residue": 192,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "11101111101011",
+          "expected": "11101111100101"
+        },
+        {
+          "cut_residue": 193,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "11011111010110",
+          "expected": "11011111001011"
+        },
+        {
+          "cut_residue": 194,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "10111110111010",
+          "expected": "10111110010111"
+        },
+        {
+          "cut_residue": 195,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "01111101110010",
+          "expected": "01111100101111"
+        },
+        {
+          "cut_residue": 196,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "11111011101011",
+          "expected": "11111001011111"
+        },
+        {
+          "cut_residue": 197,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "11110101101001",
+          "expected": "11110010111111"
+        },
+        {
+          "cut_residue": 198,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "11101011010011",
+          "expected": "11100101111110"
+        },
+        {
+          "cut_residue": 199,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "11001011100011",
+          "expected": "11001011111101"
+        },
+        {
+          "cut_residue": 200,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "10010111000111",
+          "expected": "10010111111010"
+        },
+        {
+          "cut_residue": 201,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "00101110001110",
+          "expected": "00101111110100"
+        },
+        {
+          "cut_residue": 202,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "01011100011101",
+          "expected": "01011111101000"
+        },
+        {
+          "cut_residue": 203,
+          "safe": false,
+          "tail": "11000000000000",
+          "got": "10111111111101",
+          "expected": "10111111010001"
+        },
+        {
+          "cut_residue": 204,
+          "safe": false,
+          "tail": "01000000000000",
+          "got": "01111111111001",
+          "expected": "01111110100010"
+        },
+        {
+          "cut_residue": 205,
+          "safe": false,
+          "tail": "11000000000000",
+          "got": "11111101000111",
+          "expected": "11111101000101"
+        },
+        {
+          "cut_residue": 206,
+          "safe": false,
+          "tail": "01000000000000",
+          "got": "11111010001111",
+          "expected": "11111010001010"
+        },
+        {
+          "cut_residue": 207,
+          "safe": false,
+          "tail": "11100000000000",
+          "got": "11110100011111",
+          "expected": "11110100010101"
+        },
+        {
+          "cut_residue": 208,
+          "safe": false,
+          "tail": "01000000000000",
+          "got": "11101000101011",
+          "expected": "11101000101010"
+        },
+        {
+          "cut_residue": 209,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "11010001010101",
+          "expected": "11010001010100"
+        },
+        {
+          "cut_residue": 210,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "10100010101010",
+          "expected": "10100010101000"
+        },
+        {
+          "cut_residue": 211,
+          "safe": false,
+          "tail": "11000000000000",
+          "got": "01000101011111",
+          "expected": "01000101010001"
+        },
+        {
+          "cut_residue": 212,
+          "safe": false,
+          "tail": "01000000000000",
+          "got": "10001010110011",
+          "expected": "10001010100010"
+        },
+        {
+          "cut_residue": 213,
+          "safe": false,
+          "tail": "11000000000000",
+          "got": "00010101010110",
+          "expected": "00010101000101"
+        },
+        {
+          "cut_residue": 214,
+          "safe": false,
+          "tail": "10000000000000",
+          "got": "00101010101101",
+          "expected": "00101010001011"
+        },
+        {
+          "cut_residue": 215,
+          "safe": false,
+          "tail": "10000000000000",
+          "got": "01010101011011",
+          "expected": "01010100010110"
+        },
+        {
+          "cut_residue": 216,
+          "safe": false,
+          "tail": "10000000000000",
+          "got": "10101000100111",
+          "expected": "10101000101100"
+        },
+        {
+          "cut_residue": 217,
+          "safe": false,
+          "tail": "01000000000000",
+          "got": "01010001110100",
+          "expected": "01010001011000"
+        },
+        {
+          "cut_residue": 218,
+          "safe": false,
+          "tail": "01110000000000",
+          "got": "10100010011011",
+          "expected": "10100010110001"
+        },
+        {
+          "cut_residue": 219,
+          "safe": false,
+          "tail": "01000000000000",
+          "got": "01000101100011",
+          "expected": "01000101100010"
+        },
+        {
+          "cut_residue": 220,
+          "safe": false,
+          "tail": "10000000000000",
+          "got": "10001011000110",
+          "expected": "10001011000100"
+        },
+        {
+          "cut_residue": 221,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "00010110001101",
+          "expected": "00010110001001"
+        },
+        {
+          "cut_residue": 222,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "00101100011011",
+          "expected": "00101100010011"
+        },
+        {
+          "cut_residue": 223,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "01011000100010",
+          "expected": "01011000100111"
+        },
+        {
+          "cut_residue": 224,
+          "safe": false,
+          "tail": "10000000000000",
+          "got": "10110001111010",
+          "expected": "10110001001111"
+        },
+        {
+          "cut_residue": 225,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "01100011110100",
+          "expected": "01100010011111"
+        },
+        {
+          "cut_residue": 226,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "11000110011000",
+          "expected": "11000100111111"
+        },
+        {
+          "cut_residue": 227,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "10001100110000",
+          "expected": "10001001111110"
+        },
+        {
+          "cut_residue": 228,
+          "safe": false,
+          "tail": "00100000000000",
+          "got": "00010011101010",
+          "expected": "00010011111101"
+        },
+        {
+          "cut_residue": 229,
+          "safe": false,
+          "tail": "10000000000000",
+          "got": "00100111111010",
+          "expected": "00100111111011"
+        },
+        {
+          "cut_residue": 230,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "01001111110100",
+          "expected": "01001111110111"
+        },
+        {
+          "cut_residue": 231,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "10011111101000",
+          "expected": "10011111101110"
+        },
+        {
+          "cut_residue": 232,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "00111111010001",
+          "expected": "00111111011100"
+        },
+        {
+          "cut_residue": 233,
+          "safe": false,
+          "tail": "11000000000000",
+          "got": "01111110010100",
+          "expected": "01111110111001"
+        },
+        {
+          "cut_residue": 234,
+          "safe": false,
+          "tail": "01000000000000",
+          "got": "11111101110011",
+          "expected": "11111101110010"
+        },
+        {
+          "cut_residue": 235,
+          "safe": false,
+          "tail": "00100000000000",
+          "got": "11111011100110",
+          "expected": "11111011100101"
+        },
+        {
+          "cut_residue": 236,
+          "safe": false,
+          "tail": "01000000000000",
+          "got": "11110111001100",
+          "expected": "11110111001010"
+        },
+        {
+          "cut_residue": 237,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "11101110010101",
+          "expected": "11101110010100"
+        },
+        {
+          "cut_residue": 238,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "11011100110000",
+          "expected": "11011100101001"
+        },
+        {
+          "cut_residue": 239,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "10111001100000",
+          "expected": "10111001010011"
+        },
+        {
+          "cut_residue": 240,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "01110010100010",
+          "expected": "01110010100111"
+        },
+        {
+          "cut_residue": 241,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "11100101000101",
+          "expected": "11100101001110"
+        },
+        {
+          "cut_residue": 242,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "11001010001010",
+          "expected": "11001010011100"
+        },
+        {
+          "cut_residue": 243,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "10010100010100",
+          "expected": "10010100111000"
+        },
+        {
+          "cut_residue": 244,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "00101000101001",
+          "expected": "00101001110000"
+        },
+        {
+          "cut_residue": 245,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "01010001010010",
+          "expected": "01010011100000"
+        },
+        {
+          "cut_residue": 246,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "10100111000000",
+          "expected": "10100111000001"
+        },
+        {
+          "cut_residue": 247,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "01001110000000",
+          "expected": "01001110000010"
+        },
+        {
+          "cut_residue": 248,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "10011100000000",
+          "expected": "10011100000100"
+        },
+        {
+          "cut_residue": 249,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "00111000001010",
+          "expected": "00111000001001"
+        },
+        {
+          "cut_residue": 250,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "01110000010101",
+          "expected": "01110000010010"
+        },
+        {
+          "cut_residue": 251,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "11100000101011",
+          "expected": "11100000100100"
+        },
+        {
+          "cut_residue": 252,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "11000001010000",
+          "expected": "11000001001001"
+        },
+        {
+          "cut_residue": 253,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "10000010100000",
+          "expected": "10000010010011"
+        },
+        {
+          "cut_residue": 254,
+          "safe": false,
+          "tail": "11000000000000",
+          "got": "00000101110101",
+          "expected": "00000100100111"
+        },
+        {
+          "cut_residue": 255,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "00001001001111",
+          "expected": "00001001001110"
+        },
+        {
+          "cut_residue": 256,
+          "safe": false,
+          "tail": "11100000000000",
+          "got": "00010010001111",
+          "expected": "00010010011101"
+        },
+        {
+          "cut_residue": 257,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "00100100111011",
+          "expected": "00100100111010"
+        },
+        {
+          "cut_residue": 258,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "01001001110111",
+          "expected": "01001001110101"
+        },
+        {
+          "cut_residue": 259,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "10010011101111",
+          "expected": "10010011101010"
+        },
+        {
+          "cut_residue": 260,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "00100111011111",
+          "expected": "00100111010100"
+        },
+        {
+          "cut_residue": 261,
+          "safe": false,
+          "tail": "11000000000000",
+          "got": "01000100000001",
+          "expected": "01001110101001"
+        },
+        {
+          "cut_residue": 262,
+          "safe": false,
+          "tail": "01000000000000",
+          "got": "10011100001000",
+          "expected": "10011101010010"
+        },
+        {
+          "cut_residue": 263,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "00111010100100",
+          "expected": "00111010100101"
+        },
+        {
+          "cut_residue": 264,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "01110101001001",
+          "expected": "01110101001011"
+        },
+        {
+          "cut_residue": 265,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "11101010000000",
+          "expected": "11101010010111"
+        },
+        {
+          "cut_residue": 266,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "11010100001001",
+          "expected": "11010100101111"
+        },
+        {
+          "cut_residue": 267,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "10101001011001",
+          "expected": "10101001011111"
+        },
+        {
+          "cut_residue": 268,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "01010010110010",
+          "expected": "01010010111110"
+        },
+        {
+          "cut_residue": 269,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "10100101100101",
+          "expected": "10100101111100"
+        },
+        {
+          "cut_residue": 270,
+          "safe": false,
+          "tail": "11000000000000",
+          "got": "01001011101100",
+          "expected": "01001011111001"
+        },
+        {
+          "cut_residue": 271,
+          "safe": false,
+          "tail": "10000000000000",
+          "got": "10010111011001",
+          "expected": "10010111110011"
+        },
+        {
+          "cut_residue": 272,
+          "safe": false,
+          "tail": "10000000000000",
+          "got": "00101110110010",
+          "expected": "00101111100110"
+        },
+        {
+          "cut_residue": 273,
+          "safe": false,
+          "tail": "10000000000000",
+          "got": "01011111010001",
+          "expected": "01011111001100"
+        },
+        {
+          "cut_residue": 274,
+          "safe": false,
+          "tail": "01000000000000",
+          "got": "10111110011110",
+          "expected": "10111110011000"
+        },
+        {
+          "cut_residue": 275,
+          "safe": false,
+          "tail": "00100000000000",
+          "got": "01111100110000",
+          "expected": "01111100110001"
+        },
+        {
+          "cut_residue": 276,
+          "safe": false,
+          "tail": "11000000000000",
+          "got": "11111001100000",
+          "expected": "11111001100011"
+        },
+        {
+          "cut_residue": 277,
+          "safe": false,
+          "tail": "10000000000000",
+          "got": "11110011000111",
+          "expected": "11110011000110"
+        },
+        {
+          "cut_residue": 278,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "11100110001110",
+          "expected": "11100110001101"
+        },
+        {
+          "cut_residue": 279,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "11001100011100",
+          "expected": "11001100011010"
+        },
+        {
+          "cut_residue": 280,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "10011000111001",
+          "expected": "10011000110101"
+        },
+        {
+          "cut_residue": 281,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "00110001110011",
+          "expected": "00110001101010"
+        },
+        {
+          "cut_residue": 282,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "01100011100111",
+          "expected": "01100011010100"
+        },
+        {
+          "cut_residue": 283,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "11000111001110",
+          "expected": "11000110101000"
+        },
+        {
+          "cut_residue": 284,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "10001101010101",
+          "expected": "10001101010001"
+        },
+        {
+          "cut_residue": 285,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "00011010101011",
+          "expected": "00011010100011"
+        },
+        {
+          "cut_residue": 286,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "00110101011110",
+          "expected": "00110101000111"
+        },
+        {
+          "cut_residue": 287,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "01101010001001",
+          "expected": "01101010001111"
+        },
+        {
+          "cut_residue": 288,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "11010100001001",
+          "expected": "11010100011111"
+        },
+        {
+          "cut_residue": 289,
+          "safe": false,
+          "tail": "10000000000000",
+          "got": "10101000101110",
+          "expected": "10101000111111"
+        },
+        {
+          "cut_residue": 290,
+          "safe": false,
+          "tail": "10000000000000",
+          "got": "01010001011100",
+          "expected": "01010001111110"
+        },
+        {
+          "cut_residue": 291,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "10100011111101",
+          "expected": "10100011111100"
+        },
+        {
+          "cut_residue": 292,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "01000111111010",
+          "expected": "01000111111000"
+        },
+        {
+          "cut_residue": 293,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "10001111110101",
+          "expected": "10001111110001"
+        },
+        {
+          "cut_residue": 294,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "00011111101010",
+          "expected": "00011111100010"
+        },
+        {
+          "cut_residue": 295,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "00111111010100",
+          "expected": "00111111000101"
+        },
+        {
+          "cut_residue": 296,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "01111110101001",
+          "expected": "01111110001010"
+        },
+        {
+          "cut_residue": 297,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "11111101010011",
+          "expected": "11111100010100"
+        },
+        {
+          "cut_residue": 298,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "11111010111101",
+          "expected": "11111000101001"
+        },
+        {
+          "cut_residue": 299,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "11110101111011",
+          "expected": "11110001010011"
+        },
+        {
+          "cut_residue": 300,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "11100010101011",
+          "expected": "11100010100111"
+        },
+        {
+          "cut_residue": 301,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "11000101001001",
+          "expected": "11000101001111"
+        },
+        {
+          "cut_residue": 302,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "10001010010011",
+          "expected": "10001010011110"
+        },
+        {
+          "cut_residue": 303,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "00010100100111",
+          "expected": "00010100111100"
+        },
+        {
+          "cut_residue": 304,
+          "safe": false,
+          "tail": "00100000000000",
+          "got": "00101001111011",
+          "expected": "00101001111001"
+        },
+        {
+          "cut_residue": 305,
+          "safe": false,
+          "tail": "01000000000000",
+          "got": "01010011110111",
+          "expected": "01010011110010"
+        },
+        {
+          "cut_residue": 306,
+          "safe": false,
+          "tail": "10000000000000",
+          "got": "10100111101110",
+          "expected": "10100111100100"
+        },
+        {
+          "cut_residue": 307,
+          "safe": false,
+          "tail": "10000000000000",
+          "got": "01001100011001",
+          "expected": "01001111001000"
+        },
+        {
+          "cut_residue": 308,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "10011110010001",
+          "expected": "10011110010000"
+        },
+        {
+          "cut_residue": 309,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "00111100100010",
+          "expected": "00111100100000"
+        },
+        {
+          "cut_residue": 310,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "01111001000101",
+          "expected": "01111001000000"
+        },
+        {
+          "cut_residue": 311,
+          "safe": false,
+          "tail": "11000000000000",
+          "got": "11110010001000",
+          "expected": "11110010000001"
+        },
+        {
+          "cut_residue": 312,
+          "safe": false,
+          "tail": "01110000000000",
+          "got": "11100100000100",
+          "expected": "11100100000010"
+        },
+        {
+          "cut_residue": 313,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "11001000000101",
+          "expected": "11001000000100"
+        },
+        {
+          "cut_residue": 314,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "10010000001010",
+          "expected": "10010000001000"
+        },
+        {
+          "cut_residue": 315,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "00100000010101",
+          "expected": "00100000010000"
+        },
+        {
+          "cut_residue": 316,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "01000000101010",
+          "expected": "01000000100000"
+        },
+        {
+          "cut_residue": 317,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "10000001010101",
+          "expected": "10000001000000"
+        },
+        {
+          "cut_residue": 318,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "00000010101010",
+          "expected": "00000010000000"
+        },
+        {
+          "cut_residue": 319,
+          "safe": false,
+          "tail": "11000000000000",
+          "got": "00000100001011",
+          "expected": "00000100000001"
+        },
+        {
+          "cut_residue": 320,
+          "safe": false,
+          "tail": "01000000000000",
+          "got": "00001000000101",
+          "expected": "00001000000010"
+        },
+        {
+          "cut_residue": 321,
+          "safe": false,
+          "tail": "11000000000000",
+          "got": "00010000001011",
+          "expected": "00010000000101"
+        },
+        {
+          "cut_residue": 322,
+          "safe": false,
+          "tail": "00100000000000",
+          "got": "00100001110111",
+          "expected": "00100000001010"
+        },
+        {
+          "cut_residue": 323,
+          "safe": false,
+          "tail": "11000000000000",
+          "got": "01000000010100",
+          "expected": "01000000010101"
+        },
+        {
+          "cut_residue": 324,
+          "safe": false,
+          "tail": "10000000000000",
+          "got": "10000000101000",
+          "expected": "10000000101011"
+        },
+        {
+          "cut_residue": 325,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "00000001010000",
+          "expected": "00000001010111"
+        },
+        {
+          "cut_residue": 326,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "00000010100001",
+          "expected": "00000010101110"
+        },
+        {
+          "cut_residue": 327,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "00000101000010",
+          "expected": "00000101011100"
+        },
+        {
+          "cut_residue": 328,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "00001010010000",
+          "expected": "00001010111001"
+        },
+        {
+          "cut_residue": 329,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "00010100100000",
+          "expected": "00010101110011"
+        },
+        {
+          "cut_residue": 330,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "00101011100101",
+          "expected": "00101011100111"
+        },
+        {
+          "cut_residue": 331,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "01010111001010",
+          "expected": "01010111001110"
+        },
+        {
+          "cut_residue": 332,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "10101110011100",
+          "expected": "10101110011101"
+        },
+        {
+          "cut_residue": 333,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "01011100111001",
+          "expected": "01011100111010"
+        },
+        {
+          "cut_residue": 334,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "10111001110011",
+          "expected": "10111001110100"
+        },
+        {
+          "cut_residue": 335,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "01110001001010",
+          "expected": "01110011101001"
+        },
+        {
+          "cut_residue": 336,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "11100010010100",
+          "expected": "11100111010011"
+        },
+        {
+          "cut_residue": 337,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "11000100101001",
+          "expected": "11001110100110"
+        },
+        {
+          "cut_residue": 338,
+          "safe": true
+        },
+        {
+          "cut_residue": 339,
+          "safe": true
+        },
+        {
+          "cut_residue": 340,
+          "safe": false,
+          "tail": "11100000000000",
+          "got": "01110100110101",
+          "expected": "01110100110100"
+        },
+        {
+          "cut_residue": 341,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "11101001101001",
+          "expected": "11101001101000"
+        },
+        {
+          "cut_residue": 342,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "11010011010000",
+          "expected": "11010011010001"
+        },
+        {
+          "cut_residue": 343,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "10100110100000",
+          "expected": "10100110100010"
+        },
+        {
+          "cut_residue": 344,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "01001101000000",
+          "expected": "01001101000101"
+        },
+        {
+          "cut_residue": 345,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "10011010000000",
+          "expected": "10011010001010"
+        },
+        {
+          "cut_residue": 346,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "00110100000000",
+          "expected": "00110100010100"
+        },
+        {
+          "cut_residue": 347,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "01101000001011",
+          "expected": "01101000101001"
+        },
+        {
+          "cut_residue": 348,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "11010000010110",
+          "expected": "11010001010011"
+        },
+        {
+          "cut_residue": 349,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "10100000101101",
+          "expected": "10100010100110"
+        },
+        {
+          "cut_residue": 350,
+          "safe": false,
+          "tail": "11100000000000",
+          "got": "01000101000011",
+          "expected": "01000101001101"
+        },
+        {
+          "cut_residue": 351,
+          "safe": false,
+          "tail": "10000000000000",
+          "got": "10001010011010",
+          "expected": "10001010011011"
+        },
+        {
+          "cut_residue": 352,
+          "safe": false,
+          "tail": "10000000000000",
+          "got": "00010100110100",
+          "expected": "00010100110110"
+        },
+        {
+          "cut_residue": 353,
+          "safe": false,
+          "tail": "10000000000000",
+          "got": "00101001101101",
+          "expected": "00101001101100"
+        },
+        {
+          "cut_residue": 354,
+          "safe": false,
+          "tail": "01000000000000",
+          "got": "01010011010001",
+          "expected": "01010011011000"
+        },
+        {
+          "cut_residue": 355,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "10100110110000",
+          "expected": "10100110110001"
+        },
+        {
+          "cut_residue": 356,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "01001101100000",
+          "expected": "01001101100011"
+        },
+        {
+          "cut_residue": 357,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "10011011000000",
+          "expected": "10011011000110"
+        },
+        {
+          "cut_residue": 358,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "00110110000001",
+          "expected": "00110110001100"
+        },
+        {
+          "cut_residue": 359,
+          "safe": false,
+          "tail": "11000000000000",
+          "got": "01101100110010",
+          "expected": "01101100011001"
+        },
+        {
+          "cut_residue": 360,
+          "safe": false,
+          "tail": "10000000000000",
+          "got": "11011001100101",
+          "expected": "11011000110011"
+        },
+        {
+          "cut_residue": 361,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "10110011001011",
+          "expected": "10110001100111"
+        },
+        {
+          "cut_residue": 362,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "01100110001001",
+          "expected": "01100011001111"
+        },
+        {
+          "cut_residue": 363,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "11001100010010",
+          "expected": "11000110011110"
+        },
+        {
+          "cut_residue": 364,
+          "safe": false,
+          "tail": "11000000000000",
+          "got": "10001100111100",
+          "expected": "10001100111101"
+        },
+        {
+          "cut_residue": 365,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "00011001111010",
+          "expected": "00011001111011"
+        },
+        {
+          "cut_residue": 366,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "00110011110000",
+          "expected": "00110011110111"
+        },
+        {
+          "cut_residue": 367,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "01100111100000",
+          "expected": "01100111101110"
+        },
+        {
+          "cut_residue": 368,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "11001111000001",
+          "expected": "11001111011100"
+        },
+        {
+          "cut_residue": 369,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "10011110100110",
+          "expected": "10011110111001"
+        },
+        {
+          "cut_residue": 370,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "00111101001101",
+          "expected": "00111101110010"
+        },
+        {
+          "cut_residue": 371,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "01111010011010",
+          "expected": "01111011100100"
+        },
+        {
+          "cut_residue": 372,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "11110100110101",
+          "expected": "11110111001000"
+        },
+        {
+          "cut_residue": 373,
+          "safe": false,
+          "tail": "11000000000000",
+          "got": "11101110111111",
+          "expected": "11101110010001"
+        },
+        {
+          "cut_residue": 374,
+          "safe": false,
+          "tail": "01000000000000",
+          "got": "11011101111110",
+          "expected": "11011100100010"
+        },
+        {
+          "cut_residue": 375,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "10111001000100",
+          "expected": "10111001000101"
+        },
+        {
+          "cut_residue": 376,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "01110010001000",
+          "expected": "01110010001010"
+        },
+        {
+          "cut_residue": 377,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "11100100010001",
+          "expected": "11100100010100"
+        },
+        {
+          "cut_residue": 378,
+          "safe": false,
+          "tail": "11000000000000",
+          "got": "11001010101101",
+          "expected": "11001000101001"
+        },
+        {
+          "cut_residue": 379,
+          "safe": false,
+          "tail": "01000000000000",
+          "got": "10010001000001",
+          "expected": "10010001010010"
+        },
+        {
+          "cut_residue": 380,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "00100010100100",
+          "expected": "00100010100101"
+        },
+        {
+          "cut_residue": 381,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "01000101001000",
+          "expected": "01000101001011"
+        },
+        {
+          "cut_residue": 382,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "10001010010001",
+          "expected": "10001010010110"
+        },
+        {
+          "cut_residue": 383,
+          "safe": false,
+          "tail": "11000000000000",
+          "got": "00010100101111",
+          "expected": "00010100101101"
+        },
+        {
+          "cut_residue": 384,
+          "safe": false,
+          "tail": "10000000000000",
+          "got": "00101001011110",
+          "expected": "00101001011011"
+        },
+        {
+          "cut_residue": 385,
+          "safe": false,
+          "tail": "10000000000000",
+          "got": "01010010111100",
+          "expected": "01010010110110"
+        },
+        {
+          "cut_residue": 386,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "10100101101101",
+          "expected": "10100101101100"
+        },
+        {
+          "cut_residue": 387,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "01001011011010",
+          "expected": "01001011011000"
+        },
+        {
+          "cut_residue": 388,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "10010110110101",
+          "expected": "10010110110000"
+        },
+        {
+          "cut_residue": 389,
+          "safe": false,
+          "tail": "11000000000000",
+          "got": "00101101101010",
+          "expected": "00101101100001"
+        },
+        {
+          "cut_residue": 390,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "01011011000011",
+          "expected": "01011011000010"
+        },
+        {
+          "cut_residue": 391,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "10110110000111",
+          "expected": "10110110000100"
+        },
+        {
+          "cut_residue": 392,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "01101100001010",
+          "expected": "01101100001001"
+        },
+        {
+          "cut_residue": 393,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "11011000010101",
+          "expected": "11011000010010"
+        },
+        {
+          "cut_residue": 394,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "10110000101010",
+          "expected": "10110000100101"
+        },
+        {
+          "cut_residue": 395,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "01100001010101",
+          "expected": "01100001001011"
+        },
+        {
+          "cut_residue": 396,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "11000010010010",
+          "expected": "11000010010111"
+        },
+        {
+          "cut_residue": 397,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "10000100100100",
+          "expected": "10000100101110"
+        },
+        {
+          "cut_residue": 398,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "00001001001000",
+          "expected": "00001001011100"
+        },
+        {
+          "cut_residue": 399,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "00010010010001",
+          "expected": "00010010111000"
+        },
+        {
+          "cut_residue": 400,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "00100100100011",
+          "expected": "00100101110000"
+        },
+        {
+          "cut_residue": 401,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "01001001000111",
+          "expected": "01001011100000"
+        },
+        {
+          "cut_residue": 402,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "10010111000010",
+          "expected": "10010111000001"
+        },
+        {
+          "cut_residue": 403,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "00101110000101",
+          "expected": "00101110000010"
+        },
+        {
+          "cut_residue": 404,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "01011100001011",
+          "expected": "01011100000100"
+        },
+        {
+          "cut_residue": 405,
+          "safe": false,
+          "tail": "11000000000000",
+          "got": "10111000011110",
+          "expected": "10111000001001"
+        },
+        {
+          "cut_residue": 406,
+          "safe": false,
+          "tail": "01000000000000",
+          "got": "01110000101001",
+          "expected": "01110000010010"
+        },
+        {
+          "cut_residue": 407,
+          "safe": false,
+          "tail": "11000000000000",
+          "got": "11100001110000",
+          "expected": "11100000100101"
+        },
+        {
+          "cut_residue": 408,
+          "safe": false,
+          "tail": "00100000000000",
+          "got": "11000001000011",
+          "expected": "11000001001010"
+        },
+        {
+          "cut_residue": 409,
+          "safe": false,
+          "tail": "11000000000000",
+          "got": "10000010010111",
+          "expected": "10000010010101"
+        },
+        {
+          "cut_residue": 410,
+          "safe": false,
+          "tail": "01000000000000",
+          "got": "00000100101111",
+          "expected": "00000100101010"
+        },
+        {
+          "cut_residue": 411,
+          "safe": false,
+          "tail": "10000000000000",
+          "got": "00001001011110",
+          "expected": "00001001010100"
+        },
+        {
+          "cut_residue": 412,
+          "safe": false,
+          "tail": "10000000000000",
+          "got": "00010010101011",
+          "expected": "00010010101000"
+        },
+        {
+          "cut_residue": 413,
+          "safe": false,
+          "tail": "10000000000000",
+          "got": "00100101111000",
+          "expected": "00100101010000"
+        },
+        {
+          "cut_residue": 414,
+          "safe": false,
+          "tail": "01000000000000",
+          "got": "01001010100101",
+          "expected": "01001010100000"
+        },
+        {
+          "cut_residue": 415,
+          "safe": false,
+          "tail": "11110000000000",
+          "got": "10010101001010",
+          "expected": "10010101000001"
+        },
+        {
+          "cut_residue": 416,
+          "safe": true
+        },
+        {
+          "cut_residue": 417,
+          "safe": true
+        },
+        {
+          "cut_residue": 418,
+          "safe": false,
+          "tail": "01000000000000",
+          "got": "10101000001001",
+          "expected": "10101000001000"
+        },
+        {
+          "cut_residue": 419,
+          "safe": false,
+          "tail": "10000000000000",
+          "got": "01010000010011",
+          "expected": "01010000010000"
+        },
+        {
+          "cut_residue": 420,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "10100000100111",
+          "expected": "10100000100001"
+        },
+        {
+          "cut_residue": 421,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "01000001001110",
+          "expected": "01000001000010"
+        },
+        {
+          "cut_residue": 422,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "10000010011100",
+          "expected": "10000010000100"
+        },
+        {
+          "cut_residue": 423,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "00000100101101",
+          "expected": "00000100001001"
+        },
+        {
+          "cut_residue": 424,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "00001001011011",
+          "expected": "00001000010010"
+        },
+        {
+          "cut_residue": 425,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "00010010110110",
+          "expected": "00010000100100"
+        },
+        {
+          "cut_residue": 426,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "00100101101100",
+          "expected": "00100001001000"
+        },
+        {
+          "cut_residue": 427,
+          "safe": false,
+          "tail": "11110000000000",
+          "got": "01000010010000",
+          "expected": "01000010010001"
+        },
+        {
+          "cut_residue": 428,
+          "safe": false,
+          "tail": "00100000000000",
+          "got": "10000100100010",
+          "expected": "10000100100011"
+        },
+        {
+          "cut_residue": 429,
+          "safe": false,
+          "tail": "01000000000000",
+          "got": "00001001000101",
+          "expected": "00001001000110"
+        },
+        {
+          "cut_residue": 430,
+          "safe": false,
+          "tail": "11000000000000",
+          "got": "00010010001000",
+          "expected": "00010010001101"
+        },
+        {
+          "cut_residue": 431,
+          "safe": false,
+          "tail": "10000000000000",
+          "got": "00100100010000",
+          "expected": "00100100011011"
+        },
+        {
+          "cut_residue": 432,
+          "safe": false,
+          "tail": "10000000000000",
+          "got": "01001000100001",
+          "expected": "01001000110110"
+        },
+        {
+          "cut_residue": 433,
+          "safe": false,
+          "tail": "00100000000000",
+          "got": "10010001100001",
+          "expected": "10010001101100"
+        },
+        {
+          "cut_residue": 434,
+          "safe": false,
+          "tail": "01000000000000",
+          "got": "00100011000011",
+          "expected": "00100011011000"
+        },
+        {
+          "cut_residue": 435,
+          "safe": false,
+          "tail": "00010000000000",
+          "got": "01000110011000",
+          "expected": "01000110110001"
+        },
+        {
+          "cut_residue": 436,
+          "safe": false,
+          "tail": "01000000000000",
+          "got": "10001101100011",
+          "expected": "10001101100010"
+        },
+        {
+          "cut_residue": 437,
+          "safe": false,
+          "tail": "11000000000000",
+          "got": "00011001101011",
+          "expected": "00011011000101"
+        },
+        {
+          "cut_residue": 438,
+          "safe": false,
+          "tail": "01000000000000",
+          "got": "00110110001111",
+          "expected": "00110110001010"
+        },
+        {
+          "cut_residue": 439,
+          "safe": false,
+          "tail": "00100000000000",
+          "got": "01101100010111",
+          "expected": "01101100010101"
+        },
+        {
+          "cut_residue": 440,
+          "safe": false,
+          "tail": "01000000000000",
+          "got": "11011000101111",
+          "expected": "11011000101010"
+        },
+        {
+          "cut_residue": 441,
+          "safe": false,
+          "tail": "11001000000000",
+          "got": "10110001011110",
+          "expected": "10110001010101"
+        },
+        {
+          "cut_residue": 442,
+          "safe": false,
+          "tail": "11000000000000",
+          "got": "01100010101010",
+          "expected": "01100010101011"
+        },
+        {
+          "cut_residue": 443,
+          "safe": false,
+          "tail": "10000000000000",
+          "got": "11000101010101",
+          "expected": "11000101010111"
+        },
+        {
+          "cut_residue": 444,
+          "safe": false,
+          "tail": "10000000000000",
+          "got": "10001010101011",
+          "expected": "10001010101110"
+        },
+        {
+          "cut_residue": 445,
+          "safe": false,
+          "tail": "10000000000000",
+          "got": "00010111100101",
+          "expected": "00010101011100"
+        },
+        {
+          "cut_residue": 446,
+          "safe": false,
+          "tail": "10000000000000",
+          "got": "00101010101101",
+          "expected": "00101010111000"
+        },
+        {
+          "cut_residue": 447,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "01010101110001",
+          "expected": "01010101110000"
+        },
+        {
+          "cut_residue": 448,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "10101011100011",
+          "expected": "10101011100000"
+        },
+        {
+          "cut_residue": 449,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "01010111000111",
+          "expected": "01010111000000"
+        },
+        {
+          "cut_residue": 450,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "10101110001110",
+          "expected": "10101110000000"
+        },
+        {
+          "cut_residue": 451,
+          "safe": false,
+          "tail": "11000000000000",
+          "got": "01011100011100",
+          "expected": "01011100000001"
+        },
+        {
+          "cut_residue": 452,
+          "safe": false,
+          "tail": "01000000000000",
+          "got": "10111000000110",
+          "expected": "10111000000010"
+        },
+        {
+          "cut_residue": 453,
+          "safe": false,
+          "tail": "11000000000000",
+          "got": "01110000001111",
+          "expected": "01110000000101"
+        },
+        {
+          "cut_residue": 454,
+          "safe": false,
+          "tail": "01000000000000",
+          "got": "11100000001011",
+          "expected": "11100000001010"
+        },
+        {
+          "cut_residue": 455,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "11000000010100",
+          "expected": "11000000010101"
+        },
+        {
+          "cut_residue": 456,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "10000000101000",
+          "expected": "10000000101011"
+        },
+        {
+          "cut_residue": 457,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "00000001010000",
+          "expected": "00000001010110"
+        },
+        {
+          "cut_residue": 458,
+          "safe": false,
+          "tail": "11000000000000",
+          "got": "00000010101100",
+          "expected": "00000010101101"
+        },
+        {
+          "cut_residue": 459,
+          "safe": false,
+          "tail": "01000000000000",
+          "got": "00000101110100",
+          "expected": "00000101011010"
+        },
+        {
+          "cut_residue": 460,
+          "safe": false,
+          "tail": "10000000000000",
+          "got": "00001011101001",
+          "expected": "00001010110100"
+        },
+        {
+          "cut_residue": 461,
+          "safe": false,
+          "tail": "10000000000000",
+          "got": "00010111010001",
+          "expected": "00010101101000"
+        },
+        {
+          "cut_residue": 462,
+          "safe": false,
+          "tail": "10000000000000",
+          "got": "00101011010011",
+          "expected": "00101011010000"
+        },
+        {
+          "cut_residue": 463,
+          "safe": false,
+          "tail": "01000000000000",
+          "got": "01010110010001",
+          "expected": "01010110100000"
+        },
+        {
+          "cut_residue": 464,
+          "safe": false,
+          "tail": "10000000000000",
+          "got": "10101100100010",
+          "expected": "10101101000000"
+        },
+        {
+          "cut_residue": 465,
+          "safe": false,
+          "tail": "10000000000000",
+          "got": "01011001001000",
+          "expected": "01011010000000"
+        },
+        {
+          "cut_residue": 466,
+          "safe": false,
+          "tail": "10000000000000",
+          "got": "10110100001000",
+          "expected": "10110100000000"
+        },
+        {
+          "cut_residue": 467,
+          "safe": false,
+          "tail": "01000000000000",
+          "got": "01101011110000",
+          "expected": "01101000000000"
+        },
+        {
+          "cut_residue": 468,
+          "safe": false,
+          "tail": "11000000000000",
+          "got": "11010000000111",
+          "expected": "11010000000001"
+        },
+        {
+          "cut_residue": 469,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "10100000000011",
+          "expected": "10100000000010"
+        },
+        {
+          "cut_residue": 470,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "01000000000111",
+          "expected": "01000000000100"
+        },
+        {
+          "cut_residue": 471,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "10000000101100",
+          "expected": "10000000001001"
+        },
+        {
+          "cut_residue": 472,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "00000001011001",
+          "expected": "00000000010011"
+        },
+        {
+          "cut_residue": 473,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "00000000010101",
+          "expected": "00000000100111"
+        },
+        {
+          "cut_residue": 474,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "00000001001101",
+          "expected": "00000001001111"
+        },
+        {
+          "cut_residue": 475,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "00000010011010",
+          "expected": "00000010011111"
+        },
+        {
+          "cut_residue": 476,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "00000100110100",
+          "expected": "00000100111110"
+        },
+        {
+          "cut_residue": 477,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "00001001101001",
+          "expected": "00001001111100"
+        },
+        {
+          "cut_residue": 478,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "00010011010011",
+          "expected": "00010011111000"
+        },
+        {
+          "cut_residue": 479,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "00100110100111",
+          "expected": "00100111110000"
+        },
+        {
+          "cut_residue": 480,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "01001101001111",
+          "expected": "01001111100000"
+        },
+        {
+          "cut_residue": 481,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "10011111000100",
+          "expected": "10011111000001"
+        },
+        {
+          "cut_residue": 482,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "00111110001000",
+          "expected": "00111110000011"
+        },
+        {
+          "cut_residue": 483,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "01111100000101",
+          "expected": "01111100000111"
+        },
+        {
+          "cut_residue": 484,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "11111000001011",
+          "expected": "11111000001110"
+        },
+        {
+          "cut_residue": 485,
+          "safe": false,
+          "tail": "00100000000000",
+          "got": "11110000011100",
+          "expected": "11110000011101"
+        },
+        {
+          "cut_residue": 486,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "11100000111011",
+          "expected": "11100000111010"
+        },
+        {
+          "cut_residue": 487,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "11000001110111",
+          "expected": "11000001110100"
+        },
+        {
+          "cut_residue": 488,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "10000011100110",
+          "expected": "10000011101001"
+        },
+        {
+          "cut_residue": 489,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "00000111001100",
+          "expected": "00000111010011"
+        },
+        {
+          "cut_residue": 490,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "00001110100000",
+          "expected": "00001110100111"
+        },
+        {
+          "cut_residue": 491,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "00011101000001",
+          "expected": "00011101001110"
+        },
+        {
+          "cut_residue": 492,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "00111010011100",
+          "expected": "00111010011101"
+        },
+        {
+          "cut_residue": 493,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "01110100111001",
+          "expected": "01110100111011"
+        },
+        {
+          "cut_residue": 494,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "11101000000111",
+          "expected": "11101001110111"
+        },
+        {
+          "cut_residue": 495,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "11010000001111",
+          "expected": "11010011101110"
+        },
+        {
+          "cut_residue": 496,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "10100111011000",
+          "expected": "10100111011101"
+        },
+        {
+          "cut_residue": 497,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "01001110110001",
+          "expected": "01001110111011"
+        },
+        {
+          "cut_residue": 498,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "10011101100010",
+          "expected": "10011101110110"
+        },
+        {
+          "cut_residue": 499,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "00111011001111",
+          "expected": "00111011101101"
+        },
+        {
+          "cut_residue": 500,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "01110110011111",
+          "expected": "01110111011010"
+        },
+        {
+          "cut_residue": 501,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "11101100111111",
+          "expected": "11101110110100"
+        },
+        {
+          "cut_residue": 502,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "11011001111111",
+          "expected": "11011101101000"
+        },
+        {
+          "cut_residue": 503,
+          "safe": false,
+          "tail": "11000000000000",
+          "got": "10111011010000",
+          "expected": "10111011010001"
+        },
+        {
+          "cut_residue": 504,
+          "safe": false,
+          "tail": "10000000000000",
+          "got": "01110110100001",
+          "expected": "01110110100011"
+        },
+        {
+          "cut_residue": 505,
+          "safe": false,
+          "tail": "10000000000000",
+          "got": "11101101000011",
+          "expected": "11101101000110"
+        },
+        {
+          "cut_residue": 506,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "11011010000110",
+          "expected": "11011010001101"
+        },
+        {
+          "cut_residue": 507,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "10110100001100",
+          "expected": "10110100011011"
+        },
+        {
+          "cut_residue": 508,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "01101000011000",
+          "expected": "01101000110110"
+        },
+        {
+          "cut_residue": 509,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "11010001101001",
+          "expected": "11010001101101"
+        },
+        {
+          "cut_residue": 510,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "10100011010011",
+          "expected": "10100011011011"
+        },
+        {
+          "cut_residue": 511,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "01000110100111",
+          "expected": "01000110110110"
+        },
+        {
+          "cut_residue": 512,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "10001101001110",
+          "expected": "10001101101100"
+        },
+        {
+          "cut_residue": 513,
+          "safe": false,
+          "tail": "00100000000000",
+          "got": "00011010011100",
+          "expected": "00011011011001"
+        },
+        {
+          "cut_residue": 514,
+          "safe": false,
+          "tail": "01000000000000",
+          "got": "00110100111000",
+          "expected": "00110110110010"
+        },
+        {
+          "cut_residue": 515,
+          "safe": false,
+          "tail": "11000000000000",
+          "got": "01101101101111",
+          "expected": "01101101100101"
+        },
+        {
+          "cut_residue": 516,
+          "safe": false,
+          "tail": "01000000000000",
+          "got": "11011011001001",
+          "expected": "11011011001010"
+        },
+        {
+          "cut_residue": 517,
+          "safe": false,
+          "tail": "00100000000000",
+          "got": "10110110010110",
+          "expected": "10110110010101"
+        },
+        {
+          "cut_residue": 518,
+          "safe": false,
+          "tail": "01000000000000",
+          "got": "01101100101101",
+          "expected": "01101100101010"
+        },
+        {
+          "cut_residue": 519,
+          "safe": false,
+          "tail": "11001000000000",
+          "got": "11011001011011",
+          "expected": "11011001010101"
+        },
+        {
+          "cut_residue": 520,
+          "safe": false,
+          "tail": "01000000000000",
+          "got": "10110010101011",
+          "expected": "10110010101010"
+        },
+        {
+          "cut_residue": 521,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "01100101010101",
+          "expected": "01100101010100"
+        },
+        {
+          "cut_residue": 522,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "11001010101111",
+          "expected": "11001010101001"
+        },
+        {
+          "cut_residue": 523,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "10010101011110",
+          "expected": "10010101010011"
+        },
+        {
+          "cut_residue": 524,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "00101010111101",
+          "expected": "00101010100111"
+        },
+        {
+          "cut_residue": 525,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "01010101000001",
+          "expected": "01010101001111"
+        },
+        {
+          "cut_residue": 526,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "10101010000011",
+          "expected": "10101010011110"
+        },
+        {
+          "cut_residue": 527,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "01010100000111",
+          "expected": "01010100111100"
+        },
+        {
+          "cut_residue": 528,
+          "safe": false,
+          "tail": "11000000000000",
+          "got": "10101001111000",
+          "expected": "10101001111001"
+        },
+        {
+          "cut_residue": 529,
+          "safe": false,
+          "tail": "10000000000000",
+          "got": "01010011110000",
+          "expected": "01010011110011"
+        },
+        {
+          "cut_residue": 530,
+          "safe": false,
+          "tail": "10000000000000",
+          "got": "10100111100001",
+          "expected": "10100111100110"
+        },
+        {
+          "cut_residue": 531,
+          "safe": false,
+          "tail": "10001000000000",
+          "got": "01001111011000",
+          "expected": "01001111001100"
+        },
+        {
+          "cut_residue": 532,
+          "safe": false,
+          "tail": "11100000000000",
+          "got": "10011110011000",
+          "expected": "10011110011001"
+        },
+        {
+          "cut_residue": 533,
+          "safe": false,
+          "tail": "11000000000000",
+          "got": "00111100110000",
+          "expected": "00111100110011"
+        },
+        {
+          "cut_residue": 534,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "01111001100111",
+          "expected": "01111001100110"
+        },
+        {
+          "cut_residue": 535,
+          "safe": false,
+          "tail": "00100000000000",
+          "got": "11110011001000",
+          "expected": "11110011001101"
+        },
+        {
+          "cut_residue": 536,
+          "safe": false,
+          "tail": "11000000000000",
+          "got": "11100110000100",
+          "expected": "11100110011011"
+        },
+        {
+          "cut_residue": 537,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "11001100110111",
+          "expected": "11001100110110"
+        },
+        {
+          "cut_residue": 538,
+          "safe": false,
+          "tail": "11000000000000",
+          "got": "10011001101100",
+          "expected": "10011001101101"
+        },
+        {
+          "cut_residue": 539,
+          "safe": false,
+          "tail": "01000000000000",
+          "got": "00110000001010",
+          "expected": "00110011011010"
+        },
+        {
+          "cut_residue": 540,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "01100110110101",
+          "expected": "01100110110100"
+        },
+        {
+          "cut_residue": 541,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "11001101101011",
+          "expected": "11001101101000"
+        },
+        {
+          "cut_residue": 542,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "10011011010110",
+          "expected": "10011011010000"
+        },
+        {
+          "cut_residue": 543,
+          "safe": false,
+          "tail": "11000000000000",
+          "got": "00110110101010",
+          "expected": "00110110100001"
+        },
+        {
+          "cut_residue": 544,
+          "safe": false,
+          "tail": "01000000000000",
+          "got": "01101101010010",
+          "expected": "01101101000010"
+        },
+        {
+          "cut_residue": 545,
+          "safe": false,
+          "tail": "11000000000000",
+          "got": "11011010000100",
+          "expected": "11011010000101"
+        },
+        {
+          "cut_residue": 546,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "10110100001010",
+          "expected": "10110100001011"
+        },
+        {
+          "cut_residue": 547,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "01101000010101",
+          "expected": "01101000010110"
+        },
+        {
+          "cut_residue": 548,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "11010000101010",
+          "expected": "11010000101100"
+        },
+        {
+          "cut_residue": 549,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "10100001010110",
+          "expected": "10100001011001"
+        },
+        {
+          "cut_residue": 550,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "01000010101100",
+          "expected": "01000010110011"
+        },
+        {
+          "cut_residue": 551,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "10000101011000",
+          "expected": "10000101100110"
+        },
+        {
+          "cut_residue": 552,
+          "safe": false,
+          "tail": "00100000000000",
+          "got": "00001011001110",
+          "expected": "00001011001101"
+        },
+        {
+          "cut_residue": 553,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "00010110011011",
+          "expected": "00010110011010"
+        },
+        {
+          "cut_residue": 554,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "00101100110110",
+          "expected": "00101100110100"
+        },
+        {
+          "cut_residue": 555,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "01011001110000",
+          "expected": "01011001101001"
+        },
+        {
+          "cut_residue": 556,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "10110011100001",
+          "expected": "10110011010010"
+        },
+        {
+          "cut_residue": 557,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "01100111000011",
+          "expected": "01100110100100"
+        },
+        {
+          "cut_residue": 558,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "11001110000110",
+          "expected": "11001101001000"
+        },
+        {
+          "cut_residue": 559,
+          "safe": false,
+          "tail": "11000000000000",
+          "got": "10011010010011",
+          "expected": "10011010010001"
+        },
+        {
+          "cut_residue": 560,
+          "safe": false,
+          "tail": "10000000000000",
+          "got": "00110100100111",
+          "expected": "00110100100011"
+        },
+        {
+          "cut_residue": 561,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "01101001000111",
+          "expected": "01101001000110"
+        },
+        {
+          "cut_residue": 562,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "11010010001111",
+          "expected": "11010010001100"
+        },
+        {
+          "cut_residue": 563,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "10100100010100",
+          "expected": "10100100011001"
+        },
+        {
+          "cut_residue": 564,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "01001000101001",
+          "expected": "01001000110011"
+        },
+        {
+          "cut_residue": 565,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "10010001010010",
+          "expected": "10010001100110"
+        },
+        {
+          "cut_residue": 566,
+          "safe": false,
+          "tail": "11000000000000",
+          "got": "00100011001100",
+          "expected": "00100011001101"
+        },
+        {
+          "cut_residue": 567,
+          "safe": false,
+          "tail": "01000000000000",
+          "got": "01000110011111",
+          "expected": "01000110011010"
+        },
+        {
+          "cut_residue": 568,
+          "safe": false,
+          "tail": "11000000000000",
+          "got": "10001100110010",
+          "expected": "10001100110101"
+        },
+        {
+          "cut_residue": 569,
+          "safe": false,
+          "tail": "10000000000000",
+          "got": "00011001100100",
+          "expected": "00011001101011"
+        },
+        {
+          "cut_residue": 570,
+          "safe": false,
+          "tail": "10000000000000",
+          "got": "00110011001001",
+          "expected": "00110011010110"
+        },
+        {
+          "cut_residue": 571,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "01100110101101",
+          "expected": "01100110101100"
+        },
+        {
+          "cut_residue": 572,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "11001100101110",
+          "expected": "11001101011001"
+        },
+        {
+          "cut_residue": 573,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "10011001011100",
+          "expected": "10011010110011"
+        },
+        {
+          "cut_residue": 574,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "00110010010010",
+          "expected": "00110101100111"
+        },
+        {
+          "cut_residue": 575,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "01101011001001",
+          "expected": "01101011001111"
+        },
+        {
+          "cut_residue": 576,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "11010110010010",
+          "expected": "11010110011110"
+        },
+        {
+          "cut_residue": 577,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "10101100100100",
+          "expected": "10101100111100"
+        },
+        {
+          "cut_residue": 578,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "01011001001001",
+          "expected": "01011001111000"
+        },
+        {
+          "cut_residue": 579,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "10110010010011",
+          "expected": "10110011110000"
+        },
+        {
+          "cut_residue": 580,
+          "safe": false,
+          "tail": "11000000000000",
+          "got": "01100111101111",
+          "expected": "01100111100001"
+        },
+        {
+          "cut_residue": 581,
+          "safe": false,
+          "tail": "01000000000000",
+          "got": "11001111011100",
+          "expected": "11001111000010"
+        },
+        {
+          "cut_residue": 582,
+          "safe": false,
+          "tail": "11100000000000",
+          "got": "10011110000010",
+          "expected": "10011110000101"
+        },
+        {
+          "cut_residue": 583,
+          "safe": false,
+          "tail": "11000000000000",
+          "got": "00111100000101",
+          "expected": "00111100001011"
+        },
+        {
+          "cut_residue": 584,
+          "safe": false,
+          "tail": "10000000000000",
+          "got": "01111000001010",
+          "expected": "01111000010111"
+        },
+        {
+          "cut_residue": 585,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "11110000010101",
+          "expected": "11110000101111"
+        },
+        {
+          "cut_residue": 586,
+          "safe": false,
+          "tail": "11000000000000",
+          "got": "11100001011011",
+          "expected": "11100001011111"
+        },
+        {
+          "cut_residue": 587,
+          "safe": false,
+          "tail": "01000000000000",
+          "got": "11000011111100",
+          "expected": "11000010111110"
+        },
+        {
+          "cut_residue": 588,
+          "safe": false,
+          "tail": "11000000000000",
+          "got": "10000101111111",
+          "expected": "10000101111101"
+        },
+        {
+          "cut_residue": 589,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "00001011111011",
+          "expected": "00001011111010"
+        },
+        {
+          "cut_residue": 590,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "00010111110111",
+          "expected": "00010111110101"
+        },
+        {
+          "cut_residue": 591,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "00101111101111",
+          "expected": "00101111101010"
+        },
+        {
+          "cut_residue": 592,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "01011111011110",
+          "expected": "01011111010101"
+        },
+        {
+          "cut_residue": 593,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "10111110111101",
+          "expected": "10111110101010"
+        },
+        {
+          "cut_residue": 594,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "01111101111011",
+          "expected": "01111101010100"
+        },
+        {
+          "cut_residue": 595,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "11111011110001",
+          "expected": "11111010101001"
+        },
+        {
+          "cut_residue": 596,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "11110111100011",
+          "expected": "11110101010011"
+        },
+        {
+          "cut_residue": 597,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "11101111000111",
+          "expected": "11101010100110"
+        },
+        {
+          "cut_residue": 598,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "11010101001111",
+          "expected": "11010101001101"
+        },
+        {
+          "cut_residue": 599,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "10101010011110",
+          "expected": "10101010011011"
+        },
+        {
+          "cut_residue": 600,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "01010100111100",
+          "expected": "01010100110111"
+        },
+        {
+          "cut_residue": 601,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "10101001111000",
+          "expected": "10101001101110"
+        },
+        {
+          "cut_residue": 602,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "01010011110000",
+          "expected": "01010011011100"
+        },
+        {
+          "cut_residue": 603,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "10100110111000",
+          "expected": "10100110111001"
+        },
+        {
+          "cut_residue": 604,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "01001101110001",
+          "expected": "01001101110011"
+        },
+        {
+          "cut_residue": 605,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "10011011100011",
+          "expected": "10011011100110"
+        },
+        {
+          "cut_residue": 606,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "00110111000111",
+          "expected": "00110111001100"
+        },
+        {
+          "cut_residue": 607,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "01101110001111",
+          "expected": "01101110011000"
+        },
+        {
+          "cut_residue": 608,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "11011100011011",
+          "expected": "11011100110001"
+        },
+        {
+          "cut_residue": 609,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "10111000110111",
+          "expected": "10111001100011"
+        },
+        {
+          "cut_residue": 610,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "01110001101111",
+          "expected": "01110011000110"
+        },
+        {
+          "cut_residue": 611,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "11100011011110",
+          "expected": "11100110001100"
+        },
+        {
+          "cut_residue": 612,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "11000110111100",
+          "expected": "11001100011000"
+        },
+        {
+          "cut_residue": 613,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "10001101111001",
+          "expected": "10011000110000"
+        },
+        {
+          "cut_residue": 614,
+          "safe": false,
+          "tail": "11000000000000",
+          "got": "00110001111010",
+          "expected": "00110001100001"
+        },
+        {
+          "cut_residue": 615,
+          "safe": false,
+          "tail": "10000000000000",
+          "got": "01100011110101",
+          "expected": "01100011000011"
+        },
+        {
+          "cut_residue": 616,
+          "safe": false,
+          "tail": "10000000000000",
+          "got": "11000111101010",
+          "expected": "11000110000110"
+        },
+        {
+          "cut_residue": 617,
+          "safe": false,
+          "tail": "10000000000000",
+          "got": "10001100000001",
+          "expected": "10001100001100"
+        },
+        {
+          "cut_residue": 618,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "00011000000011",
+          "expected": "00011000011001"
+        },
+        {
+          "cut_residue": 619,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "00110000000110",
+          "expected": "00110000110010"
+        },
+        {
+          "cut_residue": 620,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "01100000001100",
+          "expected": "01100001100100"
+        },
+        {
+          "cut_residue": 621,
+          "safe": false,
+          "tail": "11000000000000",
+          "got": "11000011010011",
+          "expected": "11000011001001"
+        },
+        {
+          "cut_residue": 622,
+          "safe": false,
+          "tail": "01000000000000",
+          "got": "10000110010101",
+          "expected": "10000110010010"
+        },
+        {
+          "cut_residue": 623,
+          "safe": false,
+          "tail": "11000000000000",
+          "got": "00001100101000",
+          "expected": "00001100100101"
+        },
+        {
+          "cut_residue": 624,
+          "safe": false,
+          "tail": "00010000000000",
+          "got": "00011001001011",
+          "expected": "00011001001010"
+        },
+        {
+          "cut_residue": 625,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "00110010010101",
+          "expected": "00110010010100"
+        },
+        {
+          "cut_residue": 626,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "01100100101010",
+          "expected": "01100100101001"
+        },
+        {
+          "cut_residue": 627,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "11001001010100",
+          "expected": "11001001010010"
+        },
+        {
+          "cut_residue": 628,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "10010010101001",
+          "expected": "10010010100100"
+        },
+        {
+          "cut_residue": 629,
+          "safe": false,
+          "tail": "11000000000000",
+          "got": "00100101000010",
+          "expected": "00100101001001"
+        },
+        {
+          "cut_residue": 630,
+          "safe": false,
+          "tail": "01000000000000",
+          "got": "01001010101110",
+          "expected": "01001010010010"
+        },
+        {
+          "cut_residue": 631,
+          "safe": false,
+          "tail": "11000000000000",
+          "got": "10010100101111",
+          "expected": "10010100100101"
+        },
+        {
+          "cut_residue": 632,
+          "safe": false,
+          "tail": "01000000000000",
+          "got": "00101001001111",
+          "expected": "00101001001010"
+        },
+        {
+          "cut_residue": 633,
+          "safe": false,
+          "tail": "11100000000000",
+          "got": "01010010011001",
+          "expected": "01010010010101"
+        },
+        {
+          "cut_residue": 634,
+          "safe": false,
+          "tail": "01110000000000",
+          "got": "10100100001111",
+          "expected": "10100100101010"
+        },
+        {
+          "cut_residue": 635,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "01001001010101",
+          "expected": "01001001010100"
+        },
+        {
+          "cut_residue": 636,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "10010010101011",
+          "expected": "10010010101000"
+        },
+        {
+          "cut_residue": 637,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "00100101010111",
+          "expected": "00100101010000"
+        },
+        {
+          "cut_residue": 638,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "01001010100010",
+          "expected": "01001010100001"
+        },
+        {
+          "cut_residue": 639,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "10010101000100",
+          "expected": "10010101000010"
+        },
+        {
+          "cut_residue": 640,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "00101010001001",
+          "expected": "00101010000100"
+        },
+        {
+          "cut_residue": 641,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "01010100010010",
+          "expected": "01010100001000"
+        },
+        {
+          "cut_residue": 642,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "10101000100101",
+          "expected": "10101000010000"
+        },
+        {
+          "cut_residue": 643,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "01010000101110",
+          "expected": "01010000100001"
+        },
+        {
+          "cut_residue": 644,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "10100001011101",
+          "expected": "10100001000011"
+        },
+        {
+          "cut_residue": 645,
+          "safe": false,
+          "tail": "10000000000000",
+          "got": "01000010000110",
+          "expected": "01000010000111"
+        },
+        {
+          "cut_residue": 646,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "10000100001101",
+          "expected": "10000100001111"
+        },
+        {
+          "cut_residue": 647,
+          "safe": false,
+          "tail": "10000000000000",
+          "got": "00001000011001",
+          "expected": "00001000011111"
+        },
+        {
+          "cut_residue": 648,
+          "safe": false,
+          "tail": "10000000000000",
+          "got": "00010000110010",
+          "expected": "00010000111110"
+        },
+        {
+          "cut_residue": 649,
+          "safe": false,
+          "tail": "10000000000000",
+          "got": "00100011000101",
+          "expected": "00100001111100"
+        },
+        {
+          "cut_residue": 650,
+          "safe": false,
+          "tail": "00100000000000",
+          "got": "01000011111100",
+          "expected": "01000011111000"
+        },
+        {
+          "cut_residue": 651,
+          "safe": true
+        },
+        {
+          "cut_residue": 652,
+          "safe": false,
+          "tail": "11100000000000",
+          "got": "00001111100011",
+          "expected": "00001111100010"
+        },
+        {
+          "cut_residue": 653,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "00011111000101",
+          "expected": "00011111000100"
+        },
+        {
+          "cut_residue": 654,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "00111110001010",
+          "expected": "00111110001000"
+        },
+        {
+          "cut_residue": 655,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "01111100010010",
+          "expected": "01111100010001"
+        },
+        {
+          "cut_residue": 656,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "11111000100101",
+          "expected": "11111000100011"
+        },
+        {
+          "cut_residue": 657,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "11110001010100",
+          "expected": "11110001000111"
+        },
+        {
+          "cut_residue": 658,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "11100010010010",
+          "expected": "11100010001111"
+        },
+        {
+          "cut_residue": 659,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "11000100100100",
+          "expected": "11000100011110"
+        },
+        {
+          "cut_residue": 660,
+          "safe": false,
+          "tail": "11000000000000",
+          "got": "10001000111111",
+          "expected": "10001000111101"
+        },
+        {
+          "cut_residue": 661,
+          "safe": false,
+          "tail": "10000000000000",
+          "got": "00010001111110",
+          "expected": "00010001111011"
+        },
+        {
+          "cut_residue": 662,
+          "safe": false,
+          "tail": "10000000000000",
+          "got": "00100011111100",
+          "expected": "00100011110110"
+        },
+        {
+          "cut_residue": 663,
+          "safe": false,
+          "tail": "10000000000000",
+          "got": "01000111100000",
+          "expected": "01000111101100"
+        },
+        {
+          "cut_residue": 664,
+          "safe": false,
+          "tail": "01000000000000",
+          "got": "10001111110111",
+          "expected": "10001111011000"
+        },
+        {
+          "cut_residue": 665,
+          "safe": false,
+          "tail": "10000000000000",
+          "got": "00011111101110",
+          "expected": "00011110110000"
+        },
+        {
+          "cut_residue": 666,
+          "safe": false,
+          "tail": "10000000000000",
+          "got": "00111101100101",
+          "expected": "00111101100000"
+        },
+        {
+          "cut_residue": 667,
+          "safe": false,
+          "tail": "10000000000000",
+          "got": "01111011000001",
+          "expected": "01111011000000"
+        },
+        {
+          "cut_residue": 668,
+          "safe": false,
+          "tail": "01000000000000",
+          "got": "11110110010100",
+          "expected": "11110110000000"
+        },
+        {
+          "cut_residue": 669,
+          "safe": false,
+          "tail": "00100000000000",
+          "got": "11101100110110",
+          "expected": "11101100000001"
+        },
+        {
+          "cut_residue": 670,
+          "safe": false,
+          "tail": "01000000000000",
+          "got": "11011001101101",
+          "expected": "11011000000010"
+        },
+        {
+          "cut_residue": 671,
+          "safe": false,
+          "tail": "11100000000000",
+          "got": "10110000001010",
+          "expected": "10110000000101"
+        },
+        {
+          "cut_residue": 672,
+          "safe": false,
+          "tail": "11000000000000",
+          "got": "01100000010101",
+          "expected": "01100000001011"
+        },
+        {
+          "cut_residue": 673,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "11000000010111",
+          "expected": "11000000010110"
+        },
+        {
+          "cut_residue": 674,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "10000000101110",
+          "expected": "10000000101101"
+        },
+        {
+          "cut_residue": 675,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "00000001011100",
+          "expected": "00000001011010"
+        },
+        {
+          "cut_residue": 676,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "00000010111000",
+          "expected": "00000010110100"
+        },
+        {
+          "cut_residue": 677,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "00000101110001",
+          "expected": "00000101101000"
+        },
+        {
+          "cut_residue": 678,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "00001011100011",
+          "expected": "00001011010000"
+        },
+        {
+          "cut_residue": 679,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "00010110100000",
+          "expected": "00010110100001"
+        },
+        {
+          "cut_residue": 680,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "00101101000000",
+          "expected": "00101101000011"
+        },
+        {
+          "cut_residue": 681,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "01011010000001",
+          "expected": "01011010000110"
+        },
+        {
+          "cut_residue": 682,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "10110100000011",
+          "expected": "10110100001100"
+        },
+        {
+          "cut_residue": 683,
+          "safe": false,
+          "tail": "11000000000000",
+          "got": "01101000010100",
+          "expected": "01101000011001"
+        },
+        {
+          "cut_residue": 684,
+          "safe": false,
+          "tail": "10000000000000",
+          "got": "11010000101000",
+          "expected": "11010000110011"
+        },
+        {
+          "cut_residue": 685,
+          "safe": false,
+          "tail": "10000000000000",
+          "got": "10100001010001",
+          "expected": "10100001100110"
+        },
+        {
+          "cut_residue": 686,
+          "safe": false,
+          "tail": "10000000000000",
+          "got": "01000011000111",
+          "expected": "01000011001100"
+        },
+        {
+          "cut_residue": 687,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "10000110011001",
+          "expected": "10000110011000"
+        },
+        {
+          "cut_residue": 688,
+          "safe": false,
+          "tail": "00100000000000",
+          "got": "00001100110010",
+          "expected": "00001100110001"
+        },
+        {
+          "cut_residue": 689,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "00011001100011",
+          "expected": "00011001100010"
+        },
+        {
+          "cut_residue": 690,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "00110011000110",
+          "expected": "00110011000101"
+        },
+        {
+          "cut_residue": 691,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "01100110001100",
+          "expected": "01100110001010"
+        },
+        {
+          "cut_residue": 692,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "11001100011001",
+          "expected": "11001100010101"
+        },
+        {
+          "cut_residue": 693,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "10011000110011",
+          "expected": "10011000101011"
+        },
+        {
+          "cut_residue": 694,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "00110001100011",
+          "expected": "00110001010111"
+        },
+        {
+          "cut_residue": 695,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "01100011000110",
+          "expected": "01100010101110"
+        },
+        {
+          "cut_residue": 696,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "11000101011100",
+          "expected": "11000101011101"
+        },
+        {
+          "cut_residue": 697,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "10001010111001",
+          "expected": "10001010111010"
+        },
+        {
+          "cut_residue": 698,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "00010101110011",
+          "expected": "00010101110100"
+        },
+        {
+          "cut_residue": 699,
+          "safe": false,
+          "tail": "11000000000000",
+          "got": "00101011101010",
+          "expected": "00101011101001"
+        },
+        {
+          "cut_residue": 700,
+          "safe": false,
+          "tail": "01000000000000",
+          "got": "01010111010101",
+          "expected": "01010111010010"
+        },
+        {
+          "cut_residue": 701,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "10101110100100",
+          "expected": "10101110100101"
+        },
+        {
+          "cut_residue": 702,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "01011101001000",
+          "expected": "01011101001010"
+        },
+        {
+          "cut_residue": 703,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "10111010010000",
+          "expected": "10111010010100"
+        },
+        {
+          "cut_residue": 704,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "01110100100001",
+          "expected": "01110100101000"
+        },
+        {
+          "cut_residue": 705,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "11101011101110",
+          "expected": "11101001010001"
+        },
+        {
+          "cut_residue": 706,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "11010111011101",
+          "expected": "11010010100011"
+        },
+        {
+          "cut_residue": 707,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "10101110111010",
+          "expected": "10100101000110"
+        },
+        {
+          "cut_residue": 708,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "01001010000110",
+          "expected": "01001010001101"
+        },
+        {
+          "cut_residue": 709,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "10010100001101",
+          "expected": "10010100011010"
+        },
+        {
+          "cut_residue": 710,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "00101000011010",
+          "expected": "00101000110100"
+        },
+        {
+          "cut_residue": 711,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "01010000110100",
+          "expected": "01010001101001"
+        },
+        {
+          "cut_residue": 712,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "10100001101000",
+          "expected": "10100011010010"
+        },
+        {
+          "cut_residue": 713,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "01000011010001",
+          "expected": "01000110100100"
+        },
+        {
+          "cut_residue": 714,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "10000110100011",
+          "expected": "10001101001000"
+        },
+        {
+          "cut_residue": 715,
+          "safe": false,
+          "tail": "11000000000000",
+          "got": "00011010010100",
+          "expected": "00011010010001"
+        },
+        {
+          "cut_residue": 716,
+          "safe": false,
+          "tail": "01000000000000",
+          "got": "00110100101011",
+          "expected": "00110100100010"
+        },
+        {
+          "cut_residue": 717,
+          "safe": false,
+          "tail": "11000000000000",
+          "got": "01101001000000",
+          "expected": "01101001000101"
+        },
+        {
+          "cut_residue": 718,
+          "safe": false,
+          "tail": "10000000000000",
+          "got": "11010010000001",
+          "expected": "11010010001011"
+        },
+        {
+          "cut_residue": 719,
+          "safe": false,
+          "tail": "10000000000000",
+          "got": "10100100000010",
+          "expected": "10100100010110"
+        },
+        {
+          "cut_residue": 720,
+          "safe": false,
+          "tail": "10000000000000",
+          "got": "01001000100111",
+          "expected": "01001000101100"
+        },
+        {
+          "cut_residue": 721,
+          "safe": false,
+          "tail": "01000000000000",
+          "got": "10010000111101",
+          "expected": "10010001011000"
+        },
+        {
+          "cut_residue": 722,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "00100010110000",
+          "expected": "00100010110001"
+        },
+        {
+          "cut_residue": 723,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "01000101100001",
+          "expected": "01000101100010"
+        },
+        {
+          "cut_residue": 724,
+          "safe": false,
+          "tail": "00000000000000",
+          "got": "10001011000010",
+          "expected": "10001011000100"
+        },
+        {
+          "cut_residue": 725,
+          "safe": false,
+          "tail": "11000000000000",
+          "got": "00010110000100",
+          "expected": "00010110001001"
+        },
+        {
+          "cut_residue": 726,
+          "safe": false,
+          "tail": "10000000000000",
+          "got": "00101100001001",
+          "expected": "00101100010011"
+        },
+        {
+          "cut_residue": 727,
+          "safe": false,
+          "tail": "10000000000000",
+          "got": "01011000010010",
+          "expected": "01011000100110"
+        }
+      ],
+      "safe_small_prefixes": [],
+      "safe_cut_residues": [
+        1,
+        104,
+        338,
+        339,
+        416,
+        417,
+        651
+      ],
+      "initial_tail_assignments": 12369920,
+      "full_blocker": {
+        "width": 104,
+        "prefix_x1_to_xN": "10001100101111001011000111001001000111010100100100111110000100100001111011110000011111011000001010101100",
+        "block_time": 14,
+        "initial_tails_exhausted": 16384,
+        "full_prefix_return_mismatches": 0,
+        "trace_mismatches": 0,
+        "r_trace": "11001101000100",
+        "r_on_c_zero_phases": "1010000",
+        "unmodified_numeric_rho_replays": [
+          {
+            "tail": "zero_tail",
+            "rho_samples": 4096,
+            "mismatches": 0
+          },
+          {
+            "tail": "64_ones_then_zeros",
+            "rho_samples": 4096,
+            "mismatches": 0
+          },
+          {
+            "tail": "64_alternating_bits_then_zeros",
+            "rho_samples": 4096,
+            "mismatches": 0
+          }
+        ],
+        "scope": "invariant cylinder; periodic neighbour, not an R1 counterexample"
+      }
+    }
+  ]
+}

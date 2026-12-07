@@ -1,0 +1,23 @@
+# Pre-registration: restricted block languages (graph-closed) for G
+
+Written 2026-09-19, before the run. Extends F11 (`refute_knot-theory_trace_coven_closed.prereg.md`), which found no closed full-language block alphabet with `|S| <= 4`, any offset, `W <= 3`, `k <= 12`.
+
+Map: `f(x)_i = x_i XOR (x_(i+1) OR x_(i+2))`, the mirror of `G`, same topological entropy. Same `k, s, p, W` and `Phi` as F11.
+
+Construction. A directed graph `E` on a vertex set `V` of `k`-words. `X_E` is the set of aligned concatenations `... C_0 C_1 ...` with every `(C_j, C_(j+1))` an edge. `E` is closed when for every path `C_0 .. C_W` of `W + 1` vertices the pair `(Phi(C_0..C_(W-1)), Phi(C_1..C_W))` is an edge. Then `sigma^s f^p` maps `X_E` into itself and is conjugate there to `Phi` acting on the edge shift, and `f^(pk)` acts on `X_E` as `beta^(-s) Phi^k`. F11 is the special case `E = S x S`.
+
+Entropy certificate. Right-permutive on allowed successors: for every path `C_0 .. C_(W-2)` and all distinct successors `C, C'` of `C_(W-2)`, `Phi(C_0..C_(W-2), C) != Phi(C_0..C_(W-2), C')`. Injectivity composes along allowed paths, so `Psi = beta^(-s) Phi^k` is injective in its rightmost block `r = k b - s` given any allowed left part. Fixing the left part `x_(<r)`, the width-`r` trace of `Psi` over `n` steps then determines `x_[r, (n+1) r)`, and those extensions number about `lambda^(n r)`, `lambda` the Perron root of the essential part of `E`. So a certified hit proves `h_top(G) >= (k b - s) log(lambda) / (p k)`. The full-shift version (Hedlund) uses `|S|` for `lambda`; the argument above is the same one read over an SFT, and is stated here so that a hit is not certified by the full-shift theorem. Left-permutive at `s > 0` symmetrically gives `s log(lambda) / (p k)`. Every certified hit is also checked numerically: distinct width-`r` traces of `Psi` on random paths must grow at least at the certified rate.
+
+Search, exact up to the stated limits. A closed `E` with `lambda > 1` has an essential part that is closed and contains two distinct cycles through one vertex. Every cycle `Q` of `E` gives a periodic point whose `Phi`-orbit lies in `X_E`, so the closure `cl(Q)` (least closed graph containing `Q`'s edges, computed by adding output edges until stable) lies in `E`. With `|V| <= CAP = 4`, every vertex of the essential part lies on a cycle of length at most 4. The search enumerates cycles of length `L` by all `L`-tuples of `k`-words with `L k <= 24` (so `L <= 4` at `k <= 6`, `L <= 3` at `k <= 8`, `L <= 2` at `k <= 12`), keeps the cycles whose periodic orbit touches at most 4 distinct blocks (vectorized prefilter, sound because the orbit's blocks lie in `V`), closes each, and then closes unions of closures up to 4 vertices as in F11. Exact for `|V| <= 4` at `k <= 6`. At `7 <= k <= 12` it is exact only for graphs whose cycles through the shared vertex have length at most `floor(24 / k)`; the log states this per `k`. `k = 2..12`, every `s`, every `p` with `W <= 3`.
+
+Controls that must pass: (1) `Phi` on periodic block words agrees with bitwise `f^p` on the periodic binary word; (2) the identity `f^2 = g' o g` with `g = x0 + (1 + x1)(1 + x2)` (Coven, `b = 11`) and `g' = x0 + x1 x2` (Coven, `b = 00`) holds on random words; (3) on Coven's covered map `x0 + x1 (1 + x2)` the search finds F11's `{10, 11}` complete graph at `k = 2, s = 0, p = 1`, certified `h >= log 2`; (4) on the shift `x_(i+1)` the search finds a certified closed graph that is not complete on its vertices (a genuinely restricted language), and its numeric trace growth matches the certified rate.
+
+Strong outcome: a certified closed graph for `f`. That proves `h_top(G) > 0` by a finite check.
+
+Weak outcome: closed graphs with `lambda > 1` and no certificate. Reported with vertex sets and edges; entropy undecided.
+
+Kill: no closed graph with `lambda > 1` for `f` in the searched range. Then restricted block languages with at most 4 blocks fail at these sizes too. It can fire; F11 already fired on the complete-graph slice.
+
+Not decided by this run: `|V| > 4`, cycles longer than the per-`k` limit, `W > 3`, `k > 12`, and invariant SFTs not presented on aligned blocks.
+
+Amendment, after a first partial run (k = 2..11 complete, no nontrivial closed graph with `lambda > 1`; killed at k = 12 when iterated unions of `lambda = 1` graphs reached tens of thousands per triple). Unions are now one level: each pair of pooled cycle closures sharing a vertex, closed once. This loses nothing for the kill, because a closed `E` with `lambda > 1` and `|V| <= 4` contains two cycles through one vertex and `cl(Q_1 u Q_2) = cl(cl(Q_1) u cl(Q_2))`. The complete graph on all `k`-words (the whole space, closed trivially) is excluded from the count, as F11 excluded it.

@@ -1,0 +1,1508 @@
+{
+ "reviewed": "2026-09-18",
+ "method": "Each wording-similarity pair (one record cited by a ladder, one with no declared dependency path) was ruled on by an automated reader that read both records in their source documents. restates, orphan_depends_on_ladder and ladder_depends_on_orphan are counted as dependency edges; same_line_of_work is recorded but adds no edge; separate marks unrelated records. Every evidence quote was verified verbatim at its cited line.",
+ "items": [
+  {
+   "pair_index": 0,
+   "near": "e5a09dbf8873a358",
+   "far": "c111308c25548926",
+   "similarity": 0.872,
+   "ladder_hop": 0,
+   "verdict": "restates",
+   "direction_note": "same statement; index document restates the episode-memory conjecture, no prerequisite order",
+   "evidence": [
+    {
+     "file": "docs/rule30/RESULTS-other/RESULTS-episode-memory-and-repeat-budget.md",
+     "line": 11,
+     "quote": "`N - number_of_runs <= initial_length - 1`. It survived an exhaustive census"
+    },
+    {
+     "file": "docs/rule30/RESULTS-other/RESULTS-episode-program-synthesis.md",
+     "line": 87,
+     "quote": "survived an exhaustive census of 11,184,810 legal starts through length 12,"
+    }
+   ],
+   "confidence": "high",
+   "note": "Both state the identical conjecture D = emissions - constant runs <= r-1 with the same census; the index document adds only that local phase laws alone do not imply it."
+  },
+  {
+   "pair_index": 3,
+   "near": "b88ed77b132d1987",
+   "far": "48ae4c4daa811709",
+   "similarity": 0.813,
+   "ladder_hop": 1,
+   "verdict": "same_line_of_work",
+   "direction_note": "neither uses the other; the two inequalities are the two halves of one equivalence lemma",
+   "evidence": [
+    {
+     "file": "docs/rule30/RESULTS-p2/RESULTS-p2-p3-cross-review-2026-09-03.md",
+     "line": 96,
+     "quote": "I_k <= N M^2."
+    },
+    {
+     "file": "docs/rule30/RESULTS-p2/RESULTS-p2-p3-cross-review-2026-09-03.md",
+     "line": 105,
+     "quote": "I_k >= M^3/8."
+    }
+   ],
+   "confidence": "high",
+   "note": "Upper and lower bounds of I_k by the max prefix discrepancy M_k proved independently in the same Integrated-energy lemma (I_k/2^(3k)->0 iff M_k=o(2^k)); only together do they give the equivalence, so the lower bound is the twin, not a consequence or a premise."
+  },
+  {
+   "pair_index": 6,
+   "near": "c8ac2a59411b15be",
+   "far": "f9f9b436a39aa25d",
+   "similarity": 0.765,
+   "ladder_hop": 5,
+   "verdict": "restates",
+   "direction_note": "orphan is the fact-index summary of the source theorem whose conclusion is the ladder record; orphan is the wider statement (identity plus rank exclusion)",
+   "evidence": [
+    {
+     "file": "docs/rule30/RESULTS-other/RESULTS-hybrid-review-2026-09-01.md",
+     "line": 79,
+     "quote": "zero.  Therefore every hard-core endpoint whose inverse cut has finite Peel"
+    },
+    {
+     "file": "docs/rule30/REFERENCE/FACT-INDEX.md",
+     "line": 178,
+     "quote": "finite-rank inverse cut cannot be eventually periodic."
+    },
+    {
+     "file": "docs/rule30/REFERENCE/FACT-INDEX.md",
+     "line": 179,
+     "quote": "remain open.  Source: period-two `RESULTS-ROTATED-PEEL-IDENTITY.md`."
+    }
+   ],
+   "confidence": "medium",
+   "note": "Ladder record is the conclusion (finite-rank hard-core endpoints are aperiodic) derived from the rotated Peel identity; the orphan states that identity together with the same conclusion and cites the same source document, so it is a superset restatement of one theorem."
+  },
+  {
+   "pair_index": 9,
+   "near": "r30-gap-pin-biconditional-eventually-periodic",
+   "far": "r30-gap-proposition-a-lone-seed-zero-set",
+   "similarity": 0.755,
+   "ladder_hop": 1,
+   "verdict": "orphan_depends_on_ladder",
+   "direction_note": "pin biconditional (PATH.md section 2) is the prerequisite; Proposition A re-derives its 'r|Z periodic implies column -1 periodic' direction and cites PATH.md section 2 for the converse",
+   "evidence": [
+    {
+     "file": "experiments/rule30/p1-period2-invariant/uc/r1-r1zero-prove-driven-lhp-column-minus-one-aperiodic-direct/PROOF.md",
+     "line": 84,
+     "quote": "of R1 in `PATH.md` section 2: its derivation of \"column `-1` eventually"
+    },
+    {
+     "file": "experiments/rule30/p1-period2-invariant/uc/r1-r1zero-prove-driven-lhp-column-minus-one-aperiodic-direct/PROOF.md",
+     "line": 241,
+     "quote": "`(t+1, 0)` and I1 give `l*_t = c*_{t+1} XOR (c*_t OR r*_t)`, and likewise"
+    },
+    {
+     "file": "docs/rule30/REFERENCE/PATH.md",
+     "line": 154,
+     "quote": "`l_t = c_{t+1} XOR (c_t OR r_t)`, so"
+    }
+   ],
+   "confidence": "medium",
+   "note": "Proposition A's item (iii) is the contrapositive of the pin biconditional's r|Z direction, proved from the same identity l_t=c_(t+1) XOR (c_t OR r_t), specialised to the lone seed with the extra input that column -1 is aperiodic; the proof re-derives rather than cites that direction, so the dependency is by shared derivation plus the doc's own PATH.md section 2 reference."
+  },
+  {
+   "pair_index": 12,
+   "near": "48804b15c1950d0e",
+   "far": "f9f9b436a39aa25d",
+   "similarity": 0.747,
+   "ladder_hop": 6,
+   "verdict": "restates",
+   "direction_note": "orphan (fact-index entry) restates and extends the ladder theorem; the source document RESULTS-ROTATED-PEEL-IDENTITY.md is the origin of both",
+   "evidence": [
+    {
+     "file": "experiments/rule30/p1-period2-invariant/RESULTS-ROTATED-PEEL-IDENTITY.md",
+     "line": 72,
+     "quote": "> If `I(e)` has positive finite eventual Peel rank, then `e` is not"
+    },
+    {
+     "file": "docs/rule30/REFERENCE/FACT-INDEX.md",
+     "line": 174,
+     "quote": "If `I(e)` has positive finite eventual Peel rank `m`, then"
+    }
+   ],
+   "confidence": "high",
+   "note": "Same positive-rank drift theorem; the ladder record is the positive-rank case (any e not eventually periodic), the orphan adds the identity P^j(I(sigma^j e))=sigma^(2j)I(e), the rank m+j drift and the rank-zero closure for hard-core endpoints."
+  },
+  {
+   "pair_index": 15,
+   "near": "e056d3d42ca56377",
+   "far": "d3f445e177c4a5dc",
+   "similarity": 0.743,
+   "ladder_hop": 4,
+   "verdict": "restates",
+   "direction_note": "two independent proofs (structural-inductive and direct) of part (e) of the same lemma retained-bit-form; no prerequisite order",
+   "evidence": [
+    {
+     "file": "experiments/rule30/p1-period2-invariant/uc/r1-quadratic-prove-retained-bit-form-structural/PROOF.md",
+     "line": 425,
+     "quote": "#{q in {0, 2, x}^m : Phi(q) = 0} = (3^m + 1) / 2."
+    },
+    {
+     "file": "experiments/rule30/p1-period2-invariant/uc/r1-quadratic-prove-retained-bit-form-direct/PROOF.md",
+     "line": 437,
+     "quote": "`#{q in {0,2,x}^m : Phi(q) = 0} = (3^m + 1) / 2`."
+    }
+   ],
+   "confidence": "high",
+   "note": "Identical count on the relaxed letter space {0,2,x}^m; the structural proof uses a fixed-point-free involution on words with >=2 nonzero letters, the direct proof counts per zero pattern, and the direct record adds the by-pattern breakdown."
+  },
+  {
+   "pair_index": 18,
+   "near": "d91e5e702b1dee5e",
+   "far": "676f83d14016c62e",
+   "similarity": 0.732,
+   "ladder_hop": 5,
+   "verdict": "orphan_depends_on_ladder",
+   "direction_note": "RESULTS-RANK-ZERO-REDUCTION (ladder) is the prerequisite; the dyadic route disposition invokes it verbatim for equation (3)",
+   "evidence": [
+    {
+     "file": "experiments/rule30/p1-period2-invariant/RESULTS-DYADIC-ROUTE-DISPOSITION.md",
+     "line": 54,
+     "quote": "This is the uniform reduction proved in"
+    },
+    {
+     "file": "experiments/rule30/p1-period2-invariant/RESULTS-DYADIC-ROUTE-DISPOSITION.md",
+     "line": 51,
+     "quote": "nu(I(2^r e)) = 0.                                     (3)"
+    },
+    {
+     "file": "experiments/rule30/p1-period2-invariant/RESULTS-RANK-ZERO-REDUCTION.md",
+     "line": 37,
+     "quote": "nu(I(2^m e)) = 0.                                    (4)"
+    }
+   ],
+   "confidence": "high",
+   "note": "The orphan section is the same prepend-2 rank descent (nu drops by one per prepended 2, reaching rank zero after r steps) and cites the ladder document for it, then combines it with the finite-rank dyadic-period statement."
+  },
+  {
+   "pair_index": 21,
+   "near": "r30-psa-alternating-endpoint-closed-form-proved",
+   "far": "r30-alt-pure-family-closed-form",
+   "similarity": 0.725,
+   "ladder_hop": 0,
+   "verdict": "restates",
+   "direction_note": "the ladder record proves for every k>=2 what the orphan states as a finite-range (k=2..60) observation; the proof document says it completes the outline in the orphan's document",
+   "evidence": [
+    {
+     "file": "experiments/rule30/p1-period2-invariant/RESULTS-ALTERNATING-FAMILY.md",
+     "line": 56,
+     "quote": "- Anti-diagonal: `diag((12)^k) = D[2k-4 : 4k-4]` with `D` periodic of period"
+    },
+    {
+     "file": "experiments/rule30/p1-period2-invariant/RESULTS-PSI-ALTERNATING-PROOF.md",
+     "line": 73,
+     "quote": "the block of `RESULTS-ALTERNATING-FAMILY.md` rotated by four (that document's"
+    },
+    {
+     "file": "experiments/rule30/p1-period2-invariant/RESULTS-PSI-ALTERNATING-PROOF.md",
+     "line": 159,
+     "quote": "`k >= 2` [U over C]. This is the proof `RESULTS-ALTERNATING-FAMILY.md` section 2"
+    }
+   ],
+   "confidence": "high",
+   "note": "Same period-28 closed form for the endpoint state after (12)^k (proof's D is the orphan's block rotated by four); the orphan is the unproved k=2..60 version, the ladder record is its proved-for-all-k form, so the orphan is a special case."
+  },
+  {
+   "pair_index": 24,
+   "near": "r30-rwd-boundary-symbol-peel-absent",
+   "far": "r30-rwd-peel-power-does-not-transfer",
+   "similarity": 0.721,
+   "ladder_hop": 8,
+   "verdict": "same_line_of_work",
+   "direction_note": "neither uses the other; two sibling negative results in one memo",
+   "evidence": [
+    {
+     "file": "experiments/rule30/p1-period2-invariant/MEMO-RW-DESCENT-EXPLORATION.md",
+     "line": 12,
+     "quote": "**No natural \"drop the first symbol\" or \"drop the last symbol of W\" peel"
+    },
+    {
+     "file": "experiments/rule30/p1-period2-invariant/MEMO-RW-DESCENT-EXPLORATION.md",
+     "line": 131,
+     "quote": "## 4. Why `rank_zero_separator.peel_power` does not transfer either"
+    }
+   ],
+   "confidence": "high",
+   "note": "Both refute a candidate minimal-counterexample descent on H_r(n) for RW (drop a boundary symbol of W versus reuse the rank-zero peel operator); different candidate reductions, same exploration, different failure mechanisms."
+  },
+  {
+   "pair_index": 27,
+   "near": "8443da5e9d8bbec6",
+   "far": "aefd4c5ef1c757fb",
+   "similarity": 0.713,
+   "ladder_hop": 5,
+   "verdict": "restates",
+   "direction_note": "same theorem (dyadic exceptional-family separator) recorded in the fact index and in the hybrid review; both point to RESULTS-DYADIC-EXCEPTION-SEPARATOR.md for the proof",
+   "evidence": [
+    {
+     "file": "docs/rule30/REFERENCE/FACT-INDEX.md",
+     "line": 159,
+     "quote": "Consequently the inverse-terminal cuts of all hard-core endpoints eventually"
+    },
+    {
+     "file": "docs/rule30/REFERENCE/FACT-INDEX.md",
+     "line": 161,
+     "quote": "period-two `RESULTS-DYADIC-EXCEPTION-SEPARATOR.md`."
+    },
+    {
+     "file": "docs/rule30/RESULTS-other/RESULTS-hybrid-review-2026-09-01.md",
+     "line": 22,
+     "quote": "width descent proves that no generated zero-ray cut is eventually alternating;"
+    }
+   ],
+   "confidence": "high",
+   "note": "Both say no zero-ray cut generated by a finite carry-generator word is eventually alternating (width descent), hence endpoints eventually equal to 2 are unreachable; the hybrid-review record frames it as repairing the reachability exception of the dyadic-period audit."
+  },
+  {
+   "pair_index": 30,
+   "near": "c3950204cbe085dc",
+   "far": "4450d629397d49c8",
+   "similarity": 0.705,
+   "ladder_hop": 1,
+   "verdict": "same_line_of_work",
+   "direction_note": "neither cites the other's result; two independent reductions of the same constant-tail target",
+   "evidence": [
+    {
+     "file": "experiments/rule30/p1-period2-invariant/RESULTS-LATE-PULL-DIAGONAL.md",
+     "line": 52,
+     "quote": "the two constant-tail separators, the rank-zero separator, and the"
+    },
+    {
+     "file": "experiments/rule30/p1-period2-invariant/RESULTS-CONSTANT-TAIL-QUEUE.md",
+     "line": 145,
+     "quote": "constant-tail separator, the rank-zero separator, and the nonconstant"
+    }
+   ],
+   "confidence": "high",
+   "note": "Both study hard-core endpoints whose inverse cut is eventually constant c and each reduces the constant-tail case to a different sufficient statement (no late pull in three rows around one scale diagonal, versus queue mortality); the late-pull scale-placement argument and the reversed-diagonal queue formula are distinct constructions with the same closing implications."
+  },
+  {
+   "pair_index": 33,
+   "near": "r30-psa-depth-seven-psi-on-alternating-family",
+   "far": "r30-alt-pure-family-cut-run-slack",
+   "similarity": 0.701,
+   "ladder_hop": 0,
+   "verdict": "restates",
+   "direction_note": "ladder record is the proved all-k version of the claim the orphan states for k<=60 (orphan is a special case; its k_E(3) range 0..5 is the census artifact the proof corrects)",
+   "evidence": [
+    {
+     "file": "experiments/rule30/p1-period2-invariant/RESULTS-ALTERNATING-FAMILY.md",
+     "line": 65,
+     "quote": "- Cut runs: `k_E(2)` takes values 0 to 3 and is periodic in `k` with period"
+    },
+    {
+     "file": "experiments/rule30/p1-period2-invariant/RESULTS-PSI-ALTERNATING-PROOF.md",
+     "line": 246,
+     "quote": "The bound `k_E <= 5` was a census artifact. `k_E(3)` has period 224 on `k >= 2`, so"
+    }
+   ],
+   "confidence": "high",
+   "note": "Both assert (PSI) k_E(c)<n+2 holds on the pure alternating family (12)^k with bounded cut run; the ladder record proves it for every k>=2 with k_E(3)<=6, the orphan only observes it for k<=60."
+  },
+  {
+   "pair_index": 36,
+   "near": "ef2daf141008234d",
+   "far": "fa5eabd86f7a2ea1",
+   "similarity": 0.695,
+   "ladder_hop": 0,
+   "verdict": "same_line_of_work",
+   "direction_note": "neither uses the other's statement; the lower-bound report links the episode report only for the conjectured upper bound D<=r-1",
+   "evidence": [
+    {
+     "file": "docs/rule30/RESULTS-other/RESULTS-repeat-budget-lower-bound.md",
+     "line": 34,
+     "quote": "- an alternating scalar run beginning at length a has length at most a+3;"
+    },
+    {
+     "file": "docs/rule30/RESULTS-other/RESULTS-episode-memory-and-repeat-budget.md",
+     "line": 68,
+     "quote": "Consequently a successful two-run tape `1^a 0^b` begun at length r satisfies"
+    }
+   ],
+   "confidence": "medium",
+   "note": "Both are exact run-length bounds on scalar tapes of legal Z-frontiers in the repeat-budget program: the ladder bound combines alternating-run bounds into r+N+1<=2^(D+1)(r+2), the orphan bounds a following constant zero run by boundary credit, b<=r+a-3, a different statement about a different run type."
+  },
+  {
+   "pair_index": 39,
+   "near": "r30-six-family-mortality",
+   "far": "15923d14ccf2f820",
+   "similarity": 0.692,
+   "ladder_hop": 1,
+   "verdict": "same_line_of_work",
+   "direction_note": "the ladder result completes the computation the orphan records as incomplete; the orphan is the superseded earlier stage, not a premise",
+   "evidence": [
+    {
+     "file": "docs/rule30/RESULTS-other/RESULTS-bounded-capacity-language.md",
+     "line": 202,
+     "quote": "For the other family `21213(13)^k03`, the analogous computation closes"
+    },
+    {
+     "file": "docs/rule30/RESULTS-other/RESULTS-capacity17-mortality.md",
+     "line": 86,
+     "quote": "The previous report stopped the family `21213(13)^k03` at a declared spatial"
+    }
+   ],
+   "confidence": "high",
+   "note": "Same six-ancestor family 21213(13)^k03; the orphan documents closure only through further depth 19 at the 262144-block cap, and the ladder record closes it through depth 23 with uniform bounds N<=24, D<=14, so the orphan is a superseded partial result."
+  },
+  {
+   "pair_index": 42,
+   "near": "eff8f28ba3d68065",
+   "far": "fa5eabd86f7a2ea1",
+   "similarity": 0.69,
+   "ladder_hop": 2,
+   "verdict": "same_line_of_work",
+   "direction_note": "neither uses the other; counting inequality (C) relies on the general lower bound, not on the two-run bound",
+   "evidence": [
+    {
+     "file": "docs/rule30/RESULTS-other/RESULTS-aperiodic-mortality-audit.md",
+     "line": 7,
+     "quote": "The useful outcome of this attack is a concrete cumulative counting target"
+    },
+    {
+     "file": "docs/rule30/RESULTS-other/RESULTS-episode-memory-and-repeat-budget.md",
+     "line": 6,
+     "quote": "It does **not** yield a cumulative resource spent at every switch. Exact"
+    }
+   ],
+   "confidence": "medium",
+   "note": "Both belong to the Z-frontier repeat-budget/mortality program: the orphan is a proved boundary-credit bound on a two-run tape (and the report showing credit does not accumulate), the ladder record is a conjectured ancestor-count inequality meant to give that cumulative control; the specific bound b<=r+a-3 is not an input to (C)."
+  },
+  {
+   "pair_index": 45,
+   "near": "9769529e43186382",
+   "far": "bcd9403ef5b481ef",
+   "similarity": 0.689,
+   "ladder_hop": 2,
+   "verdict": "same_line_of_work",
+   "direction_note": "the ladder derivation (via k*W_k/2^k->0) is self-contained; the orphan removes the factor k, so it subsumes the last step but is not used by it",
+   "evidence": [
+    {
+     "file": "docs/rule30/RESULTS-p2/RESULTS-p2-time-index-walsh.md",
+     "line": 17,
+     "quote": "proves that `W_k=o(2^k)` already suffices, and that `H_k=o(2^(2k))` is"
+    },
+    {
+     "file": "docs/rule30/RESULTS-p2/RESULTS-p2-time-index-walsh.md",
+     "line": 202,
+     "quote": "`W_k <= O(2^(k(1-delta/2)))` and hence P2."
+    }
+   ],
+   "confidence": "medium",
+   "note": "Both sit in the P2 Walsh-decay route: the orphan proves W_k=o(2^k) suffices for P2, the ladder record gives a conditional route (uniform correlation decay) to a W_k bound that would then imply P2; the ladder record's own proof uses the older k*W_k/2^k->0 criterion, which the orphan improves."
+  },
+  {
+   "pair_index": 48,
+   "near": "3ad1535539e7cb73",
+   "far": "d57c6d3f98f82011",
+   "similarity": 0.682,
+   "ladder_hop": 0,
+   "verdict": "same_line_of_work",
+   "direction_note": "neither uses the other; the Kopra verification explicitly scopes out the tori as outside its left-finite hypothesis",
+   "evidence": [
+    {
+     "file": "docs/rule30/RESULTS-other/RESULTS-kopra-eventual-verification.md",
+     "line": 60,
+     "quote": "The finisher needs **left-finiteness**, not finite support on both sides."
+    },
+    {
+     "file": "docs/rule30/RESULTS-other/RESULTS-four-convergent-statements.md",
+     "line": 238,
+     "quote": "hypotheses are load-bearing, and any argument that does not use them cannot"
+    }
+   ],
+   "confidence": "medium",
+   "note": "Both concern the finiteness hypothesis in S1 versus P1: the ladder record proves S1 iff P1 under left-finiteness via Kopra's width-two theorem, the orphan gives spatially periodic Rule 30 tori with exactly alternating centre column showing that hypothesis is necessary."
+  },
+  {
+   "pair_index": 51,
+   "near": "r30-p3-local-branch-transport-returns",
+   "far": "r30-p3-newton-strip-floquet-algorithm",
+   "similarity": 0.681,
+   "ladder_hop": 3,
+   "verdict": "separate",
+   "direction_note": null,
+   "evidence": [],
+   "confidence": "medium",
+   "note": "The ladder record concerns the itinerary-conjugacy first returns reduced to guarded queries of the transformation B, while the orphan is an executable Floquet/monodromy construction for distant-time queries on fixed strips of the Newton iterates; different objects, and neither document references the other, though both are P3 upper-bound attempts."
+  },
+  {
+   "pair_index": 54,
+   "near": "r30-p3-nilpotent-history-cocycle-signature",
+   "far": "r30-p3-aggregate-affine-blocks-monoid",
+   "similarity": 0.679,
+   "ladder_hop": 2,
+   "verdict": "same_line_of_work",
+   "direction_note": "neither uses the other; parallel constant-size time-block summaries with the same driver-history limitation",
+   "evidence": [
+    {
+     "file": "docs/rule30/RESULTS-p3/RESULTS-p3-nilpotent-history-cocycle.md",
+     "line": 52,
+     "quote": "The fixed group does not make the history argument fixed. At inverse"
+    },
+    {
+     "file": "docs/rule30/RESULTS-p3/RESULTS-p3-aggregate-affine-blocks.md",
+     "line": 75,
+     "quote": "quantity is supplied for free by the input `n`."
+    }
+   ],
+   "confidence": "medium",
+   "note": "Both give an exact constant-size algebraic action on a time block (class-two nilpotent group signature for inverse B blocks versus a four-element affine monoid over F2 on the forward singleton orbit) and both charge the supplied chronological history; different algebras and different maps, same P3 time-block-composition route."
+  },
+  {
+   "pair_index": 57,
+   "near": "0e9e08d1da4aae86",
+   "far": "r30-alt-pure-family-cut-run-slack",
+   "similarity": 0.677,
+   "ladder_hop": 1,
+   "verdict": "separate",
+   "direction_note": null,
+   "evidence": [],
+   "confidence": "high",
+   "note": "The ladder record is a spectral statement about periodic input rows with zero mass at quarter frequencies but a nonzero quarter atom after t steps; the orphan bounds cut runs k_E(c) of the psi kernel on the alternating source family (12)^k; no shared object."
+  },
+  {
+   "pair_index": 1,
+   "near": "d91e5e702b1dee5e",
+   "far": "f9f9b436a39aa25d",
+   "similarity": 0.834,
+   "ladder_hop": 5,
+   "verdict": "ladder_depends_on_orphan",
+   "direction_note": "The orphan (FACT-INDEX entry for the rotated identity) is the prerequisite; the ladder rank-descent record applies it with f=2e.",
+   "evidence": [
+    {
+     "file": "docs/rule30/REFERENCE/FACT-INDEX.md",
+     "line": 170,
+     "quote": "P(I(sigma e)) = sigma^2 I(e),"
+    },
+    {
+     "file": "experiments/rule30/p1-period2-invariant/RESULTS-RANK-ZERO-REDUCTION.md",
+     "line": 16,
+     "quote": "P(I(sigma f)) = sigma^2 I(f).                        (1)"
+    },
+    {
+     "file": "experiments/rule30/p1-period2-invariant/RESULTS-RANK-ZERO-REDUCTION.md",
+     "line": 13,
+     "quote": "`sigma` the one-sided shift.  The rotated identity is"
+    }
+   ],
+   "confidence": "high",
+   "note": "The ladder proof of nu(I(2e))=m-1 is the substitution f=2e into the rotated identity P(I(sigma f))=sigma^2 I(f) that the orphan states, so the orphan identity is exactly what the descent invokes (the orphan is an index copy of RESULTS-ROTATED-PEEL-IDENTITY.md)."
+  },
+  {
+   "pair_index": 4,
+   "near": "0fe9320e1fc90e83",
+   "far": "157c49d3326d9f52",
+   "similarity": 0.8,
+   "ladder_hop": 1,
+   "verdict": "restates",
+   "direction_note": "Same formula in two consolidating reports; the phase-reset report (2026-09-09) states it with N_up/N_down definitions and the program-synthesis index (2026-09-10) restates it.",
+   "evidence": [
+    {
+     "file": "docs/rule30/RESULTS-other/RESULTS-episode-program-synthesis.md",
+     "line": 72,
+     "quote": "number of legal predecessors = 2^(1+q+N_up) * 3^N_down."
+    },
+    {
+     "file": "docs/rule30/RESULTS-other/RESULTS-repeat-budget-phase-reset.md",
+     "line": 223,
+     "quote": "number of legal Z-predecessors = 2^(1+q+N_up) * 3^N_down. (7)"
+    }
+   ],
+   "confidence": "high",
+   "note": "Identical closed-form count of legal Z-predecessors of an image word; the orphan adds explicit definitions of N_up, N_down and the length R>=3 hypothesis."
+  },
+  {
+   "pair_index": 7,
+   "near": "r30-bwh-sharp-refuted",
+   "far": "2890b9c061123e3e",
+   "similarity": 0.758,
+   "ladder_hop": 0,
+   "verdict": "restates",
+   "direction_note": "The FACT-INDEX entry summarises RESULTS-BINARY-WEDGE-HORIZON.md; the ladder record is the source.",
+   "evidence": [
+    {
+     "file": "experiments/rule30/p1-period2-invariant/RESULTS-BINARY-WEDGE-HORIZON.md",
+     "line": 5,
+     "quote": "Status: **THE SHARP PREREGISTERED BOUND IS FALSIFIED AT `n=15`."
+    },
+    {
+     "file": "docs/rule30/REFERENCE/FACT-INDEX.md",
+     "line": 369,
+     "quote": "The preregistered stronger estimate `M_c(n)<=n` is"
+    },
+    {
+     "file": "docs/rule30/REFERENCE/FACT-INDEX.md",
+     "line": 382,
+     "quote": "Source: period-two `RESULTS-BINARY-WEDGE-HORIZON.md` and"
+    }
+   ],
+   "confidence": "high",
+   "note": "Both refute M_c(n)<=n at n=15, c=3 (M_3(15)=16); the orphan also records the BWH+ bound M_c(n)<=n+1, and its checked range (n=20) is stale against the source (n=29)."
+  },
+  {
+   "pair_index": 10,
+   "near": "eba147decdb04478",
+   "far": "0bba34115af237cf",
+   "similarity": 0.748,
+   "ladder_hop": 0,
+   "verdict": "restates",
+   "direction_note": "Same table computed two ways (SMT in RESULTS-eventual-period.md, solver-free in RESULTS-right-cone.md); the right-cone report uses the SMT table only as a comparison oracle, so neither is a mathematical prerequisite of the other.",
+   "evidence": [
+    {
+     "file": "docs/rule30/RESULTS-other/RESULTS-eventual-period.md",
+     "line": 144,
+     "quote": "The exact maximum absolute periodic-prefix horizon `H` is:"
+    },
+    {
+     "file": "docs/rule30/RESULTS-other/RESULTS-right-cone.md",
+     "line": 100,
+     "quote": "Recomputing the table of `RESULTS-eventual-period.md` this way reproduces all"
+    }
+   ],
+   "confidence": "high",
+   "note": "Both give the identical 5x8 table of exact horizons H(p,w); the orphan is an independent re-derivation that removes the SMT solver from the trust base."
+  },
+  {
+   "pair_index": 13,
+   "near": "r30-p3ca-decision-tree-corollary",
+   "far": "r30-anf-decision-tree-lower-bounds",
+   "similarity": 0.745,
+   "ladder_hop": 2,
+   "verdict": "restates",
+   "direction_note": "Both derive D(f_t)>=2t-1 from the degree theorem; the P3 assessment consumes the theorem from RESULTS-anf.md and the orphan (RESULTS-anf Addendum 2) is the superset (adds parity decision trees).",
+   "evidence": [
+    {
+     "file": "experiments/rule30/p3_circuit_attack/P3_ASSESSMENT.md",
+     "line": 76,
+     "quote": "> **Corollary.**  `D(f_t) >= 2t-1`.  Any algorithm computing the center cell"
+    },
+    {
+     "file": "docs/rule30/early-reports/RESULTS-anf.md",
+     "line": 224,
+     "quote": "- D(f_t) >= 2t-1 for deterministic decision-tree depth;"
+    },
+    {
+     "file": "experiments/rule30/p3_circuit_attack/P3_ASSESSMENT.md",
+     "line": 6,
+     "quote": "`docs/rule30/early-reports/RESULTS-anf.md`.  Zero compute was spent on it."
+    }
+   ],
+   "confidence": "high",
+   "note": "The ladder corollary is the first half of the orphan (deterministic decision-tree depth); the orphan additionally states the parity-decision-tree bound and the exact value 2t+1 for t<=5."
+  },
+  {
+   "pair_index": 16,
+   "near": "r30-bfc-optimal-frequency-probe-amplitudes",
+   "far": "r30-ffs-fixed-candidate-amplitudes",
+   "similarity": 0.74,
+   "ladder_hop": 4,
+   "verdict": "same_line_of_work",
+   "direction_note": null,
+   "evidence": [
+    {
+     "file": "docs/rule30/RESULTS-other/RESULTS-fundamental-frequency-search.md",
+     "line": 203,
+     "quote": "This optimizes the extraction kernel; it does not identify an actual"
+    },
+    {
+     "file": "docs/rule30/RESULTS-other/RESULTS-bilateral-frequency-current.md",
+     "line": 6,
+     "quote": "The [one-sided classification](RESULTS-fundamental-frequency-search.md)"
+    }
+   ],
+   "confidence": "medium",
+   "note": "Both are finite-amplitude probes of the same 2^20 cached centre bits at a fixed frequency (a derived 0.3040867 in the bilateral report, eight pre-fixed candidates in the one-sided report); the bilateral report continues the one-sided one but neither uses the other's numbers."
+  },
+  {
+   "pair_index": 19,
+   "near": "f84cefbca3f82474",
+   "far": "87eee218655ac188",
+   "similarity": 0.73,
+   "ladder_hop": 0,
+   "verdict": "orphan_depends_on_ladder",
+   "direction_note": "The ladder record (period-three fiber closed form for L_(T+1)) is the prerequisite; the active-core report re-encodes it in pair-symbols q_j=(A_j,B_(j-1)).",
+   "evidence": [
+    {
+     "file": "docs/rule30/RESULTS-other/RESULTS-period3-active-core.md",
+     "line": 15,
+     "quote": "For the anti-diagonal frontier of `RESULTS-period3-fiber.md`, encode the two"
+    },
+    {
+     "file": "docs/rule30/RESULTS-other/RESULTS-period3-fiber.md",
+     "line": 73,
+     "quote": "L_(T+1)=v XOR parity(A OR shift(B) OR c_(T-1))."
+    },
+    {
+     "file": "docs/rule30/RESULTS-other/RESULTS-period3-active-core.md",
+     "line": 31,
+     "quote": "the check that this fixed value equals `p(q)`.  Thus **every surviving step"
+    }
+   ],
+   "confidence": "high",
+   "note": "p(q)=XOR_j(A_j OR B_(j-1)) is the parity term of the fiber closed form, so 'v=p(q)' is the same zero-phase/one-phase survival condition restated on the frontier the fiber report defines."
+  },
+  {
+   "pair_index": 22,
+   "near": "r30-six-family-mortality",
+   "far": "ed974f2c49cbd862",
+   "similarity": 0.724,
+   "ladder_hop": 1,
+   "verdict": "same_line_of_work",
+   "direction_note": "Different periodic-block families in the same two-step-capacity program; the ladder theorem (capacity17) supersedes the bounded-capacity report's capped computation for the sibling family.",
+   "evidence": [
+    {
+     "file": "docs/rule30/RESULTS-other/RESULTS-bounded-capacity-language.md",
+     "line": 190,
+     "quote": "originals therefore satisfy the sharp bounds N<=17 and D<=9."
+    },
+    {
+     "file": "docs/rule30/RESULTS-other/RESULTS-bounded-capacity-language.md",
+     "line": 5,
+     "quote": "> [The new uniform theorem](RESULTS-capacity17-mortality.md) proves sharp"
+    },
+    {
+     "file": "docs/rule30/RESULTS-other/RESULTS-capacity17-mortality.md",
+     "line": 86,
+     "quote": "The previous report stopped the family `21213(13)^k03` at a declared spatial"
+    }
+   ],
+   "confidence": "medium",
+   "note": "The orphan bounds the family 303(13)^k03 (N<=17, D<=9) while the ladder record bounds the different family 21213(13)^k03 (N<=24, D<=14), both by closing spatial column orbits of the block 13; neither result is used by the other."
+  },
+  {
+   "pair_index": 25,
+   "near": "780e5f003d655973",
+   "far": "f9f9b436a39aa25d",
+   "similarity": 0.72,
+   "ladder_hop": 5,
+   "verdict": "restates",
+   "direction_note": "The orphan is the FACT-INDEX summary of RESULTS-ROTATED-PEEL-IDENTITY.md; the ladder record is the identity part, the orphan adds P^j iterate and the rank m+j consequence.",
+   "evidence": [
+    {
+     "file": "experiments/rule30/p1-period2-invariant/RESULTS-ROTATED-PEEL-IDENTITY.md",
+     "line": 22,
+     "quote": "P(I(sigma e)) = sigma^2 I(e).                         (1)"
+    },
+    {
+     "file": "docs/rule30/REFERENCE/FACT-INDEX.md",
+     "line": 170,
+     "quote": "P(I(sigma e)) = sigma^2 I(e),"
+    },
+    {
+     "file": "docs/rule30/REFERENCE/FACT-INDEX.md",
+     "line": 175,
+     "quote": "`I(sigma^j e)` has rank exactly `m+j`.  The local row"
+    }
+   ],
+   "confidence": "high",
+   "note": "Same identity P(I(sigma e))=sigma^2 I(e) for arbitrary endpoints; the orphan bundles it with its iterate and the finite-rank exclusion from RESULTS-ROTATED-PEEL-IDENTITY.md (5)."
+  },
+  {
+   "pair_index": 28,
+   "near": "f0855dca62da0be9",
+   "far": "55896278143240f0",
+   "similarity": 0.711,
+   "ladder_hop": 0,
+   "verdict": "restates",
+   "direction_note": "The orphan condition (k+1)H_k/2^(2k)->0 is a strictly stronger hypothesis than the ladder's H_k/2^(2k)->0, so it is a special case (the older sufficient form) of the ladder equivalence.",
+   "evidence": [
+    {
+     "file": "docs/rule30/RESULTS-p2/RESULTS-p2-coarse-energy-and-or-pairing.md",
+     "line": 9,
+     "quote": "H_k / 2^(2k) -> 0                     is equivalent to P2."
+    },
+    {
+     "file": "docs/rule30/RESULTS-p2/RESULTS-p2-coarse-energy-and-or-pairing.md",
+     "line": 12,
+     "quote": "The factors `k` and `k+1` in the previous sufficient conditions can be"
+    },
+    {
+     "file": "docs/rule30/RESULTS-p2/RESULTS-p2-mersenne-and-walsh-20260909.md",
+     "line": 47,
+     "quote": "`(k+1)H_k/2^(2k) -> 0`. No Rule 30 estimate establishing either condition was"
+    }
+   ],
+   "confidence": "high",
+   "note": "Since (k+1)H_k/2^(2k)->0 implies H_k/2^(2k)->0, the orphan's sufficiency follows from the ladder's equivalence, which removes the factor k+1."
+  },
+  {
+   "pair_index": 31,
+   "near": "18fcbc79a13be514",
+   "far": "f9f9b436a39aa25d",
+   "similarity": 0.703,
+   "ladder_hop": 3,
+   "verdict": "ladder_depends_on_orphan",
+   "direction_note": "The rotated Peel identity (orphan, index form of RESULTS-ROTATED-PEEL-IDENTITY.md) is the prerequisite used in section 6 of the rank-zero reduction.",
+   "evidence": [
+    {
+     "file": "experiments/rule30/p1-period2-invariant/RESULTS-RANK-ZERO-REDUCTION.md",
+     "line": 151,
+     "quote": "Suppose `x^0` is finite and nonzero.  The rotated identity gives"
+    },
+    {
+     "file": "experiments/rule30/p1-period2-invariant/RESULTS-RANK-ZERO-REDUCTION.md",
+     "line": 154,
+     "quote": "P(x^(j+1)) = sigma^2 x^j.                            (8)"
+    },
+    {
+     "file": "docs/rule30/REFERENCE/FACT-INDEX.md",
+     "line": 170,
+     "quote": "P(I(sigma e)) = sigma^2 I(e),"
+    }
+   ],
+   "confidence": "high",
+   "note": "Equation (8) P(x^(j+1))=sigma^2 x^j is the rotated identity applied to x^j=I(sigma^j e), from which the last-support-decreases-by-two argument and the g_0 tail analysis follow."
+  },
+  {
+   "pair_index": 34,
+   "near": "r30-rsm-eventually-periodic-traces-safe",
+   "far": "daf2fb302518532b",
+   "similarity": 0.699,
+   "ladder_hop": 0,
+   "verdict": "separate",
+   "direction_note": null,
+   "evidence": [],
+   "confidence": "medium",
+   "note": "The ladder record is a Rule 30 permutivity/pin argument that a finite left row cannot keep the period-two pin against an eventually periodic right trace, while the orphan is a Rule 90 binomial-parity computation showing a control satisfies a necessary condition of the R1 isolated-column obstruction; both mention eventual periodicity of columns and the R1 doc names the Jen/Kopra conclusion, but neither statement is used by the other."
+  },
+  {
+   "pair_index": 37,
+   "near": "72eeb498d347f11a",
+   "far": "6ef82ebba0c7ca06",
+   "similarity": 0.693,
+   "ladder_hop": 0,
+   "verdict": "ladder_depends_on_orphan",
+   "direction_note": "The zero-trace fiber theorem (orphan, PATH row 25 / RESULTS-zero-tail.md) is the eventually-zero half of the paper corollary; the ladder corollary adds eventually-one and invokes the zero case.",
+   "evidence": [
+    {
+     "file": "docs/papers/Finite Configurations Cannot Generate a Constant Trace in Rule 30/zero-tail-note.tex",
+     "line": 306,
+     "quote": "The eventually-zero case is Corollary~\\ref{cor:finite}.  Suppose instead some"
+    },
+    {
+     "file": "docs/papers/Finite Configurations Cannot Generate a Constant Trace in Rule 30/zero-tail-note.tex",
+     "line": 280,
+     "quote": "$\\Tr^{-1}(0^{\\mathbb N})\\cap\\F=\\{0\\}$.  Moreover, no column of the orbit of a"
+    },
+    {
+     "file": "docs/rule30/REFERENCE/PATH.md",
+     "line": 694,
+     "quote": "Theorem obtained: no nonzero finitely supported configuration has an identically zero centre trace, hence the lone-seed centre is not eventually zero."
+    }
+   ],
+   "confidence": "high",
+   "note": "The orphan states the zero-trace fiber theorem (no nonzero finite row has an identically zero centre trace); the ladder corollary is its strengthening to 'not eventually constant', with the eventually-zero case cited from that theorem (note the PATH row is now at line 694, not 654)."
+  },
+  {
+   "pair_index": 40,
+   "near": "f0855dca62da0be9",
+   "far": "779d4c2f286a8ea3",
+   "similarity": 0.692,
+   "ladder_hop": 0,
+   "verdict": "orphan_depends_on_ladder",
+   "direction_note": "The ladder equivalence (coarse-energy report) is the prerequisite; the orphan is the pointer paragraph in the earlier time-index Walsh report that restates and cites it.",
+   "evidence": [
+    {
+     "file": "docs/rule30/RESULTS-p2/RESULTS-p2-time-index-walsh.md",
+     "line": 16,
+     "quote": "[`RESULTS-p2-coarse-energy-and-or-pairing.md`](RESULTS-p2-coarse-energy-and-or-pairing.md)"
+    },
+    {
+     "file": "docs/rule30/RESULTS-p2/RESULTS-p2-time-index-walsh.md",
+     "line": 18,
+     "quote": "equivalent to P2. The sufficient conditions below remain correct, but"
+    },
+    {
+     "file": "docs/rule30/RESULTS-p2/RESULTS-p2-coarse-energy-and-or-pairing.md",
+     "line": 9,
+     "quote": "H_k / 2^(2k) -> 0                     is equivalent to P2."
+    }
+   ],
+   "confidence": "high",
+   "note": "The orphan restates the ladder's H_k=o(2^(2k)) iff P2 (plus W_k=o(2^k) sufficient) and cites the report that proves it; it is a cross-reference, not an independent proof."
+  },
+  {
+   "pair_index": 43,
+   "near": "6c383ccf6e465c0c",
+   "far": "4cdee047bcdb8c0d",
+   "similarity": 0.69,
+   "ladder_hop": 1,
+   "verdict": "same_line_of_work",
+   "direction_note": null,
+   "evidence": [
+    {
+     "file": "docs/rule30/RESULTS-other/RESULTS-duhamel-left-edge-thue-morse.md",
+     "line": 294,
+     "quote": "Walsh spectrum or improve the uniform Walsh bound from the"
+    },
+    {
+     "file": "docs/rule30/RESULTS-p2/RESULTS-p2-time-index-walsh.md",
+     "line": 158,
+     "quote": "M_k <= k W_k."
+    }
+   ],
+   "confidence": "medium",
+   "note": "Both concern Walsh coefficients of the dyadic-shell time-index route to P2; the orphan's centre/residual identity preserves W_k and so leaves the ladder bound M_k<=kW_k unchanged, and neither proof uses the other."
+  },
+  {
+   "pair_index": 46,
+   "near": "3ad1535539e7cb73",
+   "far": "0ed76db6a943d6d6",
+   "similarity": 0.687,
+   "ladder_hop": 0,
+   "verdict": "same_line_of_work",
+   "direction_note": "Sibling statements in the four-convergent-statements report: row A is S1<=>P1 (whose Kopra dependency the ladder report verifies), row D is S4 => S1(p=2); the S4 map uses only the trivial P1 => S1 direction, not the Kopra theorem.",
+   "evidence": [
+    {
+     "file": "docs/rule30/RESULTS-other/RESULTS-four-convergent-statements.md",
+     "line": 17,
+     "quote": "| A | S1 (route R1) is **equivalent to P1**, not a subgoal of it"
+    },
+    {
+     "file": "docs/rule30/RESULTS-other/RESULTS-four-convergent-statements.md",
+     "line": 20,
+     "quote": "| D | S4 (alt-trace uniformity gap) `⟹ S1(p=2)` by an explicit map; converse unproved"
+    },
+    {
+     "file": "docs/rule30/RESULTS-other/RESULTS-kopra-eventual-verification.md",
+     "line": 6,
+     "quote": "**The dependency in RESULTS-four-convergent-statements §5 checks out."
+    }
+   ],
+   "confidence": "medium",
+   "note": "Both sit in the S1/P1 convergent-statements family and both use left-finite rows from the lone orbit, but the S4 implication is a self-contained contradiction argument that does not invoke Kopra's theorem."
+  },
+  {
+   "pair_index": 49,
+   "near": "r30-p3-itinerary-repeat-transduction-repeat",
+   "far": "r30-p3-power-node-sections-construction",
+   "similarity": 0.682,
+   "ladder_hop": 0,
+   "verdict": "same_line_of_work",
+   "direction_note": null,
+   "evidence": [
+    {
+     "file": "docs/rule30/RESULTS-p3/RESULTS-p3-power-node-sections.md",
+     "line": 14,
+     "quote": "control. This concerns powers of an **action word**, distinct from the"
+    },
+    {
+     "file": "docs/rule30/RESULTS-p3/RESULTS-p3-power-node-sections.md",
+     "line": 15,
+     "quote": "[one-pass transduction of a repeated input word](RESULTS-p3-itinerary-repeat-transduction.md)."
+    }
+   ],
+   "confidence": "high",
+   "note": "Both belong to the P3 itinerary section-evaluator program, but the ladder record transduces a repeated input word while the orphan sections a power of an action word by exponent division; the orphan's own document states they are distinct."
+  },
+  {
+   "pair_index": 52,
+   "near": "6fa94d8216174480",
+   "far": "1923942dd4da0091",
+   "similarity": 0.68,
+   "ladder_hop": 1,
+   "verdict": "restates",
+   "direction_note": "Same reduction chain; the ladder record (fresh-session prompt) states it in TP2 terms ending at SEP, the orphan (cross-route synthesis) in eventual-period-two terms ending at rank zero/frontier separation, with no separate derivation.",
+   "evidence": [
+    {
+     "file": "docs/rule30/REFERENCE/FRESH-SESSION-PRIZE-RESEARCH-PROMPT.md",
+     "line": 323,
+     "quote": "TP2 counterexample"
+    },
+    {
+     "file": "docs/rule30/REFERENCE/FRESH-SESSION-PRIZE-RESEARCH-PROMPT.md",
+     "line": 324,
+     "quote": "  => alternating Gray/OR frontier with hard-core endpoint"
+    },
+    {
+     "file": "docs/rule30/RESULTS-other/RESULTS-cross-route-synthesis-2026-09-02.md",
+     "line": 30,
+     "quote": "The exact reduction chain still stands:"
+    }
+   ],
+   "confidence": "high",
+   "note": "Both list eventual period two -> alternating phase -> hard-core endpoint -> finite Peel rank -> rank zero with tail 2/3; the ladder version adds the final SEP separator and marks the chain conditional on it."
+  },
+  {
+   "pair_index": 55,
+   "near": "r30-p3-fused-section-blocks-compiler",
+   "far": "r30-p3-power-node-sections-construction",
+   "similarity": 0.679,
+   "ladder_hop": 1,
+   "verdict": "same_line_of_work",
+   "direction_note": null,
+   "evidence": [
+    {
+     "file": "docs/rule30/RESULTS-p3/RESULTS-p3-fused-section-blocks.md",
+     "line": 105,
+     "quote": "a different algorithm and is outside the following result."
+    },
+    {
+     "file": "docs/rule30/RESULTS-p3/RESULTS-p3-power-node-sections.md",
+     "line": 11,
+     "quote": "[artifact](../../experiments/rule30/p3-power-node-sections.json) extend the"
+    }
+   ],
+   "confidence": "medium",
+   "note": "Both are exact P3 section evaluators over supplied words that charge their construction work and give no sublinear algorithm, but the fused compiler works on an SLP without power nodes and the orphan extends the quaternary evaluator with power nodes, with no citation either way."
+  },
+  {
+   "pair_index": 58,
+   "near": "r30-p3-defect-derived-series-commutator",
+   "far": "r30-p3-precision-filtration-original",
+   "similarity": 0.676,
+   "ladder_hop": 1,
+   "verdict": "same_line_of_work",
+   "direction_note": null,
+   "evidence": [
+    {
+     "file": "docs/rule30/RESULTS-p3/RESULTS-p3-defect-derived-series.md",
+     "line": 11,
+     "quote": "These concern the **complete group action**, not the cost of one requested"
+    },
+    {
+     "file": "docs/rule30/RESULTS-p3/RESULTS-p3-precision-filtration.md",
+     "line": 63,
+     "quote": "g^8\\text{ fixes the first four bits for every }g\\in\\Gamma.\\tag{3}"
+    }
+   ],
+   "confidence": "medium",
+   "note": "Both are structural theorems about the group of complete-map actions generated by the section generators (a mod-2^h exponent bound versus unbounded derived length of defect groups), consistent but neither invoking the other."
+  },
+  {
+   "pair_index": 2,
+   "near": "4bc4bfd6350822ec",
+   "far": "f9f9b436a39aa25d",
+   "similarity": 0.813,
+   "ladder_hop": 3,
+   "verdict": "restates",
+   "direction_note": "FACT-INDEX record is a superset of the ladder record: it contains the identity, the positive-rank lemma and the rank-zero closure, and states the ladder result in contrapositive form; both source the same file",
+   "evidence": [
+    {
+     "file": "experiments/rule30/p1-period2-invariant/RESULTS-ROTATED-PEEL-IDENTITY.md",
+     "line": 104,
+     "quote": "> If `e` is an eventually periodic hard-core endpoint, then `I(e)` has"
+    },
+    {
+     "file": "docs/rule30/REFERENCE/FACT-INDEX.md",
+     "line": 177,
+     "quote": "nonzero cell.  Together these facts prove that a hard-core endpoint with a"
+    },
+    {
+     "file": "docs/rule30/REFERENCE/FACT-INDEX.md",
+     "line": 179,
+     "quote": "remain open.  Source: period-two `RESULTS-ROTATED-PEEL-IDENTITY.md`."
+    }
+   ],
+   "confidence": "high",
+   "note": "Ladder record (eventually periodic hard-core endpoint implies infinite Peel rank) is the contrapositive of the orphan's final clause (finite-rank hard-core endpoint is not eventually periodic); the orphan adds the identity P^j(I(sigma^j e))=sigma^(2j)I(e) and rank m+j drift, which the ladder proof also uses."
+  },
+  {
+   "pair_index": 5,
+   "near": "f0855dca62da0be9",
+   "far": "63cdb3829037abc9",
+   "similarity": 0.766,
+   "ladder_hop": 0,
+   "verdict": "restates",
+   "direction_note": "ladder record is one link of the orphan chain (H_k/2^(2k)->0 iff P2 appears in both, same document)",
+   "evidence": [
+    {
+     "file": "docs/rule30/RESULTS-p2/RESULTS-p2-coarse-energy-and-or-pairing.md",
+     "line": 9,
+     "quote": "is equivalent to P2."
+    },
+    {
+     "file": "docs/rule30/RESULTS-p2/RESULTS-p2-coarse-energy-and-or-pairing.md",
+     "line": 132,
+     "quote": "iff  H_k/2^(2k) -> 0"
+    }
+   ],
+   "confidence": "high",
+   "note": "The orphan chain P2 iff M_k/2^k->0 iff H_k/2^(2k)->0 iff max_j E_(k,j)/2^(2k)->0 contains the ladder equivalence as its second link; the ladder record is a special case (the H_k link) of the orphan."
+  },
+  {
+   "pair_index": 8,
+   "near": "fe21876838c9deb9",
+   "far": "37d7393e6314944a",
+   "similarity": 0.756,
+   "ladder_hop": 1,
+   "verdict": "same_line_of_work",
+   "direction_note": "orphan supersedes the correlation corollary of the ladder theorem without invoking it; neither uses the other",
+   "evidence": [
+    {
+     "file": "docs/rule30/RESULTS-p2/RESULTS-p2-time-index-walsh.md",
+     "line": 134,
+     "quote": "k W_k / 2^k -> 0,"
+    },
+    {
+     "file": "docs/rule30/RESULTS-p2/RESULTS-p2-time-index-walsh.md",
+     "line": 189,
+     "quote": "sum_h |C_k(h)| = o(2^(2k) / k^2)"
+    },
+    {
+     "file": "docs/rule30/RESULTS-p2/RESULTS-p2-coarse-energy-and-or-pairing.md",
+     "line": 82,
+     "quote": "The existing identity `W_k^2 <= sum_h |C_k(h)|` now yields the weaker"
+    },
+    {
+     "file": "docs/rule30/RESULTS-p2/RESULTS-p2-coarse-energy-and-or-pairing.md",
+     "line": 77,
+     "quote": "Consequently `W_k/2^k -> 0` is sufficient for P2."
+    }
+   ],
+   "confidence": "medium",
+   "note": "Both are sufficient Walsh/correlation routes to P2: the ladder theorem needs k W_k/2^k->0, the orphan target sum|C_k|=o(2^(2k)) goes through the strengthened W_k/2^k->0 criterion proved in the coarse-prefix bound (M<=JW+2^(k-J)-1), so it is the k^2-free version of the Walsh doc's own correlation corollary, not a use of the ladder theorem."
+  },
+  {
+   "pair_index": 11,
+   "near": "f0855dca62da0be9",
+   "far": "305b215006ff4176",
+   "similarity": 0.748,
+   "ladder_hop": 0,
+   "verdict": "restates",
+   "direction_note": "same criterion in two forms: the orphan substitutes H_k=sum_j sum_{h<2^j} C_k(h) into the ladder criterion H_k=o(2^(2k))",
+   "evidence": [
+    {
+     "file": "docs/rule30/RESULTS-p2/RESULTS-p2-coarse-energy-and-or-pairing.md",
+     "line": 9,
+     "quote": "is equivalent to P2."
+    },
+    {
+     "file": "docs/rule30/RESULTS-p2/RESULTS-p2-coarse-energy-and-or-pairing.md",
+     "line": 141,
+     "quote": "sum_(j=0)^k sum_(0<=h<2^j) C_k(h) = o(2^(2k)), (6)"
+    },
+    {
+     "file": "docs/rule30/RESULTS-p2/RESULTS-p2-time-index-walsh.md",
+     "line": 105,
+     "quote": "sum_(j=0)^k sum_(0 <= h < 2^j) C_k(h)."
+    }
+   ],
+   "confidence": "high",
+   "note": "Since H_k=sum_(j<=k) E_(k,j) and E_(k,j)=sum_(h<2^j)C_k(h), the orphan's signed correlation criterion is literally H_k=o(2^(2k)) written in correlations, the ladder statement."
+  },
+  {
+   "pair_index": 14,
+   "near": "r30-fed-census-run-sandwich",
+   "far": "r30-fed-unfiltered-census-maximum-uncontrolled",
+   "similarity": 0.745,
+   "ladder_hop": 0,
+   "verdict": "same_line_of_work",
+   "direction_note": "orphan is the negative counterpart of the ladder sandwich in the same result paragraph ([K] vs [C]): it shows the unfiltered maximum M(w) escapes the D-bound that the hard-core M_HC(w) obeys; neither is used by the other",
+   "evidence": [
+    {
+     "file": "experiments/rule30/p1-period2-invariant/RESULTS-FORWARD-ENDPOINT-DICTIONARY.md",
+     "line": 38,
+     "quote": "`n + D_n^hc(c) <= M_HC(w) <= n + 2 + D_(n+1)^hc(c)` with"
+    },
+    {
+     "file": "experiments/rule30/p1-period2-invariant/RESULTS-FORWARD-ENDPOINT-DICTIONARY.md",
+     "line": 42,
+     "quote": "`M = 14` against `M_HC = 6`"
+    },
+    {
+     "file": "experiments/rule30/p1-period2-invariant/RESULTS-FORWARD-ENDPOINT-DICTIONARY.md",
+     "line": 43,
+     "quote": "census's free phase is therefore not a statistic that any bound on `D` controls"
+    },
+    {
+     "file": "experiments/rule30/p1-period2-invariant/RESULTS-FORWARD-ENDPOINT-DICTIONARY.md",
+     "line": 269,
+     "quote": "but no bound on `D` transfers up to"
+    }
+   ],
+   "confidence": "medium",
+   "note": "Both compare census maxima with the archive deepest run D; the sandwich holds for the hard-core-filtered maximum, while the orphan refutes any upward transfer to the unfiltered maximum, whose argmax seeds contain the forbidden factor 11, so the two are complementary (positive and negative) rather than dependent."
+  },
+  {
+   "pair_index": 17,
+   "near": "r30-p3-finite-dimensional-transport-prefix",
+   "far": "r30-p3-multiplicative-transport-classification",
+   "similarity": 0.734,
+   "ladder_hop": 3,
+   "verdict": "ladder_depends_on_orphan",
+   "direction_note": "orphan (invertible symbol classification, all M_d equal) is the prerequisite; the ladder theorem extends it",
+   "evidence": [
+    {
+     "file": "docs/rule30/RESULTS-p3/RESULTS-p3-finite-dimensional-transport.md",
+     "line": 10,
+     "quote": "[invertible-symbol classification](RESULTS-p3-multiplicative-transport.md)."
+    },
+    {
+     "file": "docs/rule30/RESULTS-p3/RESULTS-p3-finite-dimensional-transport.md",
+     "line": 89,
+     "quote": "all M_d are invertible. The group classification forces them all equal,"
+    },
+    {
+     "file": "docs/rule30/RESULTS-p3/RESULTS-p3-multiplicative-transport.md",
+     "line": 51,
+     "quote": "**Theorem.** Every solution of (1) has"
+    }
+   ],
+   "confidence": "high",
+   "note": "The finite-dimensional prefix theorem handles the case r=D (all digit matrices invertible) by invoking the group classification M_0=...=M_3, then inducts on singular parts; the orphan is that base case."
+  },
+  {
+   "pair_index": 20,
+   "near": "b64c663036887bd3",
+   "far": "f9f9b436a39aa25d",
+   "similarity": 0.725,
+   "ladder_hop": 4,
+   "verdict": "restates",
+   "direction_note": "same identity and same consequence; orphan is the FACT-INDEX summary (adds the iterated form and rank m+j drift)",
+   "evidence": [
+    {
+     "file": "docs/rule30/RESULTS-other/RESULTS-hybrid-review-2026-09-01.md",
+     "line": 74,
+     "quote": "P(I(sigma e)) = sigma^2 I(e)."
+    },
+    {
+     "file": "docs/rule30/RESULTS-other/RESULTS-hybrid-review-2026-09-01.md",
+     "line": 79,
+     "quote": "Therefore every hard-core endpoint whose inverse cut has finite Peel"
+    },
+    {
+     "file": "docs/rule30/REFERENCE/FACT-INDEX.md",
+     "line": 170,
+     "quote": "P(I(sigma e)) = sigma^2 I(e),"
+    }
+   ],
+   "confidence": "high",
+   "note": "Both state the exact rotated inverse-cone identity P(I(sigma e))=sigma^2 I(e) with linear drift of positive finite Peel rank and rank zero closed by phi(s,0)=3; the orphan additionally records the iterated form and that finite-rank hard-core endpoints are aperiodic."
+  },
+  {
+   "pair_index": 23,
+   "near": "fd1afc7c97082d28",
+   "far": "19766d9ca09f1f2d",
+   "similarity": 0.722,
+   "ladder_hop": 0,
+   "verdict": "restates",
+   "direction_note": "same theorem (all-one fiber L_k=1 iff k positive even) stated in the synthesis table (ladder) and in the direct proof section (orphan)",
+   "evidence": [
+    {
+     "file": "docs/rule30/RESULTS-other/RESULTS-eventual-period.md",
+     "line": 105,
+     "quote": "trace forces, and is realized by,"
+    },
+    {
+     "file": "docs/rule30/RESULTS-other/RESULTS-eventual-period.md",
+     "line": 114,
+     "quote": "It contains infinitely many ones, so no finite configuration has"
+    },
+    {
+     "file": "docs/rule30/REFERENCE/PATH.md",
+     "line": 695,
+     "quote": "the all-one trace forces the checkerboard left half `L_k = 1` iff `k` positive even"
+    }
+   ],
+   "confidence": "high",
+   "note": "The orphan is the full proof of the checkerboard fiber L_k=1 iff k positive even that the PATH.md row summarizes; the ladder row adds the zero-tail combination excluding every eventually constant centre."
+  },
+  {
+   "pair_index": 26,
+   "near": "3ad1535539e7cb73",
+   "far": "ddfc7437f7ca0b01",
+   "similarity": 0.717,
+   "ladder_hop": 0,
+   "verdict": "separate",
+   "direction_note": "S1 (eventual periodicity of the lone-seed centre column, equivalent to P1 via Kopra) and S2 (infinitely many ones in rho for the singleton X(k,01)) are logically independent",
+   "evidence": [
+    {
+     "file": "docs/rule30/RESULTS-other/RESULTS-kopra-eventual-verification.md",
+     "line": 7,
+     "quote": "S1 is equivalent to P1, including eventual periods at p>=2"
+    },
+    {
+     "file": "docs/rule30/RESULTS-other/RESULTS-four-convergent-statements.md",
+     "line": 193,
+     "quote": "about periodicity, and the two are independent in both directions:"
+    }
+   ],
+   "confidence": "high",
+   "note": "The ladder record is about excluding eventual periodicity for lone-seed diagrams; the orphan is an infinite-support left-extension recurrence-of-ones lemma proved from the no-00000 theorem, and the document itself shows the two are independent (N=7,T=4 torus)."
+  },
+  {
+   "pair_index": 29,
+   "near": "r30-prs-left-finite-adjacent-period-obstruction",
+   "far": "r30-eoa-periodic-boundary-mismatch-density",
+   "similarity": 0.706,
+   "ladder_hop": 0,
+   "verdict": "same_line_of_work",
+   "direction_note": "both are consequences of one mechanism (left permutivity propagates periodicity to all left columns until it hits the finite left edge); the orphan quantifies it, the ladder is the qualitative form; neither is used by the other",
+   "evidence": [
+    {
+     "file": "docs/rule30/RESULTS-r1/RESULTS-r1-periodic-realization-scope.md",
+     "line": 102,
+     "quote": "propagates that same period and onset to every column on their left."
+    },
+    {
+     "file": "docs/rule30/AUDIT/AUDIT-entrypoint-overlooked-2026-09-15.md",
+     "line": 86,
+     "quote": "The proof propagates a hypothetical long agreement backward"
+    },
+    {
+     "file": "docs/rule30/RESULTS-r1/RESULTS-r1-periodic-realization-scope.md",
+     "line": 108,
+     "quote": "## 3. A quantitative corollary of the driven-LHP edge proof"
+    }
+   ],
+   "confidence": "medium",
+   "note": "The ladder record forbids two adjacent eventually periodic columns in a left-finite diagram by propagating periodicity left; the orphan is the quantitative logarithmic mismatch bound from the driven left-half-plane proof (a sibling section of the same ladder document), using the same propagate-then-hit-the-edge argument."
+  },
+  {
+   "pair_index": 32,
+   "near": "r30-fed-census-run-sandwich",
+   "far": "r30-hcc-grammar-inclusion-and-half-scale-cap",
+   "similarity": 0.702,
+   "ladder_hop": 0,
+   "verdict": "same_line_of_work",
+   "direction_note": "same quantity D_n^hc (deepest hard-core constant-cut run) at different ranges; the orphan gives a measured cap on D that the sandwich would transfer to M_HC, but neither cites the other",
+   "evidence": [
+    {
+     "file": "experiments/rule30/p1-period2-invariant/RESULTS-FORWARD-ENDPOINT-DICTIONARY.md",
+     "line": 38,
+     "quote": "`n + D_n^hc(c) <= M_HC(w) <= n + 2 + D_(n+1)^hc(c)` with"
+    },
+    {
+     "file": "experiments/rule30/p1-period2-invariant/RESULTS-FORWARD-ENDPOINT-DICTIONARY.md",
+     "line": 266,
+     "quote": "Transfer. A bound `D_n^hc(c) <= B(n)` for all `n` gives `M_HC(w) <= n + 2 + B(n+1)`, i.e."
+    },
+    {
+     "file": "experiments/rule30/p1-period2-invariant/RESULTS-HC-COMPOSITION-CHARGE.md",
+     "line": 69,
+     "quote": "the hard-core maximum is at most `floor(n/2)` for both"
+    }
+   ],
+   "confidence": "medium",
+   "note": "The sandwich relates the hard-core forward census maximum to D_n^hc up to w=40; the orphan measures D_n^hc itself exhaustively to n=30 and shows it stays at most n/2, data a transfer bound would use but which the sandwich does not."
+  },
+  {
+   "pair_index": 35,
+   "near": "r30-p3-actual-norm-block-pruning-deletion-cost",
+   "far": "a8747a6539575fc7",
+   "similarity": 0.696,
+   "ladder_hop": 2,
+   "verdict": "same_line_of_work",
+   "direction_note": "both are P3 cost-accounting statements that a proposed speedup must charge construction of the supplied state; different objects (A/B norm-block deletion vs a support-recurrence seam); no citation either way",
+   "evidence": [
+    {
+     "file": "docs/rule30/RESULTS-p3/RESULTS-p3-actual-norm-block-pruning.md",
+     "line": 6,
+     "quote": "construction and linear verification costs retained. The full surviving"
+    },
+    {
+     "file": "docs/rule30/REFUTATION/REFUTATION-nersissian-log-query.md",
+     "line": 210,
+     "quote": "does not imply cheap construction of the seam/state from n."
+    }
+   ],
+   "confidence": "low",
+   "note": "Ladder record shows deleting source blocks does not reduce the fine-time exponent; orphan shows a uniform-query claim must include building the seam; both belong to the P3 singleton-query cost-accounting line but concern different constructions."
+  },
+  {
+   "pair_index": 38,
+   "near": "r30-rsm-eventually-periodic-traces-safe",
+   "far": "r30-gap-proposition-a-lone-seed-zero-set",
+   "similarity": 0.693,
+   "ladder_hop": 0,
+   "verdict": "same_line_of_work",
+   "direction_note": "same mechanism (left permutivity propagates periodicity leftward until the finite left edge contradicts it); the orphan applies it to the lone-seed driven half-plane, the ladder record to a finite left partner of a right seed; no citation either way",
+   "evidence": [
+    {
+     "file": "experiments/rule30/p1-period2-invariant/RESULTS-RIGHT-SEED-MARGIN.md",
+     "line": 288,
+     "quote": "Rule 30 moves the left edge one cell per step (`0 XOR (0 OR 1) = 1`), so `s(t,-m) = 0` for"
+    },
+    {
+     "file": "experiments/rule30/p1-period2-invariant/uc/r1-r1zero-prove-driven-lhp-column-minus-one-aperiodic-direct/PROOF.md",
+     "line": 211,
+     "quote": "`l*` is not eventually periodic.  This is the first"
+    }
+   ],
+   "confidence": "medium",
+   "note": "Ladder record: eventually periodic right trace admits no finite left pin partner; orphan: lone-seed centre eventually periodic forces the zero set Z infinite and l* aperiodic via the driven-LHP left-column theorem; both rest on the leftmost-edge contradiction but prove different statements."
+  },
+  {
+   "pair_index": 41,
+   "near": "eba147decdb04478",
+   "far": "95cbd01dfcb85df4",
+   "similarity": 0.691,
+   "ladder_hop": 0,
+   "verdict": "same_line_of_work",
+   "direction_note": "orphan reproduces and extends the ladder table for p=2 (w<=10 vs w<=8, length = index+1) and adds the sharp p=1 law and the linear lower bound H(2,w)>=w that rests on the same left-permutivity finite-prefix lemma the ladder document proves; no citation",
+   "evidence": [
+    {
+     "file": "docs/rule30/RESULTS-other/RESULTS-eventual-period.md",
+     "line": 148,
+     "quote": "| 2 | 6 | 6 | 6 | 6 | 8 | 9 | 9 | 14 |"
+    },
+    {
+     "file": "docs/rule30/RESULTS-other/RESULTS-eventual-period.md",
+     "line": 170,
+     "quote": "**PROVED finite-prefix lemma.**  For any finite desired trace"
+    },
+    {
+     "file": "docs/papers/Finite Configurations Cannot Generate a Constant Trace in Rule 30/zero-tail-note.tex",
+     "line": 451,
+     "quote": "H(2,w)=7,7,7,7,9,10,10,15,17,17"
+    },
+    {
+     "file": "docs/papers/Finite Configurations Cannot Generate a Constant Trace in Rule 30/zero-tail-note.tex",
+     "line": 449,
+     "quote": "so $H(2,w)\\ge w$ for every $w$."
+    }
+   ],
+   "confidence": "medium",
+   "note": "Both study the maximal eventually-periodic center prefix H(p,w); the tex note gives H(1,w)=w+2 and H(2,w)>=w, the ladder gives the SMT-exact table, and its p=2 row (6,6,6,6,8,9,9,14) equals the tex exhaustion (7,7,7,7,9,10,10,15) minus one, a length-versus-index convention."
+  },
+  {
+   "pair_index": 44,
+   "near": "r30-bwh-plus",
+   "far": "2890b9c061123e3e",
+   "similarity": 0.689,
+   "ladder_hop": 0,
+   "verdict": "same_line_of_work",
+   "direction_note": "orphan is the falsification of the preregistered predecessor BWH (M<=n) that BWH+ (M<=n+1) repairs; BWH+ is not derived from it as a lemma and the orphan leaves BWH+ open",
+   "evidence": [
+    {
+     "file": "experiments/rule30/p1-period2-invariant/RESULTS-BINARY-WEDGE-HORIZON.md",
+     "line": 36,
+     "quote": "The exact held-out search falsified it.  The repaired live target is"
+    },
+    {
+     "file": "docs/rule30/REFERENCE/FACT-INDEX.md",
+     "line": 370,
+     "quote": "false at `M_3(15)=16`; the proof-sufficient estimate has zero exact failures"
+    }
+   ],
+   "confidence": "high",
+   "note": "Both are about the same quantity M_c(n): BWH+ conjectures M_c(n)<=n+1, and the orphan shows the stronger M_3(15)<=15 fails (M_3(15)=16) while BWH+ has no exact failure to n=29."
+  },
+  {
+   "pair_index": 47,
+   "near": "r30-p3-scope-operational-target",
+   "far": "d49e1b8ba0c2f2ef",
+   "similarity": 0.683,
+   "ladder_hop": 0,
+   "verdict": "same_line_of_work",
+   "direction_note": "both are P3 scope corrections; the orphan applies the predicate distinction (Omega vs o vs O) the ladder record fixes; neither cites the other",
+   "evidence": [
+    {
+     "file": "docs/rule30/REFERENCE/P3-SCOPE-AUDIT.md",
+     "line": 56,
+     "quote": "exhibit one uniform correct machine with T(n)=o(n)."
+    },
+    {
+     "file": "docs/rule30/AUDIT/AUDIT-pasquali-quantized-cage.md",
+     "line": 164,
+     "quote": "of seed bits an algorithm must *read* bounds neither the time complexity nor"
+    }
+   ],
+   "confidence": "medium",
+   "note": "The ladder record fixes the operational P3 target (uniform o(n) machine, charging construction), while the orphan argues that an Omega(n) input-read bound for arbitrary seeds says nothing about the fixed singleton query, so a paper's read bound cannot settle that target."
+  },
+  {
+   "pair_index": 50,
+   "near": "r30-gsd-exact-cut-decomposition-identity",
+   "far": "r30-gsd-seam-is-the-complete-obligation",
+   "similarity": 0.682,
+   "ladder_hop": 5,
+   "verdict": "orphan_depends_on_ladder",
+   "direction_note": "the decomposition identity (ladder) is the prerequisite; the orphan is its corollary when the old cut is constant",
+   "evidence": [
+    {
+     "file": "experiments/rule30/p1-period2-invariant/RESULTS-RW-GUARDED-SEAM-DESCENT.md",
+     "line": 68,
+     "quote": "Its hypotheses are `0<=k<n` and `|f|-d>=n`. The first bracket has exactly"
+    },
+    {
+     "file": "experiments/rule30/p1-period2-invariant/RESULTS-RW-GUARDED-SEAM-DESCENT.md",
+     "line": 80,
+     "quote": "If the old cut is entirely constant `c`, all inherited cells in (1) already"
+    }
+   ],
+   "confidence": "high",
+   "note": "If the old cut is constant c the inherited bracket of the decomposition is c^(remaining), so the whole obligation is the seam block P^(n-k)I(vW)=c^(2k), the orphan being the specialization of the ladder identity to the constant-cut case."
+  },
+  {
+   "pair_index": 53,
+   "near": "abe90952787c3455",
+   "far": "r30-verdict-rbf-structural-verify-compute",
+   "similarity": 0.68,
+   "ladder_hop": 3,
+   "verdict": "orphan_depends_on_ladder",
+   "direction_note": "the orphan is a compute-lens verification record of the PROOF.md that contains D1; it presupposes the proof and adds no mathematics of its own",
+   "evidence": [
+    {
+     "file": "experiments/rule30/p1-period2-invariant/uc/r1-quadratic-prove-retained-bit-form-structural-verify-compute/VERDICT.md",
+     "line": 4,
+     "quote": "Proof under review:"
+    },
+    {
+     "file": "experiments/rule30/p1-period2-invariant/uc/r1-quadratic-prove-retained-bit-form-structural/PROOF.md",
+     "line": 310,
+     "quote": "**Proposition D1 (transport of the block structure).**"
+    },
+    {
+     "file": "experiments/rule30/p1-period2-invariant/uc/r1-quadratic-prove-retained-bit-form-structural-verify-compute/VERDICT.md",
+     "line": 7,
+     "quote": "**Verdict: SOUND.**  No counterexample found to the lemma or to any"
+    }
+   ],
+   "confidence": "medium",
+   "note": "The orphan reruns the scripts of the structural proof and decodes the pair (Z_(u-1),Z_u) to predict Z_(u+1), which is exactly the column-to-column transport D1 asserts; it is a verdict on the proof, not an independent statement."
+  },
+  {
+   "pair_index": 56,
+   "near": "9769529e43186382",
+   "far": "37d7393e6314944a",
+   "similarity": 0.678,
+   "ladder_hop": 2,
+   "verdict": "restates",
+   "direction_note": "ladder hypothesis is a special case of the orphan target: a uniform bound |C_k(h)|<=2^(k(1-delta)) for h!=0 gives sum_h|C_k(h)|=O(2^(k(2-delta)))=o(2^(2k)); both then conclude P2 through W_k^2<=sum|C_k|",
+   "evidence": [
+    {
+     "file": "docs/rule30/RESULTS-p2/RESULTS-p2-time-index-walsh.md",
+     "line": 198,
+     "quote": "|C_k(h)| <= 2^(k(1-delta))       for every h != 0"
+    },
+    {
+     "file": "docs/rule30/RESULTS-p2/RESULTS-p2-coarse-energy-and-or-pairing.md",
+     "line": 86,
+     "quote": "sum_h |C_k(h)| = o(2^(2k)),                    (3)"
+    }
+   ],
+   "confidence": "medium",
+   "note": "The ladder condition (uniform pointwise correlation decay) implies the orphan's summed condition sum|C_k|=o(2^(2k)), and both feed the same inequality W_k^2<=sum_h|C_k(h)|, so the orphan is the weaker, more general sufficient target."
+  },
+  {
+   "pair_index": 59,
+   "near": "23193ee3ce0aada6",
+   "far": "be10ff8ef217db81",
+   "similarity": 0.675,
+   "ladder_hop": 2,
+   "verdict": "separate",
+   "direction_note": "ladder: reconstructing left columns from a periodic centre cannot erase a defect (earliest defect moves one step earlier per column); orphan: overwriting column 0 with a periodic word changes connected-component/event counts only within |x|<=1 in a graph-topology measurement",
+   "evidence": [
+    {
+     "file": "docs/rule30/RESULTS-other/RESULTS-inverse-trace.md",
+     "line": 89,
+     "quote": "The hope is false for every period word containing a zero."
+    },
+    {
+     "file": "docs/rule30/RESULTS-followup/RESULTS-followup3-ball-fission-topology.md",
+     "line": 134,
+     "quote": "column 0 (`x=0`) only, at every `t`, with a periodic word, leaving every"
+    }
+   ],
+   "confidence": "high",
+   "note": "The ladder record is an inverse-recurrence defect-propagation refutation about left reconstruction; the orphan is a numerical single-column-substitution test of component/fission counts in a topological reading; both mention periodic centre words but share no statement or argument."
+  }
+ ]
+}

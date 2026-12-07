@@ -1,0 +1,799 @@
+{
+  "status": "EXACT FINITE CLASSIFICATION; NO P1/P2/P3 SOLUTION",
+  "two_step_identity": "F^2(x)_i = x_(i-2) XOR ((1 XOR x_(i-1) XOR x_i) AND (x_(i+1) OR x_(i+2)))",
+  "truth_assignments_checked": 32,
+  "seed_rows_checked_independently": 569,
+  "central_even_time_words_seen": 64,
+  "all_64_words_first_covered_at": 566,
+  "nontrivial_partitions_refuted": 13,
+  "latest_first_occurrence_used_in_partition_witnesses": 302,
+  "all_seed_partitions_refuted_by_even_input_time": 64,
+  "partition_certificates": [
+    {
+      "labels_00_01_10_11": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "class_count": 1,
+      "collision": null,
+      "earliest_seed_collision": null
+    },
+    {
+      "labels_00_01_10_11": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "class_count": 2,
+      "collision": {
+        "projected_input": [
+          0,
+          0,
+          0
+        ],
+        "input_words": [
+          "000001",
+          "000010"
+        ],
+        "projected_outputs": [
+          0,
+          1
+        ],
+        "seed_even_times": [
+          86,
+          278
+        ]
+      },
+      "earliest_seed_collision": {
+        "projected_input": [
+          0,
+          0,
+          0
+        ],
+        "input_words": [
+          "001000",
+          "100001"
+        ],
+        "projected_outputs": [
+          0,
+          1
+        ],
+        "seed_even_times": [
+          0,
+          6
+        ]
+      }
+    },
+    {
+      "labels_00_01_10_11": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "class_count": 2,
+      "collision": {
+        "projected_input": [
+          0,
+          0,
+          0
+        ],
+        "input_words": [
+          "000011",
+          "000100"
+        ],
+        "projected_outputs": [
+          0,
+          1
+        ],
+        "seed_even_times": [
+          20,
+          172
+        ]
+      },
+      "earliest_seed_collision": {
+        "projected_input": [
+          0,
+          0,
+          1
+        ],
+        "input_words": [
+          "110010",
+          "001110"
+        ],
+        "projected_outputs": [
+          1,
+          0
+        ],
+        "seed_even_times": [
+          2,
+          8
+        ]
+      }
+    },
+    {
+      "labels_00_01_10_11": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "class_count": 2,
+      "collision": {
+        "projected_input": [
+          0,
+          0,
+          0
+        ],
+        "input_words": [
+          "000001",
+          "000100"
+        ],
+        "projected_outputs": [
+          0,
+          1
+        ],
+        "seed_even_times": [
+          86,
+          172
+        ]
+      },
+      "earliest_seed_collision": {
+        "projected_input": [
+          1,
+          0,
+          1
+        ],
+        "input_words": [
+          "110010",
+          "100110"
+        ],
+        "projected_outputs": [
+          1,
+          0
+        ],
+        "seed_even_times": [
+          2,
+          12
+        ]
+      }
+    },
+    {
+      "labels_00_01_10_11": [
+        0,
+        0,
+        1,
+        2
+      ],
+      "class_count": 3,
+      "collision": {
+        "projected_input": [
+          0,
+          0,
+          0
+        ],
+        "input_words": [
+          "000001",
+          "000100"
+        ],
+        "projected_outputs": [
+          0,
+          1
+        ],
+        "seed_even_times": [
+          86,
+          172
+        ]
+      },
+      "earliest_seed_collision": {
+        "projected_input": [
+          0,
+          0,
+          2
+        ],
+        "input_words": [
+          "010111",
+          "000011"
+        ],
+        "projected_outputs": [
+          0,
+          2
+        ],
+        "seed_even_times": [
+          10,
+          20
+        ]
+      }
+    },
+    {
+      "labels_00_01_10_11": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "class_count": 2,
+      "collision": {
+        "projected_input": [
+          0,
+          0,
+          1
+        ],
+        "input_words": [
+          "000001",
+          "001001"
+        ],
+        "projected_outputs": [
+          1,
+          0
+        ],
+        "seed_even_times": [
+          86,
+          34
+        ]
+      },
+      "earliest_seed_collision": {
+        "projected_input": [
+          0,
+          0,
+          0
+        ],
+        "input_words": [
+          "001000",
+          "001110"
+        ],
+        "projected_outputs": [
+          0,
+          1
+        ],
+        "seed_even_times": [
+          0,
+          8
+        ]
+      }
+    },
+    {
+      "labels_00_01_10_11": [
+        0,
+        1,
+        0,
+        1
+      ],
+      "class_count": 2,
+      "collision": {
+        "projected_input": [
+          0,
+          0,
+          0
+        ],
+        "input_words": [
+          "000000",
+          "000010"
+        ],
+        "projected_outputs": [
+          0,
+          1
+        ],
+        "seed_even_times": [
+          104,
+          278
+        ]
+      },
+      "earliest_seed_collision": {
+        "projected_input": [
+          0,
+          1,
+          0
+        ],
+        "input_words": [
+          "001110",
+          "100110"
+        ],
+        "projected_outputs": [
+          1,
+          0
+        ],
+        "seed_even_times": [
+          8,
+          12
+        ]
+      }
+    },
+    {
+      "labels_00_01_10_11": [
+        0,
+        1,
+        0,
+        2
+      ],
+      "class_count": 3,
+      "collision": {
+        "projected_input": [
+          0,
+          0,
+          0
+        ],
+        "input_words": [
+          "000000",
+          "000010"
+        ],
+        "projected_outputs": [
+          0,
+          2
+        ],
+        "seed_even_times": [
+          104,
+          278
+        ]
+      },
+      "earliest_seed_collision": {
+        "projected_input": [
+          2,
+          0,
+          0
+        ],
+        "input_words": [
+          "110010",
+          "111010"
+        ],
+        "projected_outputs": [
+          0,
+          1
+        ],
+        "seed_even_times": [
+          2,
+          16
+        ]
+      }
+    },
+    {
+      "labels_00_01_10_11": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "class_count": 2,
+      "collision": {
+        "projected_input": [
+          0,
+          0,
+          1
+        ],
+        "input_words": [
+          "000001",
+          "000010"
+        ],
+        "projected_outputs": [
+          1,
+          0
+        ],
+        "seed_even_times": [
+          86,
+          278
+        ]
+      },
+      "earliest_seed_collision": {
+        "projected_input": [
+          0,
+          1,
+          1
+        ],
+        "input_words": [
+          "111010",
+          "111001"
+        ],
+        "projected_outputs": [
+          1,
+          0
+        ],
+        "seed_even_times": [
+          16,
+          26
+        ]
+      }
+    },
+    {
+      "labels_00_01_10_11": [
+        0,
+        1,
+        1,
+        1
+      ],
+      "class_count": 2,
+      "collision": {
+        "projected_input": [
+          0,
+          1,
+          0
+        ],
+        "input_words": [
+          "000100",
+          "001000"
+        ],
+        "projected_outputs": [
+          1,
+          0
+        ],
+        "seed_even_times": [
+          172,
+          0
+        ]
+      },
+      "earliest_seed_collision": {
+        "projected_input": [
+          1,
+          1,
+          1
+        ],
+        "input_words": [
+          "010111",
+          "100110"
+        ],
+        "projected_outputs": [
+          1,
+          0
+        ],
+        "seed_even_times": [
+          10,
+          12
+        ]
+      }
+    },
+    {
+      "labels_00_01_10_11": [
+        0,
+        1,
+        1,
+        2
+      ],
+      "class_count": 3,
+      "collision": {
+        "projected_input": [
+          0,
+          0,
+          1
+        ],
+        "input_words": [
+          "000001",
+          "000010"
+        ],
+        "projected_outputs": [
+          1,
+          2
+        ],
+        "seed_even_times": [
+          86,
+          278
+        ]
+      },
+      "earliest_seed_collision": {
+        "projected_input": [
+          2,
+          1,
+          1
+        ],
+        "input_words": [
+          "111010",
+          "111001"
+        ],
+        "projected_outputs": [
+          1,
+          2
+        ],
+        "seed_even_times": [
+          16,
+          26
+        ]
+      }
+    },
+    {
+      "labels_00_01_10_11": [
+        0,
+        1,
+        2,
+        0
+      ],
+      "class_count": 3,
+      "collision": {
+        "projected_input": [
+          0,
+          0,
+          2
+        ],
+        "input_words": [
+          "000010",
+          "001110"
+        ],
+        "projected_outputs": [
+          0,
+          1
+        ],
+        "seed_even_times": [
+          278,
+          8
+        ]
+      },
+      "earliest_seed_collision": {
+        "projected_input": [
+          0,
+          0,
+          2
+        ],
+        "input_words": [
+          "110010",
+          "001110"
+        ],
+        "projected_outputs": [
+          2,
+          1
+        ],
+        "seed_even_times": [
+          2,
+          8
+        ]
+      }
+    },
+    {
+      "labels_00_01_10_11": [
+        0,
+        1,
+        2,
+        1
+      ],
+      "class_count": 3,
+      "collision": {
+        "projected_input": [
+          0,
+          1,
+          0
+        ],
+        "input_words": [
+          "000100",
+          "001100"
+        ],
+        "projected_outputs": [
+          2,
+          0
+        ],
+        "seed_even_times": [
+          172,
+          226
+        ]
+      },
+      "earliest_seed_collision": {
+        "projected_input": [
+          1,
+          1,
+          1
+        ],
+        "input_words": [
+          "010111",
+          "011111"
+        ],
+        "projected_outputs": [
+          1,
+          2
+        ],
+        "seed_even_times": [
+          10,
+          24
+        ]
+      }
+    },
+    {
+      "labels_00_01_10_11": [
+        0,
+        1,
+        2,
+        2
+      ],
+      "class_count": 3,
+      "collision": {
+        "projected_input": [
+          0,
+          2,
+          1
+        ],
+        "input_words": [
+          "001001",
+          "001101"
+        ],
+        "projected_outputs": [
+          0,
+          1
+        ],
+        "seed_even_times": [
+          34,
+          302
+        ]
+      },
+      "earliest_seed_collision": {
+        "projected_input": [
+          2,
+          2,
+          2
+        ],
+        "input_words": [
+          "111010",
+          "101010"
+        ],
+        "projected_outputs": [
+          1,
+          2
+        ],
+        "seed_even_times": [
+          16,
+          64
+        ]
+      }
+    },
+    {
+      "labels_00_01_10_11": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "class_count": 4,
+      "collision": null,
+      "earliest_seed_collision": null
+    }
+  ],
+  "linear_rule_controls": {
+    "90": {
+      "closing_partitions": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          2,
+          3
+        ]
+      ],
+      "nonconstant_binary_factors": [
+        "first bit",
+        "second bit",
+        "pair XOR"
+      ],
+      "induced_binary_rule": 90
+    },
+    "150": {
+      "closing_partitions": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          2,
+          3
+        ]
+      ],
+      "nonconstant_binary_factors": [
+        "first bit",
+        "second bit",
+        "pair XOR"
+      ],
+      "induced_binary_rule": 150
+    }
+  },
+  "word_first_occurrences": {
+    "000000": 104,
+    "000001": 86,
+    "000010": 278,
+    "000011": 20,
+    "000100": 172,
+    "000101": 46,
+    "000110": 32,
+    "000111": 54,
+    "001000": 0,
+    "001001": 34,
+    "001010": 66,
+    "001011": 74,
+    "001100": 226,
+    "001101": 302,
+    "001110": 8,
+    "001111": 240,
+    "010000": 36,
+    "010001": 80,
+    "010010": 478,
+    "010011": 466,
+    "010100": 404,
+    "010101": 120,
+    "010110": 44,
+    "010111": 10,
+    "011000": 176,
+    "011001": 48,
+    "011010": 108,
+    "011011": 56,
+    "011100": 132,
+    "011101": 136,
+    "011110": 94,
+    "011111": 24,
+    "100000": 390,
+    "100001": 6,
+    "100010": 68,
+    "100011": 76,
+    "100100": 50,
+    "100101": 38,
+    "100110": 12,
+    "100111": 358,
+    "101000": 182,
+    "101001": 174,
+    "101010": 64,
+    "101011": 252,
+    "101100": 28,
+    "101101": 22,
+    "101110": 134,
+    "101111": 130,
+    "110000": 566,
+    "110001": 14,
+    "110010": 2,
+    "110011": 326,
+    "110100": 70,
+    "110101": 122,
+    "110110": 234,
+    "110111": 314,
+    "111000": 260,
+    "111001": 26,
+    "111010": 16,
+    "111011": 138,
+    "111100": 116,
+    "111101": 124,
+    "111110": 324,
+    "111111": 210
+  },
+  "scope": {
+    "universal": "No proper nonconstant projection of spatial pairs determines its own next projected field under two Rule30 steps, even by a nonlocal deterministic map: zero-extend each collision pair.",
+    "seed": "No time-homogeneous radius-one evolution for any such projected pair field is valid from the start on the lone-seed orbit: both central collision words occur at even seed times.",
+    "not_proved": "This does not exclude eventual closure after an unknown cutoff, larger blocks, larger neighborhoods restricted to the seed, scale-dependent states, inequalities without exact closure, or sublinear center discrepancy."
+  }
+}

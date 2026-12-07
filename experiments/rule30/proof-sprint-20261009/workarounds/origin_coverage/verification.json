@@ -1,0 +1,151 @@
+{
+  "verified": true,
+  "method": "independent scalar truth table and shrinking exact cones",
+  "local_transitions": 32768,
+  "rank_counterexamples": [
+    {
+      "relay": "A",
+      "tail": 7,
+      "combined_rows": [
+        898,
+        1223,
+        3945,
+        4398,
+        15330
+      ],
+      "tail_rows": [
+        7,
+        9,
+        31,
+        32,
+        113
+      ],
+      "corrected_tail": 119
+    },
+    {
+      "relay": "B",
+      "tail": 0,
+      "combined_rows": [
+        63,
+        65,
+        227,
+        308,
+        983
+      ],
+      "tail_rows": [
+        0,
+        0,
+        0,
+        1,
+        2
+      ],
+      "corrected_tail": 7
+    }
+  ],
+  "finite_bridge_cases": [
+    {
+      "onset": 6,
+      "capture_block": 8,
+      "upper": 84,
+      "first_actual_mismatch": 12,
+      "full_origin_rows": 7
+    },
+    {
+      "onset": 20,
+      "capture_block": 59,
+      "upper": 520,
+      "first_actual_mismatch": 24,
+      "full_origin_rows": 21
+    }
+  ],
+  "legal_return_controls": [
+    {
+      "finite_seed": "94",
+      "blocks": 3,
+      "changes": [
+        1,
+        3
+      ],
+      "scope": "Finite seed, not asserted actual origin"
+    },
+    {
+      "finite_seed": "4681631423956387762265986",
+      "blocks": 209,
+      "changes": [
+        16,
+        25,
+        26,
+        32,
+        36,
+        38,
+        45,
+        47,
+        54,
+        56,
+        63,
+        65,
+        72,
+        74,
+        81,
+        83,
+        101,
+        103,
+        110,
+        112,
+        126,
+        128,
+        137,
+        139,
+        146,
+        148,
+        153,
+        155,
+        164,
+        166,
+        171,
+        184,
+        185,
+        196,
+        197,
+        208
+      ],
+      "scope": "Finite seed, not asserted actual origin"
+    }
+  ],
+  "restricted_pin_check": {
+    "seven_column_identity_assignments": 8,
+    "depth_14_truth_assignments": 32,
+    "legal_right_seed": 94,
+    "legal_e_prefix": [
+      0,
+      1,
+      1,
+      0,
+      0
+    ],
+    "finite_full_initial_integer": "197148444",
+    "full_rows_replayed": 21,
+    "center_matches_through": 20,
+    "scope": "Finite nonsingleton row; no infinite compatibility assertion"
+  },
+  "negative_controls_rejected": 7,
+  "unbounded_claims": [
+    "radius-four full-tail rewrite",
+    "finite exclusion horizon conditional on a response certificate"
+  ],
+  "open": "0011 coverage for every origin-compatible singleton history; no period-four class closed",
+  "source_sha256": {
+    "experiments/rule30/safe-invariant-multi/caps.json": "90313885ec5ddcf4513dce996fce93c655e06b7343e62cdb348c6ace1a30d38b",
+    "experiments/rule30/proof-sprint-20261009/workarounds/origin_coverage/relay_rewrite.py": "90677210da52c056f0c3a357190dfc31e80cba1290571170d68b43ef92c2cf1f",
+    "experiments/rule30/proof-sprint-20261009/workarounds/origin_coverage/finite_bridge.py": "422ac5b0ac3f56993c4cb73c4d13f3ae662a6667055fb54a727b3882d9397b34",
+    "experiments/rule30/proof-sprint-20261009/workarounds/origin_coverage/left_completion.py": "2b86522b1fb6dbaa936193fbc57b802d1652be4c458e47e9adadff7ddbe60341",
+    "experiments/rule30/proof-sprint-20261009/workarounds/origin_coverage/verify_coverage.py": "6fb4889892f3867c25a92ea2fb64da60b2b8d3c1ba9a11378571f1c926fec599",
+    "experiments/rule30/proof-sprint-20261009/workarounds/origin_coverage/RESULTS.md": "b7a18119f9ab229c879fe9d73f1e4848c7946d22dc5f25f2124a008f0880492b",
+    "experiments/rule30/proof-sprint-20261009/workarounds/origin_coverage/PREREGISTRATION.md": "d55e80c7a5ea291df9961a79874ffc9931d96c4a94d643f441b8861a85a2f659"
+  },
+  "artifact_sha256": {
+    "relay_rewrite.json": "761e2f425cd3bf30101996b7ce3eca46f507189cb66f0778b43510c3b6a7eb08",
+    "finite_bridge.json": "3bf0e522bc9d4ae459d518f594a20e18e897489c0cffb7b795dfea0ff4a98b24",
+    "left_completion.json": "2ead7ba2975da5524891ec38953bc9c575207c3ef59c2aa0c65d820c618292e4"
+  }
+}

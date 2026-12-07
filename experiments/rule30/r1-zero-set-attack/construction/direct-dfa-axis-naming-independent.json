@@ -1,0 +1,56 @@
+{
+  "evidence": "C exhaustive full-table and permutation checks; U naming equivalence",
+  "full_table_regressions": [
+    {
+      "states": 1,
+      "full_padded_four_symbol_tables": 1,
+      "SAT_size_selector_queries": 1,
+      "canonical_tables_accepted_by_reachable_size": {
+        "1": 1
+      },
+      "all_tables_have_a_valid_renaming": 1,
+      "renamed_transition_conjugacy_entries": 4,
+      "selector_unique_on_every_accepted_table": true,
+      "no_constraint_on_odd_symbol_transitions": true
+    },
+    {
+      "states": 2,
+      "full_padded_four_symbol_tables": 128,
+      "SAT_size_selector_queries": 256,
+      "canonical_tables_accepted_by_reachable_size": {
+        "1": 64,
+        "2": 64
+      },
+      "all_tables_have_a_valid_renaming": 128,
+      "renamed_transition_conjugacy_entries": 1024,
+      "selector_unique_on_every_accepted_table": true,
+      "no_constraint_on_odd_symbol_transitions": true
+    },
+    {
+      "states": 3,
+      "full_padded_four_symbol_tables": 177147,
+      "SAT_size_selector_queries": 531441,
+      "canonical_tables_accepted_by_reachable_size": {
+        "1": 59049,
+        "2": 26244,
+        "3": 32805
+      },
+      "all_tables_have_a_valid_renaming": 177147,
+      "renamed_transition_conjugacy_entries": 2834352,
+      "selector_unique_on_every_accepted_table": true,
+      "no_constraint_on_odd_symbol_transitions": true
+    }
+  ],
+  "Rule90": {
+    "axis_first_permutation": [
+      0,
+      2,
+      3,
+      1,
+      4
+    ],
+    "selected_axis_size": 3,
+    "exact_gate_closure": true,
+    "coordinate_equalities": 4096
+  }
+}

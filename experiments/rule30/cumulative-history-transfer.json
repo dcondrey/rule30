@@ -1,0 +1,247 @@
+{
+  "schema": "rule30.cumulative-history-transfer.v1",
+  "complete": true,
+  "scope": {
+    "all_original_lengths": true,
+    "max_tape_length": 9,
+    "proved_squared_bound": "|C_r(alpha)|^2 * 8^D <= 2^(4r-2)",
+    "proved_repeat_factor": "(2^24/24561)^(1/6)",
+    "repeat_factor_sharp_for_scope": true,
+    "unrestricted_counting_candidate_proved": false,
+    "unrestricted_mortality_proved": false,
+    "seed_reachability_claimed": false
+  },
+  "by_tape_length": [
+    {
+      "tape_length": 1,
+      "column_states": 8,
+      "inverse_edges_checked": 32,
+      "signature_count": 2,
+      "membership_controls": 170,
+      "finite_length_tape_checks": 2,
+      "tail_cutoff": 1,
+      "maximum_column_count_at_cutoff": "1",
+      "normalized_column_ceiling": "1",
+      "tail_four_power_bound_for_all_larger_lengths": true,
+      "largest_one_power_ratio_in_finite_prefix": "1/2",
+      "finite_prefix_maximizer": {
+        "initial_length": 1,
+        "tape": "1",
+        "ancestors": 1,
+        "repeats": 0
+      },
+      "three_power_failures_all_initial_lengths": []
+    },
+    {
+      "tape_length": 2,
+      "column_states": 32,
+      "inverse_edges_checked": 128,
+      "signature_count": 4,
+      "membership_controls": 170,
+      "finite_length_tape_checks": 16,
+      "tail_cutoff": 4,
+      "maximum_column_count_at_cutoff": "14",
+      "normalized_column_ceiling": "7/32",
+      "tail_four_power_bound_for_all_larger_lengths": true,
+      "largest_one_power_ratio_in_finite_prefix": "1/2",
+      "finite_prefix_maximizer": {
+        "initial_length": 1,
+        "tape": "10",
+        "ancestors": 1,
+        "repeats": 0
+      },
+      "three_power_failures_all_initial_lengths": []
+    },
+    {
+      "tape_length": 3,
+      "column_states": 128,
+      "inverse_edges_checked": 512,
+      "signature_count": 8,
+      "membership_controls": 170,
+      "finite_length_tape_checks": 64,
+      "tail_cutoff": 8,
+      "maximum_column_count_at_cutoff": "894",
+      "normalized_column_ceiling": "447/8192",
+      "tail_four_power_bound_for_all_larger_lengths": true,
+      "largest_one_power_ratio_in_finite_prefix": "3/16",
+      "finite_prefix_maximizer": {
+        "initial_length": 4,
+        "tape": "110",
+        "ancestors": 12,
+        "repeats": 1
+      },
+      "three_power_failures_all_initial_lengths": []
+    },
+    {
+      "tape_length": 4,
+      "column_states": 512,
+      "inverse_edges_checked": 2048,
+      "signature_count": 16,
+      "membership_controls": 170,
+      "finite_length_tape_checks": 176,
+      "tail_cutoff": 11,
+      "maximum_column_count_at_cutoff": "15552",
+      "normalized_column_ceiling": "243/16384",
+      "tail_four_power_bound_for_all_larger_lengths": true,
+      "largest_one_power_ratio_in_finite_prefix": "75/1024",
+      "finite_prefix_maximizer": {
+        "initial_length": 8,
+        "tape": "1000",
+        "ancestors": 600,
+        "repeats": 2
+      },
+      "three_power_failures_all_initial_lengths": []
+    },
+    {
+      "tape_length": 5,
+      "column_states": 2048,
+      "inverse_edges_checked": 8192,
+      "signature_count": 32,
+      "membership_controls": 170,
+      "finite_length_tape_checks": 544,
+      "tail_cutoff": 17,
+      "maximum_column_count_at_cutoff": "15069852",
+      "normalized_column_ceiling": "3767463/1073741824",
+      "tail_four_power_bound_for_all_larger_lengths": true,
+      "largest_one_power_ratio_in_finite_prefix": "9/128",
+      "finite_prefix_maximizer": {
+        "initial_length": 6,
+        "tape": "10111",
+        "ancestors": 36,
+        "repeats": 2
+      },
+      "three_power_failures_all_initial_lengths": []
+    },
+    {
+      "tape_length": 6,
+      "column_states": 8192,
+      "inverse_edges_checked": 32768,
+      "signature_count": 64,
+      "membership_controls": 170,
+      "finite_length_tape_checks": 1408,
+      "tail_cutoff": 22,
+      "maximum_column_count_at_cutoff": "3565861476",
+      "normalized_column_ceiling": "891465369/1099511627776",
+      "tail_four_power_bound_for_all_larger_lengths": true,
+      "largest_one_power_ratio_in_finite_prefix": "27/256",
+      "finite_prefix_maximizer": {
+        "initial_length": 7,
+        "tape": "011100",
+        "ancestors": 108,
+        "repeats": 3
+      },
+      "three_power_failures_all_initial_lengths": []
+    },
+    {
+      "tape_length": 7,
+      "column_states": 32768,
+      "inverse_edges_checked": 131072,
+      "signature_count": 128,
+      "membership_controls": 170,
+      "finite_length_tape_checks": 3456,
+      "tail_cutoff": 27,
+      "maximum_column_count_at_cutoff": "1014977780496",
+      "normalized_column_ceiling": "63436111281/281474976710656",
+      "tail_four_power_bound_for_all_larger_lengths": true,
+      "largest_one_power_ratio_in_finite_prefix": "9/64",
+      "finite_prefix_maximizer": {
+        "initial_length": 6,
+        "tape": "1011100",
+        "ancestors": 36,
+        "repeats": 3
+      },
+      "three_power_failures_all_initial_lengths": []
+    },
+    {
+      "tape_length": 8,
+      "column_states": 131072,
+      "inverse_edges_checked": 524288,
+      "signature_count": 256,
+      "membership_controls": 170,
+      "finite_length_tape_checks": 8192,
+      "tail_cutoff": 32,
+      "maximum_column_count_at_cutoff": "245749630470822",
+      "normalized_column_ceiling": "122874815235411/2305843009213693952",
+      "tail_four_power_bound_for_all_larger_lengths": true,
+      "largest_one_power_ratio_in_finite_prefix": "24561/262144",
+      "finite_prefix_maximizer": {
+        "initial_length": 14,
+        "tape": "00001111",
+        "ancestors": 196488,
+        "repeats": 6
+      },
+      "three_power_failures_all_initial_lengths": [
+        {
+          "initial_length": 14,
+          "tape": "00001111",
+          "ancestors": 196488,
+          "repeats": 6,
+          "weighted_ratio": "17904969/16777216"
+        },
+        {
+          "initial_length": 15,
+          "tape": "11110000",
+          "ancestors": 751824,
+          "repeats": 6,
+          "weighted_ratio": "34254981/33554432"
+        }
+      ]
+    },
+    {
+      "tape_length": 9,
+      "column_states": 524288,
+      "inverse_edges_checked": 2097152,
+      "signature_count": 512,
+      "membership_controls": 170,
+      "finite_length_tape_checks": 18944,
+      "tail_cutoff": 37,
+      "maximum_column_count_at_cutoff": "65690613218052414",
+      "normalized_column_ceiling": "32845306609026207/2361183241434822606848",
+      "tail_four_power_bound_for_all_larger_lengths": true,
+      "largest_one_power_ratio_in_finite_prefix": "27/256",
+      "finite_prefix_maximizer": {
+        "initial_length": 8,
+        "tape": "001101011",
+        "ancestors": 432,
+        "repeats": 3
+      },
+      "three_power_failures_all_initial_lengths": [
+        {
+          "initial_length": 14,
+          "tape": "000011110",
+          "ancestors": 196488,
+          "repeats": 6,
+          "weighted_ratio": "17904969/16777216"
+        }
+      ]
+    }
+  ],
+  "three_power_counterexample": {
+    "initial_length": 14,
+    "tape": "00001111",
+    "ancestors": 196488,
+    "repeats": 6,
+    "legal_original_frontiers": 134217728,
+    "three_power_weighted_count": 143239752,
+    "three_power_ratio": "17904969/16777216",
+    "one_power_ratio": "24561/262144",
+    "original_words_lexicographic_newline_sha256": "bc943be8087ba68c4bb94b503ee31ac0ac1506621f2d0a042c2ccecced31c02d",
+    "sample_original_words": [
+      "20100011110201",
+      "20100011110211",
+      "20100011110220",
+      "20100011110221",
+      "23331333312331"
+    ],
+    "oracle_original_starts_replayed": 196488,
+    "oracle_bit_plane_update_calls": 11,
+    "common_endpoint_after_prescribed_tape": "2132030322103030303032",
+    "common_full_successful_tape": "0000111101",
+    "all_die_on_following_update": true
+  },
+  "arithmetic": "integer only; NumPy object arrays for unbounded path counts",
+  "source_sha256": {
+    "cumulative_history_transfer.py": "63fbc2090b863a47feca1f8e995ea2d2e88ebfd0b4029434f8b8cf1199edb1c2",
+    "cert33.py": "fc723bdceb17641934264d158c49952d89400e207312a11d9ab4007e63e4637f"
+  }
+}

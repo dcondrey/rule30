@@ -1,0 +1,94 @@
+{
+ "status": "PASS",
+ "checks": {
+  "a": {
+   "pass": true,
+   "detail": {
+    "s_max": 36,
+    "recomputed_residues_to_s": 18,
+    "min_slack_s_ge_2": 1,
+    "alpha_s_max": 41
+   }
+  },
+  "b": {
+   "pass": true,
+   "detail": {
+    "rules": [
+     30,
+     90,
+     150,
+     128,
+     160
+    ],
+    "n_range": [
+     2,
+     12
+    ],
+    "width": {
+     "128": 4,
+     "150": 4,
+     "160": 3,
+     "30": 4,
+     "90": 3
+    }
+   }
+  },
+  "c": {
+   "pass": true,
+   "detail": {
+    "recomputed_n": 1070,
+    "groupings_recomputed": [
+     "row_t",
+     "x",
+     "abs_x",
+     "dp_low_j4",
+     "dp_high_j2"
+    ],
+    "groupings_meeting_criterion": [],
+    "most_negative_z_bernoulli_preregistered": [
+     -2.4720380218191247,
+     "xblock_j1",
+     1070
+    ],
+    "most_negative_z_r30_posthoc": [
+     -4.077022964388705,
+     "dp_high_j1",
+     4045
+    ]
+   }
+  }
+ },
+ "corrupted_controls": {
+  "a_residue_digit_zeroed": {
+   "failed_as_required": true,
+   "reason": "residue mismatch at s=12"
+  },
+  "b_width_claim_3": {
+   "failed_as_required": true,
+   "reason": "rule 30: claimed width differs"
+  },
+  "c_odd_count_plus_2": {
+   "failed_as_required": true,
+   "reason": "odd count mismatch x"
+  }
+ },
+ "sha256": {
+  "RESULTS.md": "8823aa519c4e185adf00d79a6059fee25e78f983f08911e8f5f6363b5745dd28",
+  "SCOPE.md": "58dd64ea796cede8ced35e2b849bb4e92e41a4a0afe1ed3cefb1e34af48f52f2",
+  "a_kstep.c": "20d4a4bcdd5a9e02f69aeb9a1a4846de496d63eb7b0bc19970994567fc97185e",
+  "a_crosscheck.py": "e8f5daf41abe6defaa3737db28d4e05e8dc5c39942735987776fd20856689eca",
+  "a_crosscheck.json": "35751e7fa0816ea8aeb65ba3f60f2f5428a2f38c903ece9162bbb333caf9c158",
+  "a_analyze.py": "060c42351cadfdd13a3c38559ea2ce9e73daec20c0fbe574870c2edec97c92e4",
+  "a_kstep_D64_s37.jsonl": "1efc02b128a4b60928211dd93a1975bf301287d861a2c4da73205c6b0f02c77d",
+  "a_valuations.json": "1bcf25d9a74017c49674396ac53978f933cd7f81ae719417adf5fafe851cb9f3",
+  "b_width.py": "2b93bf5cbba97299e5e628beb4266b57ba3d2aedd621902c814fca4576f9254c",
+  "b_width.json": "85e991f072adadd6b6b8500e880f8f11c81b987c32c293f380a5ea1cd154721e",
+  "c_cancel.py": "f5307216b90aa1c222760b57f3367d06b420d51d14e09c753b27c9a0d7aa0fc0",
+  "c_cancel_n200.json": "993f867d0f3e2c668af0da9c8b43df5135ba4829744ed782e445da1a2dfd3ce7",
+  "c_cancel_n1070.json": "c0f4c5cc68cfebb78dadc2c3a96f26e24c42ff76d37188705e7ab78291a83192",
+  "c_cancel_n2475.json": "57515d9991d66e41a26176f4ed3612dc6b02d4902fbd01384862d12549d12ed1",
+  "c_cancel_n4045.json": "1d4b99ce1712fa8ff0ad38d5997d5c2c5969dc49c418ec3944ce3c07c7a9e4e5",
+  "c_cancel_n5725.json": "aa86fc2f37dd723318917bd9070d0e877bb4e1098c91ac35e6cdfaf98518c0f6",
+  "verify.py": "fc0f3617d9fc325354b021bdc3117268e55e63385c91f79283b8db3df9f1b019"
+ }
+}

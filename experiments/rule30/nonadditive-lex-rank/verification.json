@@ -1,0 +1,184 @@
+{
+ "date": "2026-09-29",
+ "checks": {
+  "rw_lp_only_stalls_no_exact_witness": [
+   {
+    "n": 14,
+    "c": 2,
+    "K": 8,
+    "arm": "arm4",
+    "conv": "A",
+    "residual": 2292
+   },
+   {
+    "n": 14,
+    "c": 2,
+    "K": 8,
+    "arm": "arm4",
+    "conv": "B",
+    "residual": 2292
+   },
+   {
+    "n": 14,
+    "c": 2,
+    "K": 40,
+    "arm": "arm4",
+    "conv": "A",
+    "residual": 2310
+   },
+   {
+    "n": 14,
+    "c": 3,
+    "K": 8,
+    "arm": "arm4",
+    "conv": "A",
+    "residual": 2306
+   },
+   {
+    "n": 14,
+    "c": 3,
+    "K": 40,
+    "arm": "arm4",
+    "conv": "A",
+    "residual": 2321
+   }
+  ],
+  "rw_residual_witnesses": {
+   "ok": true,
+   "count": 74
+  },
+  "rw_success_chains": {
+   "ok": true,
+   "count": 11
+  },
+  "rw_convB_stage_count_vs_longest_run": [
+   {
+    "n": 10,
+    "c": 2,
+    "K": 40,
+    "arm": "arm4",
+    "conv": "B",
+    "stages": 5,
+    "longest_run": 5
+   },
+   {
+    "n": 10,
+    "c": 3,
+    "K": 40,
+    "arm": "arm4",
+    "conv": "B",
+    "stages": 7,
+    "longest_run": 7
+   },
+   {
+    "n": 11,
+    "c": 2,
+    "K": 40,
+    "arm": "arm4",
+    "conv": "B",
+    "stages": 6,
+    "longest_run": 6
+   },
+   {
+    "n": 11,
+    "c": 3,
+    "K": 40,
+    "arm": "arm4",
+    "conv": "B",
+    "stages": 7,
+    "longest_run": 7
+   },
+   {
+    "n": 12,
+    "c": 2,
+    "K": 40,
+    "arm": "arm4",
+    "conv": "B",
+    "stages": 9,
+    "longest_run": 9
+   },
+   {
+    "n": 12,
+    "c": 3,
+    "K": 40,
+    "arm": "arm4",
+    "conv": "B",
+    "stages": 8,
+    "longest_run": 8
+   },
+   {
+    "n": 13,
+    "c": 2,
+    "K": 40,
+    "arm": "arm4",
+    "conv": "B",
+    "stages": 7,
+    "longest_run": 7
+   },
+   {
+    "n": 13,
+    "c": 3,
+    "K": 40,
+    "arm": "arm4",
+    "conv": "B",
+    "stages": 9,
+    "longest_run": 9
+   },
+   {
+    "n": 14,
+    "c": 2,
+    "K": 40,
+    "arm": "arm4",
+    "conv": "B",
+    "stages": 10,
+    "longest_run": 10
+   },
+   {
+    "n": 14,
+    "c": 3,
+    "K": 40,
+    "arm": "arm4",
+    "conv": "B",
+    "stages": 8,
+    "longest_run": 8
+   }
+  ],
+  "rw_convB_stage_count_equals_longest_run": true,
+  "oboc": {
+   "ok": true
+  },
+  "queue_residual_witnesses": {
+   "ok": true,
+   "count": 6
+  },
+  "m2_stall_certificates": {
+   "0A": true,
+   "0B": true,
+   "1A": true,
+   "1B": true
+  }
+ },
+ "controls": {
+  "rw_incremented_multiplier_fails": true,
+  "rw_corrupted_pair_fails": true,
+  "queue_incremented_multiplier_fails": true,
+  "m2_doubled_multiplier_fails": true
+ },
+ "status": "verified",
+ "sha256": {
+  "RESULTS.md": "364cd07229b44d7cf2262a8837cfbd65f2cd4854c79fed994ba2d8620f4f807e",
+  "SCOPE.md": "249ae87260f771ed1569b3b0397faa4fd35ed418d3aa61ab21f29c1af1d99ef7",
+  "rw-lex.json": "f2ac0528ee81817d99ada6278f9df07124b79898b496ac1202b8bc0a7e153710",
+  "rw-lex-13-14.json": "7b962caf5157e608e7ad2681a4387d4efa0e1866f8f99a714bdf6e8fb175c19d",
+  "oboc-lex.json": "8593dfa0735efa38cc5378e00444713cf5f489c57a944114f67dcf044ec9a4be",
+  "queue-lex.json": "13b7be312005a9c5f437d3236edb637fe1bbcc140ed755ee5bd00476d6ced3e9",
+  "m2-lex-reduction.json": "d48bdb6faeefdb43e52981ac86736a3e8f211855a25bc792f5690b8f70253fea",
+  "m2-lex.json": "7fdaa8bebf3f10cbec305bbde82fd6421ca300556b7d3a9c4938937bb9075ab6",
+  "rw_lex.py": "7c17f403fd26fe8727525b961f5215cf9089bcad08211c79d5846cd914755f8a",
+  "oboc_lex.py": "6c1862cf449f67a1db22cd84a45b4d2def5c3ca2a21e85f70f3a387af22d1566",
+  "queue_lex.py": "dc31b391654c0d73ce0df8d095279ef4d4747fad177c01dc9f2f21f482df7fb9",
+  "m2_lex.py": "25d37afebd7e789def36d6b9e4cc44dad20a837da26dc5318104b11cb831f3f7",
+  "m2_lex_check.py": "804878895834e38c64de937071bb5368fcfd21273656cea13aca6cd7323d0adc",
+  "verify.py": "712c051791a404c7695caeec2612e7f0d346eeb9aa0990060bd8d11110b4417b"
+ }
+}

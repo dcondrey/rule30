@@ -1,0 +1,59 @@
+A400898 missing proof attachment
+Date: 2026-10-18
+
+Upload a400898.txt as the supplementary proof file linked by the draft:
+  David L. Condrey, <a href="/A400898/a400898.txt">Proof that a(n) is odd for all n</a>
+
+The note is self-contained. It transcribes and expands the all-n
+self-similarity argument already retained in
+docs/rule30/early-reports/RESULTS-anf.md, section "C1 PROVED
+(self-similarity recursion)", catalog record r30-anf-c1-parity-theorem.
+The main parity argument uses no unproved degree assumption.
+Its key step is an exactly two-to-one triangular map on the free
+wedge variables, giving a(n)=a(n-1) modulo 2 for every n>=2.
+The attachment uses the supplied draft's notation and direct prose;
+repository provenance is kept here rather than in the upload file.
+
+Editorial revision: shortened from 870 to approximately 650 words,
+retaining the full parity proof and degree corollary. The following
+OEIS-hosted attachments were read for presentation examples on 2026-10-18:
+  Don Reble, Proof that the two definitions are the same (A026185):
+    https://oeis.org/A026185/a026185.txt
+  Bernard Schott, Proof that a(n)=n/2 if n is of the form 4k+2 (A204187):
+    https://oeis.org/A204187/a204187_1.txt
+  Max Alekseyev, Proof that A001000 and A071111 are essentially the same sequence:
+    https://oeis.org/A071111/a071111.txt
+  Sela Fried, Proof of a conjecture stated in A105752:
+    https://oeis.org/A105752/a105752_1.pdf
+Their presentation varies; OEIS does not impose one proof-note template.
+The attachment follows their direct definition/theorem/proof structure,
+with a sequence-specific title, author/date, displayed formulas and QED.
+Plain-text congruences use ==. These files are style examples, not
+sources for the mathematical argument, so are not cited in the proof.
+
+The draft's degree comment needs a small-index correction. Replace it by:
+  a(n) is odd for all n >= 1 (proved; see the linked note).
+  The algebraic degree of x(n,0), as a Boolean function of
+  x(0,-n), ..., x(0,n), is exactly 2n-1 for n >= 2; for n=1
+  it is 2. Nothing follows for the single-seed middle column A051023,
+  which is one value of that function.
+
+The note includes a separate proof of this degree consequence.
+The phrase "the largest value left-permutivity allows" was removed:
+left-permutivity by itself permits degree 2n; the sharper bound in
+the note also uses the particular Rule 30 update and its iterates.
+
+Reproduce the attachment checks from the repository root:
+  PYTHONDONTWRITEBYTECODE=1 uv run --offline --no-project python experiments/rule30/oeis-a400898/verify.py
+
+verification.json records pointwise wedge/recursion/fiber checks to n=10,
+independent agreement with the submitted Python program to n=7, and
+unrestricted ANF checks to n=6, including the n=1 exception and the
+explicit f_2 expansion. All 32 submitted terms are also compared to
+the retained wedge-bitsliced.json; these comparisons do not recompute
+the larger terms. The all-n theorem is the mathematical proof in
+the attachment, not an extrapolation from those finite checks.
+
+The public OEIS entry and attachment could not be read through the
+web tool in this review. The supplied draft text is the definition
+used here. No OEIS upload, comment, or submission was performed.

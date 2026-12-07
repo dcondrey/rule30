@@ -1,0 +1,53 @@
+{
+ "date": "2026-10-02",
+ "status": "pass",
+ "ok": true,
+ "results_sha256": "87f9edfbd0d747992130731d207bee395a26c1e04077cae3fdec0ff4dac5c9c0",
+ "inputs": {
+  "census_0111.json": "9e1a485e5a78c26d8a9488ce2e948989351948cf16612c502c2cd6d2bd54ec5d",
+  "census_0111_parts.json": "d7f7b462c8f6d9e07798b9595db105471cfa3500ba52c984c9fdfe0e74d12b1e",
+  "min_width_deep.log": "d0e34d7400685e07c645db9e033087006a680a6bfd9f521a41265914c56a78f0",
+  "translate_0111.json": "36654936b46866b7b534eed16cefa327b8fc078ccd81af5b4c5d93b670084e0a",
+  "min_width_witness_0111.json": "63782ee4ab129d37ef40eade74c83f481a86404e320cd2744478f0cf5a4d138b"
+ },
+ "checks": [
+  {
+   "check": "narrow witnesses",
+   "ok": true,
+   "detail": "14 witnesses replayed, failures []"
+  },
+  {
+   "check": "census maxima",
+   "ok": true,
+   "detail": "14 widths: argmax onsets re-derived and random seeds bounded and settled, failures []"
+  },
+  {
+   "check": "no periodic orbit with a zero-time 1",
+   "ok": true,
+   "detail": "no orbit with a zero-time 1 for P in [4, 8, 12] by independent search, failures []"
+  },
+  {
+   "check": "translation",
+   "ok": true,
+   "detail": "translation points re-simulated, failures []"
+  }
+ ],
+ "controls": [
+  {
+   "control": "a witness credited four steps later",
+   "rejected": true,
+   "detail": "14 witnesses replayed, failures [(704, '00110010010111111001')]"
+  },
+  {
+   "control": "a census maximum lowered",
+   "rejected": true,
+   "detail": "3 widths: argmax onsets re-derived and random seeds bounded and settled, failures [(16, 'argmax', 520, 516)]"
+  },
+  {
+   "control": "a translation point altered",
+   "rejected": true,
+   "detail": "translation points re-simulated, failures [('1111', 0, 300, 288)]"
+  }
+ ],
+ "failures": []
+}

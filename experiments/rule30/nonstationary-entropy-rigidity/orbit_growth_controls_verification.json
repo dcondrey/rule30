@@ -1,0 +1,116 @@
+{
+  "status": "passed",
+  "scope": "Two exact controls and finite width=time calibrations; the all-width collision-energy premise is unproved.",
+  "conjugate_control": {
+    "point": 1,
+    "power": 2,
+    "localization_bits": 6,
+    "inverse_twice_mod64": 9,
+    "table": [
+      {
+        "intermediate": 8,
+        "output_mod64": 8
+      },
+      {
+        "intermediate": 9,
+        "output_mod64": 1
+      },
+      {
+        "intermediate": 10,
+        "output_mod64": 10
+      },
+      {
+        "intermediate": 11,
+        "output_mod64": 11
+      }
+    ],
+    "full_orbit": [
+      1,
+      8,
+      10,
+      11
+    ]
+  },
+  "inverse_branch_control": {
+    "updates": [
+      [
+        83,
+        222
+      ],
+      [
+        100,
+        222
+      ],
+      [
+        101,
+        221
+      ],
+      [
+        102,
+        221
+      ],
+      [
+        222,
+        401
+      ],
+      [
+        221,
+        401
+      ]
+    ],
+    "initial_width": 7,
+    "time": 2,
+    "refutes_diagonal_premise": false
+  },
+  "diagonal_calibration_only": [
+    {
+      "width_and_time": 1,
+      "image_size": 2,
+      "max_fiber": 1,
+      "collision_energy": 2
+    },
+    {
+      "width_and_time": 2,
+      "image_size": 4,
+      "max_fiber": 1,
+      "collision_energy": 4
+    },
+    {
+      "width_and_time": 3,
+      "image_size": 6,
+      "max_fiber": 3,
+      "collision_energy": 14
+    },
+    {
+      "width_and_time": 4,
+      "image_size": 11,
+      "max_fiber": 3,
+      "collision_energy": 28
+    },
+    {
+      "width_and_time": 5,
+      "image_size": 17,
+      "max_fiber": 7,
+      "collision_energy": 102
+    },
+    {
+      "width_and_time": 6,
+      "image_size": 28,
+      "max_fiber": 7,
+      "collision_energy": 224
+    }
+  ],
+  "negative_controls": {
+    "universal_fresh_high_pair_refuted": true,
+    "no_consecutive_inverse_splits_refuted": true,
+    "changed_numbered_rule_rejected": true
+  },
+  "source_hashes": {
+    "experiments/rule30/nonstationary-entropy-rigidity/RESULTS-ORBIT-GROWTH-CONTROLS.md": "06e65c49c3e21567b3fdb4fbf911466c9c1917234247bf8bff0891a5b9689a37",
+    "experiments/rule30/nonstationary-entropy-rigidity/RESULTS.md": "0d90d10c9e6c4a949d9b31807255892f652753de879af7d064ee66bdf1926245",
+    "experiments/rule30/tp3-image-rank/RESULTS-CORE-DUALITY.md": "151fd30002cf8449ca6e33afcbbffe03491c0ecd2e18510eab2fc1f24e3a86f6",
+    "experiments/rule30/tp3-image-rank/RESULTS-SIGNED-GEODESIC.md": "3c39bc809047289466252b2ce20140509a19b8d43c0c102dbd2b6a805090e8b8",
+    "docs/rule30/RESULTS-p3/RESULTS-p3-automaton-group-identification.md": "f8a59ba7ea64cdf59484b583c0433bcc83a49dc59765d4e9bcd58faa6c798248"
+  },
+  "checker_sha256": "5275aeb86926368f60dc2c77bf9e0939d472f375308552bb59bb2ee25908a318"
+}

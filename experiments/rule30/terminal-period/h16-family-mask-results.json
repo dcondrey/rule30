@@ -1,0 +1,71 @@
+{
+  "scope": "One core versus a graph-derived family; no new cone or necklace census",
+  "source_sha256": "4407297337d9f90735b7588d17a7a621cfe2f321be6de45cec12d96fd2a3036d",
+  "mask": "0?????0??1????????0???0??1??1????00",
+  "mask_evidence": "solver-checked selected core; see source certification status",
+  "family": "0000100001 (001)^(k+2)",
+  "bounded_checks": [
+    {
+      "k": 0,
+      "h": 16,
+      "mask_matches": [
+        {
+          "mask": "0?????0??1????????0???0??1??1????00",
+          "phase": 0
+        }
+      ]
+    },
+    {
+      "k": 1,
+      "h": 19,
+      "mask_matches": []
+    },
+    {
+      "k": 2,
+      "h": 22,
+      "mask_matches": []
+    },
+    {
+      "k": 3,
+      "h": 25,
+      "mask_matches": []
+    },
+    {
+      "k": 4,
+      "h": 28,
+      "mask_matches": []
+    },
+    {
+      "k": 5,
+      "h": 31,
+      "mask_matches": []
+    },
+    {
+      "k": 6,
+      "h": 34,
+      "mask_matches": []
+    },
+    {
+      "k": 7,
+      "h": 37,
+      "mask_matches": []
+    },
+    {
+      "k": 8,
+      "h": 40,
+      "mask_matches": []
+    },
+    {
+      "k": 9,
+      "h": 43,
+      "mask_matches": []
+    },
+    {
+      "k": 10,
+      "h": 46,
+      "mask_matches": []
+    }
+  ],
+  "all_k_conclusion": "The mask matches k=0 and misses every k>=1",
+  "uniform_reason": "For k>=10 the (001) background has length3(k+2)>=36, greater than the mask span35. A length35 window can meet at most one marked block P=0000100001. Windows meeting P depend only on their offset relative to P, and windows missing P are periodic001 windows. All these windows occur already at k=10, so their set is constant for k>=10. The checks k=1..10 therefore cover all k>=1."
+}

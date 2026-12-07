@@ -1,0 +1,54 @@
+{
+  "schema": "rule30.p3-itinerary-grammar-lower-bound.v1",
+  "claim": "z(h)/h for the real itinerary word A, vs periodic and i.i.d. random controls",
+  "rows": [
+    {
+      "n": 64,
+      "z_real": 29,
+      "z_periodic": 5,
+      "z_random": 30,
+      "z_real_over_n": 0.4531,
+      "z_periodic_over_n": 0.0781,
+      "z_random_over_n": 0.4688
+    },
+    {
+      "n": 128,
+      "z_real": 52,
+      "z_periodic": 5,
+      "z_random": 50,
+      "z_real_over_n": 0.4062,
+      "z_periodic_over_n": 0.0391,
+      "z_random_over_n": 0.3906
+    },
+    {
+      "n": 256,
+      "z_real": 85,
+      "z_periodic": 5,
+      "z_random": 90,
+      "z_real_over_n": 0.332,
+      "z_periodic_over_n": 0.0195,
+      "z_random_over_n": 0.3516
+    },
+    {
+      "n": 512,
+      "z_real": 145,
+      "z_periodic": 5,
+      "z_random": 145,
+      "z_real_over_n": 0.2832,
+      "z_periodic_over_n": 0.0098,
+      "z_random_over_n": 0.2832
+    },
+    {
+      "n": 1024,
+      "z_real": 253,
+      "z_periodic": 5,
+      "z_random": 256,
+      "z_real_over_n": 0.2471,
+      "z_periodic_over_n": 0.0049,
+      "z_random_over_n": 0.25
+    }
+  ],
+  "flat_or_growing_ratio": false,
+  "tracks_random_control": true,
+  "verdict": "KILL"
+}

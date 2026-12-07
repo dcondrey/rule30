@@ -1,0 +1,93 @@
+{
+  "status": "PASS",
+  "scope": "Finite checks of the all-n analytical proof; no finite check alone proves the theorem.",
+  "pointwise_wedge_and_recursion_checks": [
+    {
+      "n": 2,
+      "weight": 1,
+      "all_identities": true
+    },
+    {
+      "n": 3,
+      "weight": 5,
+      "all_identities": true
+    },
+    {
+      "n": 4,
+      "weight": 5,
+      "all_identities": true
+    },
+    {
+      "n": 5,
+      "weight": 15,
+      "all_identities": true
+    },
+    {
+      "n": 6,
+      "weight": 33,
+      "all_identities": true
+    },
+    {
+      "n": 7,
+      "weight": 65,
+      "all_identities": true
+    },
+    {
+      "n": 8,
+      "weight": 117,
+      "all_identities": true
+    },
+    {
+      "n": 9,
+      "weight": 253,
+      "all_identities": true
+    },
+    {
+      "n": 10,
+      "weight": 505,
+      "all_identities": true
+    }
+  ],
+  "draft_program_independent_match_n": [
+    1,
+    7
+  ],
+  "degree_checks": [
+    {
+      "n": 1,
+      "degree": 2
+    },
+    {
+      "n": 2,
+      "degree": 3
+    },
+    {
+      "n": 3,
+      "degree": 5
+    },
+    {
+      "n": 4,
+      "degree": 7
+    },
+    {
+      "n": 5,
+      "degree": 9
+    },
+    {
+      "n": 6,
+      "degree": 11
+    }
+  ],
+  "retained_data_match_n": [
+    1,
+    32
+  ],
+  "retained_data_recomputed_through_n": 10,
+  "submission_correction": "Degree is 2n-1 for n>=2; degree at n=1 is 2.",
+  "sha256": {
+    "experiments/rule30/oeis-a400898/a400898.txt": "62458bfccd175689800a30dfefa84de863f6342b5243b308bbd19cbc1239146e",
+    "experiments/rule30/oeis-a400898/verify.py": "bdc7d9ab74d06e34cdfb5314791c6147d75bc3109461624750b1228c0a2a562e",
+    "experiments/attack-series/anf/verify_c1_proof.py": "0f504099d61e14f135fe22a844c55f38f87a61b16b823ba795acccb1f76c31cc",
+    "experiments/attack-series/anf/wedge-bitsliced.json": "8ec620708fa2e7cedb145ad4955b7ae2202e33b83b6b42f83209e2eb4005bdd1"
+  }
+}

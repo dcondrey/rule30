@@ -1,0 +1,74 @@
+{
+  "status": "verified_exact_arithmetic",
+  "source": "experiments/rule30/local-manifold-coordinates/verify_encoding.py",
+  "source_sha256": "7ea662c922f9735268b6a205709ae9788e45ec8ac6561048beb616ada22d476d",
+  "pattern_witnesses": [
+    {
+      "rule": 30,
+      "source": [
+        0
+      ],
+      "result": [
+        -1,
+        0,
+        1
+      ],
+      "slope": "21/4"
+    },
+    {
+      "rule": 30,
+      "source": [
+        0,
+        1
+      ],
+      "result": [
+        -1,
+        0,
+        2
+      ],
+      "slope": "81/20"
+    },
+    {
+      "rule": 90,
+      "source": [
+        0
+      ],
+      "result": [
+        -1,
+        1
+      ],
+      "slope": "17/4"
+    },
+    {
+      "rule": 90,
+      "source": [
+        0,
+        2
+      ],
+      "result": [
+        -1,
+        3
+      ],
+      "slope": "257/68"
+    }
+  ],
+  "mixed_input": [
+    -3,
+    -1,
+    0,
+    4
+  ],
+  "mixed_encoding": [
+    "257/1024",
+    "17/64"
+  ],
+  "mixed_output_encoding": [
+    "277/4096",
+    "69/256"
+  ],
+  "prefix_bound_constants": {
+    "depth_zero": 2,
+    "positive_depth": 8
+  },
+  "scope": "Four defect patterns, one boundary-crossing update, and rational constants. No infinite-series, differentiability, finite-window, or prize theorem is inferred from sampling."
+}

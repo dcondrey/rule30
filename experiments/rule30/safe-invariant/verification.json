@@ -1,0 +1,290 @@
+{
+ "inputs": {
+  "safe_L20.npy": "6027661b729ed925eae73f0f12da73dac084c08cd1eb34780778217dd5bc22c2",
+  "combined_W16.json": "4108b8ca82b24020dbd97026e47ec600829360e922ab99aec77bf946fd124bc0",
+  "entry_W8.json": "05fcd4d647c96998143df7c559d6b8e660a6c122df966d01491785deb534ec12",
+  "entry_W12.json": "86c57cffe8a21f75a2f48df2b1eb236aaad4bf031c3b8b16d779c22cdcc82425",
+  "entry_W14.json": "f6068fdebc146609ae889f168fbec8bc05dd1e4165e7c48d751ff97744738f7a",
+  "entry_W16.json": "7f62eef97d42bc5debb9ecca8d37de0786e6edd829a501901bbdf62aaf273c2a",
+  "entry_W18.json": "fe516e183a29f55874af5e8418e3bece389f5f41c665264d9d5cc85c315aeb0b",
+  "entry28_W16.json": "549b1675dbcf87d0326d229610d813a13c121db00906860476df139a3e9db964",
+  "entry28_W18.json": "be7f40d03717d3972ec3bd03ee02bfa112fedf98a6687ec85ee06b877fc316a0"
+ },
+ "checks": {
+  "1_S20": {
+   "ok": true,
+   "members": 92271,
+   "transitions": 1476336,
+   "x1_violations": 0,
+   "exits": 0,
+   "table_mismatches": 0,
+   "first_failure": null,
+   "shape_dtype_count_ok": true,
+   "size": 92271,
+   "expected_transitions": 1476336,
+   "gfp_size": 92271,
+   "gfp_kill_rounds": 31,
+   "gfp_equal": true,
+   "nonmembers_x1_zero": 432017,
+   "nonmembers_with_exit_witness": 432017,
+   "all_nonmembers_have_exit": true,
+   "prefix_6_member": true,
+   "seconds": {
+    "table": 1.3,
+    "closure": 15.0,
+    "gfp": 3.6
+   },
+   "pass": true
+  },
+  "2_T28": {
+   "size": 44,
+   "distinct": 44,
+   "size_ok": true,
+   "x1_ok": true,
+   "x1_violations": [],
+   "transitions": 704,
+   "closed_in_T28": true,
+   "exits_T28": 0,
+   "closed_in_union": true,
+   "exits_union": [],
+   "overlap_with_liftS20": 0,
+   "pass": true
+  },
+  "3_union": {
+   "reduction": "After one block, cells 1..20 depend only on cells 1..24 (each update reads x_(j-1), x_j, x_(j+1)), all inside the 28-window; so the 20-prefix of G28(p, z) is G20(p mod 2^20, bits 20..23 of p), and lift(S20) is closed at window 28 exactly when S20 is closed at window 20 (check 1).",
+   "locality_samples": 25000,
+   "locality_failures": 0,
+   "T28_images_in_union": true,
+   "T28_images_in_T28": true,
+   "T28_overlap_with_liftS20": 0,
+   "pass": true
+  },
+  "4_seeds_W12_pure_list": {
+   "seeds": 4096,
+   "uncertified": [],
+   "all_certified": true,
+   "latest_certification": 408,
+   "certified_first_via_T28": [
+    2354
+   ],
+   "S20_stats_W8": {
+    "W": 8,
+    "T": 3000,
+    "seeds": 256,
+    "never_entered": 0,
+    "latest_entry": 292,
+    "argmax": 15,
+    "never_list": []
+   },
+   "S20_stats_W8_match": true,
+   "S20_stats_W12": {
+    "W": 12,
+    "T": 3000,
+    "seeds": 4096,
+    "never_entered": 1,
+    "latest_entry": 408,
+    "argmax": 2125,
+    "never_list": [
+     2354
+    ]
+   },
+   "S20_stats_W12_match": true,
+   "seed_2354": {
+    "seed": 2354,
+    "first_certified": 12,
+    "via": "T28",
+    "first_S20": null
+   },
+   "seed_2125": {
+    "seed": 2125,
+    "first_certified": 408,
+    "via": "S20",
+    "first_S20": 408
+   },
+   "seconds": 3.0,
+   "pass": true
+  },
+  "4b_seeds_W18_sliced": {
+   "seeds": 262144,
+   "pure_list_agrees_on_W12": true,
+   "S20_stats": {
+    "14": {
+     "W": 14,
+     "T": 3000,
+     "seeds": 16384,
+     "never_entered": 11,
+     "latest_entry": 464,
+     "argmax": 9042,
+     "never_list": [
+      2354,
+      6450,
+      7676,
+      8031,
+      8665,
+      10546,
+      11772,
+      12127,
+      14489,
+      15674,
+      15839
+     ]
+    },
+    "16": {
+     "W": 16,
+     "T": 3000,
+     "seeds": 65536,
+     "never_entered": 84,
+     "latest_entry": 524,
+     "argmax": 30442,
+     "never_list": [
+      2354,
+      6450,
+      7676,
+      8031,
+      8665,
+      10546,
+      11772,
+      12127,
+      14489,
+      15674,
+      15839,
+      16920,
+      17267,
+      17440,
+      17526,
+      17887,
+      18079,
+      18258,
+      19251,
+      20443
+     ]
+    },
+    "18": {
+     "W": 18,
+     "T": 3000,
+     "seeds": 262144,
+     "never_entered": 384,
+     "latest_entry": 736,
+     "argmax": 159466,
+     "never_list": [
+      2354,
+      6450,
+      7676,
+      8031,
+      8665,
+      10546,
+      11772,
+      12127,
+      14489,
+      15674,
+      15839,
+      16920,
+      17267,
+      17440,
+      17526,
+      17887,
+      18079,
+      18258,
+      19251,
+      20443
+     ]
+    }
+   },
+   "S20_stats_match": {
+    "14": true,
+    "16": true,
+    "18": true
+   },
+   "combined_stats": {
+    "16": {
+     "W": 16,
+     "T": 3000,
+     "seeds": 65536,
+     "never_entered": 0,
+     "latest_entry": 524,
+     "argmax": 30442,
+     "never_list": []
+    },
+    "18": {
+     "W": 18,
+     "T": 3000,
+     "seeds": 262144,
+     "never_entered": 0,
+     "latest_entry": 736,
+     "argmax": 159466,
+     "never_list": []
+    }
+   },
+   "combined_stats_match": {
+    "16": true,
+    "18": true
+   },
+   "S20_misses_by_width": {
+    "14": 11,
+    "16": 84,
+    "18": 384
+   },
+   "misses_certified_via_T28": 384,
+   "miss_T28_entry_latest": 336,
+   "late_block_period_histogram": {
+    "L12": {
+     "1": 384
+    },
+    "L20": {
+     "2": 384
+    },
+    "L28": {
+     "None": 384
+    }
+   },
+   "late_period_note": "minimal period in blocks of the L-prefix over block times 2000..2996 (None = no period <= 125 blocks)",
+   "late_20prefix_states_of_misses": [
+    596274,
+    694578
+   ],
+   "late_20prefixes_in_S20": 0,
+   "late_28prefix_states_of_misses": 41,
+   "late_states_subset_of_T28": true,
+   "late_states_x1_zero": true,
+   "seconds": 11.2,
+   "pass": true
+  }
+ },
+ "controls": {
+  "a_S20_bit_flip": {
+   "removed": 6,
+   "predecessor": [
+    0,
+    0
+   ],
+   "closure_rejects": true,
+   "closure_first_failure": {
+    "kind": "exit",
+    "u": 0,
+    "z": 0,
+    "v": 6
+   },
+   "gfp_comparison_rejects": true,
+   "rejected": true
+  },
+  "b_T28_x1_state": {
+   "inserted": 1743155,
+   "size": 44,
+   "x1_check_rejects": true,
+   "closure_check_rejects": true,
+   "rejected": true
+  },
+  "c_claim_2354_in_S20": {
+   "claimed_time": 12,
+   "prefix28": 10131762,
+   "prefix20_in_S20": false,
+   "ever_in_S20_by_3000": false,
+   "rejected": true
+  }
+ },
+ "status": "pass",
+ "failures": [],
+ "runtime_seconds": 34.9,
+ "python": "3.11.14",
+ "numpy": "2.4.2"
+}

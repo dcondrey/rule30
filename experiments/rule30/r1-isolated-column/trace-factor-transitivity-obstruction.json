@@ -1,0 +1,211 @@
+{
+  "evidence": "U all-shift separation using an existing eventual core; C exact trace witnesses",
+  "source_word": "00010000100001000010000",
+  "source_word_length": 23,
+  "target_word": "100010001",
+  "target_initial_right_prefix": "10110010000000110",
+  "source_torus": {
+    "spatial_period": 155,
+    "time_period": 10,
+    "phase": 4,
+    "initial_right_prefix": "001110101110100010011001010101001110001101100"
+  },
+  "early_shift_conflicts": [
+    {
+      "shift": 0,
+      "witness_offset": 0,
+      "initial_bit": "0",
+      "target_bit": "1"
+    },
+    {
+      "shift": 1,
+      "witness_offset": 0,
+      "initial_bit": "0",
+      "target_bit": "1"
+    },
+    {
+      "shift": 2,
+      "witness_offset": 0,
+      "initial_bit": "0",
+      "target_bit": "1"
+    },
+    {
+      "shift": 3,
+      "witness_offset": 4,
+      "initial_bit": "0",
+      "target_bit": "1"
+    },
+    {
+      "shift": 4,
+      "witness_offset": 0,
+      "initial_bit": "0",
+      "target_bit": "1"
+    },
+    {
+      "shift": 5,
+      "witness_offset": 0,
+      "initial_bit": "0",
+      "target_bit": "1"
+    },
+    {
+      "shift": 6,
+      "witness_offset": 0,
+      "initial_bit": "0",
+      "target_bit": "1"
+    },
+    {
+      "shift": 7,
+      "witness_offset": 0,
+      "initial_bit": "0",
+      "target_bit": "1"
+    },
+    {
+      "shift": 8,
+      "witness_offset": 4,
+      "initial_bit": "0",
+      "target_bit": "1"
+    },
+    {
+      "shift": 9,
+      "witness_offset": 0,
+      "initial_bit": "0",
+      "target_bit": "1"
+    },
+    {
+      "shift": 10,
+      "witness_offset": 0,
+      "initial_bit": "0",
+      "target_bit": "1"
+    },
+    {
+      "shift": 11,
+      "witness_offset": 0,
+      "initial_bit": "0",
+      "target_bit": "1"
+    },
+    {
+      "shift": 12,
+      "witness_offset": 0,
+      "initial_bit": "0",
+      "target_bit": "1"
+    },
+    {
+      "shift": 13,
+      "witness_offset": 4,
+      "initial_bit": "0",
+      "target_bit": "1"
+    },
+    {
+      "shift": 14,
+      "witness_offset": 0,
+      "initial_bit": "0",
+      "target_bit": "1"
+    },
+    {
+      "shift": 15,
+      "witness_offset": 0,
+      "initial_bit": "0",
+      "target_bit": "1"
+    },
+    {
+      "shift": 16,
+      "witness_offset": 0,
+      "initial_bit": "0",
+      "target_bit": "1"
+    },
+    {
+      "shift": 17,
+      "witness_offset": 0,
+      "initial_bit": "0",
+      "target_bit": "1"
+    },
+    {
+      "shift": 18,
+      "witness_offset": 4,
+      "initial_bit": "0",
+      "target_bit": "1"
+    },
+    {
+      "shift": 19,
+      "witness_offset": 0,
+      "initial_bit": "0",
+      "target_bit": "1"
+    },
+    {
+      "shift": 20,
+      "witness_offset": 0,
+      "initial_bit": "0",
+      "target_bit": "1"
+    },
+    {
+      "shift": 21,
+      "witness_offset": 0,
+      "initial_bit": "0",
+      "target_bit": "1"
+    },
+    {
+      "shift": 22,
+      "witness_offset": 0,
+      "initial_bit": "0",
+      "target_bit": "1"
+    }
+  ],
+  "all_later_starts_excluded_from": 23,
+  "h4_core_certificate": {
+    "cnf": "core-certificates/h4-0001.cnf",
+    "drup": "core-certificates/h4-0001.drup",
+    "cnf_sha256": "f78513e25bdf5cac5ae2de3907a401c70ada0f9bbdba61fb936f9aa9b1bb336d",
+    "drup_sha256": "3f3c904fc12c3bdb4f0a1ba14883ff4629adb69c0f18bf36d6a7c9aeb521d781",
+    "variables": 2016,
+    "clauses": 15381,
+    "proof_check": {
+      "checked": true,
+      "additions": 6490,
+      "deletions": 1478,
+      "max_width": 68,
+      "empty_seen": true
+    },
+    "persisted_proof_rechecked": true
+  },
+  "h4_core_drup_rechecked": true,
+  "minimal_source_length_scope": "23 is minimal for overlap-only exclusion of all shifts0..22.",
+  "rule90": {
+    "target": "00010000100001000010000100010001",
+    "forbidden_word_start": 23,
+    "initial_right_prefix": "001010100010001000100010001010100010100000000010101000100000000",
+    "numeric_forward_verified": true
+  },
+  "unchanged_rule90_control": [
+    {
+      "T": 2,
+      "L90_bijective": true,
+      "max_col_m1_period": 2,
+      "V": "00",
+      "spatial_period": 6,
+      "torus_ok": true,
+      "msg": "ok",
+      "col_m1": "10"
+    },
+    {
+      "T": 4,
+      "L90_bijective": true,
+      "max_col_m1_period": 4,
+      "V": "1000",
+      "spatial_period": 12,
+      "torus_ok": true,
+      "msg": "ok",
+      "col_m1": "0010"
+    },
+    {
+      "T": 6,
+      "L90_bijective": true,
+      "max_col_m1_period": 6,
+      "V": "100000",
+      "spatial_period": 30,
+      "torus_ok": true,
+      "msg": "ok",
+      "col_m1": "001010"
+    }
+  ],
+  "scope": "Kills transitivity of the full fresh-onset observable trace space. Does not decide transitivity of its eventual core or R1."
+}

@@ -1,0 +1,477 @@
+{
+  "substance": "certified finite counterexample to jointly admissible one-bit capacity184",
+  "base": 33546,
+  "child": 33674,
+  "added_bit": 7,
+  "initial_sigmas": [
+    0,
+    0
+  ],
+  "initial_ones": [
+    5,
+    6
+  ],
+  "endpoint": 2,
+  "first_violated_endpoint": 2,
+  "first_violated_source": 1,
+  "early_states": [
+    [
+      [
+        0,
+        "33546"
+      ],
+      [
+        0,
+        "571874"
+      ],
+      [
+        0,
+        "8471882"
+      ]
+    ],
+    [
+      [
+        0,
+        "33674"
+      ],
+      [
+        1,
+        "4454"
+      ],
+      [
+        2,
+        "519"
+      ]
+    ]
+  ],
+  "unit_counts": [
+    [
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      1,
+      2
+    ]
+  ],
+  "unit_count_differences": [
+    0,
+    1,
+    2
+  ],
+  "one_bit_credit": [
+    1,
+    0,
+    -1
+  ],
+  "irreducible_common_deletions": [
+    {
+      "removed_common_bit": 15,
+      "rows": [
+        {
+          "seed": 778,
+          "initial_sigma": 0,
+          "states": [
+            [
+              0,
+              "778"
+            ],
+            [
+              0,
+              "12770"
+            ],
+            [
+              0,
+              "200522"
+            ]
+          ],
+          "units": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "seed": 906,
+          "initial_sigma": 0,
+          "states": [
+            [
+              0,
+              "906"
+            ],
+            [
+              1,
+              "118"
+            ],
+            [
+              1,
+              "1807"
+            ]
+          ],
+          "units": [
+            0,
+            1,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "removed_common_bit": 9,
+      "rows": [
+        {
+          "seed": 33034,
+          "initial_sigma": 0,
+          "states": [
+            [
+              0,
+              "33034"
+            ],
+            [
+              0,
+              "557538"
+            ],
+            [
+              0,
+              "8556362"
+            ]
+          ],
+          "units": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "seed": 33162,
+          "initial_sigma": 0,
+          "states": [
+            [
+              0,
+              "33162"
+            ],
+            [
+              1,
+              "4368"
+            ],
+            [
+              0,
+              "8530338"
+            ]
+          ],
+          "units": [
+            0,
+            1,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "removed_common_bit": 8,
+      "rows": [
+        {
+          "seed": 33290,
+          "initial_sigma": 0,
+          "states": [
+            [
+              0,
+              "33290"
+            ],
+            [
+              0,
+              "565922"
+            ],
+            [
+              0,
+              "8389130"
+            ]
+          ],
+          "units": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "seed": 33418,
+          "initial_sigma": 0,
+          "states": [
+            [
+              0,
+              "33418"
+            ],
+            [
+              1,
+              "4432"
+            ],
+            [
+              0,
+              "8423842"
+            ]
+          ],
+          "units": [
+            0,
+            1,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "removed_common_bit": 3,
+      "rows": [
+        {
+          "seed": 33538,
+          "initial_sigma": 1,
+          "states": [
+            [
+              1,
+              "262"
+            ],
+            [
+              1,
+              "4466"
+            ],
+            [
+              1,
+              "66206"
+            ]
+          ],
+          "units": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "seed": 33666,
+          "initial_sigma": 1,
+          "states": [
+            [
+              1,
+              "263"
+            ],
+            [
+              0,
+              "570338"
+            ],
+            [
+              0,
+              "8505418"
+            ]
+          ],
+          "units": [
+            0,
+            0,
+            0
+          ]
+        }
+      ]
+    }
+  ],
+  "minimality": "no common nonhead one deletion retains the fixed-bit fixed-endpoint violation",
+  "original_exits": [
+    {
+      "seed": 33546,
+      "first_game_exit": 9,
+      "physical_stop": {
+        "seed": "33546",
+        "stop_kind": "rise",
+        "stop": 8,
+        "explicit_stop_width": 1,
+        "initial_guard": 33,
+        "forced_initial_ones": 5,
+        "units_through_stop": 0,
+        "unit_indices": [],
+        "charge_inequality": true,
+        "final_first_difference": 1
+      },
+      "states_through_exit": [
+        [
+          0,
+          "33546"
+        ],
+        [
+          0,
+          "571874"
+        ],
+        [
+          0,
+          "8471882"
+        ],
+        [
+          0,
+          "142869730"
+        ],
+        [
+          0,
+          "2196016074"
+        ],
+        [
+          0,
+          "37298966594"
+        ],
+        [
+          0,
+          "553514194034"
+        ],
+        [
+          0,
+          "9444469523294"
+        ],
+        [
+          0,
+          "144527457807815"
+        ],
+        [
+          -1,
+          "315196295014996962"
+        ]
+      ]
+    },
+    {
+      "seed": 33674,
+      "first_game_exit": 24,
+      "physical_stop": {
+        "seed": "33674",
+        "stop_kind": "cap",
+        "stop": 24,
+        "explicit_stop_width": 21,
+        "initial_guard": 117,
+        "forced_initial_ones": 6,
+        "units_through_stop": 4,
+        "unit_indices": [
+          0,
+          1,
+          6,
+          21
+        ],
+        "charge_inequality": true,
+        "final_first_difference": 11
+      },
+      "states_through_exit": [
+        [
+          0,
+          "33674"
+        ],
+        [
+          1,
+          "4454"
+        ],
+        [
+          2,
+          "519"
+        ],
+        [
+          1,
+          "1121250"
+        ],
+        [
+          1,
+          "17087050"
+        ],
+        [
+          1,
+          "290420258"
+        ],
+        [
+          1,
+          "4306357386"
+        ],
+        [
+          2,
+          "578128922"
+        ],
+        [
+          2,
+          "8853865954"
+        ],
+        [
+          2,
+          "149583693898"
+        ],
+        [
+          2,
+          "2227616517858"
+        ],
+        [
+          2,
+          "37566181565258"
+        ],
+        [
+          2,
+          "571919519519970"
+        ],
+        [
+          2,
+          "9722487907552202"
+        ],
+        [
+          2,
+          "144124331903137858"
+        ],
+        [
+          2,
+          "2477137135906118258"
+        ],
+        [
+          2,
+          "37913688254366979550"
+        ],
+        [
+          2,
+          "641892700136122474311"
+        ],
+        [
+          1,
+          "1225493662688144670727138"
+        ],
+        [
+          1,
+          "20683389962319759767992906"
+        ],
+        [
+          1,
+          "315201416431813520493323810"
+        ],
+        [
+          1,
+          "5357303927901980212592222346"
+        ],
+        [
+          2,
+          "620612915780391507315262544"
+        ],
+        [
+          1,
+          "1365067162320998905593123047842"
+        ],
+        [
+          1,
+          "20905557879035181714189416174090"
+        ]
+      ]
+    }
+  ],
+  "historical_guard": 120,
+  "shared_tail_guard": 117,
+  "joint_unit_counts_at7": [
+    0,
+    3
+  ],
+  "repeated_unit_intervals_at_sources1_and6": [
+    [
+      1,
+      2
+    ],
+    [
+      1,
+      2
+    ]
+  ],
+  "constant_capacity_range_killed": "C<3",
+  "scope": "one-bit Lipschitz law on jointly admissible normalized head01 histories; arbitrary added position"
+}

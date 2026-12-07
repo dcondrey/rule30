@@ -1,0 +1,112 @@
+{
+  "evidence": "C exact independent classifier/SAT comparisons and unchanged Rule90 dynamics",
+  "small_class_comparisons": [
+    {
+      "states": 2,
+      "time_phases": 2,
+      "spatial_classes": 2,
+      "padded_cores": 128,
+      "assignments": 32768,
+      "accepted": 720,
+      "output_labelings": "all",
+      "seed": null,
+      "variables": 37,
+      "clauses": 76
+    },
+    {
+      "states": 2,
+      "time_phases": 4,
+      "spatial_classes": 2,
+      "padded_cores": 128,
+      "assignments": 32768,
+      "accepted": 622,
+      "output_labelings": "256 deterministic random per core",
+      "seed": 20909,
+      "variables": 55,
+      "clauses": 120
+    }
+  ],
+  "independent_classifier_calls": 32,
+  "full_N5_catalog_control": {
+    "records": 21091,
+    "variables": 206,
+    "clauses": 418562,
+    "SAT": true
+  },
+  "Rule90": {
+    "renaming": [
+      0,
+      2,
+      3,
+      1,
+      4
+    ],
+    "exact_observation": {
+      "centre_eventually_periodic": true,
+      "masked_neighbour_aperiodic": true,
+      "R1_countermodel_observation": true,
+      "reachable_axis_states": [
+        0,
+        1,
+        2
+      ],
+      "axis_size": 3,
+      "onset_bound": 32,
+      "centre_period_bound": 192,
+      "centre_failure": null,
+      "masked_witness": {
+        "phase": 3,
+        "coarse_time": 31,
+        "times": [
+          127,
+          319
+        ],
+        "values": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            0
+          ]
+        ]
+      },
+      "endpoint_relation": {
+        "onset_bound": 8,
+        "period_bound": 48,
+        "product_states": 131,
+        "product_transitions": 260,
+        "closure_sha256": "c7bcb07c1ee97f9646e6fd796c1283ebabd43cf9e8793d531e3b33a8bb99a5b6",
+        "pairs": [
+          {
+            "left": 1,
+            "right": 1,
+            "n": 15,
+            "shifted": 63
+          },
+          {
+            "left": 1,
+            "right": 2,
+            "n": 31,
+            "shifted": 79
+          },
+          {
+            "left": 2,
+            "right": 1,
+            "n": 79,
+            "shifted": 127
+          },
+          {
+            "left": 2,
+            "right": 2,
+            "n": 8,
+            "shifted": 56
+          }
+        ]
+      }
+    },
+    "all_coordinate_gate_closure": true,
+    "scalar_forward_cells": 16384
+  }
+}

@@ -1,0 +1,21 @@
+[w=11] h = (1 XOR c) x_1 with c == 1 is identically 0; numerically 0 on all 256 seeds of width <= 8 over 2000 steps (violations: 0).  Aux_11 holds; the constant-one tail is excluded.
+[w=00] x_1(t+1) = x_1(t) OR x_2(t) under c == 0, so x_1 is monotone and eventually constant; numerically monotone on all 256 seeds of width <= 8 over 2000 steps (violations: 0).  Aux_00 holds; the constant-zero tail is excluded.
+[w=10] tail (10)^inf from T is tail (01)^inf from T+1: Aux_10 is Aux_01.
+[w=01] census: 256 seeds of width <= 8, horizon 20000 steps, eventual period p <= 500 with tail >= 5000 even-time samples: captured 11 (periods {2: 9, 7: 2}, latest onset sample 6), uncaptured 245.
+         uncaptured seed 00000000 (int 0): no period <= 500 with tail >= 5000; ones 2148/10000 = 0.2148
+         uncaptured seed 10000000 (int 1): no period <= 500 with tail >= 5000; ones 2148/10000 = 0.2148
+         uncaptured seed 01000000 (int 2): no period <= 500 with tail >= 5000; ones 2140/10000 = 0.2140
+         uncaptured seed 11000000 (int 3): no period <= 500 with tail >= 5000; ones 2148/10000 = 0.2148
+         uncaptured seed 00100000 (int 4): no period <= 500 with tail >= 5000; ones 2148/10000 = 0.2148
+         uncaptured seed 10100000 (int 5): no period <= 500 with tail >= 5000; ones 2148/10000 = 0.2148
+         uncaptured seed 01100000 (int 6): no period <= 500 with tail >= 5000; ones 2140/10000 = 0.2140
+         uncaptured seed 11100000 (int 7): no period <= 500 with tail >= 5000; ones 2143/10000 = 0.2143
+         uncaptured seed 00010000 (int 8): no period <= 500 with tail >= 5000; ones 2141/10000 = 0.2141
+         uncaptured seed 01010000 (int 10): no period <= 500 with tail >= 5000; ones 2140/10000 = 0.2140
+         uncaptured seed 11010000 (int 11): no period <= 500 with tail >= 5000; ones 2143/10000 = 0.2143
+         uncaptured seed 00110000 (int 12): no period <= 500 with tail >= 5000; ones 2148/10000 = 0.2148
+[w=01] empty seed (right half-line all zero), horizon 200000: no period <= 20000 with tail >= 20000; ones 21443/100000 = 0.21443; first 80 samples 01000101000010100001010000101000010100001010000101000010100001010000101000010100
+[w=01/10] lone-seed right halves y_T, T = 1..40, phase-matched drive, horizon 20000: bridge excludes the onset for 0 values of T []; no eventual period (bridge silent) for 40 values of T.
+elapsed 6.9s
+Aux_01 fails to the tested depth: Aux_00 and Aux_11 hold and the constant tails are excluded; the alternating tail is not excluded by the bridge.  Finite-horizon verdict, not a proof of aperiodicity.
+CONCLUSION: PERIOD 2 IMPOSSIBLE TO CLOSE - Aux_w false for w=01 with seed 00000000 (int 0; empty seed = right half-line all zero)

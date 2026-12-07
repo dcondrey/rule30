@@ -1,0 +1,69 @@
+{
+  "status": "passed",
+  "scope": "Exact zero-suffix inverse and initial-bit extension induction; every 01 seed with at most four initial ones rises or captures by block 40. General width divergence and entry to K union D remain open.",
+  "inverse": {
+    "one_step_output_rows": 2048,
+    "complete_histories": 256
+  },
+  "levels": [
+    {
+      "initial_ones": 1,
+      "nodes": 1,
+      "maximum_first_stop_block": 2,
+      "maximum_seed_width": 2,
+      "maximum_initial_cone_width": 22,
+      "sharp_seeds": [
+        2
+      ],
+      "numbered_rule_cells": 54,
+      "zero_suffix_inverse_steps": 8
+    },
+    {
+      "initial_ones": 2,
+      "nodes": 20,
+      "maximum_first_stop_block": 16,
+      "maximum_seed_width": 22,
+      "maximum_initial_cone_width": 65,
+      "sharp_seeds": [
+        130
+      ],
+      "numbered_rule_cells": 15502,
+      "zero_suffix_inverse_steps": 456
+    },
+    {
+      "initial_ones": 3,
+      "nodes": 363,
+      "maximum_first_stop_block": 29,
+      "maximum_seed_width": 65,
+      "maximum_initial_cone_width": 117,
+      "sharp_seeds": [
+        16642
+      ],
+      "numbered_rule_cells": 815224,
+      "zero_suffix_inverse_steps": 14092
+    },
+    {
+      "initial_ones": 4,
+      "nodes": 5801,
+      "maximum_first_stop_block": 40,
+      "maximum_seed_width": 117,
+      "maximum_initial_cone_width": 166,
+      "sharp_seeds": [
+        2130178
+      ],
+      "numbered_rule_cells": 22460148,
+      "zero_suffix_inverse_steps": 296980
+    }
+  ],
+  "certificate": "initial-bit-certificate.json",
+  "certificate_sha256": "e1b75efc664f2c47425c6b837dd88275c614db9f0509afeefa6d098775421654",
+  "sha256": {
+    "RESULTS.md": "148208c4f33782b4610d9d14c4b22b8ccb2326b1cee467b1d09df6e2bb189c59",
+    "zero_suffix.py": "b2c7d491665446c3302e9fa2185562f7b7468ff5d10a9047ba9ad79b74b0a165",
+    "test_zero_suffix.py": "278eb4926664db5632ba3974a9423f02266fb6f422fbfaf9089ef8246c4cf2d9",
+    "supports.py": "ed50d839eb9c1cdc61318dbb5cc4080a0e83445992d4daf2c096ab2c41bdd73d",
+    "survivors.py": "3a79e7f04f7f69a88b061d85187a227c6cc67a93b87c23f82c6f204561e9a075",
+    "verify.py": "c44b56f34239dd4dc3fa14ef0194be6fe440a8c405f1a2911f9c18304771eef4"
+  },
+  "cap_sha256": "90313885ec5ddcf4513dce996fce93c655e06b7343e62cdb348c6ace1a30d38b"
+}

@@ -1,0 +1,15 @@
+=== P2 FIXED-WINDOW RECURRENCE VERIFICATION ===
+1. Exhaustive word calibration (lengths 1, 2, 4, 8, 16)...
+   Checked 65814 sign words across 5 lengths.
+2. Testing Rule 90 lone seed negative control...
+   Rule 90 negative control passed (100 evaluations verified).
+3. Testing artificial balanced runs (non-necessity of P2-C for P2)...
+   Balanced runs counterexample verified across 12 cases.
+4. Analyzing stored singleton-seed shells k=1..28...
+   Analyzed 28 shells (up to N = 2^28 = 268,435,456).
+   ell=1: 196 pairs, min relative loss = 0 (0.000000) at (2, 0)
+   ell=2: 169 pairs, min relative loss = 5/8 (0.625000) at (6, 0)
+   ell=3: 144 pairs, min relative loss = 1611/1940 (0.830412) at (12, 3)
+   ell=4: 121 pairs, min relative loss = 3711/4040 (0.918564) at (12, 2)
+
+Saved machine-checked audit to: experiments/rule30/fixed-window-recurrence/fixed-window-audit.json

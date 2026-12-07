@@ -1,0 +1,124 @@
+{
+  "status": "pass",
+  "evidence": "exact finite controls; arbitrary-order theorem is written",
+  "image_controls": [
+    {
+      "parameter": "1/3",
+      "exact_image_cylinders": 510,
+      "maximum_output_length": 8,
+      "minimal_input_order": 2,
+      "independent_output_order": 0,
+      "input_pair_probabilities": {
+        "00": "1/5",
+        "01": "1/5",
+        "10": "1/5",
+        "11": "2/5"
+      },
+      "next_one_probabilities": {
+        "00": "1/3",
+        "01": "2/3",
+        "10": "2/3",
+        "11": "2/3"
+      },
+      "input_one_density": "3/5",
+      "output_one_density": "1/3"
+    },
+    {
+      "parameter": "2/5",
+      "exact_image_cylinders": 510,
+      "maximum_output_length": 8,
+      "minimal_input_order": 2,
+      "independent_output_order": 0,
+      "input_pair_probabilities": {
+        "00": "2/9",
+        "01": "2/9",
+        "10": "2/9",
+        "11": "1/3"
+      },
+      "next_one_probabilities": {
+        "00": "2/5",
+        "01": "3/5",
+        "10": "3/5",
+        "11": "3/5"
+      },
+      "input_one_density": "5/9",
+      "output_one_density": "2/5"
+    },
+    {
+      "parameter": "3/4",
+      "exact_image_cylinders": 510,
+      "maximum_output_length": 8,
+      "minimal_input_order": 2,
+      "independent_output_order": 0,
+      "input_pair_probabilities": {
+        "00": "3/10",
+        "01": "3/10",
+        "10": "3/10",
+        "11": "1/10"
+      },
+      "next_one_probabilities": {
+        "00": "3/4",
+        "01": "1/4",
+        "10": "1/4",
+        "11": "1/4"
+      },
+      "input_one_density": "2/5",
+      "output_one_density": "3/4"
+    },
+    {
+      "parameter": "1/2",
+      "exact_image_cylinders": 510,
+      "maximum_output_length": 8,
+      "minimal_input_order": 0,
+      "independent_output_order": 0,
+      "input_pair_probabilities": {
+        "00": "1/4",
+        "01": "1/4",
+        "10": "1/4",
+        "11": "1/4"
+      },
+      "next_one_probabilities": {
+        "00": "1/2",
+        "01": "1/2",
+        "10": "1/2",
+        "11": "1/2"
+      },
+      "input_one_density": "1/2",
+      "output_one_density": "1/2"
+    }
+  ],
+  "mixture": {
+    "theta": "2/3",
+    "one_density": "1/3",
+    "zero_run_conditionals": [
+      "1/4",
+      "1/6",
+      "1/10",
+      "1/18",
+      "1/34",
+      "1/66",
+      "1/130",
+      "1/258",
+      "1/514"
+    ]
+  },
+  "negative_controls": [
+    "wrong input independence rejected by pair probability",
+    "wrong order direction rejected by explicit 2-to-0 image",
+    "full-support biased invariant mixture has decreasing conditionals",
+    "checkerboard invariant has no full support",
+    "identity CA preserves biased independent measures"
+  ],
+  "source_sha256": {
+    "experiments/rule30/markov-gibbs-rigidity/RESULTS.md": "9a95a7ddefeae8a93c769bab03b30bed353effafa602ff63212898f829ef795b",
+    "experiments/rule30/markov-gibbs-rigidity/verify_controls.py": "50e8281ea2926d61b80ce77106f2c0cc1b635b38667473ba5dc5a81cd1e1cb78",
+    "experiments/rule30/additive-width-growth/RESULTS.md": "6ee7ffd3e9723c4593e92637ca25cfa04b03c3b667ab03250538729a38a39b24",
+    "experiments/rule30/additive-width-growth/CONTROL-210.md": "54759242a34826c47cec752b8e587749a191ce45029d722406e16f94f27e0a18"
+  },
+  "imported_primary_source": "https://doi.org/10.1007/s10955-015-1281-2",
+  "imported_results": [
+    "Corollary 7",
+    "Proposition 8",
+    "Corollary 10 (alternative invariant proof)"
+  ]
+}

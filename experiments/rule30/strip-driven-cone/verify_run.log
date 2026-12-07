@@ -1,0 +1,85 @@
+== Part A: Lemma S (ii) on every seed of width 1..12
+  width  1: 1 seeds, A 1-periodic and B 1-periodic from t = 0
+  width  2: 2 seeds, A 2-periodic and B 1-periodic from t = 0
+  width  3: 4 seeds, A 4-periodic and B 2-periodic from t = 0
+  width  4: 8 seeds, A 8-periodic and B 4-periodic from t = 0
+  width  5: 16 seeds, A 16-periodic and B 8-periodic from t = 0
+  width  6: 32 seeds, A 32-periodic and B 16-periodic from t = 0
+  width  7: 64 seeds, A 64-periodic and B 32-periodic from t = 0
+  width  8: 128 seeds, A 128-periodic and B 64-periodic from t = 0
+  width  9: 256 seeds, A 256-periodic and B 128-periodic from t = 0
+  width 10: 512 seeds, A 512-periodic and B 256-periodic from t = 0
+  width 11: 1024 seeds, A 1024-periodic and B 512-periodic from t = 0
+  width 12: 2048 seeds, A 2048-periodic and B 1024-periodic from t = 0
+Lemma S (ii) exact check: PASS
+== Part B (1): families at 0001 re-verified from caps.json
+  cap Z: 15 members, window 15, closed with pattern 001 and no member begins 0111: True 
+  D^m Z: closed, pattern 001, no member begins 0111, for m = 0..14: True
+  0 D^m Z: closed, pattern 000, no member begins 0111, for m = 0..14: True
+  stack lemma, D under right-neighbour column (0,0,1,r3): r3=0 -> returns True, last-cell column (0, 0, 0, 1), first-cell column (0, 0, 1, 1); r3=1 -> returns True, last-cell column (0, 0, 0, 1), first-cell column (0, 0, 1, 1)  (drive column (0, 0, 0, 1))
+  x_1 at phase 3 over all members of Z and all exteriors: [1]
+Part B (1): PASS
+== Part B (2): all 65536 strip pairs of period 8, driven until family entry
+  65536 strips in 1 s; never entered within 1500 blocks: 0
+  entry block: max 164, median 19; m distribution {0: 62817, 1: 2319, 2: 400}
+  max m used = 2; family closure verified above to m = 14: covers all entries
+  g(8) = max last event block = 162, attained by 2 strip(s):
+     A=00000001 B=10011010 events=26 entry block 164 m=0
+     A=00000001 B=10011011 events=26 entry block 164 m=0
+  strips with no event at all: 9235; max events per strip 26
+  last-event quantiles .5/.9/.99/1: [16.0, 44.0, 91.0, 162.0]
+  entry minus last event: min 2, max 38
+  cross-check against tick-1 bit-sliced sweep (300 blocks): identical last events on all strips: True, tick-1 max 162
+Part B (2) exhaustive settling proof for period 8: PASS
+  strips passing the two-diagonal realizability conditions: 1156; g over them = 119
+  Lemma-S strips of period dividing 8 among seeds of width <= 14: 35 distinct strips from 319 seeds; max last event over them 49
+  width-<=4 seeds: strips [('11111111', '00000000'), ('01010101', '11111111'), ('10101010', '11111111'), ('01010101', '01010101'), ('10101010', '01010101'), ('01010101', '10101010'), ('10101010', '10101010'), ('00110011', '01010101'), ('11001100', '01010101'), ('01100110', '10101010'), ('10011001', '10101010')] last events [-1, 17, -1, -1, -1, 17, 20, -1, 27, 2, 14]
+  seed-vs-strip last event agreement (two seeds per strip): all agree
+  block-60 witness strip periodised with period 240 fed to the cone: event at block 60 = True  (so g(240) >= 60 over arbitrary strips)
+== Part B2: SAT, strip of period 8 as 16 free bits (bounded time)
+== Part C (i): f(w) <= 16 w. Exact f(w) for w <= 18 (every seed, last event and family entry, /tmp/exact_fw.py);
+   widths 19..26 bounded by the catalog family census (entry bounds the last event)
+  width  1:       1 seeds, never entered 0, f(1) =  -1 (seed -1), max entry block   3 (seed 1), 16w = 16, f <= 16w: True
+  width  2:       2 seeds, never entered 0, f(2) =  17 (seed 2), max entry block  20 (seed 2), 16w = 32, f <= 16w: True
+  width  3:       4 seeds, never entered 0, f(3) =  20 (seed 7), max entry block  23 (seed 7), 16w = 48, f <= 16w: True
+  width  4:       8 seeds, never entered 0, f(4) =  27 (seed 9), max entry block  30 (seed 9), 16w = 64, f <= 16w: True
+  width  5:      16 seeds, never entered 0, f(5) =  49 (seed 17), max entry block  55 (seed 17), 16w = 80, f <= 16w: True
+  width  6:      32 seeds, never entered 0, f(6) =  49 (seed 49), max entry block  55 (seed 49), 16w = 96, f <= 16w: True
+  width  7:      64 seeds, never entered 0, f(7) =  87 (seed 73), max entry block  89 (seed 73), 16w = 112, f <= 16w: True
+  width  8:     128 seeds, never entered 0, f(8) =  87 (seed 201), max entry block  89 (seed 201), 16w = 128, f <= 16w: True
+  width  9:     256 seeds, never entered 0, f(9) =  99 (seed 265), max entry block 101 (seed 265), 16w = 144, f <= 16w: True
+  width 10:     512 seeds, never entered 0, f(10) = 133 (seed 1000), max entry block 136 (seed 1000), 16w = 160, f <= 16w: True
+  width 11:    1024 seeds, never entered 0, f(11) = 133 (seed 1512), max entry block 136 (seed 1512), 16w = 176, f <= 16w: True
+  width 12:    2048 seeds, never entered 0, f(12) = 133 (seed 3560), max entry block 136 (seed 3560), 16w = 192, f <= 16w: True
+  width 13:    4096 seeds, never entered 0, f(13) = 181 (seed 7985), max entry block 183 (seed 7985), 16w = 208, f <= 16w: True
+  width 14:    8192 seeds, never entered 0, f(14) = 181 (seed 12081), max entry block 183 (seed 12081), 16w = 224, f <= 16w: True
+  width 15:   16384 seeds, never entered 0, f(15) = 181 (seed 28465), max entry block 183 (seed 28465), 16w = 240, f <= 16w: True
+  width 16:   32768 seeds, never entered 0, f(16) = 181 (seed 44849), max entry block 183 (seed 44849), 16w = 256, f <= 16w: True
+  width 17:   65536 seeds, never entered 0, f(17) = 243 (seed 119915), max entry block 251 (seed 119915), 16w = 272, f <= 16w: True
+  width 18:  131072 seeds, never entered 0, f(18) = 243 (seed 185451), max entry block 251 (seed 185451), 16w = 288, f <= 16w: True
+  width 19: every seed of width <= 20 enters a family by step 1032 (block 258, catalog census); last event <= 257 <= 16w = 304: True
+  width 20: every seed of width <= 20 enters a family by step 1032 (block 258, catalog census); last event <= 257 <= 16w = 320: True
+  width 21: every seed of width <= 22 enters a family by step 1032 (block 258, catalog census); last event <= 257 <= 16w = 336: True
+  width 22: every seed of width <= 22 enters a family by step 1032 (block 258, catalog census); last event <= 257 <= 16w = 352: True
+  width 23: every seed of width <= 24 enters a family by step 1144 (block 286, catalog census); last event <= 285 <= 16w = 368: True
+  width 24: every seed of width <= 24 enters a family by step 1144 (block 286, catalog census); last event <= 285 <= 16w = 384: True
+  width 25: every seed of width <= 26 enters a family by step 1260 (block 315, catalog census); last event <= 314 <= 16w = 400: True
+  width 26: every seed of width <= 26 enters a family by step 1260 (block 315, catalog census); last event <= 314 <= 16w = 416: True
+Part C (i): PASS (f(w) <= 16 w proved for all w <= 26; exact f(w) to 18)
+== Part C (ii): random seeds of width 27..64, 65536 per width, bit-sliced, 700 blocks
+  width 27: max last event 184 (16w = 432), late (>= 660): 0, quantiles .5/.99/1: [16.0, 83.0, 184.0]
+  width 28: max last event 191 (16w = 448), late (>= 660): 0, quantiles .5/.99/1: [16.0, 85.0, 191.0]
+  width 32: max last event 184 (16w = 512), late (>= 660): 0, quantiles .5/.99/1: [16.0, 83.0, 184.0]
+  width 40: max last event 214 (16w = 640), late (>= 660): 0, quantiles .5/.99/1: [16.0, 83.0, 214.0]
+  width 48: max last event 201 (16w = 768), late (>= 660): 0, quantiles .5/.99/1: [16.0, 83.0, 201.0]
+  width 64: max last event 201 (16w = 1024), late (>= 660): 0, quantiles .5/.99/1: [16.0, 84.0, 201.0]
+== Part C (iii): hill climbing on the last event at widths 28, 32, 40 (3000 flips each)
+  width 28: best last event found 149 (16w = 448) seed 256058986
+  width 32: best last event found 110 (16w = 512) seed 2604732172
+  width 40: best last event found 120 (16w = 640) seed 846346161838
+== Part B2 results
+  k=60 (cached): period 8 strip, block 60 (time 240): variables 14894, clauses 118068, CaDiCaL 1.5.3, 5.3 s: SAT  A=01011010 B=01110010  replay cells 1..4 at time 240: 0111 (event iff 0111)
+  k=162 (cached): period 8 strip, block 162 (time 648): variables 106286, clauses 847572, CaDiCaL 1.5.3, 164.2 s: SAT  A=00000001 B=10011011  replay cells 1..4 at time 648: 0111 (event iff 0111)
+  k=163 (cached): period 8 strip, block 163 (time 652): variables 107594, clauses 858020, CaDiCaL 1.5.3, 203.1 s: UNSAT
+DONE
+exit=0

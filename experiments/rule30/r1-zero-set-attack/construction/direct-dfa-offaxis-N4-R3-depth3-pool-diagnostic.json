@@ -1,0 +1,825 @@
+{
+  "evidence": "M exact diagnostics of one finite candidate pool; no realization inference",
+  "source_raw_sha256": "791335f18d8e47753345ea2e48f3b1e08f3620d73ceeff6feac41fad74414feb",
+  "source_gzip_sha256": "6614d6bef4d8fe90cf16c01c0d6abe40997929ab18754c2c50e4ab96b837ea21",
+  "candidates": 6129,
+  "gate_failures": 169416,
+  "exact_eventual_centre_counts": {
+    "nonzero_eventual_period": 5849,
+    "eventually_zero": 280
+  },
+  "by_axis_size": {
+    "2": {
+      "nonzero_eventual_period": 1356,
+      "eventually_zero": 63
+    },
+    "3": {
+      "nonzero_eventual_period": 4493,
+      "eventually_zero": 217
+    }
+  },
+  "eventual_zero_fraction": "280/6129",
+  "failure_common_suffix_depth_histogram": {
+    "4": 81321,
+    "5": 41101,
+    "6": 35356,
+    "7": 9945,
+    "8": 1430,
+    "9": 214,
+    "10": 41,
+    "12": 2,
+    "16": 1,
+    "14": 2,
+    "11": 3
+  },
+  "candidate_minimum_failure_suffix_depth_histogram": {
+    "4": 6098,
+    "5": 29,
+    "7": 1,
+    "6": 1
+  },
+  "failure_depth_histograms_by_tail": {
+    "nonzero_eventual_period": {
+      "4": 77537,
+      "5": 38966,
+      "6": 33349,
+      "7": 9361,
+      "8": 1381,
+      "9": 209,
+      "10": 41,
+      "12": 2,
+      "16": 1,
+      "14": 2,
+      "11": 3
+    },
+    "eventually_zero": {
+      "4": 3784,
+      "5": 2135,
+      "6": 2007,
+      "7": 584,
+      "8": 49,
+      "9": 5
+    }
+  },
+  "depth4_by_tail": {
+    "nonzero_eventual_period": {
+      "fails_depth4": 5843,
+      "passes_depth4": 6
+    },
+    "eventually_zero": {
+      "fails_depth4": 280
+    }
+  },
+  "depth4_pass_fraction": "6/6129",
+  "existing_depth4_witnesses_checked": 6098,
+  "complete_depth4_criteria_checked": 31,
+  "depth4_passed_candidates": [
+    {
+      "candidate": 383,
+      "tail": "nonzero_eventual_period",
+      "checked_gates": 3360,
+      "smallest_saved_failure_depth": 5
+    },
+    {
+      "candidate": 409,
+      "tail": "nonzero_eventual_period",
+      "checked_gates": 3360,
+      "smallest_saved_failure_depth": 5
+    },
+    {
+      "candidate": 448,
+      "tail": "nonzero_eventual_period",
+      "checked_gates": 3360,
+      "smallest_saved_failure_depth": 7
+    },
+    {
+      "candidate": 2287,
+      "tail": "nonzero_eventual_period",
+      "checked_gates": 4200,
+      "smallest_saved_failure_depth": 5
+    },
+    {
+      "candidate": 2299,
+      "tail": "nonzero_eventual_period",
+      "checked_gates": 4200,
+      "smallest_saved_failure_depth": 5
+    },
+    {
+      "candidate": 2348,
+      "tail": "nonzero_eventual_period",
+      "checked_gates": 4200,
+      "smallest_saved_failure_depth": 5
+    }
+  ],
+  "tail_examples": {
+    "nonzero_eventual_period": {
+      "candidate": 0,
+      "axis": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "composed_tail_values": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          0,
+          1
+        ],
+        [
+          2,
+          1,
+          1
+        ],
+        [
+          3,
+          0,
+          1
+        ],
+        [
+          3,
+          1,
+          1
+        ],
+        [
+          4,
+          0,
+          1
+        ],
+        [
+          4,
+          1,
+          1
+        ],
+        [
+          5,
+          0,
+          1
+        ],
+        [
+          5,
+          1,
+          1
+        ],
+        [
+          6,
+          0,
+          0
+        ],
+        [
+          6,
+          1,
+          0
+        ],
+        [
+          7,
+          0,
+          1
+        ],
+        [
+          7,
+          1,
+          1
+        ],
+        [
+          8,
+          0,
+          1
+        ],
+        [
+          8,
+          1,
+          1
+        ],
+        [
+          9,
+          0,
+          1
+        ],
+        [
+          9,
+          1,
+          1
+        ],
+        [
+          10,
+          0,
+          1
+        ],
+        [
+          10,
+          1,
+          1
+        ],
+        [
+          11,
+          0,
+          0
+        ],
+        [
+          11,
+          1,
+          0
+        ],
+        [
+          12,
+          0,
+          0
+        ],
+        [
+          12,
+          1,
+          0
+        ],
+        [
+          13,
+          0,
+          1
+        ],
+        [
+          13,
+          1,
+          1
+        ],
+        [
+          14,
+          0,
+          0
+        ],
+        [
+          14,
+          1,
+          0
+        ],
+        [
+          15,
+          0,
+          1
+        ],
+        [
+          15,
+          1,
+          1
+        ],
+        [
+          16,
+          0,
+          0
+        ],
+        [
+          16,
+          1,
+          0
+        ],
+        [
+          17,
+          0,
+          0
+        ],
+        [
+          17,
+          1,
+          0
+        ],
+        [
+          18,
+          0,
+          1
+        ],
+        [
+          18,
+          1,
+          1
+        ],
+        [
+          19,
+          0,
+          0
+        ],
+        [
+          19,
+          1,
+          0
+        ],
+        [
+          20,
+          0,
+          1
+        ],
+        [
+          20,
+          1,
+          1
+        ],
+        [
+          21,
+          0,
+          1
+        ],
+        [
+          21,
+          1,
+          1
+        ],
+        [
+          22,
+          0,
+          0
+        ],
+        [
+          22,
+          1,
+          0
+        ],
+        [
+          23,
+          0,
+          0
+        ],
+        [
+          23,
+          1,
+          0
+        ],
+        [
+          24,
+          0,
+          1
+        ],
+        [
+          24,
+          1,
+          1
+        ],
+        [
+          25,
+          0,
+          1
+        ],
+        [
+          25,
+          1,
+          1
+        ],
+        [
+          26,
+          0,
+          0
+        ],
+        [
+          26,
+          1,
+          0
+        ],
+        [
+          27,
+          0,
+          0
+        ],
+        [
+          27,
+          1,
+          0
+        ],
+        [
+          28,
+          0,
+          1
+        ],
+        [
+          28,
+          1,
+          1
+        ],
+        [
+          29,
+          0,
+          0
+        ],
+        [
+          29,
+          1,
+          0
+        ],
+        [
+          30,
+          0,
+          0
+        ],
+        [
+          30,
+          1,
+          0
+        ],
+        [
+          31,
+          0,
+          0
+        ],
+        [
+          31,
+          1,
+          0
+        ],
+        [
+          32,
+          0,
+          0
+        ],
+        [
+          32,
+          1,
+          0
+        ],
+        [
+          33,
+          0,
+          1
+        ],
+        [
+          33,
+          1,
+          1
+        ],
+        [
+          34,
+          0,
+          1
+        ],
+        [
+          34,
+          1,
+          1
+        ],
+        [
+          35,
+          0,
+          0
+        ],
+        [
+          35,
+          1,
+          0
+        ],
+        [
+          36,
+          0,
+          1
+        ],
+        [
+          36,
+          1,
+          1
+        ],
+        [
+          37,
+          0,
+          0
+        ],
+        [
+          37,
+          1,
+          0
+        ],
+        [
+          38,
+          0,
+          1
+        ],
+        [
+          38,
+          1,
+          1
+        ],
+        [
+          39,
+          0,
+          0
+        ],
+        [
+          39,
+          1,
+          0
+        ]
+      ]
+    },
+    "eventually_zero": {
+      "candidate": 5,
+      "axis": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "composed_tail_values": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          2,
+          1,
+          0
+        ],
+        [
+          3,
+          1,
+          0
+        ],
+        [
+          4,
+          0,
+          0
+        ],
+        [
+          5,
+          0,
+          0
+        ],
+        [
+          6,
+          0,
+          0
+        ],
+        [
+          6,
+          1,
+          0
+        ],
+        [
+          7,
+          0,
+          0
+        ],
+        [
+          7,
+          1,
+          0
+        ],
+        [
+          8,
+          0,
+          0
+        ],
+        [
+          9,
+          0,
+          0
+        ],
+        [
+          10,
+          1,
+          0
+        ],
+        [
+          11,
+          1,
+          0
+        ],
+        [
+          12,
+          0,
+          0
+        ],
+        [
+          13,
+          0,
+          0
+        ],
+        [
+          14,
+          0,
+          0
+        ],
+        [
+          14,
+          1,
+          0
+        ],
+        [
+          15,
+          0,
+          0
+        ],
+        [
+          15,
+          1,
+          0
+        ],
+        [
+          16,
+          0,
+          0
+        ],
+        [
+          17,
+          0,
+          0
+        ],
+        [
+          18,
+          1,
+          0
+        ],
+        [
+          19,
+          1,
+          0
+        ],
+        [
+          20,
+          0,
+          0
+        ],
+        [
+          21,
+          0,
+          0
+        ],
+        [
+          22,
+          0,
+          0
+        ],
+        [
+          22,
+          1,
+          0
+        ],
+        [
+          23,
+          0,
+          0
+        ],
+        [
+          23,
+          1,
+          0
+        ],
+        [
+          24,
+          0,
+          0
+        ],
+        [
+          25,
+          0,
+          0
+        ],
+        [
+          26,
+          1,
+          0
+        ],
+        [
+          27,
+          1,
+          0
+        ],
+        [
+          28,
+          0,
+          0
+        ],
+        [
+          29,
+          0,
+          0
+        ],
+        [
+          30,
+          0,
+          0
+        ],
+        [
+          30,
+          1,
+          0
+        ],
+        [
+          31,
+          0,
+          0
+        ],
+        [
+          31,
+          1,
+          0
+        ],
+        [
+          32,
+          0,
+          0
+        ],
+        [
+          33,
+          0,
+          0
+        ],
+        [
+          34,
+          1,
+          0
+        ],
+        [
+          35,
+          1,
+          0
+        ],
+        [
+          36,
+          0,
+          0
+        ],
+        [
+          37,
+          0,
+          0
+        ],
+        [
+          38,
+          0,
+          0
+        ],
+        [
+          38,
+          1,
+          0
+        ],
+        [
+          39,
+          0,
+          0
+        ],
+        [
+          39,
+          1,
+          0
+        ]
+      ]
+    }
+  },
+  "depth4_failure_examples": {
+    "nonzero_eventual_period": {
+      "candidate": 0,
+      "valid": false,
+      "source_cut": 0,
+      "time": 3,
+      "space": 23,
+      "values": [
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    "eventually_zero": {
+      "candidate": 5,
+      "valid": false,
+      "source_cut": 155,
+      "time": 44,
+      "space": 7,
+      "values": [
+        0,
+        0,
+        0,
+        1
+      ]
+    }
+  },
+  "scope": "Selects the next necessary encoding condition; does not prove any model realizable or exclude an automatic class."
+}

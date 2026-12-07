@@ -1,0 +1,60 @@
+{
+ "horizon": 16384,
+ "row_scale_cases": 76470,
+ "minimum_by_scale": [
+  {
+   "L": 4,
+   "t": 20,
+   "relative_loss": "17/84",
+   "float": 0.202381
+  },
+  {
+   "L": 8,
+   "t": 77,
+   "relative_loss": "87/241",
+   "float": 0.360996
+  },
+  {
+   "L": 16,
+   "t": 390,
+   "relative_loss": "750/1951",
+   "float": 0.384418
+  },
+  {
+   "L": 32,
+   "t": 1155,
+   "relative_loss": "17469/46664",
+   "float": 0.374357
+  },
+  {
+   "L": 64,
+   "t": 5259,
+   "relative_loss": "33619/84280",
+   "float": 0.398897
+  },
+  {
+   "L": 128,
+   "t": 16384,
+   "relative_loss": "1106763/2128228",
+   "float": 0.52004
+  }
+ ],
+ "violations_of_quarter_loss": [
+  {
+   "t": 20,
+   "L": 4,
+   "E": 21,
+   "E_double": 67,
+   "boundary_Q": 3,
+   "contrast_D": 11,
+   "V": "21/320",
+   "relative_loss": "17/84"
+  }
+ ],
+ "violations_below_one_eighth": [],
+ "published_prefix_consistent": true,
+ "regressions_against_published": [],
+ "time_20_witness_reproduced": true,
+ "seconds": 7.8,
+ "scope": "Every integer 16 <= t <= 16384 and every dyadic L with 4 <= L <= floor(sqrt(t)). Finite census; no all-time seed loss bound proved or disproved past it."
+}

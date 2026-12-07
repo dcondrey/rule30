@@ -1,0 +1,679 @@
+{
+  "scope": "Inverse reset cut and global escaping carriers; reset-source consumption refuted; P1 open.",
+  "imported_receipt": "experiments/rule30/proof-sprint-20261009/track-b/independent/run_reset_compression_checks.json",
+  "imported_receipt_sha256": "9bd241cbc33fcb2f12f582db38ce4d5c13c2ff6af6dfc0609070978b66249cb6",
+  "new_carrier_checks": {
+    "30": {
+      "unequal_pair_updates": 8064,
+      "canonical_carrier_edges": 24576,
+      "actual_parent_reset_cuts": 804
+    },
+    "90": {
+      "unequal_pair_updates": 8064,
+      "canonical_carrier_edges": 24576,
+      "actual_parent_reset_cuts": 0
+    }
+  },
+  "first_driven_reset_return_witness": {
+    "period_word": [
+      0,
+      0,
+      1
+    ],
+    "physical_terminal_seed": 0,
+    "q": 1,
+    "initial_rows": [
+      0,
+      1
+    ],
+    "initial_defect_sources": [
+      1
+    ],
+    "reset_clocks": [
+      21,
+      24
+    ],
+    "reset_word_high_to_low": "0100",
+    "inverse_scan": {
+      "pair_states": [
+        [
+          3,
+          0
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          3
+        ]
+      ],
+      "emitted_defect_high_to_low": [
+        1,
+        1,
+        0,
+        0
+      ]
+    },
+    "complete_quiet_interval": [
+      20,
+      33
+    ],
+    "first_masked_return_clocks": [
+      34,
+      37
+    ],
+    "history": [
+      {
+        "clocks": [
+          20,
+          23
+        ],
+        "u": 208669,
+        "v": 1465987,
+        "boundary": 1,
+        "leftmost_defect": 2,
+        "masked_defect": 0
+      },
+      {
+        "clocks": [
+          21,
+          24
+        ],
+        "u": 385444,
+        "v": 3392196,
+        "boundary": 0,
+        "leftmost_defect": 6,
+        "masked_defect": 0
+      },
+      {
+        "clocks": [
+          22,
+          25
+        ],
+        "u": 799422,
+        "v": 6055534,
+        "boundary": 0,
+        "leftmost_defect": 5,
+        "masked_defect": 0
+      },
+      {
+        "clocks": [
+          23,
+          26
+        ],
+        "u": 1465987,
+        "v": 13024163,
+        "boundary": 1,
+        "leftmost_defect": 6,
+        "masked_defect": 0
+      },
+      {
+        "clocks": [
+          24,
+          27
+        ],
+        "u": 3392196,
+        "v": 23759028,
+        "boundary": 0,
+        "leftmost_defect": 5,
+        "masked_defect": 0
+      },
+      {
+        "clocks": [
+          25,
+          28
+        ],
+        "u": 6055534,
+        "v": 53140886,
+        "boundary": 0,
+        "leftmost_defect": 4,
+        "masked_defect": 0
+      },
+      {
+        "clocks": [
+          26,
+          29
+        ],
+        "u": 13024163,
+        "v": 99239155,
+        "boundary": 1,
+        "leftmost_defect": 5,
+        "masked_defect": 0
+      },
+      {
+        "clocks": [
+          27,
+          30
+        ],
+        "u": 23759028,
+        "v": 204205852,
+        "boundary": 0,
+        "leftmost_defect": 4,
+        "masked_defect": 0
+      },
+      {
+        "clocks": [
+          28,
+          31
+        ],
+        "u": 53140886,
+        "v": 375923110,
+        "boundary": 0,
+        "leftmost_defect": 5,
+        "masked_defect": 0
+      },
+      {
+        "clocks": [
+          29,
+          32
+        ],
+        "u": 99239155,
+        "v": 866939579,
+        "boundary": 1,
+        "leftmost_defect": 4,
+        "masked_defect": 0
+      },
+      {
+        "clocks": [
+          30,
+          33
+        ],
+        "u": 204205852,
+        "v": 1554423432,
+        "boundary": 0,
+        "leftmost_defect": 3,
+        "masked_defect": 0
+      },
+      {
+        "clocks": [
+          31,
+          34
+        ],
+        "u": 375923110,
+        "v": 3350913756,
+        "boundary": 0,
+        "leftmost_defect": 2,
+        "masked_defect": 0
+      },
+      {
+        "clocks": [
+          32,
+          35
+        ],
+        "u": 866939579,
+        "v": 6048855622,
+        "boundary": 1,
+        "leftmost_defect": 1,
+        "masked_defect": 0
+      },
+      {
+        "clocks": [
+          33,
+          36
+        ],
+        "u": 1554423432,
+        "v": 13654250474,
+        "boundary": 0,
+        "leftmost_defect": 2,
+        "masked_defect": 0
+      },
+      {
+        "clocks": [
+          34,
+          37
+        ],
+        "u": 3350913756,
+        "v": 25304849451,
+        "boundary": 0,
+        "leftmost_defect": 1,
+        "masked_defect": 1
+      }
+    ],
+    "interior_gate_history": [
+      {
+        "clocks": [
+          20,
+          23
+        ],
+        "front": 2,
+        "common_preceding_cell": 1,
+        "leftward_advance": false
+      },
+      {
+        "clocks": [
+          21,
+          24
+        ],
+        "front": 6,
+        "common_preceding_cell": 0,
+        "leftward_advance": true
+      },
+      {
+        "clocks": [
+          22,
+          25
+        ],
+        "front": 5,
+        "common_preceding_cell": 1,
+        "leftward_advance": false
+      },
+      {
+        "clocks": [
+          23,
+          26
+        ],
+        "front": 6,
+        "common_preceding_cell": 0,
+        "leftward_advance": true
+      },
+      {
+        "clocks": [
+          24,
+          27
+        ],
+        "front": 5,
+        "common_preceding_cell": 0,
+        "leftward_advance": true
+      },
+      {
+        "clocks": [
+          25,
+          28
+        ],
+        "front": 4,
+        "common_preceding_cell": 1,
+        "leftward_advance": false
+      },
+      {
+        "clocks": [
+          26,
+          29
+        ],
+        "front": 5,
+        "common_preceding_cell": 0,
+        "leftward_advance": true
+      },
+      {
+        "clocks": [
+          27,
+          30
+        ],
+        "front": 4,
+        "common_preceding_cell": 1,
+        "leftward_advance": false
+      },
+      {
+        "clocks": [
+          28,
+          31
+        ],
+        "front": 5,
+        "common_preceding_cell": 0,
+        "leftward_advance": true
+      },
+      {
+        "clocks": [
+          29,
+          32
+        ],
+        "front": 4,
+        "common_preceding_cell": 0,
+        "leftward_advance": true
+      },
+      {
+        "clocks": [
+          30,
+          33
+        ],
+        "front": 3,
+        "common_preceding_cell": 0,
+        "leftward_advance": true
+      },
+      {
+        "clocks": [
+          31,
+          34
+        ],
+        "front": 2,
+        "common_preceding_cell": 0,
+        "leftward_advance": true
+      },
+      {
+        "clocks": [
+          33,
+          36
+        ],
+        "front": 2,
+        "common_preceding_cell": 0,
+        "leftward_advance": true
+      }
+    ],
+    "source_count_rank_at_clocks_20_21_34": [
+      1,
+      1,
+      1
+    ],
+    "visible_source_count_at_reset_and_return": [
+      0,
+      1
+    ]
+  },
+  "joint_singleton_reset_return_witness": {
+    "physical_terminal_seed": "delta_0",
+    "coordinate_origin_bit": 160,
+    "fixed_boundary_coordinate": -161,
+    "verified_full_orbit_through": 157,
+    "gap": 125,
+    "reset_clocks": [
+      22,
+      147
+    ],
+    "reset_word_high_to_low": "0101",
+    "inverse_scan": {
+      "pair_states": [
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "emitted_defect_high_to_low": [
+        1,
+        1,
+        0,
+        0
+      ]
+    },
+    "equal_center_clock_interval": [
+      21,
+      32
+    ],
+    "first_masked_return_clocks": [
+      32,
+      157
+    ],
+    "history": [
+      {
+        "clocks": [
+          21,
+          146
+        ],
+        "centers": [
+          0,
+          0
+        ],
+        "right_low_eight": [
+          67,
+          253
+        ],
+        "masked_defect": 0
+      },
+      {
+        "clocks": [
+          22,
+          147
+        ],
+        "centers": [
+          1,
+          1
+        ],
+        "right_low_eight": [
+          229,
+          5
+        ],
+        "masked_defect": 0
+      },
+      {
+        "clocks": [
+          23,
+          148
+        ],
+        "centers": [
+          1,
+          1
+        ],
+        "right_low_eight": [
+          60,
+          140
+        ],
+        "masked_defect": 0
+      },
+      {
+        "clocks": [
+          24,
+          149
+        ],
+        "centers": [
+          1,
+          1
+        ],
+        "right_low_eight": [
+          71,
+          215
+        ],
+        "masked_defect": 0
+      },
+      {
+        "clocks": [
+          25,
+          150
+        ],
+        "centers": [
+          0,
+          0
+        ],
+        "right_low_eight": [
+          104,
+          80
+        ],
+        "masked_defect": 0
+      },
+      {
+        "clocks": [
+          26,
+          151
+        ],
+        "centers": [
+          1,
+          1
+        ],
+        "right_low_eight": [
+          44,
+          88
+        ],
+        "masked_defect": 0
+      },
+      {
+        "clocks": [
+          27,
+          152
+        ],
+        "centers": [
+          0,
+          0
+        ],
+        "right_low_eight": [
+          231,
+          77
+        ],
+        "masked_defect": 0
+      },
+      {
+        "clocks": [
+          28,
+          153
+        ],
+        "centers": [
+          1,
+          1
+        ],
+        "right_low_eight": [
+          57,
+          117
+        ],
+        "masked_defect": 0
+      },
+      {
+        "clocks": [
+          29,
+          154
+        ],
+        "centers": [
+          1,
+          1
+        ],
+        "right_low_eight": [
+          78,
+          20
+        ],
+        "masked_defect": 0
+      },
+      {
+        "clocks": [
+          30,
+          155
+        ],
+        "centers": [
+          1,
+          1
+        ],
+        "right_low_eight": [
+          242,
+          183
+        ],
+        "masked_defect": 0
+      },
+      {
+        "clocks": [
+          31,
+          156
+        ],
+        "centers": [
+          0,
+          0
+        ],
+        "right_low_eight": [
+          30,
+          144
+        ],
+        "masked_defect": 0
+      },
+      {
+        "clocks": [
+          32,
+          157
+        ],
+        "centers": [
+          0,
+          0
+        ],
+        "right_low_eight": [
+          35,
+          248
+        ],
+        "masked_defect": 1
+      }
+    ],
+    "scope": "Finite center agreement, not an eventually periodic center."
+  },
+  "observable_source_order_swap_witness": {
+    "period_word": [
+      0,
+      0,
+      1
+    ],
+    "physical_terminal_seed": 0,
+    "q": 3,
+    "initial_rows": [
+      0,
+      92
+    ],
+    "initial_source_cells": [
+      3,
+      4,
+      5,
+      7
+    ],
+    "swap": {
+      "input_clocks": [
+        62,
+        71
+      ],
+      "output_clocks": [
+        63,
+        72
+      ],
+      "cells": [
+        19,
+        20
+      ],
+      "actual_rows": [
+        876798978192415651,
+        410671968518812622406
+      ],
+      "actual_output_rows": [
+        1614978121951668404,
+        957343728520078803946
+      ],
+      "input_source_masks": [
+        1,
+        4
+      ],
+      "output_source_masks": [
+        4,
+        1
+      ],
+      "crossed_edge_coefficients": [
+        1,
+        1
+      ]
+    },
+    "later_observation": {
+      "clocks": [
+        364,
+        373
+      ],
+      "phase": 1,
+      "unary_k": 121,
+      "actual_rows": [
+        7412831390662921688494399705852857941424024086852059518078388846210646245051813534862558398248500857868196374,
+        3536362532405826032487066317964124138433848313669657630708995923279908379541340273687705107408399901819937171339
+      ],
+      "full_initial_source_mask": 7,
+      "post_swap_branch_mask": 3,
+      "masked_defect": 1
+    },
+    "leading_source_column_checks": 1460,
+    "scope": "Refutes physical-order singleton-label nesting, not arbitrary LIFO recognition."
+  },
+  "source_sha256": {
+    "experiments/rule30/proof-sprint-20261009/track-b/independent/check_reset_defect_transfer.py": "3f57de1c8a68c22e7db50d5bf822bba112a1c5ca28d517ef65dbfd53e1e227f8",
+    "experiments/rule30/right-response-target/check_targets.py": "5ab4de2163e315e09a2815860c0fbdfabf0237045784f00574a785724e2e288b",
+    "experiments/rule30/local-manifold-coordinates/inverse_order_checks.py": "f72a61c98ca3958b47d7e9d3fef73dfc652d3a16e22187bbbf3bba230251d0b9"
+  }
+}

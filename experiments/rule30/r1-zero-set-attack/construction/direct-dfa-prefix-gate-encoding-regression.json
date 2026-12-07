@@ -1,0 +1,73 @@
+{
+  "evidence": "C",
+  "models": 32768,
+  "accepted": 2597,
+  "rejected": 30171,
+  "encoding": {
+    "depth": 2,
+    "prefix_states": 2,
+    "symbolic_gates": 12,
+    "added_variables": 100,
+    "added_clauses": 536
+  },
+  "variables": 127,
+  "clauses": 563,
+  "rule90_controls": [
+    {
+      "period": 2,
+      "spatial": 1,
+      "depth": 2,
+      "encoding": {
+        "depth": 2,
+        "prefix_states": 5,
+        "symbolic_gates": 30,
+        "added_variables": 520,
+        "added_clauses": 5930
+      },
+      "scalar": {
+        "valid": true,
+        "gates": 30
+      },
+      "variables": 636,
+      "clauses": 6233
+    },
+    {
+      "period": 4,
+      "spatial": 14,
+      "depth": 2,
+      "encoding": {
+        "depth": 2,
+        "prefix_states": 35,
+        "symbolic_gates": 210,
+        "added_variables": 940,
+        "added_clauses": 11570
+      },
+      "scalar": {
+        "valid": true,
+        "gates": 210
+      },
+      "variables": 1356,
+      "clauses": 12473
+    },
+    {
+      "period": 4,
+      "spatial": 14,
+      "depth": 3,
+      "encoding": {
+        "depth": 3,
+        "prefix_states": 35,
+        "symbolic_gates": 1470,
+        "added_variables": 4220,
+        "added_clauses": 57970
+      },
+      "scalar": {
+        "valid": true,
+        "gates": 1470
+      },
+      "variables": 4636,
+      "clauses": 58873
+    }
+  ],
+  "seconds": 0.5570932499831542,
+  "scope": "Exact finite necessary-gate encoding projection; not R1 and not full diagram closure."
+}

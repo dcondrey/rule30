@@ -1,0 +1,259 @@
+{
+  "status": "passed",
+  "artifacts": {
+    "RESULTS.md": "97851c522e8987cf9b224c5c0e5bc0bd70e827e2f3939b8b778f8056dd21e4d3",
+    "verify_parity_selector.py": "e132b7d724c0dce3ea2d2b31d20c4a8c59e92f96fdcedaac45fd4960112d710f"
+  },
+  "word_low_coordinate_first": "100010110100111",
+  "shift_convention": "(sigma x)_i=x_(i+1)",
+  "numbered_rule": 30,
+  "all_coordinate_reduction": "the fifteen residues of the spatially periodic row",
+  "local_neighborhood_checks": [
+    {
+      "residue": 0,
+      "neighborhood": "110",
+      "output": 0,
+      "shift_three_target": 0
+    },
+    {
+      "residue": 1,
+      "neighborhood": "100",
+      "output": 1,
+      "shift_three_target": 1
+    },
+    {
+      "residue": 2,
+      "neighborhood": "000",
+      "output": 0,
+      "shift_three_target": 0
+    },
+    {
+      "residue": 3,
+      "neighborhood": "001",
+      "output": 1,
+      "shift_three_target": 1
+    },
+    {
+      "residue": 4,
+      "neighborhood": "010",
+      "output": 1,
+      "shift_three_target": 1
+    },
+    {
+      "residue": 5,
+      "neighborhood": "101",
+      "output": 0,
+      "shift_three_target": 0
+    },
+    {
+      "residue": 6,
+      "neighborhood": "011",
+      "output": 1,
+      "shift_three_target": 1
+    },
+    {
+      "residue": 7,
+      "neighborhood": "110",
+      "output": 0,
+      "shift_three_target": 0
+    },
+    {
+      "residue": 8,
+      "neighborhood": "101",
+      "output": 0,
+      "shift_three_target": 0
+    },
+    {
+      "residue": 9,
+      "neighborhood": "010",
+      "output": 1,
+      "shift_three_target": 1
+    },
+    {
+      "residue": 10,
+      "neighborhood": "100",
+      "output": 1,
+      "shift_three_target": 1
+    },
+    {
+      "residue": 11,
+      "neighborhood": "001",
+      "output": 1,
+      "shift_three_target": 1
+    },
+    {
+      "residue": 12,
+      "neighborhood": "011",
+      "output": 1,
+      "shift_three_target": 1
+    },
+    {
+      "residue": 13,
+      "neighborhood": "111",
+      "output": 0,
+      "shift_three_target": 0
+    },
+    {
+      "residue": 14,
+      "neighborhood": "111",
+      "output": 0,
+      "shift_three_target": 0
+    }
+  ],
+  "ordinary_rule_action": "sigma^3",
+  "characteristic_action": "sigma^4",
+  "wrong_shift_sign_control_rejected": true,
+  "least_spatial_period": 15,
+  "smaller_spatial_period_mismatches": [
+    {
+      "distance": 1,
+      "mismatch_residue": 0
+    },
+    {
+      "distance": 2,
+      "mismatch_residue": 0
+    },
+    {
+      "distance": 3,
+      "mismatch_residue": 0
+    },
+    {
+      "distance": 4,
+      "mismatch_residue": 2
+    },
+    {
+      "distance": 5,
+      "mismatch_residue": 0
+    },
+    {
+      "distance": 6,
+      "mismatch_residue": 1
+    },
+    {
+      "distance": 7,
+      "mismatch_residue": 2
+    },
+    {
+      "distance": 8,
+      "mismatch_residue": 0
+    },
+    {
+      "distance": 9,
+      "mismatch_residue": 3
+    },
+    {
+      "distance": 10,
+      "mismatch_residue": 0
+    },
+    {
+      "distance": 11,
+      "mismatch_residue": 0
+    },
+    {
+      "distance": 12,
+      "mismatch_residue": 1
+    },
+    {
+      "distance": 13,
+      "mismatch_residue": 1
+    },
+    {
+      "distance": 14,
+      "mismatch_residue": 1
+    }
+  ],
+  "least_characteristic_period": 15,
+  "distinct_characteristic_rows": 15,
+  "characteristic_spacetime_bits_checked": 225,
+  "cyclic_column_equations_checked": 225,
+  "temporal_column_weights": [
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8
+  ],
+  "distinct_cycle_column_pairs": 15,
+  "mixed_parity_control": {
+    "word_low_coordinate_first": "110001100",
+    "first_twenty_rows": [
+      "110001100",
+      "010110111",
+      "101001000",
+      "011111011",
+      "100000100",
+      "100011111",
+      "101100000",
+      "010100011",
+      "101101100",
+      "010010111",
+      "111101000",
+      "000011011",
+      "001100101",
+      "110111011",
+      "001000100",
+      "111011100",
+      "000100111",
+      "011111001",
+      "100001110",
+      "100110001"
+    ],
+    "nineteen_step_action": "sigma^6",
+    "least_spatial_period": 9,
+    "least_characteristic_period": 57,
+    "proper_temporal_divisor_rows": {
+      "1": "010110111",
+      "3": "011111011",
+      "19": "100110001"
+    },
+    "distinct_characteristic_rows": 57,
+    "characteristic_spacetime_bits_checked": 513,
+    "cyclic_column_equations_checked": 513,
+    "first_nineteen_column_sums": [
+      10,
+      9,
+      9,
+      10,
+      8,
+      11,
+      11,
+      9,
+      10
+    ],
+    "temporal_column_weights": [
+      31,
+      26,
+      30,
+      31,
+      26,
+      30,
+      31,
+      26,
+      30
+    ],
+    "column_weight_parities": [
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0
+    ],
+    "distinct_cycle_column_pairs": 9,
+    "scope": "One recurrent spatial cycle has mixed temporal-weight parity; no ambient-component branching or singleton conclusion."
+  },
+  "scope": "Exact period-fifteen and period-fifty-seven counterexamples to odd temporal-column weight and spatial parity constancy on recurrent cycles; no ambient-component classification, entropy branching, or singleton claim."
+}

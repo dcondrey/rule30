@@ -1,0 +1,134 @@
+{
+ "simulated_rows": {
+  "centre_columns": 1048576,
+  "diagonals": 212608
+ },
+ "items": [
+  {
+   "doc": "docs/rule30/RESULTS-other/RESULTS-ladder-rung2-periodic-realizability.md",
+   "label": "Lone-seed left edge x=-t is 1: col_x(|x|)=1 (rule sends 100 -> 1)",
+   "result": "match",
+   "observed": "edge diagonal is 1 at all 212608 rows",
+   "through_t": 212608
+  },
+  {
+   "doc": "docs/rule30/RESULTS-other/RESULTS-ladder-rung2-periodic-realizability.md",
+   "label": "Lone-seed right edge x=t is 1: col_x(|x|)=1 (rule sends 001 -> 1)",
+   "result": "match",
+   "observed": "edge diagonal is 1 at all 212608 rows",
+   "through_t": 212608
+  },
+  {
+   "doc": "docs/rule30/RESULTS-other/RESULTS-ordered-wedge-glide.md",
+   "label": "Left diagonal 87,867 cells in from the left edge: first non-16-periodic, minimal period 32",
+   "result": "match",
+   "observed": "16-periodic fails until row 212592; 32-periodic from row 117324",
+   "through_t": 212608
+  },
+  {
+   "doc": "docs/rule30/RESULTS-other/RESULTS-ordered-wedge-glide.md",
+   "label": "Right diagonal at offset 16 has minimal period 256 (band recurrence)",
+   "result": "match",
+   "observed": "256-periodic from row 0; 128 fails until row 212480",
+   "through_t": 212608
+  },
+  {
+   "doc": "docs/rule30/RESULTS-followup/RESULTS-followup-skew-product-cocycle.md",
+   "label": "Column 1 has density of ones 0.5007 over the first 200,000 rows",
+   "result": "match",
+   "observed": "density = 0.5007",
+   "through_t": 199999
+  },
+  {
+   "doc": "experiments/rule30/p1-period2-invariant/uc/r1-r1zero-prove-driven-lhp-column-minus-one-aperiodic-structural/PROOF.md",
+   "label": "Lone seed left edge x=-t is 1, all cells left of it 0 (EDGE law, via Lemma 6)",
+   "result": "match",
+   "observed": "edge diagonal is 1 at all 212608 rows",
+   "through_t": 212608
+  },
+  {
+   "doc": "experiments/rule30/p1-period2-invariant/uc/r1-r1zero-prove-driven-lhp-column-minus-one-aperiodic-direct/PROOF.md",
+   "label": "Lone seed left edge x=-t is 1, all cells left of it 0 (Lemma A moving edge, a=0)",
+   "result": "match",
+   "observed": "edge diagonal is 1 at all 212608 rows",
+   "through_t": 212608
+  },
+  {
+   "doc": "docs/rule30/early-reports/RESULTS-p2-single-seed.md",
+   "label": "Centre column longest runs over 2^20 steps: 0-run 19, 1-run 22",
+   "result": "match",
+   "observed": "longest 0-run 19, 1-run 22",
+   "through_t": 1048575
+  },
+  {
+   "doc": "experiments/rule30/p1-period2-invariant/RESULTS-A12-COMOVING-COLUMNS-AUDIT.md",
+   "label": "Left diagonal d=400 (A_400) eventually periodic, period 16, preperiod 498, t<32768",
+   "result": "match",
+   "observed": "period 16 from row 498",
+   "through_t": 32767
+  },
+  {
+   "doc": "experiments/rule30/p1-period2-invariant/RESULTS-A12-COMOVING-COLUMNS-AUDIT.md",
+   "label": "Right diagonal d=33 (D_-33) has exact period 4096, preperiod 0, t<32768",
+   "result": "match",
+   "observed": "4096-periodic from row 0; 2048 fails until row 30720",
+   "through_t": 32767
+  },
+  {
+   "doc": "docs/rule30/RESULTS-other/RESULTS-right-cone.md",
+   "label": "Right edge diagonal x=B+t is 1 for every finite row (B=right end; B=0 for lone seed)",
+   "result": "match",
+   "observed": "edge diagonal is 1 at all 212608 rows",
+   "through_t": 212608
+  },
+  {
+   "doc": "docs/rule30/RESULTS-other/RESULTS-right-cone.md",
+   "label": "Diagonal x=B+t-1 equals a(B-1) XOR (t mod 2) for every finite row (B=0 for lone seed)",
+   "result": "match",
+   "observed": "x=t-1 equals t mod 2 at all 212608 rows",
+   "through_t": 212608
+  },
+  {
+   "doc": "docs/rule30/AUDIT/AUDIT-wryan2986-rule30-lab.md",
+   "label": "Centre column reproduced to n=1,000,000: 500,768 ones, D=1,536",
+   "result": "match",
+   "observed": "ones in first 10^6 rows = 500768",
+   "through_t": 999999
+  },
+  {
+   "doc": "experiments/rule30/p1-period2-invariant/RESULTS-R1-ZERO-SET-INVENTORY.md",
+   "label": "Lone-seed centre column symbol density 0.500362 over T=200000",
+   "result": "match",
+   "observed": "density over 200001 rows = 0.500362",
+   "through_t": 200000
+  },
+  {
+   "doc": "docs/rule30/RESULTS-other/RESULTS-duhamel-left-edge-thue-morse.md",
+   "label": "Leftmost occupied cell x_-t^t = 1 for every t>=0 (left edge diagonal)",
+   "result": "match",
+   "observed": "edge diagonal is 1 at all 212608 rows",
+   "through_t": 212608
+  },
+  {
+   "doc": "docs/rule30/RESULTS-other/RESULTS-duhamel-left-edge-thue-morse.md",
+   "label": "Rightmost occupied cell x_t^t = 1 for every t>=0 (right edge diagonal)",
+   "result": "match",
+   "observed": "edge diagonal is 1 at all 212608 rows",
+   "through_t": 212608
+  },
+  {
+   "doc": "docs/rule30/RESULTS-other/RESULTS-subword-complexity-extended.md",
+   "label": "Generator agrees bit-exactly with Wolfram's published 10^6 centre bits",
+   "result": "match",
+   "observed": "ones in first 10^6 rows = 500768 (published 500768); bits themselves not compared",
+   "through_t": 999999
+  },
+  {
+   "doc": "docs/rule30/RESULTS-other/RESULTS-defect-frequency-polytope.md",
+   "label": "Lone seed: sum_{t<T} D_t (adjacent 11 pairs) <= (2T^2+4T-6)/5, every T>=1",
+   "result": "match",
+   "observed": "bound holds for every T <= 3000",
+   "through_t": 3000
+  }
+ ]
+}

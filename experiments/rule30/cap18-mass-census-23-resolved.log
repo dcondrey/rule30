@@ -1,0 +1,46 @@
+== self-checks, cap18-mass-census-23.json
+  [PASS] prereg: `preregistration` is 'PREREGISTRATION-cap18-mass-census-depth20.md'; the registered value is the stale 'PREREGISTRATION-cap18-mass-census-depth20.md', which is what an unmodified program writes. This run is governed by PREREGISTRATION-cap18-mass-census-depth23.md
+  [PASS] source: cap18_mass_census_grid.py matches the live file
+  [PASS] source: cap18_mass_census.py matches the live file
+  [PASS] source: cap18_lifetime_census.py matches the live file
+  [PASS] source: panel/cert33.py matches the live file
+  [PASS] registered mu: mu_19 registered as 10137/4294967296 against 10137/4294967296 committed at cap18-mass-census-21.json
+  [PASS] registered mu: mu_20 registered as 20239/17179869184 against 20239/17179869184 committed at cap18-mass-census-21.json
+  [PASS] registered mu: mu_21 registered as 20457/34359738368 against 20457/34359738368 committed at cap18-mass-census-21.json
+  [PASS] covering: depth 19 resolved over 4 boxes, registered 4
+  [PASS] covering: depth 20 resolved over 4 boxes, registered 4
+  [PASS] covering: depth 21 resolved over 4 boxes, registered 4
+  [PASS] covering: depth 22 resolved over 2 boxes, registered 2
+  [PASS] covering: depth 23 resolved over 2 boxes, registered 2
+  [PASS] validation 3: every covering box agrees at every band depth
+  [PASS] validation 1,2: `censored == 0` and mu_1..18 in every box are asserts that run before the artifact is written, so the file existing is the check
+
+== P1, P2, P3: the committed masses reproduce under a new a and b range
+  [Y   ] P1: layer 19 mu = 10137/4294967296 (1.2374/2^19), registered 10137/4294967296
+  [Y   ] P2: layer 20 mu = 20239/17179869184 (1.2353/2^20), registered 20239/17179869184
+  [Y   ] P3: layer 21 mu = 20457/34359738368 (1.2486/2^21), registered 20457/34359738368
+
+== P4, P5, P6, P7: the kept fraction at layers 22 and 23
+  [Y   ] P4: k_22 = 81869/163656 = 0.5003 against the primary band [0.44, 0.54]
+  [Y   ] P5: k_22 = 0.5003 against the tight band [0.49, 0.53]
+  [Y   ] P6: k_23 = 40692/81869 = 0.4970 against the point-layer band [0.48, 0.59], primary for layer 23
+  [Y   ] P7: k_23 = 0.4970 against the program's guard-line band [0.44, 0.54]. A K here is a 2/6 base-rate event at a point layer and is NOT a kill of the route, of P6, or of anything else; it is pre-registered as expected to fail
+
+== P8: the b saturation law extends one threshold further out
+    a < 2^16: b < 2^23 parts from b < 2^24 first at depth 24
+    a < 2^17: b < 2^23 parts from b < 2^24 first at depth 24
+  [Y   ] P8: b < 2^23 and b < 2^24 agree through depth 23 and first disagree at 24, in both a ranges
+
+== P9: the record lifetime
+  [Y   ] P9: record lifetime 46 in a<2^17,b<2^24 at least pair [81664, 16385540], against P9's floor of 38. The artifact's own floor 35 and verdict 'Y' are the depth-20 registration's and are not read. The common-depth certificate floor for index 15 rises from 38 to at least 47
+    dyadic maxima, section 7:
+      a<2^16,b<2^23 (2^39 pairs): max_ell 37 at [742, 6925082]
+      a<2^16,b<2^24 (2^40 pairs): max_ell 39 at [32798, 16199594]
+      a<2^17,b<2^23 (2^40 pairs): max_ell 40 at [95614, 5268714]
+      a<2^17,b<2^24 (2^41 pairs): max_ell 46 at [81664, 16385540]
+
+== read and deliberately not resolved, per section 5
+    P3_half_sample_predicts_k19 carries 2 entries {'b<2^18': 'K', 'b<2^19': 'K'}. It recomputes a kill already settled by the depth-20 census, is not a fresh prediction, and no verdict is read from it. The artifact's P3 field is not this registration's P3.
+    `scope` says beyond depth 20 no box covers P_n, which was true of the depth-20 grid and is false here: a < 2^17 covers P_22 and P_23.
+
+seconds 55339.30390625005

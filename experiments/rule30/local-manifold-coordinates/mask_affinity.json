@@ -1,0 +1,79 @@
+{
+  "registered_max_depth": 6,
+  "results": [
+    {
+      "depth": 3,
+      "checked_center_seed_pairs": 128,
+      "all_centers_passed": true,
+      "reduced_polynomial": "C0 + C2 + C0*C2 + C3 + C2*Z0 + C0*Z1 + Z2",
+      "reduced_mask_degree": 1
+    },
+    {
+      "depth": 4,
+      "checked_center_seed_pairs": 512,
+      "all_centers_passed": true,
+      "reduced_polynomial": "C0 + C1 + C2 + C0*C2 + C0*C3 + C1*C3 + C0*C1*C3 + C2*C3 + C4 + C1*Z0 + C3*Z0 + Z2 + C0*Z2 + C1*Z2 + C0*C1*Z2 + Z3",
+      "reduced_mask_degree": 1
+    },
+    {
+      "depth": 5,
+      "checked_center_seed_pairs": 224,
+      "all_centers_passed": false,
+      "reduced_polynomial": "C0 + C0*C1 + C0*C2 + C1*C2 + C0*C1*C2 + C0*C2*C3 + C1*C2*C3 + C0*C1*C2*C3 + C4 + C0*C4 + C1*C4 + C0*C2*C4 + C1*C2*C4 + C5 + C1*Z0 + C1*C2*Z0 + C3*Z0 + C2*C4*Z0 + C0*Z1 + C2*Z1 + C0*C2*Z1 + C4*Z1 + C0*C4*Z1 + C0*Z2 + C1*Z2 + C4*Z2 + C0*Z3 + C1*Z3 + C0*C2*Z3 + C1*C2*Z3 + C2*Z0*Z3 + Z4",
+      "reduced_mask_degree": 2
+    }
+  ],
+  "first_affine_obstruction": {
+    "depth": 5,
+    "center": "011000",
+    "witnesses": [
+      {
+        "mask": "00001",
+        "value": 0,
+        "right_seed": "00000",
+        "initial_left": "11100",
+        "initial_ones": [
+          -3,
+          -2,
+          -1
+        ]
+      },
+      {
+        "mask": "10001",
+        "value": 0,
+        "right_seed": "11100",
+        "initial_left": "00010",
+        "initial_ones": [
+          -4,
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "mask": "00011",
+        "value": 0,
+        "right_seed": "01000",
+        "initial_left": "11110",
+        "initial_ones": [
+          -4,
+          -3,
+          -2,
+          -1,
+          2
+        ]
+      },
+      {
+        "mask": "10011",
+        "value": 1,
+        "right_seed": "10000",
+        "initial_left": "00001",
+        "initial_ones": [
+          -5,
+          1
+        ]
+      }
+    ]
+  },
+  "scope": "Local finite-cone affine reconstruction only; no infinite trace-fiber assertion or LE counterexample."
+}

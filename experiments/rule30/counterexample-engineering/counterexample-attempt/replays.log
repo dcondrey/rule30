@@ -1,0 +1,8 @@
+kill round 125 collapse (even check): j=4018, y(-8037)=0 (e_j=g_j=0), y(-8038)=1 (sideways)
+  forward replay of width-8037 row: column -1 equals l for t<= 8036: True; first pin failure at t=8037; x^8037(-1)=0
+  last 12 letters e_4007..e_4018: 110111010110; other letter 1 gives y(-8037)=1
+kill round 125 collapse, other letter: j=4018, y(-8037)=1 (sideways); forward replay of width-8036 row: column -1 equals l for t<8036: True; x^8036(-1)=0 but e_4018=1
+kill j=193 legality collapse, the legal letter: j=193, y(-387)=1 (sideways); forward replay of width-386 row: column -1 equals l for t<386: True; x^386(-1)=0 but e_193=1
+fib late forced 1: j=4001, y(-8003)=1 (sideways); forward replay of width-8002 row: column -1 equals l for t<8002: True; x^8002(-1)=1 but e_4001=0
+tm late forced 1: j=4001, y(-8003)=1 (sideways); forward replay of width-8002 row: column -1 equals l for t<8002: True; x^8002(-1)=1 but e_4001=0
+all replays confirm: True

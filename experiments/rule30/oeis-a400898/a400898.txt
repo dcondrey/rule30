@@ -1,0 +1,118 @@
+A400898: proof that a(n) is odd
+David L. Condrey
+October 18, 2026
+
+All bit arithmetic is over F_2; + denotes XOR. Rule 30 is
+
+  x(t+1,i) = x(t,i-1) + (x(t,i) OR x(t,i+1)).                 (1)
+
+Let y_i = x(0,i). For n >= 1, let a(n) count assignments of the
+2n bits y_{-n+1},...,y_n, with every other initial bit zero, satisfying
+
+  x(u,n-u) = 0  for 0 <= u < n,     x(n,0) = 1.              (2)
+
+Theorem. a(n) == 1 (mod 2) for every n >= 1.
+
+Proof. Iterating the rule gives
+
+  x(r,j) = y_{j-r} + G_{r,j}(y_{j-r+1},...,y_{j+r}).         (3)
+
+At each step only the left neighbor contains the new leftmost variable,
+and contributes it linearly.
+
+The constraints in (2), in order u=0,...,n-1, therefore determine
+y_n,y_{n-2},...,y_{-n+2} uniquely from the n free cells
+
+  v_k = y_{n+1-2k},  1 <= k <= n.
+
+Let h_n(v_1,...,v_n) be x(n,0) after solving these conditions, with
+y_{-n}=0. Put h_0=0. Then
+
+  a(n) = sum_{v in {0,1}^n} h_n(v),                          (4)
+
+as an integer sum, with h_1(v_1)=v_1 and a(1)=1.
+
+For 1<=u<n, the block y_{n-2u},...,y_n with the first u constraints
+is a translated wedge of size u. Its leftmost bit occurs in none
+of those constraints and enters its apex linearly by (3). The apex
+is therefore y_{n-2u}+h_u(v_1,...,v_u). Setting it to zero gives
+
+  y_{n-2u} = h_u(v_1,...,v_u),  0 <= u < n,                 (5)
+
+including u=0, where y_n=h_0=0.
+
+For n>=2, evolve one step and put
+
+  H = h_{n-1}(v_1,...,v_{n-1}),
+  w_k = v_{k+1} + (h_k(v_1,...,v_k) OR v_k),
+        1 <= k <= n-1.                                    (6)
+
+The shortened row has leftmost bit v_n OR H, at position -n+1,
+and free bits w_k, at positions n-2k. It satisfies the remaining
+n-1 wedge constraints. As above, its leftmost bit enters the apex
+linearly and affects none of these constraints. Hence
+
+  h_n(v) = (v_n OR H) + h_{n-1}(w_1,...,w_{n-1}).           (7)
+
+Sum (7) over v, modulo 2. The first term has integer weight
+a(n-1)+2^{n-1}: for each fixed prefix, its values at v_n=0,1
+are H and 1.
+
+The map v -> w in (6) is exactly two-to-one onto {0,1}^{n-1}.
+For any prescribed w and either choice of v_1, recover the other
+bits successively from
+
+  v_{k+1} = w_k + (h_k(v_1,...,v_k) OR v_k),
+            k=1,...,n-1.
+
+Thus the second term has weight 2a(n-1). Since n>=2, both this
+weight and 2^{n-1} are even, so
+
+  a(n) == a(n-1) (mod 2).
+
+Since a(1)=1, the theorem follows by induction. QED.
+
+Corollary (algebraic degree). Let f_n(y_{-n},...,y_n)=x(n,0)
+with all light-cone bits free. Its multilinear degree over F_2 is
+
+  deg(f_1)=2;  deg(f_n)=2n-1 for every n >= 2.              (8)
+
+For n >= 3 the unique monomial of degree 2n-1 is
+
+  M_n = product_{i=-n+2}^n y_i.
+
+Proof. At n=2, writing a=y_{-2}, b=y_{-1}, c=y_0, d=y_1, e=y_2,
+direct expansion of (1) gives
+
+  f_2 = a + d + e + bd + be + cd + ce + de + bde + cde.
+
+Thus deg(f_2)=3. Assuming deg(f_t)<=2t-1 for t>=2, set
+A=x(t,-1), B=x(t,0), C=x(t,1). Then
+
+  f_{t+1}=A+B+C+BC.
+
+Only A contains y_{-t-1}, linearly. Write B=y_{-t}+g. In BC,
+terms containing y_{-t} come from y_{-t}C and have degree at most
+2t. The terms A,B,C have degree at most 2t-1. All other terms use
+only y_{-t+1},...,y_{t+1}. Hence deg(f_{t+1})<=2t+1, with
+M_{t+1} its only possible monomial of that degree.
+
+Its coefficient is the sum of gC over these 2t+1 variables, modulo 2:
+only gC can contribute M_{t+1}, and every smaller monomial has even
+weight on this cube.
+
+Since g is independent of y_{t+1}, summing over that variable replaces
+C by its Boolean derivative. The variable reaches C only along
+(u,t+1-u), passing each OR gate exactly when x(u,t-u)=0. These gate
+cells are independent of y_{t+1}, so
+
+  derivative_{y_{t+1}} C = product_{u=0}^{t-1}(1+x(u,t-u)).
+
+Here g=x(t,0) with y_{-t}=0, and the product selects the wedge
+constraints (2). The coefficient is therefore a(t) modulo 2, which
+is 1 by the theorem. This proves (8) by induction. Finally,
+f_1=y_{-1}+y_0+y_1+y_0y_1 has degree 2. QED.
+
+The result concerns the Boolean function on arbitrary initial
+assignments. Nothing follows for the single-seed middle column
+A051023, which is one value of that function.

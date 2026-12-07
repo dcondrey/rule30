@@ -1,0 +1,90 @@
+{
+  "evidence": "U two explicit assignment maps plus C exhaustive replay",
+  "cross_cut_equivalence": [
+    {
+      "output_states": 2,
+      "phases": 2,
+      "cuts": 3,
+      "cut_families": 64,
+      "primary_assignments": 32768,
+      "sat_assignments": 8860,
+      "both_assignment_maps_verified": true
+    },
+    {
+      "output_states": 3,
+      "phases": 2,
+      "cuts": 3,
+      "cut_families": 5,
+      "primary_assignments": 10240,
+      "sat_assignments": 4388,
+      "both_assignment_maps_verified": true
+    }
+  ],
+  "raw_output_condition_assignments": 256,
+  "actual_shared_cut_builder_reference_checks": 100,
+  "rule90_raw_prune_control": {
+    "sat": true,
+    "witness": {
+      "phase": 1,
+      "coarse_time": 63,
+      "actual_times": [
+        127,
+        3967
+      ],
+      "onset_bound": 32,
+      "period_bound": 1920
+    }
+  },
+  "raw_condition_not_sufficient_witness": {
+    "period": 2,
+    "spatial": 1,
+    "transitions": [
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "clock": [
+      0,
+      1
+    ],
+    "outputs": [
+      [
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      [
+        [
+          1,
+          1,
+          1
+        ]
+      ]
+    ]
+  },
+  "N5_T4_q14": {
+    "core_variables": 385,
+    "core_clauses": 284,
+    "shared_selectors": 40,
+    "seeded_variables": 2028,
+    "seeded_clauses": 21103,
+    "all_further_observation_and_path_cuts_add_no_variables": true
+  }
+}

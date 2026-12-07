@@ -1,0 +1,98 @@
+{
+  "verified": true,
+  "method": "Independent numbered original truth table, inverse cones, cell-list histories and morphism iteration",
+  "spatial_block_assignments": 512,
+  "legal_cases": [
+    {
+      "seed": 7,
+      "zero_pair": [
+        3,
+        10
+      ],
+      "zero_pairs": 15,
+      "largest_checked_zero_run": 6,
+      "full_rows_replayed": 129
+    },
+    {
+      "seed": 38,
+      "zero_pair": [
+        3,
+        3
+      ],
+      "zero_pairs": 1,
+      "largest_checked_zero_run": 2,
+      "full_rows_replayed": 129
+    },
+    {
+      "seed": 59,
+      "zero_pair": [
+        3,
+        10
+      ],
+      "zero_pairs": 14,
+      "largest_checked_zero_run": 5,
+      "full_rows_replayed": 129
+    },
+    {
+      "seed": 94,
+      "zero_pair": [
+        3,
+        0
+      ],
+      "zero_pairs": 16,
+      "largest_checked_zero_run": 4,
+      "full_rows_replayed": 129
+    }
+  ],
+  "all_phase_window_controls": 240,
+  "nonconstant_legal_windows": [
+    {
+      "seed": 7,
+      "T": 3,
+      "a": 5,
+      "Q": 36
+    },
+    {
+      "seed": 94,
+      "T": 0,
+      "a": 5,
+      "Q": 28
+    }
+  ],
+  "free_stream_negative_control": {
+    "bounded_overlap_checks": 16384,
+    "bounded_window_failures": 8448,
+    "legal_finite_response_claim": false
+  },
+  "negative_controls_rejected": 12,
+  "negative_controls": [
+    "discarded next block head",
+    "stream transducer promoted to finite autonomous machine",
+    "illegal finite tail evolution",
+    "false joint zero witness",
+    "altered finite full-row history",
+    "nonsingleton realization labelled singleton",
+    "shortened all-period endpoint",
+    "periodic head word shortened by one sample",
+    "nonconstant window incorrectly reduced to period four",
+    "altered singleton onset history",
+    "altered morphism fixed point",
+    "free stream promoted to legal finite response"
+  ],
+  "all_onset_exclusion_proved": false,
+  "representatives_closed": [],
+  "scope": "Exact transition/endpoints and negative controls; no full-state rank or all-onset coverage",
+  "source_sha256": {
+    "experiments/rule30/safe-invariant-multi/caps.json": "90313885ec5ddcf4513dce996fce93c655e06b7343e62cdb348c6ace1a30d38b",
+    "experiments/rule30/proof-sprint-20261009/workarounds/origin_coverage/stream_challenge.py": "93916d2ae9acdbcb8a50e5b6685c402c08f38932557ad30a8e554946641f1ff7",
+    "experiments/rule30/proof-sprint-20261009/workarounds/origin_coverage/verify_stream_challenge.py": "10131fd9c2d1f25d2359f6285a951d9835d51596dd9ac10d62b2b5b400f287a0",
+    "experiments/rule30/proof-sprint-20261009/workarounds/origin_coverage/verify_coverage.py": "6fb4889892f3867c25a92ea2fb64da60b2b8d3c1ba9a11378571f1c926fec599",
+    "experiments/rule30/proof-sprint-20261009/workarounds/origin_coverage/left_completion.py": "2b86522b1fb6dbaa936193fbc57b802d1652be4c458e47e9adadff7ddbe60341",
+    "experiments/rule30/proof-sprint-20261009/workarounds/origin_coverage/finite_bridge.py": "422ac5b0ac3f56993c4cb73c4d13f3ae662a6667055fb54a727b3882d9397b34",
+    "experiments/rule30/proof-sprint-20261009/workarounds/origin_coverage/RESULTS.md": "b7a18119f9ab229c879fe9d73f1e4848c7946d22dc5f25f2124a008f0880492b",
+    "experiments/rule30/proof-sprint-20261009/workarounds/origin_coverage/PREREGISTRATION.md": "d55e80c7a5ea291df9961a79874ffc9931d96c4a94d643f441b8861a85a2f659"
+  },
+  "artifact_sha256": {
+    "stream_challenge.json": "5b60201772f83e2c588867bb82665579d28257974e988f0b4f462327a0c0d0dc"
+  }
+}

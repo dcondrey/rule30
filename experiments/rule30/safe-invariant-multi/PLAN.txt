@@ -1,0 +1,34 @@
+Safe-invariant certificates for the multi-attractor drives 0011 and 0001 (pre-registered 2026-10-02,
+before any script in this directory ran).
+
+System. Driven right half-line x_0(t) = c(t mod 4), x_j(t+1) = x_(j-1)(t) XOR (x_j(t) OR x_(j+1)(t)).
+Prefix u at a block boundary t = 4k: bit j-1 = x_j(4k). Zero phases Z: 0011 -> {0,1}, 0001 -> {0,1,2}.
+A block is four driven updates; pi_L(block(u,z)) depends on cells 1..L+4, so 16 exteriors z.
+For each pattern v in {0,1}^|Z|:
+  A_0(v) = {u : x_1(4k+ph) = v[ph] for every zero phase ph, for every exterior z}
+  A_(m+1)(v) = {u in A_m : block(u,z) in A_m for every z};  S_v = limit.
+Membership of a seed's L-prefix in S_v at a time 4k proves x_1(4k'+ph) = v[ph] for all k' >= k,
+all ph in Z, for any right tail, i.e. x_1|Z is periodic from 4k on.
+
+Steps.
+ 1. Build S_v for L = 16, 20, 24, both words, every v; independent cell-by-cell closure check of
+    every S_v at L = 16 and 20 (plain lists, all members, all 16 exteriors).
+ 2. Entry census: every seed R < 2^12 (and 2^14) simulated exactly on Python ints to t = 4000;
+    record first block time its L-prefix (L = 20, then 24) lies in some S_v, which v, and the
+    seed's observed eventual x_1|Z pattern (last 400 steps). Sanity: entered v must equal observed.
+ 3. Non-entering seeds: forward closure of the seed's late window states (t in [3000,4000), t = 0 mod 4)
+    under all 16 exteriors at windows 28,30,32,34,36, requiring every reachable state to carry the
+    seed's observed pattern v. Two variants: (a) pure closure; (b) closure pruned at states whose
+    24-prefix is in S_v (union with lift(S_v^24) is closed). Report smallest certifying window per
+    seed, and whether the union of all misses' closures (per v) is one small closed set.
+    State cap 3,000,000 per closure.
+
+Kill condition (pre-registered). Some seed of width <= 12 cannot be certified (entry into S_v at
+L <= 24, or a safe forward closure, variant a or b, at some window <= 36). If met, the safe-invariant
+route at window <= 36 is reported as failing at that word, with the seed named; the seed is
+re-simulated with an independent plain-list simulator to confirm its observed pattern before reporting.
+
+Not a success criterion: certification of all seeds of width <= 14 is a census over finitely many
+seeds, not a proof for all seeds.
+
+Resources: at most 4 cores, < 8 GB memory (L = 24 transition table 16 x 2^24 uint32 = 1 GB).

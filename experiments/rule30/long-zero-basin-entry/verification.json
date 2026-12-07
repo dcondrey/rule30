@@ -1,0 +1,156 @@
+{
+  "status": "pass",
+  "finite_certificates": [
+    {
+      "added_RUP_clauses": 1370,
+      "deletions": 830,
+      "empty_clause_checked": true,
+      "ones": 1,
+      "zero_updates_each_side": 22,
+      "horizon": 45,
+      "initial_cone_width": 50,
+      "variables": 1265,
+      "base_clauses": 9541,
+      "certificate": "certificates/entry_L1.rup",
+      "certificate_sha256": "b7dbfb3b563975208765af9cad0b20d52291f77a234f6f01366020f43625e138"
+    },
+    {
+      "added_RUP_clauses": 1313,
+      "deletions": 149,
+      "empty_clause_checked": true,
+      "ones": 2,
+      "zero_updates_each_side": 22,
+      "horizon": 46,
+      "initial_cone_width": 51,
+      "variables": 1316,
+      "base_clauses": 9937,
+      "certificate": "certificates/entry_L2.rup",
+      "certificate_sha256": "7fa8c86476194d308248fa1bc1c993ec049ec9b6ce079481e920e03a98f2d8f7"
+    },
+    {
+      "added_RUP_clauses": 1978,
+      "deletions": 455,
+      "empty_clause_checked": true,
+      "ones": 3,
+      "zero_updates_each_side": 22,
+      "horizon": 47,
+      "initial_cone_width": 52,
+      "variables": 1368,
+      "base_clauses": 10341,
+      "certificate": "certificates/entry_L3.rup",
+      "certificate_sha256": "10ce6489a4dbd43a8c0f841eb13a2152ce59c261956eb62c960ba4536bd7413a"
+    },
+    {
+      "added_RUP_clauses": 2386,
+      "deletions": 408,
+      "empty_clause_checked": true,
+      "ones": 4,
+      "zero_updates_each_side": 22,
+      "horizon": 48,
+      "initial_cone_width": 53,
+      "variables": 1421,
+      "base_clauses": 10753,
+      "certificate": "certificates/entry_L4.rup",
+      "certificate_sha256": "9696f09bf3ff1bcde63754809586614e2af2618494b8c8de17442b1df3c79b93"
+    },
+    {
+      "added_RUP_clauses": 4449,
+      "deletions": 3710,
+      "empty_clause_checked": true,
+      "ones": 5,
+      "zero_updates_each_side": 22,
+      "horizon": 49,
+      "initial_cone_width": 54,
+      "variables": 1475,
+      "base_clauses": 11173,
+      "certificate": "certificates/entry_L5.rup",
+      "certificate_sha256": "063d02ec86dce8352facaa7999cbd98d083038105752f2309a90a7bb10320e37"
+    },
+    {
+      "added_RUP_clauses": 7892,
+      "deletions": 7964,
+      "empty_clause_checked": true,
+      "ones": 6,
+      "zero_updates_each_side": 22,
+      "horizon": 50,
+      "initial_cone_width": 55,
+      "variables": 1530,
+      "base_clauses": 11601,
+      "certificate": "certificates/entry_L6.rup",
+      "certificate_sha256": "f454c17c1fd26bb50119d9ed4656893cabc00724467238ea886d054165c72e51"
+    },
+    {
+      "added_RUP_clauses": 1967,
+      "deletions": 309,
+      "empty_clause_checked": true,
+      "ones": 7,
+      "zero_updates_each_side": 22,
+      "horizon": 51,
+      "initial_cone_width": 56,
+      "variables": 1586,
+      "base_clauses": 12037,
+      "certificate": "certificates/entry_L7.rup",
+      "certificate_sha256": "329da64a7ad386d50ccb3a217646cfc7e05015dc560a06e8a315e633b1934c86"
+    },
+    {
+      "added_RUP_clauses": 1453,
+      "deletions": 201,
+      "empty_clause_checked": true,
+      "ones": 8,
+      "zero_updates_each_side": 22,
+      "horizon": 52,
+      "initial_cone_width": 57,
+      "variables": 1643,
+      "base_clauses": 12481,
+      "certificate": "certificates/entry_L8.rup",
+      "certificate_sha256": "7bc8ed89cfe2572e6c32ce4c5400a292d345863e89fd5d53fef00f8addb8bb07"
+    }
+  ],
+  "negative_controls": [
+    {
+      "control": "premature empty clause",
+      "rejected": true
+    },
+    {
+      "control": "remove every final empty clause",
+      "rejected": true
+    },
+    {
+      "control": "Rule90 in place of Rule30",
+      "rejected": true
+    },
+    {
+      "control": "wrong target10100",
+      "rejected": true
+    }
+  ],
+  "five_cell_reset_exterior_cases": 10,
+  "zero_wall_fixed_prefix_exterior_cases": 2,
+  "finite_cone_endpoint_control": [
+    [
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      1
+    ]
+  ],
+  "arbitrary_middle_word_counterexample": {
+    "outer_zero_length": 22,
+    "middle_word": "1101001000011101110100111101",
+    "middle_length": 28,
+    "state_after_middle": [
+      28
+    ],
+    "final_leftmost_one": 6,
+    "final_prefix": "00000"
+  },
+  "scope": "Exact finite-cone RUP certificates for0^22 1^L 0^22, L1..8, over every initial right row. RESULTS.md supplies the extension to all positive L, larger zero blocks, arbitrary periodic onset, and the center-period family exclusion; no claim of all-period P1.",
+  "checker_sha256": "f4d0387954bbe3ef83f05041253cf743f2670de2d62e8e3fb78ef801881beab6",
+  "report_sha256": "4d9531fb6ff84758c7f54d0c892ff79b45e69b96b5e2ca2e1a983c0f49856829"
+}

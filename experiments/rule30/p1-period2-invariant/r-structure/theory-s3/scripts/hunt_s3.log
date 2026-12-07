@@ -1,0 +1,397 @@
+hunt_s3: zero-wall (L1) counterexample hunt; W_EXH=52 W_SAMPLE=84 FCAP=64 quick=False only_exh=False
+
+(A) gates
+  archive argmax w=10 1101111010: K=8 (M+1=8), trace_single K=8: PASS
+  archive argmax w=12 110100010101: K=14 (M+1=14), trace_single K=14: PASS
+  archive argmax w=20 11010001010101000001: K=18 (M+1=18), trace_single K=18: PASS
+  archive argmax w=40 1101110100000110100000000000101001000001: K=36 (M+1=36), trace_single K=36: PASS
+  reconstruct/simulate round trip w=9 on 1000 random rho prefixes: PASS
+  reconstruct/simulate round trip w=16 on 1000 random rho prefixes: PASS
+  reconstruct/simulate round trip w=25 on 1000 random rho prefixes: PASS
+  reconstruct/simulate round trip w=40 on 1000 random rho prefixes: PASS
+  gates done 0.1s
+
+(i) exhaustive over all 2^(w-1) seeds of width w, bit-packed 64 per uint64 (zero wall)
+    columns: N_w = seeds past the controllable phase (steps 0..ceil(w/2)-1); M(w) = max K - 1; free = max K - ceil(w/2); coin = N_w independent fair coins after the controllable phase
+w=  2 | seeds=         2 N_w=        1 | M(w)=  0 free=  0 K-w=  -1 | coin E[max free]= 1.00 P(>=obs)=1 P(<=obs)=0.5 | plateau=1 distinct tails=1 | free_hc=0 free_hc5=0 | argmax=10
+      profile [1, 0]
+      deep levels j: n_j / distinct forced tails: 0:1/1
+w=  3 | seeds=         4 N_w=        2 | M(w)=  1 free=  0 K-w=  -1 | coin E[max free]= 1.67 P(>=obs)=1 P(<=obs)=0.25 | plateau=2 distinct tails=1 | free_hc=-1 free_hc5=-1 | argmax=101
+      profile [2, 0]
+      deep levels j: n_j / distinct forced tails: 0:2/1
+w=  4 | seeds=         8 N_w=        1 | M(w)=  1 free=  0 K-w=  -2 | coin E[max free]= 1.00 P(>=obs)=1 P(<=obs)=0.5 | plateau=1 distinct tails=1 | free_hc=-2 free_hc5=-2 | argmax=1010
+      profile [1, 0]
+      deep levels j: n_j / distinct forced tails: 0:1/1
+w=  5 | seeds=        16 N_w=        2 | M(w)=  3 free=  1 K-w=  -1 | coin E[max free]= 1.67 P(>=obs)=0.75 P(<=obs)=0.562 | plateau=2 distinct tails=1 | free_hc=1 free_hc5=1 | argmax=10101
+      profile [2, 2, 0]
+      deep levels j: n_j / distinct forced tails: 0:2/1 1:2/1
+w=  6 | seeds=        32 N_w=        5 | M(w)=  3 free=  1 K-w=  -2 | coin E[max free]= 2.79 P(>=obs)=0.969 P(<=obs)=0.237 | plateau=3 distinct tails=2 | free_hc=0 free_hc5=0 | argmax=100101
+      profile [5, 3, 0]
+      deep levels j: n_j / distinct forced tails: 0:5/1 1:3/1
+w=  7 | seeds=        64 N_w=        6 | M(w)=  3 free=  0 K-w=  -3 | coin E[max free]= 3.03 P(>=obs)=1 P(<=obs)=0.0156 | plateau=6 distinct tails=3 | free_hc=-1 free_hc5=-1 | argmax=1000001
+      profile [6, 0]
+      deep levels j: n_j / distinct forced tails: 0:6/1
+w=  8 | seeds=       128 N_w=        5 | M(w)=  7 free=  4 K-w=   0 | coin E[max free]= 2.79 P(>=obs)=0.276 P(<=obs)=0.853 | plateau=1 distinct tails=1 | free_hc=3 free_hc5=3 | argmax=10000001
+      profile [5, 3, 1, 1, 1, 0]
+      deep levels j: n_j / distinct forced tails: 0:5/1 1:3/1 2:1/1 3:1/1 4:1/1
+w=  9 | seeds=       256 N_w=       10 | M(w)=  6 free=  2 K-w=  -2 | coin E[max free]= 3.73 P(>=obs)=0.944 P(<=obs)=0.263 | plateau=8 distinct tails=4 | free_hc=1 free_hc5=1 | argmax=100010101
+      profile [10, 10, 8, 0]
+      deep levels j: n_j / distinct forced tails: 0:10/1 1:10/2 2:8/3
+w= 10 | seeds=       512 N_w=       19 | M(w)=  7 free=  3 K-w=  -2 | coin E[max free]= 4.62 P(>=obs)=0.921 P(<=obs)=0.293 | plateau=2 distinct tails=1 | free_hc=1 free_hc5=1 | argmax=1101111010
+      profile [19, 8, 8, 2, 0]
+      deep levels j: n_j / distinct forced tails: 0:19/1 1:8/2 2:8/3 3:2/1
+w= 11 | seeds=      1024 N_w=       20 | M(w)=  6 free=  1 K-w=  -4 | coin E[max free]= 4.69 P(>=obs)=1 P(<=obs)=0.00317 | plateau=2 distinct tails=1 | free_hc=-1 free_hc5=-1 | argmax=11110101010
+      profile [20, 2, 0]
+      deep levels j: n_j / distinct forced tails: 0:20/1 1:2/1
+w= 12 | seeds=      2048 N_w=       25 | M(w)= 13 free=  8 K-w=   2 | coin E[max free]= 5.01 P(>=obs)=0.0932 P(<=obs)=0.952 | plateau=3 distinct tails=1 | free_hc=0 free_hc5=0 | argmax=110100010101
+      profile [25, 10, 8, 6, 6, 6, 3, 3, 3, 0]
+      deep levels j: n_j / distinct forced tails: 0:25/1 1:10/2 2:8/3 3:6/2 4:6/2 5:6/2 6:3/1 7:3/1 8:3/1
+w= 13 | seeds=      4096 N_w=       22 | M(w)= 10 free=  4 K-w=  -2 | coin E[max free]= 4.82 P(>=obs)=0.758 P(<=obs)=0.497 | plateau=1 distinct tails=1 | free_hc=1 free_hc5=1 | argmax=1000010000001
+      profile [22, 13, 3, 3, 1, 0]
+      deep levels j: n_j / distinct forced tails: 0:22/1 1:13/2 2:3/2 3:3/2 4:1/1
+w= 14 | seeds=      8192 N_w=       77 | M(w)= 12 free=  6 K-w=  -1 | coin E[max free]= 6.61 P(>=obs)=0.703 P(<=obs)=0.547 | plateau=2 distinct tails=1 | free_hc=1 free_hc5=1 | argmax=11011100100101
+      profile [77, 45, 24, 14, 4, 2, 2, 0]
+      deep levels j: n_j / distinct forced tails: 0:77/1 1:45/2 2:24/4 3:14/5 4:4/2 5:2/1 6:2/1
+w= 15 | seeds=     16384 N_w=       70 | M(w)= 14 free=  7 K-w=   0 | coin E[max free]= 6.47 P(>=obs)=0.422 P(<=obs)=0.76 | plateau=6 distinct tails=1 | free_hc=1 free_hc5=1 | argmax=110101001101010
+      profile [70, 30, 22, 13, 9, 6, 6, 6, 0]
+      deep levels j: n_j / distinct forced tails: 0:70/1 1:30/2 2:22/4 3:13/4 4:9/2 5:6/1 6:6/1 7:6/1
+w= 16 | seeds=     32768 N_w=      117 | M(w)= 11 free=  4 K-w=  -4 | coin E[max free]= 7.21 P(>=obs)=0.999 P(<=obs)=0.0244 | plateau=10 distinct tails=3 | free_hc=4 free_hc5=4 | argmax=1000000100010101
+      profile [117, 65, 22, 14, 10, 0]
+      deep levels j: n_j / distinct forced tails: 0:117/1 1:65/2 2:22/3 3:14/4 4:10/3
+w= 17 | seeds=     65536 N_w=      147 | M(w)= 14 free=  6 K-w=  -2 | coin E[max free]= 7.54 P(>=obs)=0.901 P(<=obs)=0.316 | plateau=9 distinct tails=2 | free_hc=2 free_hc5=1 | argmax=10100000010000001
+      profile [147, 94, 52, 27, 21, 15, 9, 0]
+      deep levels j: n_j / distinct forced tails: 0:147/1 1:94/2 2:52/4 3:27/4 4:21/4 5:15/2 6:9/2
+w= 18 | seeds=    131072 N_w=      237 | M(w)= 15 free=  7 K-w=  -2 | coin E[max free]= 8.22 P(>=obs)=0.844 P(<=obs)=0.396 | plateau=2 distinct tails=1 | free_hc=2 free_hc5=2 | argmax=100010011000010101
+      profile [237, 144, 83, 24, 12, 10, 2, 2, 0]
+      deep levels j: n_j / distinct forced tails: 0:237/1 1:144/2 2:83/4 3:24/4 4:12/3 5:10/3 6:2/1 7:2/1
+w= 19 | seeds=    262144 N_w=      264 | M(w)= 13 free=  4 K-w=  -5 | coin E[max free]= 8.38 P(>=obs)=1 P(<=obs)=0.000229 | plateau=14 distinct tails=2 | free_hc=0 free_hc5=0 | argmax=1010011101001101010
+      profile [264, 86, 49, 38, 14, 0]
+      deep levels j: n_j / distinct forced tails: 0:264/1 1:86/2 2:49/4 3:38/6 4:14/2
+w= 20 | seeds=    524288 N_w=      455 | M(w)= 17 free=  8 K-w=  -2 | coin E[max free]= 9.16 P(>=obs)=0.832 P(<=obs)=0.411 | plateau=15 distinct tails=2 | free_hc=8 free_hc5=8 | argmax=11010001010101000001
+      profile [455, 253, 144, 105, 67, 50, 29, 15, 15, 0]
+      deep levels j: n_j / distinct forced tails: 0:455/1 1:253/2 2:144/4 3:105/8 4:67/10 5:50/8 6:29/4 7:15/2 8:15/2
+w= 21 | seeds=   1048576 N_w=      489 | M(w)= 16 free=  6 K-w=  -4 | coin E[max free]= 9.27 P(>=obs)=1 P(<=obs)=0.0216 | plateau=10 distinct tails=2 | free_hc=1 free_hc5=1 | argmax=101001011011000010101
+      profile [489, 265, 100, 29, 13, 11, 10, 0]
+      deep levels j: n_j / distinct forced tails: 0:489/1 1:265/2 2:100/4 3:29/7 4:13/4 5:11/3 6:10/2
+w= 22 | seeds=   2097152 N_w=     1047 | M(w)= 19 free=  9 K-w=  -2 | coin E[max free]=10.37 P(>=obs)=0.871 P(<=obs)=0.36 | plateau=6 distinct tails=1 | free_hc=6 free_hc5=6 | argmax=1000000110101000100101
+      profile [1047, 562, 295, 148, 81, 38, 25, 8, 6, 6, 0]
+      deep levels j: n_j / distinct forced tails: 0:1047/1 1:562/2 2:295/4 3:148/8 4:81/10 5:38/10 6:25/6 7:8/2 8:6/1 9:6/1
+  (i) done 0.6s; archive gate PASS for w <= 22
+
+(i') exhaustive over width-w seeds past the controllable phase by rho-prefix enumeration (halving-lemma bijection); cross-check with (i) at w = 12, 17, 22, then w = 23..W_EXH
+  cross-check w=12: N_w=25 M=13 profile match with (i): PASS
+  cross-check w=17: N_w=147 M=14 profile match with (i): PASS
+  cross-check w=22: N_w=1047 M=19 profile match with (i): PASS
+w= 23 | seeds=      2048 N_w=     1008 | M(w)= 20 free=  9 K-w=  -2 | coin E[max free]=10.31 P(>=obs)=0.861 P(<=obs)=0.373 | plateau=2 distinct tails=1 | free_hc=1 free_hc5=1 | argmax=10001000010011001110001 | 0.6s
+      profile [1008, 444, 223, 118, 59, 33, 15, 9, 3, 2, 0]
+      deep levels j: n_j / distinct forced tails: 0:1008/1 1:444/2 2:223/4 3:118/8 4:59/10 5:33/7 6:15/3 7:9/3 8:3/2 9:2/1
+w= 24 | seeds=      1993 N_w=     1993 | M(w)= 19 free=  8 K-w=  -4 | coin E[max free]=11.29 P(>=obs)=1 P(<=obs)=0.0203 | plateau=4 distinct tails=1 | free_hc=4 free_hc5=4 | argmax=101001001011011000010101 | 0.6s
+      profile [1993, 1056, 529, 320, 202, 97, 54, 40, 4, 0]
+      deep levels j: n_j / distinct forced tails: 0:1993/1 1:1056/2 2:529/4 3:320/8 4:202/12 5:97/13 6:54/11 7:40/7 8:4/1
+w= 25 | seeds=      4096 N_w=     2043 | M(w)= 19 free=  7 K-w=  -5 | coin E[max free]=11.33 P(>=obs)=1 P(<=obs)=0.000337 | plateau=8 distinct tails=1 | free_hc=3 free_hc5=2 | argmax=1100010011011101001010101 | 0.6s
+      profile [2043, 1100, 556, 292, 148, 48, 31, 8, 0]
+      deep levels j: n_j / distinct forced tails: 0:2043/1 1:1100/2 2:556/4 3:292/8 4:148/14 5:48/7 6:31/4 7:8/1
+w= 26 | seeds=      4067 N_w=     4067 | M(w)= 20 free=  8 K-w=  -5 | coin E[max free]=12.32 P(>=obs)=1 P(<=obs)=0.000352 | plateau=2 distinct tails=1 | free_hc=4 free_hc5=4 | argmax=11100110110110011001110001 | 0.6s
+      profile [4067, 2057, 1071, 517, 258, 154, 40, 4, 2, 0]
+      deep levels j: n_j / distinct forced tails: 0:4067/1 1:2057/2 2:1071/4 3:517/8 4:258/16 5:154/16 6:40/7 7:4/2 8:2/1
+w= 27 | seeds=      8192 N_w=     4108 | M(w)= 20 free=  7 K-w=  -6 | coin E[max free]=12.34 P(>=obs)=1 P(<=obs)=1.04e-07 | plateau=10 distinct tails=2 | free_hc=3 free_hc5=3 | argmax=110011101101010110011100101 | 0.6s
+      profile [4108, 1968, 943, 456, 229, 115, 30, 10, 0]
+      deep levels j: n_j / distinct forced tails: 0:4108/1 1:1968/2 2:943/4 3:456/8 4:229/14 5:115/16 6:30/6 7:10/2
+w= 28 | seeds=      8075 N_w=     8075 | M(w)= 22 free=  9 K-w=  -5 | coin E[max free]=13.31 P(>=obs)=1 P(<=obs)=0.000375 | plateau=6 distinct tails=1 | free_hc=2 free_hc5=2 | argmax=1100000011100001010101010101 | 0.6s
+      profile [8075, 4010, 1939, 937, 425, 160, 95, 69, 14, 6, 0]
+      deep levels j: n_j / distinct forced tails: 0:8075/1 1:4010/2 2:1939/4 3:937/8 4:425/16 5:160/18 6:95/15 7:69/9 8:14/2 9:6/1
+w= 29 | seeds=     16384 N_w=     8079 | M(w)= 23 free=  9 K-w=  -5 | coin E[max free]=13.31 P(>=obs)=1 P(<=obs)=0.000373 | plateau=4 distinct tails=1 | free_hc=4 free_hc5=4 | argmax=11110000010001011011000010101 | 0.6s
+      profile [8079, 3939, 1996, 980, 410, 189, 93, 53, 25, 4, 0]
+      deep levels j: n_j / distinct forced tails: 0:8079/1 1:3939/2 2:1996/4 3:980/8 4:410/16 5:189/20 6:93/16 7:53/8 8:25/4 9:4/1
+w= 30 | seeds=     16485 N_w=    16485 | M(w)= 25 free= 11 K-w=  -4 | coin E[max free]=14.34 P(>=obs)=1 P(<=obs)=0.0179 | plateau=4 distinct tails=1 | free_hc=4 free_hc5=4 | argmax=100001011001100010011000010101 | 0.7s
+      profile [16485, 8266, 4004, 1959, 961, 415, 162, 62, 28, 8, 4, 4, 0]
+      deep levels j: n_j / distinct forced tails: 0:16485/1 1:8266/2 2:4004/4 3:1959/8 4:961/16 5:415/29 6:162/21 7:62/12 8:28/7 9:8/2 10:4/1 11:4/1
+w= 31 | seeds=     32768 N_w=    16652 | M(w)= 26 free= 11 K-w=  -4 | coin E[max free]=14.36 P(>=obs)=1 P(<=obs)=0.0171 | plateau=8 distinct tails=1 | free_hc=4 free_hc5=4 | argmax=1011011110010001110011000010101 | 0.7s
+      profile [16652, 8460, 4122, 1871, 986, 579, 277, 108, 52, 26, 8, 8, 0]
+      deep levels j: n_j / distinct forced tails: 1:8460/2 2:4122/4 3:1871/8 4:986/16 5:579/29 6:277/29 7:108/16 8:52/9 9:26/5 10:8/1 11:8/1
+w= 32 | seeds=     32647 N_w=    32647 | M(w)= 31 free= 16 K-w=   0 | coin E[max free]=15.33 P(>=obs)=0.392 P(<=obs)=0.78 | plateau=21 distinct tails=1 | free_hc=5 free_hc5=4 | argmax=11111001110110100101010101010101 | 0.7s
+      profile [32647, 16425, 7996, 3834, 1975, 1003, 510, 211, 111, 58, 32, 22, 21, 21, 21, 21, 21, 0]
+      deep levels j: n_j / distinct forced tails: 1:16425/2 2:7996/4 3:3834/8 4:1975/16 5:1003/32 6:510/47 7:211/31 8:111/18 9:58/10 10:32/4 11:22/2 12:21/1 13:21/1 14:21/1 15:21/1 16:21/1
+w= 33 | seeds=     65536 N_w=    32497 | M(w)= 27 free= 11 K-w=  -5 | coin E[max free]=15.32 P(>=obs)=1 P(<=obs)=0.000358 | plateau=8 distinct tails=1 | free_hc=5 free_hc5=5 | argmax=100101001001010000011110011100101 | 0.7s
+      profile [32497, 15491, 8117, 4354, 2244, 1060, 496, 321, 131, 83, 20, 8, 0]
+      deep levels j: n_j / distinct forced tails: 2:8117/4 3:4354/8 4:2244/16 5:1060/32 6:496/40 7:321/29 8:131/15 9:83/10 10:20/2 11:8/1
+w= 34 | seeds=     65711 N_w=    65711 | M(w)= 30 free= 14 K-w=  -3 | coin E[max free]=16.34 P(>=obs)=0.982 P(<=obs)=0.135 | plateau=24 distinct tails=1 | free_hc=6 free_hc5=6 | argmax=1101001100101111100001010101010101 | 0.8s
+      profile [65711, 32812, 16808, 8273, 4240, 2048, 1141, 635, 277, 163, 116, 48, 48, 44, 24, 0]
+      deep levels j: n_j / distinct forced tails: 2:16808/4 3:8273/8 4:4240/16 5:2048/32 6:1141/56 7:635/51 8:277/30 9:163/18 10:116/9 11:48/4 12:48/4 13:44/3 14:24/1
+w= 35 | seeds=    131072 N_w=    65805 | M(w)= 30 free= 13 K-w=  -4 | coin E[max free]=16.34 P(>=obs)=1 P(<=obs)=0.018 | plateau=2 distinct tails=1 | free_hc=7 free_hc5=5 | argmax=11011111000010110111110000101110001 | 0.8s
+      profile [65805, 33836, 16846, 8354, 4380, 2422, 1256, 675, 302, 162, 80, 26, 22, 2, 0]
+      deep levels j: n_j / distinct forced tails: 3:8354/8 4:4380/16 5:2422/32 6:1256/58 7:675/51 8:302/27 9:162/22 10:80/13 11:26/6 12:22/5 13:2/1
+w= 36 | seeds=    132031 N_w=   132031 | M(w)= 29 free= 12 K-w=  -6 | coin E[max free]=17.34 P(>=obs)=1 P(<=obs)=1e-07 | plateau=44 distinct tails=3 | free_hc=5 free_hc5=5 | argmax=110110110100110100010011110011100101 | 0.9s
+      profile [132031, 65769, 33047, 16558, 7998, 4117, 2165, 1203, 609, 226, 120, 98, 44, 0]
+      deep levels j: n_j / distinct forced tails: 3:16558/8 4:7998/16 5:4117/32 6:2165/63 7:1203/75 8:609/52 9:226/21 10:120/10 11:98/8 12:44/3
+w= 37 | seeds=    262144 N_w=   131088 | M(w)= 33 free= 15 K-w=  -3 | coin E[max free]=17.33 P(>=obs)=0.982 P(<=obs)=0.135 | plateau=8 distinct tails=1 | free_hc=7 free_hc5=7 | argmax=1000001100111001100000111001000010101 | 1.0s
+      profile [131088, 64390, 32163, 16137, 8136, 3919, 1888, 1177, 665, 317, 178, 52, 40, 12, 8, 8, 0]
+      deep levels j: n_j / distinct forced tails: 4:8136/16 5:3919/32 6:1888/58 7:1177/67 8:665/47 9:317/27 10:178/17 11:52/7 12:40/4 13:12/2 14:8/1 15:8/1
+w= 38 | seeds=    261193 N_w=   261193 | M(w)= 33 free= 15 K-w=  -4 | coin E[max free]=18.33 P(>=obs)=1 P(<=obs)=0.0186 | plateau=6 distinct tails=1 | free_hc=5 free_hc5=5 | argmax=10111011110111000000011011011001010101 | 1.0s
+      profile [261193, 130800, 65513, 33538, 16773, 8143, 4394, 2218, 1141, 659, 316, 96, 36, 12, 12, 6, 0]
+      deep levels j: n_j / distinct forced tails: 4:16773/16 5:8143/32 6:4394/64 7:2218/96 8:1141/84 9:659/54 10:316/27 11:96/13 12:36/6 13:12/2 14:12/2 15:6/1
+w= 39 | seeds=    524288 N_w=   262992 | M(w)= 37 free= 18 K-w=  -1 | coin E[max free]=18.34 P(>=obs)=0.633 P(<=obs)=0.606 | plateau=12 distinct tails=1 | free_hc=6 free_hc5=5 | argmax=100001100100111101101101010110011100101 | 1.2s
+      profile [262992, 132960, 66316, 33119, 16460, 8946, 4665, 2314, 1291, 684, 407, 207, 104, 56, 36, 36, 12, 12, 12, 0]
+      deep levels j: n_j / distinct forced tails: 5:8946/32 6:4665/64 7:2314/96 8:1291/80 9:684/45 10:407/28 11:207/16 12:104/7 13:56/3 14:36/2 15:36/2 16:12/1 17:12/1 18:12/1
+w= 40 | seeds=    524159 N_w=   524159 | M(w)= 35 free= 16 K-w=  -4 | coin E[max free]=19.33 P(>=obs)=1 P(<=obs)=0.0183 | plateau=8 distinct tails=1 | free_hc=7 free_hc5=5 | argmax=1101110100000110100000000000101001010101 | 1.4s
+      profile [524159, 263878, 132510, 65993, 33314, 16949, 8896, 4735, 2237, 875, 395, 196, 148, 72, 52, 8, 8, 0]
+      deep levels j: n_j / distinct forced tails: 5:16949/32 6:8896/64 7:4735/119 8:2237/120 9:875/76 10:395/39 11:196/19 12:148/13 13:72/6 14:52/4 15:8/1 16:8/1
+w= 41 | seeds=   1048576 N_w=   524133 | M(w)= 36 free= 16 K-w=  -4 | coin E[max free]=19.33 P(>=obs)=1 P(<=obs)=0.0183 | plateau=12 distinct tails=1 | free_hc=9 free_hc5=5 | argmax=11001101001110100101001001110010101010101 | 1.7s
+      profile [524133, 260321, 132927, 66989, 34206, 16304, 8445, 4492, 2207, 1159, 501, 244, 88, 64, 28, 12, 12, 0]
+      deep levels j: n_j / distinct forced tails: 6:8445/64 7:4492/117 8:2207/117 9:1159/69 10:501/34 11:244/19 12:88/9 13:64/6 14:28/2 15:12/1 16:12/1
+w= 42 | seeds=   1045189 N_w=  1045189 | M(w)= 37 free= 17 K-w=  -4 | coin E[max free]=20.33 P(>=obs)=1 P(<=obs)=0.0186 | plateau=24 distinct tails=1 | free_hc=7 free_hc5=7 | argmax=111110001001101101010010100111101001010101 | 2.1s
+      profile [1045189, 524716, 262963, 131468, 66212, 33758, 16456, 8355, 4328, 2367, 1453, 794, 486, 260, 164, 36, 24, 24, 0]
+      deep levels j: n_j / distinct forced tails: 6:16456/64 7:8355/128 8:4328/179 9:2367/140 10:1453/88 11:794/48 12:486/31 13:260/15 14:164/7 15:36/3 16:24/1 17:24/1
+w= 43 | seeds=   2097152 N_w=  1047675 | M(w)= 35 free= 14 K-w=  -7 | coin E[max free]=20.33 P(>=obs)=1 P(<=obs)=1.3e-14 | plateau=44 distinct tails=2 | free_hc=11 free_hc5=6 | argmax=1100100111000101100001000000111000101010101 | 2.7s
+      profile [1047675, 525071, 259942, 130799, 66087, 34130, 16636, 7636, 3793, 1817, 1096, 653, 396, 146, 44, 0]
+      deep levels j: n_j / distinct forced tails: 7:7636/127 8:3793/164 9:1817/112 10:1096/67 11:653/43 12:396/22 13:146/10 14:44/2
+w= 44 | seeds=   2096689 N_w=  2096689 | M(w)= 42 free= 21 K-w=  -1 | coin E[max free]=21.33 P(>=obs)=0.632 P(<=obs)=0.607 | plateau=8 distinct tails=1 | free_hc=8 free_hc5=8 | argmax=11100000101011010001100111001110011000010101 | 3.4s
+      profile [2096689, 1050495, 526200, 265086, 129214, 64446, 32869, 16894, 9009, 4427, 2408, 996, 472, 216, 142, 116, 32, 8, 8, 8, 8, 8, 0]
+      deep levels j: n_j / distinct forced tails: 7:16894/128 8:9009/222 9:4427/205 10:2408/125 11:996/59 12:472/28 13:216/15 14:142/8 15:116/6 16:32/3 17:8/1 18:8/1 19:8/1 20:8/1 21:8/1
+w= 45 | seeds=   4194304 N_w=  2100922 | M(w)= 38 free= 16 K-w=  -6 | coin E[max free]=21.34 P(>=obs)=1 P(<=obs)=1.09e-07 | plateau=6 distinct tails=1 | free_hc=9 free_hc5=6 | argmax=100011111100110011011001001110010010101010101 | 4.8s
+      profile [2100922, 1047940, 528854, 267253, 130660, 64722, 32408, 16394, 7934, 4078, 2226, 1022, 440, 74, 18, 6, 6, 0]
+      deep levels j: n_j / distinct forced tails: 8:7934/213 9:4078/190 10:2226/110 11:1022/57 12:440/25 13:74/8 14:18/3 15:6/1 16:6/1
+w= 46 | seeds=   4183655 N_w=  4183655 | M(w)= 41 free= 19 K-w=  -4 | coin E[max free]=22.33 P(>=obs)=1 P(<=obs)=0.0185 | plateau=12 distinct tails=1 | free_hc=6 free_hc5=6 | argmax=1110000001111110001101101100100010011000010101 | 6.3s
+      profile [4183655, 2103727, 1045372, 521664, 263742, 130690, 65745, 32038, 15886, 7851, 4408, 2054, 886, 494, 180, 92, 34, 12, 12, 12, 0]
+      deep levels j: n_j / distinct forced tails: 8:15886/250 9:7851/289 10:4408/214 11:2054/116 12:886/53 13:494/28 14:180/14 15:92/6 16:34/2 17:12/1 18:12/1 19:12/1
+w= 47 | seeds=   8388608 N_w=  4202741 | M(w)= 42 free= 19 K-w=  -4 | coin E[max free]=22.34 P(>=obs)=1 P(<=obs)=0.0182 | plateau=36 distinct tails=1 | free_hc=7 free_hc5=6 | argmax=10001110001000101110111001101001110010101010101 | 9.0s
+      profile [4202741, 2111182, 1056514, 526991, 265473, 133937, 67111, 33993, 17728, 9101, 4006, 1692, 858, 434, 286, 192, 162, 44, 44, 36, 0]
+      deep levels j: n_j / distinct forced tails: 9:9101/288 10:4006/173 11:1692/83 12:858/37 13:434/19 14:286/12 15:192/5 16:162/4 17:44/2 18:44/2 19:36/1
+w= 48 | seeds=   8371821 N_w=  8371821 | M(w)= 40 free= 17 K-w=  -7 | coin E[max free]=23.33 P(>=obs)=1 P(<=obs)=1.35e-14 | plateau=48 distinct tails=2 | free_hc=7 free_hc5=6 | argmax=100000110011000101010100110101001111011000010101 | 12.1s
+      profile [8371821, 4196950, 2097613, 1047063, 526587, 267278, 131396, 66875, 34444, 17817, 8749, 4082, 2327, 1494, 710, 314, 76, 48, 0]
+      deep levels j: n_j / distinct forced tails: 9:17817/409 10:8749/334 11:4082/185 12:2327/97 13:1494/57 14:710/26 15:314/14 16:76/5 17:48/2
+w= 49 | seeds=  16777216 N_w=  8383793 | M(w)= 45 free= 21 K-w=  -3 | coin E[max free]=23.33 P(>=obs)=0.982 P(<=obs)=0.135 | plateau=8 distinct tails=1 | free_hc=10 free_hc5=8 | argmax=1001011011010010010011100110011111000000101010101 | 17.7s
+      profile [8383793, 4175385, 2089911, 1045708, 521800, 261869, 133648, 69821, 33328, 16015, 7132, 3804, 1943, 1105, 573, 273, 165, 109, 59, 8, 8, 8, 0]
+      deep levels j: n_j / distinct forced tails: 10:7132/277 11:3804/165 12:1943/80 13:1105/45 14:573/26 15:273/15 16:165/10 17:109/6 18:59/3 19:8/1 20:8/1 21:8/1
+w= 50 | seeds=  16757427 N_w= 16757427 | M(w)= 47 free= 23 K-w=  -2 | coin E[max free]=24.33 P(>=obs)=0.864 P(<=obs)=0.368 | plateau=20 distinct tails=1 | free_hc=10 free_hc5=6 | argmax=10011001111100010010010100010010000111011100100101 | 25.5s
+      profile [16757427, 8396835, 4203548, 2106546, 1043303, 520317, 257064, 129218, 64081, 30985, 15567, 8321, 4198, 1944, 1012, 488, 204, 52, 36, 20, 20, 20, 20, 20, 0]
+      deep levels j: n_j / distinct forced tails: 10:15567/496 11:8321/332 12:4198/172 13:1944/88 14:1012/42 15:488/21 16:204/7 17:52/3 18:36/2 19:20/1 20:20/1 21:20/1 22:20/1 23:20/1
+w= 51 | seeds=  33554432 N_w= 16772467 | M(w)= 45 free= 20 K-w=  -5 | coin E[max free]=24.33 P(>=obs)=1 P(<=obs)=0.000336 | plateau=116 distinct tails=1 | free_hc=8 free_hc5=8 | argmax=101000000001100110000000001010101010101010101010101 | 38.9s
+      profile [16772467, 8402039, 4209719, 2099831, 1053092, 530000, 261905, 132013, 63299, 33234, 15612, 8716, 4415, 2084, 1146, 680, 276, 164, 152, 140, 116, 0]
+      deep levels j: n_j / distinct forced tails: 11:8716/291 12:4415/166 13:2084/84 14:1146/45 15:680/23 16:276/10 17:164/4 18:152/3 19:140/2 20:116/1
+w= 52 | seeds=  33557613 N_w= 33557613 | M(w)= 46 free= 21 K-w=  -5 | coin E[max free]=25.33 P(>=obs)=1 P(<=obs)=0.000335 | plateau=92 distinct tails=2 | free_hc=10 free_hc5=10 | argmax=1011101110100000010011010001011001111110010101010101 | 53.2s
+      profile [33557613, 16794179, 8392424, 4208781, 2105547, 1052237, 533136, 266206, 131656, 65591, 33433, 15091, 7324, 3890, 1546, 940, 584, 452, 208, 92, 92, 92, 0]
+      deep levels j: n_j / distinct forced tails: 11:15091/501 12:7324/254 13:3890/122 14:1546/56 15:940/29 16:584/17 17:452/11 18:208/4 19:92/2 20:92/2 21:92/2
+  (i') done 53.2s; archive gate PASS for w <= 40
+
+(ii) structured families
+  all 65535 rows of width <= 16: max K=15 at 110101001101010; K >= 10: 67 rows
+  greedy leftward extension (B=1) of the 64 best width<=16 rows to length 128
+  greedy L=128: max K=64 at w=125 (free=1, K-w=-61); max free in beam=1 at w=125 (K=64); capped=0
+  greedy L=128: max K=64 at w=125 (free=1, K-w=-61); max free in beam=1 at w=125 (K=64); capped=0
+  greedy L=128: max K=64 at w=125 (free=1, K-w=-61); max free in beam=1 at w=125 (K=64); capped=0
+  greedy L=128: max K=64 at w=125 (free=1, K-w=-61); max free in beam=1 at w=125 (K=64); capped=0
+  greedy L=128: max K=64 at w=125 (free=1, K-w=-61); max free in beam=1 at w=125 (K=64); capped=0
+  greedy L=128: max K=64 at w=125 (free=1, K-w=-61); max free in beam=1 at w=125 (K=64); capped=0
+  greedy L=128: max K=68 at w=125 (free=5, K-w=-57); max free in beam=5 at w=125 (K=68); capped=0
+  greedy L=128: max K=68 at w=125 (free=5, K-w=-57); max free in beam=5 at w=125 (K=68); capped=0
+  greedy L=128: max K=68 at w=125 (free=5, K-w=-57); max free in beam=5 at w=125 (K=68); capped=0
+  greedy L=128: max K=66 at w=124 (free=4, K-w=-58); max free in beam=4 at w=124 (K=66); capped=0
+  greedy L=128: max K=66 at w=124 (free=4, K-w=-58); max free in beam=4 at w=124 (K=66); capped=0
+  greedy L=128: max K=66 at w=128 (free=2, K-w=-62); max free in beam=2 at w=128 (K=66); capped=0
+  greedy L=128: max K=66 at w=128 (free=2, K-w=-62); max free in beam=2 at w=128 (K=66); capped=0
+  greedy L=128: max K=66 at w=128 (free=2, K-w=-62); max free in beam=2 at w=128 (K=66); capped=0
+  greedy L=128: max K=65 at w=123 (free=3, K-w=-58); max free in beam=3 at w=123 (K=65); capped=0
+  greedy L=128: max K=65 at w=123 (free=3, K-w=-58); max free in beam=3 at w=123 (K=65); capped=0
+  greedy L=128: max K=64 at w=125 (free=1, K-w=-61); max free in beam=1 at w=125 (K=64); capped=0
+  greedy L=128: max K=64 at w=125 (free=1, K-w=-61); max free in beam=1 at w=125 (K=64); capped=0
+  greedy L=128: max K=65 at w=121 (free=4, K-w=-56); max free in beam=4 at w=121 (K=65); capped=0
+  greedy L=128: max K=65 at w=121 (free=4, K-w=-56); max free in beam=4 at w=121 (K=65); capped=0
+  greedy L=128: max K=65 at w=121 (free=4, K-w=-56); max free in beam=4 at w=121 (K=65); capped=0
+  greedy L=128: max K=65 at w=121 (free=4, K-w=-56); max free in beam=4 at w=121 (K=65); capped=0
+  greedy L=128: max K=64 at w=121 (free=3, K-w=-57); max free in beam=3 at w=121 (K=64); capped=0
+  greedy L=128: max K=64 at w=121 (free=3, K-w=-57); max free in beam=3 at w=121 (K=64); capped=0
+  greedy L=128: max K=66 at w=127 (free=2, K-w=-61); max free in beam=2 at w=127 (K=66); capped=0
+  greedy L=128: max K=66 at w=127 (free=2, K-w=-61); max free in beam=2 at w=127 (K=66); capped=0
+  greedy L=128: max K=66 at w=127 (free=2, K-w=-61); max free in beam=2 at w=127 (K=66); capped=0
+  greedy L=128: max K=66 at w=123 (free=4, K-w=-57); max free in beam=4 at w=123 (K=66); capped=0
+  greedy L=128: max K=64 at w=124 (free=2, K-w=-60); max free in beam=2 at w=124 (K=64); capped=0
+  greedy L=128: max K=64 at w=124 (free=2, K-w=-60); max free in beam=2 at w=124 (K=64); capped=0
+  greedy L=128: max K=64 at w=123 (free=2, K-w=-59); max free in beam=2 at w=123 (K=64); capped=0
+  greedy L=128: max K=64 at w=123 (free=2, K-w=-59); max free in beam=2 at w=123 (K=64); capped=0
+  greedy L=128: max K=65 at w=127 (free=1, K-w=-62); max free in beam=1 at w=127 (K=65); capped=0
+  greedy L=128: max K=65 at w=127 (free=1, K-w=-62); max free in beam=1 at w=127 (K=65); capped=0
+  greedy L=128: max K=66 at w=125 (free=3, K-w=-59); max free in beam=3 at w=125 (K=66); capped=0
+  greedy L=128: max K=65 at w=127 (free=1, K-w=-62); max free in beam=1 at w=127 (K=65); capped=0
+  greedy L=128: max K=65 at w=127 (free=1, K-w=-62); max free in beam=1 at w=127 (K=65); capped=0
+  greedy L=128: max K=65 at w=127 (free=1, K-w=-62); max free in beam=1 at w=127 (K=65); capped=0
+  greedy L=128: max K=66 at w=124 (free=4, K-w=-58); max free in beam=4 at w=124 (K=66); capped=0
+  greedy L=128: max K=66 at w=124 (free=4, K-w=-58); max free in beam=4 at w=124 (K=66); capped=0
+  greedy L=128: max K=64 at w=126 (free=1, K-w=-62); max free in beam=1 at w=126 (K=64); capped=0
+  greedy L=128: max K=64 at w=126 (free=1, K-w=-62); max free in beam=1 at w=126 (K=64); capped=0
+  greedy L=128: max K=64 at w=125 (free=1, K-w=-61); max free in beam=1 at w=125 (K=64); capped=0
+  greedy L=128: max K=64 at w=125 (free=1, K-w=-61); max free in beam=1 at w=125 (K=64); capped=0
+  greedy L=128: max K=64 at w=127 (free=0, K-w=-63); max free in beam=0 at w=127 (K=64); capped=0
+  greedy L=128: max K=64 at w=127 (free=0, K-w=-63); max free in beam=0 at w=127 (K=64); capped=0
+  greedy L=128: max K=65 at w=125 (free=2, K-w=-60); max free in beam=2 at w=125 (K=65); capped=0
+  greedy L=128: max K=65 at w=125 (free=2, K-w=-60); max free in beam=2 at w=125 (K=65); capped=0
+  greedy L=128: max K=64 at w=127 (free=0, K-w=-63); max free in beam=0 at w=127 (K=64); capped=0
+  greedy L=128: max K=64 at w=127 (free=0, K-w=-63); max free in beam=0 at w=127 (K=64); capped=0
+  greedy L=128: max K=67 at w=120 (free=7, K-w=-53); max free in beam=7 at w=120 (K=67); capped=0
+  greedy L=128: max K=64 at w=127 (free=0, K-w=-63); max free in beam=0 at w=127 (K=64); capped=0
+  greedy L=128: max K=64 at w=127 (free=0, K-w=-63); max free in beam=0 at w=127 (K=64); capped=0
+  greedy L=128: max K=65 at w=127 (free=1, K-w=-62); max free in beam=1 at w=127 (K=65); capped=0
+  greedy L=128: max K=65 at w=127 (free=1, K-w=-62); max free in beam=1 at w=127 (K=65); capped=0
+  greedy L=128: max K=65 at w=127 (free=1, K-w=-62); max free in beam=1 at w=127 (K=65); capped=0
+  greedy L=128: max K=65 at w=127 (free=1, K-w=-62); max free in beam=1 at w=127 (K=65); capped=0
+  greedy L=128: max K=65 at w=127 (free=1, K-w=-62); max free in beam=1 at w=127 (K=65); capped=0
+  greedy L=128: max K=65 at w=127 (free=1, K-w=-62); max free in beam=1 at w=127 (K=65); capped=0
+  greedy L=128: max K=65 at w=123 (free=3, K-w=-58); max free in beam=3 at w=123 (K=65); capped=0
+  greedy L=128: max K=65 at w=123 (free=3, K-w=-58); max free in beam=3 at w=123 (K=65); capped=0
+  greedy L=128: max K=64 at w=127 (free=0, K-w=-63); max free in beam=0 at w=127 (K=64); capped=0
+  greedy L=128: max K=64 at w=127 (free=0, K-w=-63); max free in beam=0 at w=127 (K=64); capped=0
+  greedy L=128: max K=64 at w=127 (free=0, K-w=-63); max free in beam=0 at w=127 (K=64); capped=0
+    greedy: best free along any path = 8 at w=12 (start 110100010101, K=14); final (L=128) K-w over paths: max -53, free at L=128: max 7 median 1
+    greedy free(w) along the best path: [8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 3, 3, 3, 4, 4, 4, 4, 4, 4, 4, 4, 1, 1, 2, 2, 2, 2, 2, 2, 2, 0, 0, 1, 2, 2, 2, 2, 2, 2, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 3, 3, 3, 3, 3, 3, 3, 3, 3, 1, 1, 1, 0, 0, 0, 4, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 2, 2, 2, 2, 2, 2, 1, 1, 1, 2, 2, 2, 2, 2, 2, 2, 3, 3, 3, 3, 3, 3, 3, 0, 0, 5, 5, 5, 5]
+  beam search B=65536 from all rows of width <= 16 to length 128
+  beam L= 24: max K=21 at w=23 (free=9, K-w=-2); max free in beam=9 at w=23 (K=21); capped=0
+  beam L= 32: max K=32 at w=32 (free=16, K-w=0); max free in beam=16 at w=32 (K=32); capped=0
+  beam L= 40: max K=34 at w=37 (free=15, K-w=-3); max free in beam=16 at w=32 (K=32); capped=0
+  beam L= 48: max K=38 at w=47 (free=14, K-w=-9); max free in beam=16 at w=32 (K=32); capped=0
+  beam L= 56: max K=39 at w=51 (free=13, K-w=-12); max free in beam=16 at w=32 (K=32); capped=0
+  beam L= 64: max K=43 at w=63 (free=11, K-w=-20); max free in beam=16 at w=32 (K=32); capped=0
+  beam L= 72: max K=48 at w=67 (free=14, K-w=-19); max free in beam=14 at w=67 (K=48); capped=0
+  beam L= 80: max K=52 at w=75 (free=14, K-w=-23); max free in beam=14 at w=75 (K=52); capped=0
+  beam L= 88: max K=56 at w=81 (free=15, K-w=-25); max free in beam=15 at w=81 (K=56); capped=0
+  beam L= 96: max K=60 at w=91 (free=14, K-w=-31); max free in beam=15 at w=81 (K=56); capped=0
+  beam L=104: max K=63 at w=101 (free=12, K-w=-38); max free in beam=15 at w=81 (K=56); capped=0
+  beam L=112: max K=68 at w=107 (free=14, K-w=-39); max free in beam=15 at w=81 (K=56); capped=0
+  beam L=120: max K=72 at w=117 (free=13, K-w=-45); max free in beam=14 at w=107 (K=68); capped=0
+  beam L=128: max K=75 at w=125 (free=12, K-w=-50); max free in beam=14 at w=107 (K=68); capped=0
+    beam: max free over all lengths = 16 at w=32 (K=32); max K-w = 0; free per length: [8, 8, 8, 8, 8, 9, 9, 9, 9, 9, 9, 9, 9, 11, 11, 16, 16, 16, 16, 16, 16, 16, 16, 16, 16, 16, 16, 16, 16, 16, 16, 16, 16, 16, 16, 16, 16, 16, 16, 16, 16, 16, 16, 16, 16, 16, 16, 16, 16, 15, 15, 15, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 15, 15, 15, 15, 15, 15, 15, 15, 15, 15, 15, 15, 15, 15, 15, 15, 15, 15, 15, 15, 15, 15, 15, 15, 15, 15, 15, 15, 15, 15, 15, 15, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14]
+  periodic-rho rows: xhat reconstructed from rho = u^inf, truncated at every w with xhat_w = 1
+  periodic: 32766 rho sequences, 4883161 truncated seeds (w <= 300); max free=23 at w=260 tag(p,u,defect)=(14, 1407, -1) K=153; coin E[max free | 4883161 trials]=22.55 P(>=obs)=0.441; max K-w=-107
+      argmax seed 10011110110001110011000101000001000111011100000111110100110100101110101001111100110101110100111111001011111100111000011001010001011110001111110001011110001111000000000000111101010000000011100000101011000111100111000110000100001100000001111001010110101010101010
+      its rho word 11111110101000111111101010001111111010100011111110101000111111101010001111111010100011111110101000111111101010001111111010100011111110100100100001010010110
+      #{free >= f}, f=0..: [4883161, 1824272, 909717, 452552, 228508, 115464, 58755, 30065, 15481, 6711, 3283, 1569, 796, 396, 216, 98, 52, 20, 10, 5, 2, 2, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+  one-defect periodic rows: rho = u^inf with one symbol flipped at position d < 50
+  periodic+defect: 12700 rho sequences, 1245978 truncated seeds (w <= 200); max free=17 at w=70 tag(p,u,defect)=(7, 110, 18) K=52; coin E[max free | 1245978 trials]=20.58 P(>=obs)=1; max K-w=-18
+      argmax seed 1000001010111100100100101111010101110100001010111101111000001110110001
+      its rho word 011101101110110111111011101101110110011000101111110110
+      #{free >= f}, f=0..: [1245978, 464911, 231907, 113749, 57704, 29620, 15442, 7818, 3838, 1692, 854, 465, 185, 65, 31, 13, 5, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+  (ii) done 65.3s
+
+(iii) random seeds: 1048576 uniform seeds per width (x_w = 1); every step is a coin for a uniform seed
+  w=24: max K=20 (coin E[max K | 1048576 seeds]=20.33); survivors of the controllable phase N=237 (coin 256.0); max free=8; #K>=k: [1048576, 524369, 262765, 131569, 66007, 32972, 16388, 8170, 4123, 2104, 1016, 510, 237, 140, 71, 49, 30, 11, 8, 5, 1]
+  w=25: max K=20 (coin E[max K | 1048576 seeds]=20.33); survivors of the controllable phase N=115 (coin 128.0); max free=7; #K>=k: [1048576, 524314, 261938, 130913, 65261, 32439, 16359, 8187, 4038, 1964, 991, 491, 247, 115, 61, 35, 17, 8, 4, 3, 1]
+  w=26: max K=19 (coin E[max K | 1048576 seeds]=20.33); survivors of the controllable phase N=127 (coin 128.0); max free=6; #K>=k: [1048576, 524739, 262961, 131406, 65619, 32812, 16420, 8202, 4074, 2047, 1009, 474, 220, 127, 69, 33, 18, 6, 1, 1]
+  w=27: max K=19 (coin E[max K | 1048576 seeds]=20.33); survivors of the controllable phase N=74 (coin 64.0); max free=5; #K>=k: [1048576, 523849, 261974, 130864, 65521, 32571, 16330, 8185, 4094, 2055, 1026, 518, 269, 139, 74, 39, 22, 11, 8, 3]
+  w=28: max K=20 (coin E[max K | 1048576 seeds]=20.33); survivors of the controllable phase N=59 (coin 64.0); max free=6; #K>=k: [1048576, 524313, 261558, 130646, 65373, 32795, 16499, 8208, 4055, 2056, 1011, 512, 242, 106, 59, 23, 11, 8, 4, 2, 1]
+  w=29: max K=19 (coin E[max K | 1048576 seeds]=20.33); survivors of the controllable phase N=39 (coin 32.0); max free=4; #K>=k: [1048576, 524761, 261864, 131500, 65491, 32756, 16368, 8277, 4127, 2061, 1062, 556, 259, 134, 67, 39, 21, 10, 5, 1]
+  w=30: max K=20 (coin E[max K | 1048576 seeds]=20.33); survivors of the controllable phase N=33 (coin 32.0); max free=5; #K>=k: [1048576, 524451, 262935, 131824, 65547, 32967, 16382, 8302, 4160, 2130, 1039, 524, 283, 137, 80, 33, 20, 14, 9, 6, 1]
+  w=31: max K=21 (coin E[max K | 1048576 seeds]=20.33); survivors of the controllable phase N=21 (coin 16.0); max free=5; #K>=k: [1048576, 524647, 262360, 130955, 65678, 32950, 16468, 8200, 4118, 2105, 1068, 500, 254, 113, 55, 33, 21, 13, 4, 3, 2, 1]
+  w=32: max K=19 (coin E[max K | 1048576 seeds]=20.33); survivors of the controllable phase N=20 (coin 16.0); max free=3; #K>=k: [1048576, 524469, 261866, 131132, 65834, 33169, 16627, 8312, 4229, 2120, 1062, 523, 263, 120, 65, 31, 20, 11, 2, 1]
+  w=33: max K=19 (coin E[max K | 1048576 seeds]=20.33); survivors of the controllable phase N=3 (coin 8.0); max free=2; #K>=k: [1048576, 524009, 261508, 130745, 65175, 32510, 16331, 8085, 4104, 2055, 1045, 561, 278, 142, 74, 25, 12, 3, 2, 1]
+  w=34: max K=20 (coin E[max K | 1048576 seeds]=20.33); survivors of the controllable phase N=8 (coin 8.0); max free=3; #K>=k: [1048576, 523750, 262076, 131024, 65590, 32679, 16412, 8160, 4046, 2031, 1028, 548, 265, 125, 62, 31, 18, 8, 7, 5, 4]
+  w=35: max K=20 (coin E[max K | 1048576 seeds]=20.33); survivors of the controllable phase N=5 (coin 4.0); max free=2; #K>=k: [1048576, 524197, 262264, 131128, 65289, 32801, 16400, 8086, 4027, 1975, 978, 457, 241, 110, 49, 30, 16, 10, 5, 2, 1]
+  w=36: max K=20 (coin E[max K | 1048576 seeds]=20.33); survivors of the controllable phase N=6 (coin 4.0); max free=2; #K>=k: [1048576, 523299, 261491, 130701, 65301, 32696, 16418, 8247, 4120, 2082, 1068, 506, 241, 124, 58, 32, 15, 9, 6, 5, 2]
+  w=37: max K=18 (coin E[max K | 1048576 seeds]=20.33); survivors of the controllable phase N=0 (coin 2.0); max free=-1; #K>=k: [1048576, 523970, 262471, 131437, 66111, 33108, 16592, 8340, 4201, 2091, 1091, 548, 266, 123, 66, 38, 14, 4, 1]
+  w=38: max K=23 (coin E[max K | 1048576 seeds]=20.33); survivors of the controllable phase N=4 (coin 2.0); max free=4; #K>=k: [1048576, 524647, 262164, 130806, 65592, 32847, 16366, 8161, 4127, 2072, 1045, 535, 283, 151, 66, 30, 16, 8, 6, 4, 2, 1, 1, 1]
+  w=39: max K=21 (coin E[max K | 1048576 seeds]=20.33); survivors of the controllable phase N=2 (coin 1.0); max free=1; #K>=k: [1048576, 525160, 262059, 130952, 65385, 32665, 16513, 8292, 4187, 2050, 1020, 483, 238, 125, 65, 27, 16, 10, 5, 2, 2, 1]
+  w=40: max K=18 (coin E[max K | 1048576 seeds]=20.33); survivors of the controllable phase N=0 (coin 1.0); max free=-2; #K>=k: [1048576, 524669, 262627, 131029, 65669, 32655, 16081, 8179, 4105, 2027, 981, 472, 233, 104, 45, 23, 11, 3, 1]
+
+(iii') random rho prefixes: 2^20 per width w = 53..84; uniform on the seeds past the controllable phase; tests the per-seed free-phase law at every width to depth ~20
+w= 53 | seeds=   1048576 N_w=   524954 | M(w)= 44 free= 18 K-w=  -8 | coin E[max free]=19.33 P(>=obs)=0.865 P(<=obs)=0.367 | plateau=1 distinct tails=1 | free_hc=7 free_hc5=5 | argmax=10100111100000010010110100010000110001100001000010110 | 68.4s
+      profile [524954, 261837, 131217, 65614, 32762, 16445, 8149, 4098, 1952, 977, 461, 239, 140, 83, 46, 21, 14, 2, 1, 0]
+      deep levels j: n_j / distinct forced tails: 12:140/102 13:83/57 14:46/31 15:21/13 16:14/8 17:2/2 18:1/1
+w= 54 | seeds=    523433 N_w=   523433 | M(w)= 47 free= 21 K-w=  -6 | coin E[max free]=19.33 P(>=obs)=0.221 P(<=obs)=0.883 | plateau=1 distinct tails=1 | free_hc=10 free_hc5=5 | argmax=100111101111101000110101010101101100110111101000100110 | 68.7s
+      profile [523433, 262100, 130983, 65059, 32535, 16204, 8081, 4079, 2081, 1035, 507, 249, 121, 74, 43, 21, 13, 5, 2, 2, 1, 1, 0]
+      deep levels j: n_j / distinct forced tails: 12:121/91 13:74/54 14:43/34 15:21/17 16:13/9 17:5/5 18:2/2 19:2/2 20:1/1 21:1/1
+w= 55 | seeds=   1048576 N_w=   524895 | M(w)= 45 free= 18 K-w=  -9 | coin E[max free]=19.33 P(>=obs)=0.865 P(<=obs)=0.367 | plateau=3 distinct tails=3 | free_hc=6 free_hc5=5 | argmax=1101010010100010111001011001000001011010111000101110001 | 69.2s
+      profile [524895, 262701, 131204, 65944, 33073, 16492, 8206, 4141, 2040, 1017, 511, 266, 145, 80, 42, 16, 7, 3, 3, 0]
+      deep levels j: n_j / distinct forced tails: 13:80/63 14:42/33 15:16/13 16:7/6 17:3/3 18:3/3
+w= 56 | seeds=    524232 N_w=   524232 | M(w)= 44 free= 17 K-w= -11 | coin E[max free]=19.33 P(>=obs)=0.982 P(<=obs)=0.135 | plateau=2 distinct tails=2 | free_hc=7 free_hc5=6 | argmax=11111000001100111001100011000010101001101011000111100110 | 69.4s
+      profile [524232, 261889, 130369, 65327, 32506, 16365, 8172, 4085, 2061, 1020, 507, 243, 140, 65, 23, 13, 4, 2, 0]
+      deep levels j: n_j / distinct forced tails: 13:65/56 14:23/21 15:13/11 16:4/4 17:2/2
+w= 57 | seeds=   1048576 N_w=   524773 | M(w)= 46 free= 18 K-w= -10 | coin E[max free]=19.33 P(>=obs)=0.865 P(<=obs)=0.368 | plateau=1 distinct tails=1 | free_hc=7 free_hc5=7 | argmax=101001110010000100111001011111001011000110101011110101010 | 69.9s
+      profile [524773, 261865, 130606, 65733, 32900, 16439, 8217, 4158, 2140, 1069, 534, 237, 119, 50, 25, 10, 5, 2, 1, 0]
+      deep levels j: n_j / distinct forced tails: 14:25/24 15:10/10 16:5/5 17:2/2 18:1/1
+w= 58 | seeds=    523858 N_w=   523858 | M(w)= 48 free= 20 K-w=  -9 | coin E[max free]=19.33 P(>=obs)=0.393 P(<=obs)=0.779 | plateau=1 distinct tails=1 | free_hc=10 free_hc5=7 | argmax=1100111011010101111010011111100000001111100000100011100110 | 70.1s
+      profile [523858, 262317, 131013, 65636, 32785, 16507, 8196, 4056, 1979, 971, 469, 236, 117, 63, 30, 19, 9, 5, 3, 1, 1, 0]
+      deep levels j: n_j / distinct forced tails: 14:30/27 15:19/17 16:9/9 17:5/5 18:3/3 19:1/1 20:1/1
+w= 59 | seeds=   1048576 N_w=   524393 | M(w)= 49 free= 20 K-w=  -9 | coin E[max free]=19.33 P(>=obs)=0.394 P(<=obs)=0.779 | plateau=1 distinct tails=1 | free_hc=9 free_hc5=6 | argmax=11001100011101000100111101000111101000011110011110100010101 | 70.6s
+      profile [524393, 262267, 131156, 65314, 32790, 16348, 8161, 4017, 2006, 1026, 522, 260, 128, 58, 32, 17, 9, 5, 3, 2, 1, 0]
+      deep levels j: n_j / distinct forced tails: 15:17/17 16:9/9 17:5/5 18:3/3 19:2/2 20:1/1
+w= 60 | seeds=    523875 N_w=   523875 | M(w)= 53 free= 24 K-w=  -6 | coin E[max free]=19.33 P(>=obs)=0.0307 P(<=obs)=0.985 | plateau=1 distinct tails=1 | free_hc=6 free_hc5=4 | argmax=111110100101101100111000011000101110010000000011011100100101 | 70.9s
+      profile [523875, 261710, 131311, 65924, 32820, 16274, 8124, 4051, 1966, 985, 491, 233, 118, 56, 30, 16, 11, 7, 5, 4, 2, 1, 1, 1, 1, 0]
+      deep levels j: n_j / distinct forced tails: 15:16/16 16:11/11 17:7/7 18:5/5 19:4/4 20:2/2 21:1/1 22:1/1 23:1/1 24:1/1
+w= 61 | seeds=   1048576 N_w=   524719 | M(w)= 48 free= 18 K-w= -12 | coin E[max free]=19.33 P(>=obs)=0.865 P(<=obs)=0.368 | plateau=1 distinct tails=1 | free_hc=5 free_hc5=5 | argmax=1111001011101001110100100011101000000010100110010010101010110 | 71.4s
+      profile [524719, 262397, 131049, 65636, 32798, 16444, 8331, 4115, 2048, 978, 516, 249, 137, 63, 30, 17, 7, 2, 1, 0]
+      deep levels j: n_j / distinct forced tails: 16:7/7 17:2/2 18:1/1
+w= 62 | seeds=    524210 N_w=   524210 | M(w)= 49 free= 19 K-w= -12 | coin E[max free]=19.33 P(>=obs)=0.632 P(<=obs)=0.607 | plateau=1 distinct tails=1 | free_hc=7 free_hc5=6 | argmax=11101111010110100101110000111110110000000011110111101000100101 | 71.7s
+      profile [524210, 262218, 130755, 65411, 32745, 16292, 8113, 4064, 2009, 994, 499, 261, 112, 61, 25, 7, 3, 1, 1, 1, 0]
+      deep levels j: n_j / distinct forced tails: 16:3/3 17:1/1 18:1/1 19:1/1
+w= 63 | seeds=   1048576 N_w=   523983 | M(w)= 50 free= 19 K-w= -12 | coin E[max free]=19.33 P(>=obs)=0.632 P(<=obs)=0.607 | plateau=1 distinct tails=1 | free_hc=5 free_hc5=5 | argmax=100100001110101010101100100101001100101110011011100001110110001 | 72.2s
+      profile [523983, 262381, 131565, 65995, 33042, 16583, 8267, 4123, 2032, 979, 488, 230, 118, 55, 35, 15, 5, 2, 2, 1, 0]
+      deep levels j: n_j / distinct forced tails: 17:2/2 18:2/2 19:1/1
+w= 64 | seeds=    524378 N_w=   524378 | M(w)= 49 free= 18 K-w= -14 | coin E[max free]=19.33 P(>=obs)=0.865 P(<=obs)=0.368 | plateau=3 distinct tails=3 | free_hc=8 free_hc5=5 | argmax=1000110000100110110000011101111011001101011001001110010101010101 | 72.5s
+      profile [524378, 261923, 131275, 65405, 32457, 16201, 8120, 3997, 1970, 1002, 484, 243, 126, 61, 29, 11, 6, 4, 3, 0]
+      deep levels j: n_j / distinct forced tails: 17:4/4 18:3/3
+w= 65 | seeds=   1048576 N_w=   523810 | M(w)= 52 free= 20 K-w= -12 | coin E[max free]=19.33 P(>=obs)=0.393 P(<=obs)=0.779 | plateau=1 distinct tails=1 | free_hc=6 free_hc5=6 | argmax=11111101011111100001001010000001010111111000100000000101001010101 | 73.0s
+      profile [523810, 261842, 131018, 65789, 33020, 16703, 8261, 4163, 2065, 1051, 529, 260, 133, 73, 36, 20, 12, 5, 4, 2, 1, 0]
+      deep levels j: n_j / distinct forced tails: 18:4/4 19:2/2 20:1/1
+w= 66 | seeds=    524489 N_w=   524489 | M(w)= 51 free= 19 K-w= -14 | coin E[max free]=19.33 P(>=obs)=0.632 P(<=obs)=0.606 | plateau=2 distinct tails=2 | free_hc=5 free_hc5=3 | argmax=111110011100001010110011100110111011101111110100011011100011100110 | 73.3s
+      profile [524489, 261996, 130879, 65687, 32693, 16406, 8244, 4064, 2038, 1028, 541, 280, 130, 75, 37, 25, 15, 10, 5, 2, 0]
+      deep levels j: n_j / distinct forced tails: 18:5/5 19:2/2
+w= 67 | seeds=   1048576 N_w=   523675 | M(w)= 51 free= 18 K-w= -15 | coin E[max free]=19.33 P(>=obs)=0.864 P(<=obs)=0.368 | plateau=2 distinct tails=2 | free_hc=5 free_hc5=5 | argmax=1011110000001101001111010100000100011001100101001110111100011100101 | 73.8s
+      profile [523675, 261567, 130934, 65603, 32663, 16341, 8160, 4034, 2071, 1027, 475, 255, 123, 58, 29, 14, 7, 4, 2, 0]
+w= 68 | seeds=    523568 N_w=   523568 | M(w)= 51 free= 18 K-w= -16 | coin E[max free]=19.33 P(>=obs)=0.864 P(<=obs)=0.368 | plateau=2 distinct tails=2 | free_hc=6 free_hc5=4 | argmax=11011000000001111110011011011000010100100001110000111010110011100101 | 74.1s
+      profile [523568, 261929, 131429, 65591, 32800, 16376, 8091, 4057, 2096, 1059, 514, 258, 123, 53, 26, 14, 7, 4, 2, 0]
+w= 69 | seeds=   1048576 N_w=   524928 | M(w)= 57 free= 23 K-w= -11 | coin E[max free]=19.33 P(>=obs)=0.0607 P(<=obs)=0.969 | plateau=1 distinct tails=1 | free_hc=6 free_hc5=2 | argmax=100011000000100101010101001100100100010111100110111110110011010101010 | 74.7s
+      profile [524928, 262136, 131175, 65539, 32627, 16261, 8180, 4037, 1992, 1033, 526, 265, 111, 51, 25, 14, 9, 6, 3, 2, 1, 1, 1, 1, 0]
+      deep levels j: n_j / distinct forced tails: 20:1/1 21:1/1 22:1/1 23:1/1
+w= 70 | seeds=    524009 N_w=   524009 | M(w)= 52 free= 18 K-w= -17 | coin E[max free]=19.33 P(>=obs)=0.865 P(<=obs)=0.368 | plateau=1 distinct tails=1 | free_hc=5 free_hc5=3 | argmax=1011100011010110010100110000010011011110010010101111011011101000100110 | 75.0s
+      profile [524009, 262037, 130992, 65342, 32493, 16353, 8246, 4084, 2051, 1015, 513, 244, 120, 67, 31, 18, 7, 3, 1, 0]
+w= 71 | seeds=   1048576 N_w=   524640 | M(w)= 56 free= 21 K-w= -14 | coin E[max free]=19.33 P(>=obs)=0.221 P(<=obs)=0.882 | plateau=1 distinct tails=1 | free_hc=5 free_hc5=4 | argmax=11011010101000011000011101010010101101101101011011001011000001000010101 | 75.5s
+      profile [524640, 262171, 131053, 65680, 32947, 16411, 8180, 3990, 1977, 985, 511, 245, 130, 61, 29, 17, 9, 5, 2, 2, 1, 1, 0]
+      deep levels j: n_j / distinct forced tails: 21:1/1
+w= 72 | seeds=    525173 N_w=   525173 | M(w)= 54 free= 19 K-w= -17 | coin E[max free]=19.34 P(>=obs)=0.633 P(<=obs)=0.606 | plateau=1 distinct tails=1 | free_hc=5 free_hc5=4 | argmax=111010001010101101001000101000011000111011001011100001110101011110110001 | 75.8s
+      profile [525173, 262431, 131601, 65603, 32760, 16379, 8139, 4094, 2013, 963, 452, 226, 106, 57, 26, 7, 3, 1, 1, 1, 0]
+w= 73 | seeds=   1048576 N_w=   525044 | M(w)= 55 free= 19 K-w= -17 | coin E[max free]=19.33 P(>=obs)=0.633 P(<=obs)=0.606 | plateau=1 distinct tails=1 | free_hc=5 free_hc5=3 | argmax=1110100100000000010010100110011001101101000110011001001111110010101010101 | 76.4s
+      profile [525044, 262811, 131285, 65621, 32681, 16277, 8137, 4035, 2048, 1018, 502, 233, 114, 48, 28, 15, 6, 3, 3, 1, 0]
+w= 74 | seeds=    525329 N_w=   525329 | M(w)= 55 free= 19 K-w= -18 | coin E[max free]=19.34 P(>=obs)=0.633 P(<=obs)=0.606 | plateau=2 distinct tails=2 | free_hc=5 free_hc5=2 | argmax=10101110011000010001010001011110000011001010111111110001100100000100010101 | 76.8s
+      profile [525329, 262440, 131090, 65504, 32865, 16446, 8187, 4071, 2069, 1078, 560, 265, 137, 74, 23, 15, 10, 6, 3, 2, 0]
+w= 75 | seeds=   1048576 N_w=   524581 | M(w)= 55 free= 18 K-w= -19 | coin E[max free]=19.33 P(>=obs)=0.865 P(<=obs)=0.368 | plateau=1 distinct tails=1 | free_hc=5 free_hc5=5 | argmax=101001000101001001010100100100001101000011011000000000010011101011001101010 | 77.4s
+      profile [524581, 262295, 131113, 65716, 32697, 16296, 8109, 4073, 2049, 1057, 533, 270, 121, 59, 34, 18, 5, 2, 1, 0]
+w= 76 | seeds=    523481 N_w=   523481 | M(w)= 55 free= 18 K-w= -20 | coin E[max free]=19.33 P(>=obs)=0.864 P(<=obs)=0.368 | plateau=2 distinct tails=2 | free_hc=4 free_hc5=3 | argmax=1000111011000101101110000100101111011101110100000111010011001011000100010101 | 77.7s
+      profile [523481, 261400, 130902, 65494, 32689, 16210, 8171, 4166, 2044, 999, 502, 250, 131, 59, 33, 18, 5, 5, 2, 0]
+w= 77 | seeds=   1048576 N_w=   523940 | M(w)= 55 free= 17 K-w= -21 | coin E[max free]=19.33 P(>=obs)=0.982 P(<=obs)=0.136 | plateau=2 distinct tails=2 | free_hc=5 free_hc5=5 | argmax=10010000001100000110101111111000010101010110010111001110101001111011000010110 | 78.3s
+      profile [523940, 262643, 131574, 65929, 32890, 16422, 8088, 4056, 1960, 1020, 505, 243, 125, 63, 28, 12, 7, 2, 0]
+w= 78 | seeds=    524658 N_w=   524658 | M(w)= 61 free= 23 K-w= -16 | coin E[max free]=19.33 P(>=obs)=0.0606 P(<=obs)=0.969 | plateau=1 distinct tails=1 | free_hc=4 free_hc5=1 | argmax=110111011011110000100010001111100000001010010101110001100110001100110100010101 | 78.7s
+      profile [524658, 262664, 131553, 65684, 32864, 16539, 8267, 4164, 2078, 1034, 525, 264, 132, 75, 43, 22, 11, 5, 5, 2, 2, 2, 1, 1, 0]
+w= 79 | seeds=   1048576 N_w=   524612 | M(w)= 62 free= 23 K-w= -16 | coin E[max free]=19.33 P(>=obs)=0.0606 P(<=obs)=0.969 | plateau=1 distinct tails=1 | free_hc=6 free_hc5=3 | argmax=1001000010101001111110100010010110011100001010111010001101000111010101010101010 | 79.3s
+      profile [524612, 262476, 131311, 65496, 32519, 16184, 8084, 4073, 2037, 1023, 502, 266, 133, 73, 39, 16, 6, 3, 2, 1, 1, 1, 1, 1, 0]
+w= 80 | seeds=    523713 N_w=   523713 | M(w)= 56 free= 17 K-w= -23 | coin E[max free]=19.33 P(>=obs)=0.982 P(<=obs)=0.136 | plateau=3 distinct tails=3 | free_hc=6 free_hc5=2 | argmax=10010101001100000111011101111010001001110010000001010001001011001001001100100101 | 79.6s
+      profile [523713, 262278, 131089, 65626, 32708, 16346, 8148, 4046, 2061, 1007, 483, 243, 120, 65, 30, 11, 6, 3, 0]
+w= 81 | seeds=   1048576 N_w=   525234 | M(w)= 59 free= 19 K-w= -21 | coin E[max free]=19.34 P(>=obs)=0.633 P(<=obs)=0.606 | plateau=1 distinct tails=1 | free_hc=4 free_hc5=3 | argmax=110111011100100000100101001101001110010101110010000111011010100001000000111100110 | 80.3s
+      profile [525234, 262863, 131860, 65928, 33026, 16250, 8076, 4119, 2049, 1042, 511, 238, 123, 75, 39, 23, 12, 5, 4, 1, 0]
+w= 82 | seeds=    524846 N_w=   524846 | M(w)= 57 free= 17 K-w= -24 | coin E[max free]=19.33 P(>=obs)=0.982 P(<=obs)=0.135 | plateau=3 distinct tails=3 | free_hc=4 free_hc5=1 | argmax=1111110101100001001011010010110110000111101101100101000011010110011101111101111010 | 80.7s
+      profile [524846, 263013, 131571, 66081, 32920, 16577, 8300, 4130, 2084, 1048, 531, 282, 148, 74, 34, 19, 10, 3, 0]
+w= 83 | seeds=   1048576 N_w=   524444 | M(w)= 61 free= 20 K-w= -21 | coin E[max free]=19.33 P(>=obs)=0.394 P(<=obs)=0.779 | plateau=1 distinct tails=1 | free_hc=5 free_hc5=1 | argmax=11001101010000100001111110000011010101100100000101001101111111101100101011110101010 | 81.3s
+      profile [524444, 261839, 130791, 65610, 32696, 16493, 8325, 4103, 2041, 1014, 529, 268, 147, 65, 34, 12, 5, 3, 2, 1, 1, 0]
+w= 84 | seeds=    524729 N_w=   524729 | M(w)= 58 free= 17 K-w= -25 | coin E[max free]=19.33 P(>=obs)=0.982 P(<=obs)=0.135 | plateau=2 distinct tails=2 | free_hc=5 free_hc5=2 | argmax=101001110111010110010110110100110100010110101111000001100111011001011011010100111010 | 81.7s
+      profile [524729, 262877, 131489, 65924, 32856, 16513, 8131, 4039, 2060, 1055, 514, 267, 124, 54, 30, 13, 6, 2, 0]
+
+(iii'') deeper random rho samples: 4194304 prefixes per width w in (64, 80, 96, 128)
+w= 64 | seeds=   2097698 N_w=  2097698 | M(w)= 51 free= 20 K-w= -12 | coin E[max free]=21.33 P(>=obs)=0.865 P(<=obs)=0.368 | plateau=2 distinct tails=2 | free_hc=10 free_hc5=5 | argmax=1100011110111100111000111010000001011101111010100010011001010101 | 82.8s
+      profile [2097698, 1047894, 523977, 262122, 131008, 65392, 32690, 16347, 8190, 4082, 2059, 1095, 537, 275, 118, 60, 30, 16, 7, 4, 2, 0]
+      deep levels j: n_j / distinct forced tails: 17:16/14 18:7/7 19:4/4 20:2/2
+w= 80 | seeds=   2096834 N_w=  2096834 | M(w)= 59 free= 20 K-w= -20 | coin E[max free]=21.33 P(>=obs)=0.865 P(<=obs)=0.368 | plateau=1 distinct tails=1 | free_hc=12 free_hc5=3 | argmax=11111111111001101000010010011111011101001100010010100100001001010101011000100101 | 84.2s
+      profile [2096834, 1048733, 524235, 262408, 130970, 65538, 32817, 16506, 8297, 4162, 2058, 939, 467, 241, 111, 49, 25, 13, 4, 3, 1, 0]
+w= 96 | seeds=   2097115 N_w=  2097115 | M(w)= 67 free= 20 K-w= -28 | coin E[max free]=21.33 P(>=obs)=0.865 P(<=obs)=0.368 | plateau=2 distinct tails=2 | free_hc=4 free_hc5=0 | argmax=101101011100111000100011010001101000100001100011110001010000001011000010100010111110000101110001 | 85.9s
+      profile [2097115, 1049019, 524449, 262078, 130441, 65501, 32877, 16584, 8324, 4141, 2061, 1013, 504, 246, 127, 51, 22, 12, 8, 3, 2, 0]
+w=128 | seeds=   2097071 N_w=  2097071 | M(w)= 83 free= 20 K-w= -44 | coin E[max free]=21.33 P(>=obs)=0.865 P(<=obs)=0.368 | plateau=2 distinct tails=2 | free_hc=2 free_hc5=2 | argmax=11100010001011001001101110011011111010010001000000101111111011100100100110111010000111010000100111110001011110101000001110101010 | 88.1s
+      profile [2097071, 1049593, 524522, 262339, 131418, 65821, 32803, 16391, 8131, 4000, 2050, 1015, 507, 258, 128, 62, 25, 10, 6, 2, 2, 0]
+
+VERDICT
+  w, free(w), coin E[max free|N_w], P(coin max >= observed), K_max - w, plateau size:
+  2:0/1.0/1.00/-1/1 3:0/1.7/1.00/-1/2 4:0/1.0/1.00/-2/1 5:1/1.7/0.75/-1/2 6:1/2.8/0.97/-2/3 7:0/3.0/1.00/-3/6 8:4/2.8/0.28/0/1 9:2/3.7/0.94/-2/8 10:3/4.6/0.92/-2/2 11:1/4.7/1.00/-4/2 12:8/5.0/0.09/2/3 13:4/4.8/0.76/-2/1 14:6/6.6/0.70/-1/2 15:7/6.5/0.42/0/6 16:4/7.2/1.00/-4/10 17:6/7.5/0.90/-2/9 18:7/8.2/0.84/-2/2 19:4/8.4/1.00/-5/14 20:8/9.2/0.83/-2/15 21:6/9.3/1.00/-4/10 22:9/10.4/0.87/-2/6 23:9/10.3/0.86/-2/2 24:8/11.3/1.00/-4/4 25:7/11.3/1.00/-5/8 26:8/12.3/1.00/-5/2 27:7/12.3/1.00/-6/10 28:9/13.3/1.00/-5/6 29:9/13.3/1.00/-5/4 30:11/14.3/1.00/-4/4 31:11/14.4/1.00/-4/8 32:16/15.3/0.39/0/21 33:11/15.3/1.00/-5/8 34:14/16.3/0.98/-3/24 35:13/16.3/1.00/-4/2 36:12/17.3/1.00/-6/44 37:15/17.3/0.98/-3/8 38:15/18.3/1.00/-4/6 39:18/18.3/0.63/-1/12 40:16/19.3/1.00/-4/8 41:16/19.3/1.00/-4/12 42:17/20.3/1.00/-4/24 43:14/20.3/1.00/-7/44 44:21/21.3/0.63/-1/8 45:16/21.3/1.00/-6/6 46:19/22.3/1.00/-4/12 47:19/22.3/1.00/-4/36 48:17/23.3/1.00/-7/48 49:21/23.3/0.98/-3/8 50:23/24.3/0.86/-2/20 51:20/24.3/1.00/-5/116 52:21/25.3/1.00/-5/92
+  largest K - w over every seed tested: 2 (K=14, w=12, seed 110100010101); criterion K >= 3w + 40 needs K - w >= 64 at that width
+  seeds alive at any pass cap: 0; still alive after the 3w+40 re-run: 0
+  widths >= 24 where the observed max free is at or below the coin median: [24, 25, 26, 27, 28, 29, 30, 31, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52]
+  widths >= 24 where the observed max free exceeds the coin model at P < 0.05: []
+  linear fits on w = 30..52: free(w) = 0.445 w -1.88; coin E[max free] = 0.500 w -0.89; K_max - w = -0.055 w -1.64
+  sampled widths: w, free, coin E[max free | sample survivors], P(coin max >= observed), K_max - w:
+  53:18/19.3/0.87/-8 54:21/19.3/0.22/-6 55:18/19.3/0.86/-9 56:17/19.3/0.98/-11 57:18/19.3/0.86/-10 58:20/19.3/0.39/-9 59:20/19.3/0.39/-9 60:24/19.3/0.03/-6 61:18/19.3/0.86/-12 62:19/19.3/0.63/-12 63:19/19.3/0.63/-12 64:18/19.3/0.86/-14 64:20/21.3/0.86/-12 65:20/19.3/0.39/-12 66:19/19.3/0.63/-14 67:18/19.3/0.86/-15 68:18/19.3/0.86/-16 69:23/19.3/0.06/-11 70:18/19.3/0.86/-17 71:21/19.3/0.22/-14 72:19/19.3/0.63/-17 73:19/19.3/0.63/-17 74:19/19.3/0.63/-18 75:18/19.3/0.86/-19 76:18/19.3/0.86/-20 77:17/19.3/0.98/-21 78:23/19.3/0.06/-16 79:23/19.3/0.06/-16 80:17/19.3/0.98/-23 80:20/21.3/0.86/-20 81:19/19.3/0.63/-21 82:17/19.3/0.98/-24 83:20/19.3/0.39/-21 84:17/19.3/0.98/-25 96:20/21.3/0.86/-28 128:20/21.3/0.86/-44
+  STATUS: no-counterexample
+done in 88.1s; record experiments/rule30/p1-period2-invariant/r-structure/theory-s3/scripts/counterexample-hunt_record.json

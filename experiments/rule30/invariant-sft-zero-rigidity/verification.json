@@ -1,0 +1,619 @@
+{
+  "artifacts": {
+    "RESULTS.md": "7d7245549d0e60d865e9bac8c899b8f6f813d269db0c08df6c332c303e31d79a",
+    "verify.py": "840132274f7de644a14a6ca9f36f123750558bcd2f0187e57c740bbe1a2ec5ad"
+  },
+  "controls": {
+    "forbid_00": {
+      "all_allowed_adjacent_OR_values": 1,
+      "scope": "The signed local transfer maps constant 1 to constant -1 on this restricted support; no Rule30 invariance is claimed."
+    },
+    "full_shift": {
+      "lambda": 2,
+      "reverse_preceding_one": "1/2"
+    },
+    "golden_mean": {
+      "PF_polynomial": "lambda^2-lambda-1",
+      "PF_polynomial_at_2": 1,
+      "allowed_input": "0010",
+      "forbidden_output": "11",
+      "scope": "The proper irreducible support contains zero but is not Rule30 forward invariant."
+    },
+    "rule240": {
+      "all_tested_characteristic_periods": 1,
+      "scope": "Left permutivity alone does not supply unbounded characteristic prefix periods."
+    },
+    "zero_singleton": {
+      "lambda": 1,
+      "nonzero_island": false,
+      "reverse_preceding_one": 0
+    }
+  },
+  "doubling_parity_cases": 200,
+  "first_arrival_cases": [
+    [
+      "1",
+      0,
+      0
+    ],
+    [
+      "1",
+      1,
+      1
+    ],
+    [
+      "1",
+      2,
+      1
+    ],
+    [
+      "1",
+      3,
+      2
+    ],
+    [
+      "1",
+      4,
+      2
+    ],
+    [
+      "1",
+      5,
+      3
+    ],
+    [
+      "1",
+      6,
+      3
+    ],
+    [
+      "1",
+      7,
+      4
+    ],
+    [
+      "1",
+      8,
+      4
+    ],
+    [
+      "1",
+      9,
+      5
+    ],
+    [
+      "1",
+      10,
+      5
+    ],
+    [
+      "11",
+      0,
+      0
+    ],
+    [
+      "11",
+      1,
+      1
+    ],
+    [
+      "11",
+      2,
+      1
+    ],
+    [
+      "11",
+      3,
+      2
+    ],
+    [
+      "11",
+      4,
+      2
+    ],
+    [
+      "11",
+      5,
+      3
+    ],
+    [
+      "11",
+      6,
+      3
+    ],
+    [
+      "11",
+      7,
+      4
+    ],
+    [
+      "11",
+      8,
+      4
+    ],
+    [
+      "11",
+      9,
+      5
+    ],
+    [
+      "11",
+      10,
+      5
+    ],
+    [
+      "101",
+      0,
+      0
+    ],
+    [
+      "101",
+      1,
+      1
+    ],
+    [
+      "101",
+      2,
+      1
+    ],
+    [
+      "101",
+      3,
+      2
+    ],
+    [
+      "101",
+      4,
+      2
+    ],
+    [
+      "101",
+      5,
+      3
+    ],
+    [
+      "101",
+      6,
+      3
+    ],
+    [
+      "101",
+      7,
+      4
+    ],
+    [
+      "101",
+      8,
+      4
+    ],
+    [
+      "101",
+      9,
+      5
+    ],
+    [
+      "101",
+      10,
+      5
+    ],
+    [
+      "1001",
+      0,
+      0
+    ],
+    [
+      "1001",
+      1,
+      1
+    ],
+    [
+      "1001",
+      2,
+      1
+    ],
+    [
+      "1001",
+      3,
+      2
+    ],
+    [
+      "1001",
+      4,
+      2
+    ],
+    [
+      "1001",
+      5,
+      3
+    ],
+    [
+      "1001",
+      6,
+      3
+    ],
+    [
+      "1001",
+      7,
+      4
+    ],
+    [
+      "1001",
+      8,
+      4
+    ],
+    [
+      "1001",
+      9,
+      5
+    ],
+    [
+      "1001",
+      10,
+      5
+    ]
+  ],
+  "period_families": [
+    {
+      "island": "1",
+      "padding": [
+        0,
+        10
+      ],
+      "pure_G_periods": [
+        1,
+        2,
+        2,
+        4,
+        8,
+        8,
+        16,
+        32,
+        32,
+        64,
+        64
+      ],
+      "pure_G_power_periods": {
+        "1": [
+          1,
+          2,
+          2,
+          4,
+          8,
+          8,
+          16,
+          32,
+          32,
+          64,
+          64
+        ],
+        "2": [
+          1,
+          1,
+          1,
+          2,
+          4,
+          4,
+          8,
+          16,
+          16,
+          32,
+          32
+        ],
+        "3": [
+          1,
+          2,
+          2,
+          4,
+          8,
+          8,
+          16,
+          32,
+          32,
+          64,
+          64
+        ],
+        "4": [
+          1,
+          1,
+          1,
+          1,
+          2,
+          2,
+          4,
+          8,
+          8,
+          16,
+          16
+        ],
+        "6": [
+          1,
+          1,
+          1,
+          2,
+          4,
+          4,
+          8,
+          16,
+          16,
+          32,
+          32
+        ]
+      }
+    },
+    {
+      "island": "11",
+      "padding": [
+        0,
+        10
+      ],
+      "pure_G_periods": [
+        2,
+        2,
+        2,
+        4,
+        8,
+        8,
+        16,
+        32,
+        32,
+        64,
+        64
+      ],
+      "pure_G_power_periods": {
+        "1": [
+          2,
+          2,
+          2,
+          4,
+          8,
+          8,
+          16,
+          32,
+          32,
+          64,
+          64
+        ],
+        "2": [
+          1,
+          1,
+          1,
+          2,
+          4,
+          4,
+          8,
+          16,
+          16,
+          32,
+          32
+        ],
+        "3": [
+          2,
+          2,
+          2,
+          4,
+          8,
+          8,
+          16,
+          32,
+          32,
+          64,
+          64
+        ],
+        "4": [
+          1,
+          1,
+          1,
+          1,
+          2,
+          2,
+          4,
+          8,
+          8,
+          16,
+          16
+        ],
+        "6": [
+          1,
+          1,
+          1,
+          2,
+          4,
+          4,
+          8,
+          16,
+          16,
+          32,
+          32
+        ]
+      }
+    },
+    {
+      "island": "101",
+      "padding": [
+        0,
+        10
+      ],
+      "pure_G_periods": [
+        2,
+        2,
+        2,
+        4,
+        8,
+        8,
+        16,
+        32,
+        32,
+        64,
+        64
+      ],
+      "pure_G_power_periods": {
+        "1": [
+          2,
+          2,
+          2,
+          4,
+          8,
+          8,
+          16,
+          32,
+          32,
+          64,
+          64
+        ],
+        "2": [
+          1,
+          1,
+          1,
+          2,
+          4,
+          4,
+          8,
+          16,
+          16,
+          32,
+          32
+        ],
+        "3": [
+          2,
+          2,
+          2,
+          4,
+          8,
+          8,
+          16,
+          32,
+          32,
+          64,
+          64
+        ],
+        "4": [
+          1,
+          1,
+          1,
+          1,
+          2,
+          2,
+          4,
+          8,
+          8,
+          16,
+          16
+        ],
+        "6": [
+          1,
+          1,
+          1,
+          2,
+          4,
+          4,
+          8,
+          16,
+          16,
+          32,
+          32
+        ]
+      }
+    },
+    {
+      "island": "1001",
+      "padding": [
+        0,
+        10
+      ],
+      "pure_G_periods": [
+        4,
+        8,
+        8,
+        16,
+        32,
+        32,
+        64,
+        64,
+        64,
+        128,
+        256
+      ],
+      "pure_G_power_periods": {
+        "1": [
+          4,
+          8,
+          8,
+          16,
+          32,
+          32,
+          64,
+          64,
+          64,
+          128,
+          256
+        ],
+        "2": [
+          2,
+          4,
+          4,
+          8,
+          16,
+          16,
+          32,
+          32,
+          32,
+          64,
+          128
+        ],
+        "3": [
+          4,
+          8,
+          8,
+          16,
+          32,
+          32,
+          64,
+          64,
+          64,
+          128,
+          256
+        ],
+        "4": [
+          1,
+          2,
+          2,
+          4,
+          8,
+          8,
+          16,
+          16,
+          16,
+          32,
+          64
+        ],
+        "6": [
+          2,
+          4,
+          4,
+          8,
+          16,
+          16,
+          32,
+          32,
+          32,
+          64,
+          128
+        ]
+      }
+    }
+  ],
+  "prepended_bit_identity_cases": 6050,
+  "rule240_truth_table_cases": 8,
+  "rule30_truth_table_cases": 8,
+  "status": "passed",
+  "written_proof_scope": {
+    "finite_checks_are_not_uniform_proof": true,
+    "irreducible": "Every p>=1 and irreducible binary SFT X containing zero with F^p(X) subseteq X: zero singleton or full shift.",
+    "prizes_remain_open": [
+      "P1",
+      "P2",
+      "P3"
+    ],
+    "reducible": "Every p>=1 and binary SFT X with F^p(X) subseteq X containing one nonzero finite-support row: full shift."
+  }
+}

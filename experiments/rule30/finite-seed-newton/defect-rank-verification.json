@@ -1,0 +1,369 @@
+{
+  "status": "passed",
+  "scope": "Exact relay-normalized dynamics, at most two regenerated relays per quiet block, seed-specific core-width escape certificates, a decreasing complete-core rank through fourteen cells, and a certified quiet profile collision; no total capture theorem.",
+  "normalized_dynamics": {
+    "cases": 87,
+    "regenerated_relay": [
+      [
+        0,
+        138
+      ],
+      [
+        1,
+        16
+      ],
+      [
+        0,
+        35234
+      ]
+    ]
+  },
+  "relay_creation_bound": {
+    "inverse_cones": [
+      {
+        "output_relay_layers": 3,
+        "input_bits": 25,
+        "preimages": [
+          971089,
+          1495377,
+          1948881,
+          2261250,
+          2997457,
+          3592529,
+          3768578,
+          3892785,
+          4227330,
+          4439249,
+          5689681,
+          5865730,
+          5989937,
+          6455554,
+          7191761,
+          7786833,
+          7962882,
+          8087089,
+          8873521,
+          9359697,
+          9585922,
+          10337489,
+          10649858,
+          11386065,
+          11981137,
+          12157186,
+          12281393,
+          12615938,
+          12827857,
+          14078289,
+          14254338,
+          14378545,
+          14799185,
+          14844162,
+          15580369,
+          16175441,
+          16351490,
+          16773890,
+          17262129,
+          17748305,
+          17974530,
+          18726097,
+          19038466,
+          19774673,
+          20369745,
+          20545794,
+          20670001,
+          21004546,
+          21216465,
+          22466897,
+          22642946,
+          22767153,
+          23187793,
+          23232770,
+          23968977,
+          24564049,
+          24740098,
+          25162498,
+          25650737,
+          26136913,
+          26363138,
+          27114705,
+          27427074,
+          28163281,
+          28758353,
+          28934402,
+          29058609,
+          29393154,
+          29605073,
+          30855505,
+          31031554,
+          31155761,
+          31576401,
+          31621378,
+          32357585,
+          32952657,
+          33128706,
+          33551106
+        ],
+        "preimage_count": 78
+      },
+      {
+        "output_relay_layers": 4,
+        "input_bits": 32,
+        "preimages": [
+          289440002,
+          482377986,
+          541098242,
+          750813442,
+          826310914,
+          1019248898,
+          1226998018,
+          1363181826,
+          1556119810,
+          1614840066,
+          1824555266,
+          1900052738,
+          2092990722,
+          2147057922,
+          2300739842,
+          2436923650,
+          2629861634,
+          2688581890,
+          2898297090,
+          2973794562,
+          3166732546,
+          3220799746,
+          3374481666,
+          3510665474,
+          3703603458,
+          3762323714,
+          3972038914,
+          4047536386,
+          4240474370,
+          4294541570
+        ],
+        "preimage_count": 30
+      }
+    ],
+    "quiet_block_delta_bounds": [
+      -1,
+      2
+    ],
+    "sharp_clean_return_seed": 9585922,
+    "sharp_initial": [
+      1,
+      74890
+    ],
+    "sharp_successor": [
+      3,
+      76
+    ],
+    "sharp_cap_block": 27
+  },
+  "profile_collision": {
+    "seed": 4454,
+    "blocks": [
+      2,
+      17
+    ],
+    "relay_count": 0,
+    "core_prefix_bits": 14,
+    "core_prefix": 7138,
+    "full_cores": [
+      "1121250",
+      "1225493662688144670727138"
+    ],
+    "core_widths": [
+      21,
+      81
+    ],
+    "consecutive_uncaptured_clean_returns": 15,
+    "cap_block": 23,
+    "cap_prefix": 4618
+  },
+  "bounded_core_rank": {
+    "width": 14,
+    "states": 16256,
+    "numbered_rule_transitions": 16256,
+    "maximum_rank": 4,
+    "rank_distribution": {
+      "1": 15852,
+      "2": 361,
+      "3": 42,
+      "4": 1
+    },
+    "exits": 15852
+  },
+  "clock_witnesses": [
+    {
+      "seed": 33026,
+      "initial_width": 16,
+      "core_width_limit": 8,
+      "sampled_support": [
+        2,
+        4,
+        5
+      ],
+      "period_blocks": 8,
+      "witness_block": 3,
+      "right_diagonal_cell": 1,
+      "relay_cell": 0,
+      "maximum_bounded_core_run": 13,
+      "witness_core_width": 14,
+      "numbered_rule_clock_samples": 17
+    },
+    {
+      "seed": 33587458,
+      "initial_width": 26,
+      "core_width_limit": 8,
+      "sampled_support": [
+        1,
+        2,
+        4,
+        5
+      ],
+      "period_blocks": 8,
+      "witness_block": 1,
+      "right_diagonal_cell": 1,
+      "relay_cell": 0,
+      "maximum_bounded_core_run": 13,
+      "witness_core_width": 16,
+      "numbered_rule_clock_samples": 17
+    },
+    {
+      "seed": 67141890,
+      "initial_width": 27,
+      "core_width_limit": 8,
+      "sampled_support": [
+        1,
+        2,
+        4,
+        5
+      ],
+      "period_blocks": 8,
+      "witness_block": 2,
+      "right_diagonal_cell": 1,
+      "relay_cell": 0,
+      "maximum_bounded_core_run": 13,
+      "witness_core_width": 21,
+      "numbered_rule_clock_samples": 17
+    },
+    {
+      "seed": 69239042,
+      "initial_width": 27,
+      "core_width_limit": 8,
+      "sampled_support": [
+        2,
+        4
+      ],
+      "period_blocks": 8,
+      "witness_block": 1,
+      "right_diagonal_cell": 0,
+      "relay_cell": 1,
+      "maximum_bounded_core_run": 13,
+      "witness_core_width": 17,
+      "numbered_rule_clock_samples": 17
+    },
+    {
+      "seed": 71336194,
+      "initial_width": 27,
+      "core_width_limit": 8,
+      "sampled_support": [
+        1,
+        2,
+        3,
+        5
+      ],
+      "period_blocks": 8,
+      "witness_block": 2,
+      "right_diagonal_cell": 1,
+      "relay_cell": 0,
+      "maximum_bounded_core_run": 13,
+      "witness_core_width": 14,
+      "numbered_rule_clock_samples": 17
+    },
+    {
+      "seed": 77627650,
+      "initial_width": 27,
+      "core_width_limit": 8,
+      "sampled_support": [
+        2,
+        3
+      ],
+      "period_blocks": 4,
+      "witness_block": 1,
+      "right_diagonal_cell": 0,
+      "relay_cell": 1,
+      "maximum_bounded_core_run": 9,
+      "witness_core_width": 17,
+      "numbered_rule_clock_samples": 9
+    },
+    {
+      "seed": 289440002,
+      "initial_width": 29,
+      "core_width_limit": 8,
+      "sampled_support": [
+        2,
+        5
+      ],
+      "period_blocks": 8,
+      "witness_block": 2,
+      "right_diagonal_cell": 1,
+      "relay_cell": 0,
+      "maximum_bounded_core_run": 13,
+      "witness_core_width": 16,
+      "numbered_rule_clock_samples": 17
+    },
+    {
+      "seed": 1195409666,
+      "initial_width": 31,
+      "core_width_limit": 8,
+      "sampled_support": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "period_blocks": 8,
+      "witness_block": 5,
+      "right_diagonal_cell": 1,
+      "relay_cell": 0,
+      "maximum_bounded_core_run": 13,
+      "witness_core_width": 30,
+      "numbered_rule_clock_samples": 17
+    },
+    {
+      "seed": 66434,
+      "initial_width": 17,
+      "core_width_limit": 14,
+      "sampled_support": [
+        1,
+        4,
+        5,
+        8,
+        9,
+        12,
+        13,
+        15
+      ],
+      "period_blocks": 16,
+      "witness_block": 1,
+      "right_diagonal_cell": 1,
+      "relay_cell": 0,
+      "maximum_bounded_core_run": 21,
+      "witness_core_width": 21,
+      "numbered_rule_clock_samples": 33
+    }
+  ],
+  "certificate_sha256": "0ed075becdc5fe4e76faf4d6e513eb855bd137004034cc13b74ff53d68b0407c",
+  "sha256": {
+    "RESULTS.md": "070d7c754ca60e138008a29e1c1e1ac97927c1fa69bf999098e75c06ebfa1795",
+    "defect_rank.py": "a26a373a887adba1bbb0a01c9d689237c8143418aabd588f6e9a303c8c2d95db",
+    "supports.py": "ed50d839eb9c1cdc61318dbb5cc4080a0e83445992d4daf2c096ab2c41bdd73d",
+    "additive_rank.py": "d73776cbe85714fb25454c8ed1a206c059fb9f67528f860a4f7330d395dc4fc3",
+    "quiet_returns.py": "08ee0dc5a3d85636c757f1483283a16379a3499996883e8fbef3522775c032d4",
+    "survivors.py": "3a79e7f04f7f69a88b061d85187a227c6cc67a93b87c23f82c6f204561e9a075",
+    "verify.py": "c44b56f34239dd4dc3fa14ef0194be6fe440a8c405f1a2911f9c18304771eef4",
+    "test_defect_rank.py": "e0c9ff2697d6afca76587bf5cd9a5f900f070aea494f2ad14689a4c50578b92d"
+  },
+  "cap_sha256": "90313885ec5ddcf4513dce996fce93c655e06b7343e62cdb348c6ace1a30d38b"
+}

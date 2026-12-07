@@ -1,0 +1,8 @@
+{"kills": [
+ {"candidate": "rank_height20 (strict on returns)", "witness": {"seed": 15, "return": "k=9 -> k=12", "h": 1075495984696, "h2": 4222719009166520, "rank": [16, 16]}, "reason": "both rows in SCC A; height is constant inside A", "status": "kept as proved weak first component"},
+ {"candidate": "rank_core_depth", "witness": {"seed": 4, "return": "k=5 -> k=8", "h": 4371128, "h2": 18863076688, "rank": [4, 4]}, "reason": "transient returns outside A u B have no core depth"},
+ {"candidate": "rank_quiet_prefix", "witness": {"seed": 15, "return": "k=9 -> k=12", "rank": [2, 2]}},
+ {"candidate": "rank_lex_height_inner", "witness": {"seed": 15, "return": "k=9 -> k=12", "rank": [1027, 1045]}, "reason": "inner height rises"},
+ {"candidate": "truncation coupling y -> y minus top bit (front stall)", "witness": {"seed": 65, "y_minus": 1, "H_blocks_y": [1, 11, 14, 17], "H_blocks_y_minus": [1], "front_at_cell5_step": 2, "y_minus_certified_block": 3}, "stats": "front reaches cell 5 before y^- certification for 1706 of 4032 seeds with top bit at cell >= 7, width <= 12"},
+ {"candidate": "beam search for sustained bad rows (evidence for all-tail settling)", "reason": "uninformative: beam of 2048 loses all bad samples after block 44 while known finite seeds have bad samples at block 243; not used as evidence"}
+]}

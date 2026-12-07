@@ -1,0 +1,1790 @@
+{
+ "patterns": [
+  {
+   "id": "rule90-passes",
+   "name": "Argument survives Rule 90 substitution",
+   "kind": "failure_mode",
+   "definition": "A proof step uses only properties shared by a class C of rules (left-permutivity, finite propagation speed, linearity of the influence matrix) that contains Rule 90, whose lone-seed centre column is provably periodic or density-degenerate. Then the argument proves the same conclusion for Rule 90, where it is false, so it cannot use Rule 30 specifically.",
+   "mechanism": "Rule 90 is F_2-linear and left-permutive, so it satisfies every structural lemma Rule 30 does while having a closed-form periodic centre column; any invariant computed from those lemmas alone is blind to the OR nonlinearity that separates the rules.",
+   "test": "Substitute Rule 90 (or another left-permutive rule) for Rule 30 in the document's key lemma. If the proof text still goes through, or the document itself reports the quantity is the same for Rule 90, the pattern holds.",
+   "evades_or_limits": "Use an ingredient Rule 90 lacks: the OR term c=b+c+bc, the pin/pass identity, the non-autonomy of the defect D, or an identity with a seed-specific parameter. Note Rule 90 is a vacuous control for some objects (Topal), so the filter must be chosen per object.",
+   "typical_targets": [
+    "p1",
+    "pt2",
+    "p3",
+    "p3_scans",
+    "rw",
+    "p2"
+   ],
+   "examples": [
+    {
+     "doc": "docs/rule30/REFUTATION/REFUTATION-fradkin-rule30-resolved.md",
+     "line": 84,
+     "quote": "Substituting Rule 90 throughout, the argument concludes that Rule 90's lone-seed"
+    },
+    {
+     "doc": "docs/rule30/RESULTS-followup/RESULTS-followup-fiber-rigidity.md",
+     "line": 32,
+     "quote": "for Rule 90 exactly as fast as for Rule 30.  This alone fails the Rule 90"
+    },
+    {
+     "doc": "docs/rule30/RESULTS-p3/RESULTS-p3-local-evaluation-barrier.md",
+     "line": 124,
+     "quote": "same local lemma, so the identical geometric proof gives the same quadratic"
+    },
+    {
+     "doc": "docs/rule30/RESULTS-followup/RESULTS-followup3-weaver-preimage-count.md",
+     "line": 7,
+     "quote": "**exactly 2, for every window length t, for every left-permutive rule"
+    },
+    {
+     "doc": "experiments/rule30/p1-period2-invariant/RESULTS-R1-ZERO-SET-INVENTORY.md",
+     "line": 139,
+     "quote": "`r_t = 1` iff `t = 2^j - 1` (aperiodic), so R1's implication is FALSE for"
+    },
+    {
+     "doc": "docs/rule30/RESULTS-other/RESULTS-periodicity-bridge.md",
+     "line": 55,
+     "quote": "Every binary left-permutive rule has the form"
+    }
+   ]
+  },
+  {
+   "id": "vacuous-under-hypothesis",
+   "name": "Quantity trivialises under the periodicity hypothesis",
+   "kind": "failure_mode",
+   "definition": "A proposed invariant or score is proved to equal its trivial value whenever the center column is (eventually) periodic, for any index set or parameter, so it cannot separate periodic from aperiodic traces. Any non-vacuous repair reduces to a still-open statement.",
+   "mechanism": "If the hypothesis forces the quantity by definition (a tautology of the local rule or of periodicity), the argument cannot yield a contradiction from the hypothesis; the open content sits in the repair.",
+   "test": "State the quantity Q and the hypothesis H (eventual periodicity). Ask whether Q is provably the same for every H-satisfying and non-satisfying input, or reduces to a definition or identity of the local rule. A \"vacuity\", \"tautology\" or \"content-free\" verdict in the document is the signal.",
+   "evades_or_limits": "Replace Q by one that is not determined by H alone, for example one that depends on an actual open coupling such as periodic centre implies periodic adjacent column (R1).",
+   "typical_targets": [
+    "p1",
+    "pt2",
+    "p3",
+    "two_column"
+   ],
+   "examples": [
+    {
+     "doc": "docs/rule30/RESULTS-followup/RESULTS-followup2-dendro-frost-year.md",
+     "line": 62,
+     "quote": "## 2. PROVED: G_p is vacuous regardless of the frost-year index set"
+    },
+    {
+     "doc": "docs/rule30/RESULTS-followup/RESULTS-followup2-dendro-frost-year.md",
+     "line": 136,
+     "quote": "(vacuous), and its only non-vacuous repair collapses to the pre-existing open"
+    },
+    {
+     "doc": "docs/rule30/RESULTS-followup/RESULTS-followup3-ideomotor-residual.md",
+     "line": 279,
+     "quote": "within each run. By section 1's vacuity argument, a genuine period `p` forces"
+    },
+    {
+     "doc": "docs/rule30/RESULTS-followup/RESULTS-followup-verify-p3-conservation-kills.md",
+     "line": 12,
+     "quote": "correction is the true identity, but it is a tautological restatement of the"
+    },
+    {
+     "doc": "docs/rule30/RESULTS-followup/RESULTS-followup-verify-p3-conservation-kills.md",
+     "line": 71,
+     "quote": "argument produces the identical content-free tautology."
+    }
+   ]
+  },
+  {
+   "id": "circular-equivalence",
+   "name": "Route is equivalent to, or restates, the open target",
+   "kind": "failure_mode",
+   "definition": "A proposed sufficient condition S for target T is shown to satisfy S iff T (or S implies T strictly more than needed), or its needed fix reduces to an already-open ladder obligation, so no new leverage is gained. The reduction is bidirectional or the hidden step is the target itself.",
+   "mechanism": "The hypothesis or auxiliary object encodes the open problem: a uniform guard equals bounded D_n(c), order-zero rationality equals P1, a bilinear-defect bound presupposes the identity to be proved.",
+   "test": "Write the claimed sufficient condition and the target; look for an \"iff\", \"collapses to\", \"restatement\" or \"circular\" statement, or for the text saying the repair is an existing named obligation (RW, SEP, R1, ladder rung 0/1).",
+   "evades_or_limits": "A genuinely weaker intermediate condition that is strictly implied by, not equivalent to, the target and is independently checkable; or a route that is strictly stronger only if the stronger form has independent proof leverage.",
+   "typical_targets": [
+    "rw",
+    "sep",
+    "p1",
+    "pt2",
+    "p3"
+   ],
+   "examples": [
+    {
+     "doc": "experiments/rule30/p1-period2-invariant/RESULTS-SEAM-HISTORY-GUARDS.md",
+     "line": 9,
+     "quote": "history information\", collapses to `RW` itself: the only guard that works is the"
+    },
+    {
+     "doc": "experiments/rule30/p1-period2-invariant/RESULTS-SEAM-HISTORY-GUARDS.md",
+     "line": 129,
+     "quote": "and `(C1)`, a uniform guard at level `m` is equivalent to `sup_n D_n(c) < m`,"
+    },
+    {
+     "doc": "experiments/rule30/p1-period2-invariant/RESULTS-CARTIER-ROUTE-DISPOSITION.md",
+     "line": 5,
+     "quote": "Status: **THE GENERIC CARTIER/ORE PROGRAM IS EXHAUSTED.  ORDER-ZERO"
+    },
+    {
+     "doc": "docs/rule30/RESULTS-followup/RESULTS-followup-entropy-gardenofeden.md",
+     "line": 276,
+     "quote": "1. **Ill-posed as stated, and the necessary fix collapses it into the"
+    },
+    {
+     "doc": "docs/rule30/RESULTS-followup/RESULTS-followup-verify-p3-conservation-kills.md",
+     "line": 83,
+     "quote": "**Verdict: KILL CONCLUSION RIGHT, PARTIALLY WRONG REASONING.** The circularity"
+    },
+    {
+     "doc": "docs/rule30/RESULTS-followup/RESULTS-followup-rationality-obstruction.md",
+     "line": 26,
+     "quote": "term alone\" is exactly the mechanism `docs/rule30/early-reports/RESULTS-automaticity.md`"
+    }
+   ]
+  },
+  {
+   "id": "hidden-cost-relocation",
+   "name": "Omitted step carries the whole cost or difficulty",
+   "kind": "failure_mode",
+   "definition": "A claimed fast or localised argument evaluates an object whose construction, sequential advance, or closure step is omitted, and that omitted step costs as much as the original problem or leaves the assumed class.",
+   "mechanism": "The difficulty is moved rather than removed: a transform relocates the sequential dependence, a localisation does not produce a bounded object, or a solution of an automatic reference is no longer automatic.",
+   "test": "Ask what input the fast step presupposes (a compressed row representation, a localised freeze triple, an automatic reference) and whether the document shows producing it costs n sequential advances, is P-dependent, or leaves the class.",
+   "evades_or_limits": "Give an explicit construction of the presupposed object with sublinear cost, or a closure theorem showing the class is preserved.",
+   "typical_targets": [
+    "p3",
+    "p3_scans",
+    "p3_fsm",
+    "p3_summary_failure",
+    "zero_wall_s3"
+   ],
+   "examples": [
+    {
+     "doc": "docs/rule30/REFUTATION/REFUTATION-nersissian-log-query.md",
+     "line": 11,
+     "quote": "that representation by iterating every preceding row.  The omitted"
+    },
+    {
+     "doc": "docs/rule30/REFUTATION/REFUTATION-nersissian-log-query.md",
+     "line": 12,
+     "quote": "construction is exactly the hard part of P3."
+    },
+    {
+     "doc": "experiments/rule30/p1-period2-invariant/RESULTS-C3-LOCALIZATION-NO-GO.md",
+     "line": 11,
+     "quote": "of them localizes into a fact about a bounded object.**"
+    },
+    {
+     "doc": "docs/rule30/RESULTS-p3/RESULTS-p3-automatic-reference-newton.md",
+     "line": 6,
+     "quote": "Newton solution is not jointly 2-automatic. Both the reference and its solution"
+    },
+    {
+     "doc": "docs/rule30/RESULTS-followup/RESULTS-followup-entropy-gardenofeden.md",
+     "line": 278,
+     "quote": "\"entropy\" computed honestly requires exactly the finite `(depth, time)`"
+    }
+   ]
+  },
+  {
+   "id": "finite-data-not-uniform",
+   "name": "Finite computation cannot certify an all-length statement",
+   "kind": "failure_mode",
+   "definition": "A certificate, census, SAT grid or bound is valid only up to a prefix length, width or window k, and the horizon or constant needed grows with k, so no finite instance covers all lengths.",
+   "mechanism": "The claim is of the form for every n, while each certificate is a fixed finite object with a prefix-dependent range; a family exclusion at width w says nothing at width w+1 or period beyond the search cap.",
+   "test": "Find the largest parameter the certificate reaches and whether the document states the needed horizon grows with it (\"no finite w covers all\", \"prefix-dependent bound\", \"obstruction H\"), or that the census excludes only periods up to a cap.",
+   "evades_or_limits": "A structural theorem or closed finite object whose exactness implies all lengths (closure certificate, automaton with a proved horizon); or a certificate whose horizon is proved independent of n.",
+   "typical_targets": [
+    "closure_certificates",
+    "capacity",
+    "budget",
+    "finite_all_periods",
+    "p1",
+    "pt2"
+   ],
+   "examples": [
+    {
+     "doc": "docs/rule30/RESULTS-followup/RESULTS-followup3-subword-complexity.md",
+     "line": 106,
+     "quote": "ever reaches finitely many `n`, no finite computation can certify the"
+    },
+    {
+     "doc": "experiments/rule30/p1-period2-invariant/RESULTS-CARTIER-ROUTE-DISPOSITION.md",
+     "line": 145,
+     "quote": "- finite prefixes cannot prove the unbounded claim; and"
+    },
+    {
+     "doc": "experiments/rule30/ladder-rung3/logic_audit.md",
+     "line": 112,
+     "quote": "420. It does not exclude one of period greater than 24. It also does not"
+    },
+    {
+     "doc": "experiments/rule30/p1-period2-invariant/RESULTS-R1-ZERO-SET-INVENTORY.md",
+     "line": 238,
+     "quote": "linearly in `w`, and no finite `w` covers all finite rows. **Extending the"
+    },
+    {
+     "doc": "docs/rule30/RESULTS-r1/RESULTS-r1-0001-wake-cone.md",
+     "line": 5,
+     "quote": "remains observed, not proved, and this note shows it cannot be proved by any"
+    }
+   ]
+  },
+  {
+   "id": "bounded-class-exhaustion",
+   "name": "Exclusion of a bounded-complexity family only",
+   "kind": "failure_mode",
+   "definition": "An exhaustive search or SAT/DRUP certificate excludes every member of a family bounded by memory, radius, grammar size or width (memory at most four, radius at most w, 17,147-expression grammar), which leaves the unbounded family untouched.",
+   "mechanism": "The certificate is exact but scoped: the obstruction lives in the chosen parameter, and enlarging the parameter re-opens the question.",
+   "test": "The document titles the result as a class exclusion and states it neither proves nor kills the parent statement; the family has an explicit integer parameter.",
+   "evades_or_limits": "A parameter-free argument, or a proof that failure at parameter m implies failure at all m.",
+   "typical_targets": [
+    "p1",
+    "rw",
+    "potential",
+    "pt2"
+   ],
+   "examples": [
+    {
+     "doc": "experiments/rule30/r1-zero-set-attack/construction/MEMORY2-PAIR-EXTENSION.md",
+     "line": 1,
+     "quote": "# Memory-two temporal pair graphs: two certified exclusions"
+    },
+    {
+     "doc": "docs/rule30/RESULTS-r1/RESULTS-r1-clock40-preimage-obstruction.md",
+     "line": 5,
+     "quote": "one proposed construction. It does not prove or kill R1, or settle P1."
+    },
+    {
+     "doc": "docs/rule30/RESULTS-r1/RESULTS-r1-doubling-latch-recurrence.md",
+     "line": 6,
+     "quote": "class; it does not prove R1 or exhibit an R1 counterexample."
+    },
+    {
+     "doc": "docs/rule30/RESULTS-r1/RESULTS-r1-memory-four-barrier.md",
+     "line": 5,
+     "quote": "restriction on a construction method; it neither proves nor kills R1."
+    },
+    {
+     "doc": "experiments/rule30/p1-period2-invariant/RESULTS-R1-ZERO-SET-INVENTORY.md",
+     "line": 236,
+     "quote": "3. Each `w` still yields a genuine exclusion"
+    },
+    {
+     "doc": "docs/rule30/RESULTS-other/RESULTS-openevolve-p1-cocycle.md",
+     "line": 7,
+     "quote": "FALSIFIED BY A NEW WIDTH-18 PLATEAU.  NO UNIFORM RANK OR PERIOD-TWO THEOREM"
+    }
+   ]
+  },
+  {
+   "id": "nonclosed-quotient",
+   "name": "Proposed state quotient or window is not a congruence",
+   "kind": "failure_mode",
+   "definition": "A finite quotient, projection, fixed window or prefix of the exact state is proposed as a sufficient statistic, but two states with equal image have different futures (transition collision), so it is not closed under the dynamics.",
+   "mechanism": "The true recurrence depends on unbounded history or on the full nonlinear OR feedback, so any bounded summary loses information about the origin needed to predict the next step.",
+   "test": "Look for an explicit collision (equal image, different successor), a theorem \"not a transition congruence\", or \"no proper nonconstant projection closes\", or an \"autonomous local rule\" test that fails.",
+   "evades_or_limits": "A larger state that retains the full intermediate trace (the identity congruence), or a summary proved closed (Rule 90/150 controls do close).",
+   "typical_targets": [
+    "rw",
+    "sep",
+    "mortality",
+    "potential",
+    "rank_control"
+   ],
+   "examples": [
+    {
+     "doc": "experiments/rule30/p1-period2-invariant/RESULTS-QUEUE-WINDOW-PHASE-NO-GO.md",
+     "line": 132,
+     "quote": "> **Theorem.** For every finite `r`, `Sigma_r` is not a transition"
+    },
+    {
+     "doc": "docs/rule30/RESULTS-other/RESULTS-dyadic-pair-factor-obstruction.md",
+     "line": 9,
+     "quote": "exact two-step rule, but no proper nonconstant projection of the four pair"
+    },
+    {
+     "doc": "experiments/rule30/p1-period2-invariant/RESULTS-ADAPTIVE-REVERSE-FOLD.md",
+     "line": 7,
+     "quote": "HOWEVER, EVERY SYMMETRIC ONE- OR TWO-STEP QUOTIENT IS NONCLOSED, AND ALL 64"
+    },
+    {
+     "doc": "experiments/rule30/p1-period2-invariant/RESULTS.md",
+     "line": 7,
+     "quote": "finite certificates, and the natural finite quotients exposed by that class"
+    },
+    {
+     "doc": "docs/rule30/RESULTS-r1/RESULTS-r1-0001-observer-collision.md",
+     "line": 1,
+     "quote": "# Driven 0001: the eight-cell prefix does not determine its observer forever"
+    },
+    {
+     "doc": "docs/rule30/RESULTS-followup/RESULTS-followup3-craquelure-charge.md",
+     "line": 5,
+     "quote": "confirmed exhaustively**: D does not obey an autonomous local rule for"
+    }
+   ]
+  },
+  {
+   "id": "potential-falsified",
+   "name": "Monotone potential or rank refuted by an explicit witness",
+   "kind": "failure_mode",
+   "definition": "A proposed rank, potential, density or amortised charge that must be monotone (or bounded) along every trajectory is refuted by one explicit orbit where it increases or fails, or by finite Farkas-type certificates.",
+   "mechanism": "Monotonicity is a universal statement over all trajectories; a single legal word, at a larger width, breaks it, and searched families are closed by finite grammars.",
+   "test": "The document names a candidate ordering/potential/bound and gives a specific falsifying word, width or plateau (length-37 word, width-18 plateau, \"killed by its own kill bullet\").",
+   "evades_or_limits": "Potentials that are not scalar monotone (lexicographic over larger state), or ones proved on the full state rather than tested candidates.",
+   "typical_targets": [
+    "potential",
+    "rank_control",
+    "count_control",
+    "mortality",
+    "rw"
+   ],
+   "examples": [
+    {
+     "doc": "experiments/rule30/p1-period2-invariant/RESULTS-LYAPUNOV-POTENTIAL-SEARCH.md",
+     "line": 5,
+     "quote": "Status: **EVERY TESTED CANDIDATE (SIX RAW COUNTS, FIVE LENGTH-NORMALIZED"
+    },
+    {
+     "doc": "experiments/rule30/p1-period2-invariant/RESULTS-TAIL-DENSITY.md",
+     "line": 5,
+     "quote": "Status: **THE COEFFICIENT-SEVEN DENSITY BOUND IS FALSE.**  A length-37"
+    },
+    {
+     "doc": "experiments/rule30/p1-period2-invariant/RESULTS-ENDPOINT-ENERGY-INVARIANT.md",
+     "line": 1,
+     "quote": "# Result: amortized drift/credit potential killed by its own 4th kill bullet"
+    },
+    {
+     "doc": "docs/rule30/RESULTS-other/RESULTS-openevolve-p1-cocycle.md",
+     "line": 7,
+     "quote": "FALSIFIED BY A NEW WIDTH-18 PLATEAU.  NO UNIFORM RANK OR PERIOD-TWO THEOREM"
+    },
+    {
+     "doc": "experiments/rule30/p1-period2-invariant/RESULTS-ADAPTIVE-REVERSE-FOLD.md",
+     "line": 8,
+     "quote": "EDGE-COMPATIBLE TWO-HALF LEXICOGRAPHIC RANKS FAIL BY LENGTH FOUR.  THIS DOES"
+    }
+   ]
+  },
+  {
+   "id": "injection-collision",
+   "name": "Counting injection or matching fails to cover",
+   "kind": "failure_mode",
+   "definition": "A proposed injection, pairing or token map between survivor levels to prove a counting inequality (N_j <= c 2^(n-j)) is refuted: its coverage decays geometrically, candidates collide, or a coordinate-deletion/affine-rank count is exceeded.",
+   "mechanism": "The source flips or tokens behave as fresh coins at depth, so no map is defined on the whole population and the inequality cannot be obtained by injection; the needed count exceeds retained coordinates.",
+   "test": "Identify the map or count claimed to give N_j <= bound; look for a collision, a decay rate of coverage, or a proved lower count on retained coordinates.",
+   "evades_or_limits": "A non-injective counting argument (weighted, fractional), a different survivor statistic, or a proof of the finite-data target directly.",
+   "typical_targets": [
+    "rw",
+    "budget",
+    "count_control",
+    "mortality"
+   ],
+   "examples": [
+    {
+     "doc": "experiments/rule30/p1-period2-invariant/RESULTS-FLIP-PAIRING.md",
+     "line": 9,
+     "quote": "Status: **KILLED.  Single source flips are not a pairing between survivor"
+    },
+    {
+     "doc": "experiments/rule30/p1-period2-invariant/RESULTS-FLIP-PAIRING.md",
+     "line": 12,
+     "quote": "partner decays like `0.4^j` and the depth of the nearest partner is"
+    },
+    {
+     "doc": "experiments/rule30/p1-period2-invariant/RESULTS-CHARGE-INJECTION-TOKENS.md",
+     "line": 1,
+     "quote": "# Charge inequality (12): the single-flip dependency graph cannot carry its charge at n = 17, the pre-registered kill fired"
+    },
+    {
+     "doc": "experiments/rule30/p1-period2-invariant/RESULTS-PULL-TOKEN-INJECTIVITY.md",
+     "line": 8,
+     "quote": "DOES NOT EXIST IN THE FORM STATED: ALL TWELVE CANDIDATES COLLIDE ON THE"
+    },
+    {
+     "doc": "docs/rule30/RESULTS-other/RESULTS-history-encoding-obstruction.md",
+     "line": 3,
+     "quote": "Date: 2026-09-11. **Two proposed proof mechanisms are refuted; the counting"
+    }
+   ]
+  },
+  {
+   "id": "rate-gap-worsens",
+   "name": "Measured rate is short of the required rate and drifts wrong with n",
+   "kind": "failure_mode",
+   "definition": "A route needs a per-step contraction or growth rate r* (1.0 bits per level, phi/4, sublinear), but the exact rate measured or derived is strictly worse, and the shortfall grows with n or depth.",
+   "mechanism": "The bound factors into a Fibonacci-type count times a fiber factor; the fiber factor is 1 for the relaxation, so the relaxation cannot beat the first-moment threshold; four separate kills share this one factor.",
+   "test": "Find the requirement (RW-alpha rate, phi/4 bound, o(T) sum) and a measured or derived rate in the same units that misses it, with the gap stated to widen with n.",
+   "evades_or_limits": "A tool that improves the fiber factor beyond 1, or a non-first-moment argument that exploits Rule 30 specifics.",
+   "typical_targets": [
+    "rw",
+    "bwh",
+    "p2",
+    "spatial_current",
+    "count_control"
+   ],
+   "examples": [
+    {
+     "doc": "experiments/rule30/p1-period2-invariant/RESULTS-CONDITIONAL-BLOCK-LOSS.md",
+     "line": 11,
+     "quote": "`(RW-alpha)` requires, and the shortfall GROWS with `n`.  Extending the census"
+    },
+    {
+     "doc": "experiments/rule30/p1-period2-invariant/RESULTS-CONDITIONAL-BLOCK-LOSS.md",
+     "line": 13,
+     "quote": "falls from `0.494` to `0.143` bits per level, and `b = 6` stops contracting"
+    },
+    {
+     "doc": "experiments/rule30/p1-period2-invariant/RESULTS-FIB-FIBER-UNIFICATION.md",
+     "line": 13,
+     "quote": "|S_k| <= Fib(k+1) * max_fiber  ~  phi^k * 2^n/4^k  =  2^n (phi/4)^k"
+    },
+    {
+     "doc": "experiments/rule30/p1-period2-invariant/RESULTS-FIB-FIBER-UNIFICATION.md",
+     "line": 62,
+     "quote": "Everything that failed, failed at the *fiber* factor, never at the Fibonacci"
+    },
+    {
+     "doc": "docs/rule30/RESULTS-other/RESULTS-defect-mask-flux.md",
+     "line": 8,
+     "quote": "The calculation exposes an explicit spatial current. Its absolute-value"
+    }
+   ]
+  },
+  {
+   "id": "sharp-constant-floor",
+   "name": "Sharp positive constant blocks a vanishing-rate certificate",
+   "kind": "failure_mode",
+   "definition": "A certificate class (additive messages, singleton minimum messages, fixed-width windows, block LP) is proved to have a uniform positive floor (H >= 5/64, E F >= 2^(-k-2b), density 2/5) attained by some legal orbit, so it cannot certify a rate tending to zero.",
+   "mechanism": "The information or frequency polytope is met exactly by a periodic orbit or saturates at fixed width, so a class-wide bound cannot distinguish the aperiodic case.",
+   "test": "A theorem of the form \"for every column/depth the quantity is >= c > 0\" or \"the bound is attained by a periodic orbit\", scoped to a named certificate family.",
+   "evades_or_limits": "Leave the class: minima of bags, products, signed decompositions with nonnegative total, overlapping bags (the documents say these are not excluded).",
+   "typical_targets": [
+    "rw",
+    "potential",
+    "count_control",
+    "p2",
+    "spatial_current"
+   ],
+   "examples": [
+    {
+     "doc": "docs/rule30/RESULTS-other/RESULTS-singleton-message-wave.md",
+     "line": 12,
+     "quote": "H_ell(q) >= 5/64 for every column q and every ell>=n."
+    },
+    {
+     "doc": "docs/rule30/RESULTS-other/RESULTS-additive-message-obstruction.md",
+     "line": 9,
+     "quote": "The obstruction applies to sums of nonnegative functions of bounded numbers"
+    },
+    {
+     "doc": "docs/rule30/RESULTS-other/RESULTS-defect-frequency-polytope.md",
+     "line": 9,
+     "quote": "A periodic Rule 30 orbit attains both bounds at every refinement."
+    },
+    {
+     "doc": "docs/rule30/RESULTS-other/RESULTS-terminal-window-message-obstruction.md",
+     "line": 9,
+     "quote": "becomes identically one whenever"
+    },
+    {
+     "doc": "docs/rule30/RESULTS-other/RESULTS-defect-mask-flux.md",
+     "line": 9,
+     "quote": "cost is superlinear, and reducing the certificate modulo two removes its"
+    }
+   ]
+  },
+  {
+   "id": "global-to-column",
+   "name": "Global, ensemble or stationary statistic does not constrain one column",
+   "kind": "failure_mode",
+   "definition": "A property of a 2D density, invariant measure, spectrum or stationary block distribution is used to conclude something about the single center column of the lone seed, but there are configurations or measures satisfying the premise while violating the conclusion.",
+   "mechanism": "A single deterministic orbit is not a typical point of the invariant measures the argument controls; invariance alone admits fixed points (all-zero, checkerboard) and shared spectral types do not force cross-correlation.",
+   "test": "The premise is stated for all configurations, a stationary measure, a global areal density or a spectrum, and the conclusion is about the seed orbit; look for a counterexample measure or configuration.",
+   "evades_or_limits": "Add seed-specific structure (the lone seed cone, diagonal pinning, single-orbit identities) or a coupling between the statistic and the column.",
+   "typical_targets": [
+    "p2",
+    "shell_max",
+    "spatial_identity",
+    "spatial_current",
+    "p1"
+   ],
+   "examples": [
+    {
+     "doc": "docs/rule30/REFUTATION/REFUTATION-das-solving-the-chaos.md",
+     "line": 44,
+     "quote": "These are a global areal density and a single infinite 1-D sequence; a"
+    },
+    {
+     "doc": "docs/rule30/RESULTS-other/RESULTS-duhamel-spectral-probe.md",
+     "line": 9,
+     "quote": "and distinguishes spectral overlap from the cross-correlation needed for P2."
+    },
+    {
+     "doc": "docs/rule30/RESULTS-other/RESULTS-defect-frequency-polytope.md",
+     "line": 9,
+     "quote": "A periodic Rule 30 orbit attains both bounds at every refinement."
+    },
+    {
+     "doc": "docs/rule30/early-reports/RESULTS-p2-single-seed.md",
+     "line": 84,
+     "quote": "NO argument built from the local rule plus invariance alone can force the value 1/2. This is a"
+    },
+    {
+     "doc": "docs/rule30/early-reports/RESULTS-p2-single-seed.md",
+     "line": 76,
+     "quote": "- the all-zeros configuration, whose every column has density 0;"
+    }
+   ]
+  },
+  {
+   "id": "structured-counterexample",
+   "name": "Implication refuted by an explicit periodic or automatic family",
+   "kind": "failure_mode",
+   "definition": "A proposed implication (i.o. Diff implies aperiodicity; global pattern density implies column aperiodicity; general automatic compiler; accepted prefix determines observer) is refuted by an explicit, checkable family (a torus, a periodic tiling, an eventually 1212 cut, a joint-automatic reference) meeting the hypotheses but not the conclusion.",
+   "mechanism": "The premises are satisfied by degenerate periodic or automatic configurations that the argument never excludes, and finite checks verify the family at every scale.",
+   "test": "A verified explicit family or single witness (torus T=4, infinite eventually-1212 family, eight-cell prefix collision at time 20) is exhibited against a stated implication.",
+   "evades_or_limits": "Strengthen the hypothesis to exclude the family, or prove the implication for the sub-class that avoids it.",
+   "typical_targets": [
+    "pt2",
+    "p1",
+    "p3",
+    "sep",
+    "two_column"
+   ],
+   "examples": [
+    {
+     "doc": "docs/rule30/REFUTATION/REFUTATION-das-solving-the-chaos.md",
+     "line": 46,
+     "quote": "neither necessary nor sufficient for any column extracted from that field to"
+    },
+    {
+     "doc": "experiments/rule30/ladder-rung3/logic_audit.md",
+     "line": 56,
+     "quote": "**`C/K`: smallest supplied torus counterexample to the strengthened"
+    },
+    {
+     "doc": "experiments/rule30/p1-period2-invariant/RESULTS-DYADIC-PERIODICITY.md",
+     "line": 197,
+     "quote": "endpoint prefix of length `N`.  There are infinitely many such endpoints,"
+    },
+    {
+     "doc": "docs/rule30/RESULTS-p3/RESULTS-p3-automatic-reference-newton.md",
+     "line": 10,
+     "quote": "This is an all-length counterexample to a proposed general compiler. It does"
+    },
+    {
+     "doc": "docs/rule30/RESULTS-r1/RESULTS-r1-0001-observer-collision.md",
+     "line": 10,
+     "quote": "of the initial continuation. This claim is false."
+    }
+   ]
+  },
+  {
+   "id": "relaxation-admits-spurious",
+   "name": "Relaxation admits spurious solutions the true system excludes",
+   "kind": "failure_mode",
+   "definition": "An over-approximation of the Rule 30 constraints (factor graph, window relaxation, invariance-only LP, finite SAT grid) has solutions or realisable words that the actual seed orbit lacks, so its infeasibility cannot be obtained or is uniformly false at large parameters.",
+   "mechanism": "The relaxation forgets the seed or the nonlinear coupling; the recurrent component becomes primitive so every long word is realisable, and the fiber factor equals 1.",
+   "test": "The document shows a relaxed object with an explicit spurious member, a proved uniform limit (\"cannot exclude any stride at least 35\"), or a matrix positivity threshold beyond which nothing is excluded.",
+   "evades_or_limits": "Add constraints back (seed identity, pin), or a strictly tighter relaxation proved infeasible.",
+   "typical_targets": [
+    "xhat_infinite",
+    "p2",
+    "rw",
+    "p1",
+    "shell_max"
+   ],
+   "examples": [
+    {
+     "doc": "docs/rule30/RESULTS-r1/RESULTS-r1-sampled-return-filter.md",
+     "line": 48,
+     "quote": "Thus the recurrent adjacency matrix is positive at every power at least 229."
+    },
+    {
+     "doc": "docs/rule30/RESULTS-r1/RESULTS-r1-sampled-return-filter.md",
+     "line": 50,
+     "quote": "This is a uniform limit on the **existing factor filter**, not a realizability theorem."
+    },
+    {
+     "doc": "docs/rule30/early-reports/RESULTS-p2-single-seed.md",
+     "line": 76,
+     "quote": "- the all-zeros configuration, whose every column has density 0;"
+    },
+    {
+     "doc": "experiments/rule30/p1-period2-invariant/RESULTS-FIB-FIBER-UNIFICATION.md",
+     "line": 13,
+     "quote": "|S_k| <= Fib(k+1) * max_fiber  ~  phi^k * 2^n/4^k  =  2^n (phi/4)^k"
+    },
+    {
+     "doc": "docs/rule30/RESULTS-other/RESULTS-defect-frequency-polytope.md",
+     "line": 9,
+     "quote": "A periodic Rule 30 orbit attains both bounds at every refinement."
+    }
+   ]
+  },
+  {
+   "id": "growing-description-complexity",
+   "name": "Exact object has unbounded degree, rank or support",
+   "kind": "failure_mode",
+   "definition": "The exact object (boundary-edge Boolean degree, Hankel rank, masked cone size, retained coordinates, smallest extremal period) grows with n, so a bounded-degree, finite-state or finite-list representation cannot exist.",
+   "mechanism": "Measured complexity is at least linear or quadratic in n (Hankel rank ~ N/2, cone ~0.28 t^2, period grows with n), which defeats any fixed-size description.",
+   "test": "The document reports a complexity measure of the exact object that increases across a range of n, and uses it to rule out a fixed-size representation.",
+   "evades_or_limits": "A representation whose size grows but is evaluable (algebraic or automatic with exact identity), or a proof that the measured growth stops.",
+   "typical_targets": [
+    "xhat_infinite",
+    "p3_fsm",
+    "p3_polylog",
+    "zero_wall_s3",
+    "rw",
+    "p3_sections"
+   ],
+   "examples": [
+    {
+     "doc": "experiments/rule30/p1-period2-invariant/RESULTS-C3-BOUNDARY-DEGREE.md",
+     "line": 8,
+     "quote": "but its proposed affine form fails at length 52. Neither measurement proves"
+    },
+    {
+     "doc": "docs/rule30/RESULTS-r1/RESULTS-r1-0001-wake-cone.md",
+     "line": 79,
+     "quote": "The masked cone has width `~0.66 t` and size `~0.28 t^2`. The mask removes"
+    },
+    {
+     "doc": "experiments/rule30/p1-period2-invariant/RESULTS-EXTREMAL-FAMILY-PERIOD-TEST.md",
+     "line": 8,
+     "quote": "smallest periods are 15 and 11 against lengths 17 and 18, i.e. no real"
+    },
+    {
+     "doc": "docs/rule30/RESULTS-other/RESULTS-history-encoding-obstruction.md",
+     "line": 1,
+     "quote": "# Cumulative history information exceeds coordinate deletion and affine rank"
+    },
+    {
+     "doc": "docs/rule30/RESULTS-p3/RESULTS-p3-local-evaluation-barrier.md",
+     "line": 9,
+     "quote": "quadratically many distinct cell inferences. The statement concerns one"
+    }
+   ]
+  },
+  {
+   "id": "extrapolated-claim-false",
+   "name": "Claim generalised from one instance fails at another",
+   "kind": "failure_mode",
+   "definition": "A reported identity, bound or structure holds at a special n, family, or chosen data (n=16 row, one width) and is false at other parameters when checked exactly.",
+   "mechanism": "The claim was extrapolated from a single case or unaudited data rather than derived, so exhaustive verification at neighbouring n exposes the exception.",
+   "test": "The document verifies a prior statement and reports it true only at some n and FALSE at others, or shows a preregistration or data source is absent.",
+   "evades_or_limits": "Derive the statement or verify across the full parameter range before building on it.",
+   "typical_targets": [
+    "rw",
+    "bwh",
+    "sep",
+    "p2"
+   ],
+   "examples": [
+    {
+     "doc": "experiments/rule30/p1-period2-invariant/RESULTS-DISTINCT-CONTINUATION-COUNT.md",
+     "line": 19,
+     "quote": "because the earlier claim was generalized from the `n=16` row alone.** The"
+    },
+    {
+     "doc": "experiments/rule30/p1-period2-invariant/RESULTS-TAIL-DENSITY.md",
+     "line": 5,
+     "quote": "Status: **THE COEFFICIENT-SEVEN DENSITY BOUND IS FALSE.**  A length-37"
+    },
+    {
+     "doc": "experiments/rule30/p1-period2-invariant/RESULTS-EXTINCTION-MARGIN-AUDIT.md",
+     "line": 1,
+     "quote": "# E1-E5 audit: there is no E1-E5 preregistration to score, and one claim in"
+    },
+    {
+     "doc": "experiments/rule30/p1-period2-invariant/RESULTS-EXTREMAL-FAMILY-PERIOD-TEST.md",
+     "line": 8,
+     "quote": "smallest periods are 15 and 11 against lengths 17 and 18, i.e. no real"
+    },
+    {
+     "doc": "docs/rule30/RESULTS-followup/RESULTS-followup-verify-p3-conservation-kills.md",
+     "line": 215,
+     "quote": "algebraically false"
+    }
+   ]
+  },
+  {
+   "id": "ansatz-finite-predicate",
+   "name": "Exact finite decision predicate inside a restricted ansatz",
+   "kind": "method",
+   "definition": "For a model class of bounded description (an N-state MSB automaton, a coordinate automaton with lookup modulus), a property such as 'eventually periodic' is equivalent to a finite relation, for example u(n)=u(n+P) for all n>=H with explicit H,P computed from N.",
+   "mechanism": "A pumping or residual-state argument turns an infinite quantifier into a finite addition-product check, so a countermodel search over the class becomes a finite predicate that a solver or exhaustive search can decide exactly.",
+   "test": "The document states an iff whose right side is a finite relation or a bounded-index equality, with H,P (or state count) given as functions of the machine size; and it says the result applies to the chosen class only.",
+   "evades_or_limits": "Says nothing about diagrams outside the class; the R1 texts do not assert that any Rule 30 diagram has such a presentation. Escapes: any non-automatic counterdiagram, or a class large enough that the predicate is not searchable.",
+   "typical_targets": [
+    "r1",
+    "p1",
+    "pt2"
+   ],
+   "examples": [
+    {
+     "doc": "docs/rule30/RESULTS-r1/RESULTS-r1-radix-automatic-period-bound.md",
+     "line": 7,
+     "quote": "It does not assert that any Rule 30 diagram has an automatic presentation."
+    },
+    {
+     "doc": "docs/rule30/RESULTS-r1/RESULTS-r1-msb-automatic-period-bound.md",
+     "line": 28,
+     "quote": "In particular, an exact mismatch above `H` proves aperiodicity of"
+    },
+    {
+     "doc": "experiments/rule30/r1-zero-set-attack/construction/DIRECT-DFA-OBSERVATION-PARTITION.md",
+     "line": 20,
+     "quote": "An output function `tau` defines an eventually periodic sequence if and only if `tau(a)=tau(b)` on every edge `(a,b)` of `E`."
+    },
+    {
+     "doc": "docs/rule30/RESULTS-r1/RESULTS-r1-automatic-full-predicate.md",
+     "line": 5,
+     "quote": "Within the chosen automatic-diagram ansatz, the centre's eventual period and onset can both remain unspecified."
+    },
+    {
+     "doc": "docs/rule30/RESULTS-r1/RESULTS-r1-exact-gate-closure.md",
+     "line": 4,
+     "quote": "This is an intermediate construction tool. It neither proves R1 nor supplies a counterdiagram."
+    }
+   ]
+  },
+  {
+   "id": "sat-certificate-sweep",
+   "name": "SAT/UNSAT encoding swept over a finite parameter family",
+   "kind": "method",
+   "definition": "A property is encoded exactly as CNF or Horn clauses with a size parameter (core length m, state count N, gate depth); UNSAT (ideally DRUP-checked) excludes every instance up to a bound, SAT yields a decoded model that is replayed.",
+   "mechanism": "The solver decides each fixed-size instance exactly, so it gives a proved exclusion per instance and a falsification tool for candidate universal formulas, but the certificate is per instance and carries no induction in the size.",
+   "test": "The document reports SAT/UNSAT/UNKNOWN verdicts per instance size, states the encoding and its soundness control, and says the verdict range is finite (m<=34, five-state class) rather than all sizes.",
+   "evades_or_limits": "Grows in cost with the parameter, and an UNSAT sweep does not become a theorem unless the size is quantified by a separate induction or a uniform closed graph. Escape: an all-m argument (the SAT document says further UNSAT instances do not help).",
+   "typical_targets": [
+    "pt2",
+    "mortality",
+    "r1",
+    "p1",
+    "settled_traces"
+   ],
+   "examples": [
+    {
+     "doc": "experiments/rule30/p1-period2-invariant/RESULTS-CORE-MORTALITY-SAT.md",
+     "line": 5,
+     "quote": "THE STRONGER DIAGONAL FORMULA IS UNSAT THROUGH CORE LENGTH 34, BUT NO INDUCTION IN THE LENGTH IS KNOWN."
+    },
+    {
+     "doc": "experiments/rule30/p1-period2-invariant/RESULTS-CORE-MORTALITY-SAT.md",
+     "line": 122,
+     "quote": "must quantify over `m`; further diagonal UNSAT instances do not help unless"
+    },
+    {
+     "doc": "docs/rule30/RESULTS-other/RESULTS-gap-set-automaton.md",
+     "line": 100,
+     "quote": "UNSAT results have CNF and DRUP files independently checked by `drat-trim`."
+    },
+    {
+     "doc": "experiments/rule30/r1-zero-set-attack/construction/DIRECT-DFA-OBSERVATION-PARTITION.md",
+     "line": 167,
+     "quote": "remained **M / UNKNOWN**. It retained one CaDiCaL195 solver across 118,103"
+    },
+    {
+     "doc": "experiments/rule30/r1-zero-set-attack/construction/DIRECT-DFA-OBSERVATION-PARTITION.md",
+     "line": 174,
+     "quote": "This does not exclude the five-state class."
+    },
+    {
+     "doc": "docs/rule30/RESULTS-r1/RESULTS-r1-exact-gate-closure.md",
+     "line": 105,
+     "quote": "replays representative coordinates directly, and checks 69,907 SAT"
+    }
+   ]
+  },
+  {
+   "id": "falsifier-survival",
+   "name": "Frozen inequality survives an exhaustive or sampled finite test",
+   "kind": "method",
+   "definition": "A universal inequality or growth statement is stated and a kill condition is frozen before the run; the run over all objects up to a size bound (or a large sample) finds no violation.",
+   "mechanism": "Exhaustion up to a bound is a one-sided test: it can kill a conjecture but leaves it a falsifier-backed target, and the slack or trend measured tells whether the bound is tight or trivially satisfied.",
+   "test": "The document names a pre-registration and a kill condition, reports 'kill did not fire' with slack, and explicitly disclaims a proof for general n.",
+   "evades_or_limits": "Cannot discharge a limsup or all-n statement; a passing check is uninformative when the statistic is satisfied by orders of magnitude at every n. Stronger evidence needs a structural proof or a trajectory test with a known fixed point.",
+   "typical_targets": [
+    "rw",
+    "bwh",
+    "sep",
+    "p2",
+    "cap18",
+    "fixed_window"
+   ],
+   "examples": [
+    {
+     "doc": "experiments/rule30/p1-period2-invariant/RESULTS-HC-COMPOSITION-CHARGE.md",
+     "line": 12,
+     "quote": "The kill did not fire; (12) stays a falsifier-backed target, not a proved charge"
+    },
+    {
+     "doc": "experiments/rule30/p1-period2-invariant/RESULTS-NARROW-SUB5.md",
+     "line": 12,
+     "quote": "so the kill did not fire. `(SUB_5)`, `D_{n+m} <= D_n + D_m + 5` for `n, m >= 7`, stays a falsifier-backed statement through `N = 38`"
+    },
+    {
+     "doc": "experiments/rule30/p1-period2-invariant/RESULTS-PRODUCT-GEOMETRIC-MEAN.md",
+     "line": 22,
+     "quote": "This is a **measurement on an exactly enumerated finite grid, `n <= 24`**, not a proof for general `n`."
+    },
+    {
+     "doc": "docs/rule30/RESULTS-p2/RESULTS-p2-dyadic-lag-drift.md",
+     "line": 3,
+     "quote": "A pre-registered null. No prize problem is advanced and no kill fired."
+    },
+    {
+     "doc": "docs/rule30/RESULTS-other/RESULTS-checkerboard-growth-extended.md",
+     "line": 13,
+     "quote": "the pre-registered saturation signature (negative curvature) did not fire in a single cell."
+    },
+    {
+     "doc": "docs/rule30/RESULTS-other/RESULTS-subword-complexity-extended.md",
+     "line": 15,
+     "quote": "is not the content, and should not be read as a check that could have failed."
+    }
+   ]
+  },
+  {
+   "id": "exact-count-law",
+   "name": "Exact census whose counts satisfy a closed form or linear recurrence",
+   "kind": "method",
+   "definition": "Enumerating all objects of size n exactly (no sampling) yields counts that obey a proved closed form or linear recurrence (Fibonacci counts, 2^(w-1-k) survivors, a finite-dimensional recurrence certified by Cayley-Hamilton).",
+   "mechanism": "The controllable part of the object is a bijective change of coordinates (seed to rho prefix), so its count is bookkeeping; the whole content of the census sits in the residual free part, which the count law does not bound.",
+   "test": "The document gives exact counts through a stated width, identifies the closed form, and separates the coordinate-change part from the free part; a recurrence claim is backed by a finite linear-algebra certificate, not only a longer list.",
+   "evades_or_limits": "A recurrence for the bookkeeping part says nothing about whether the free phase is bounded (the W40 census shows it is not bounded on the range). Escape: a bound on the free phase, or a count law for the free part.",
+   "typical_targets": [
+    "pt2",
+    "rw",
+    "bwh",
+    "cap18"
+   ],
+   "examples": [
+    {
+     "doc": "experiments/rule30/p1-period2-invariant/RESULTS-FORWARD-SURVIVOR-W40.md",
+     "line": 24,
+     "quote": "The hard-core level counts are the Fibonacci numbers `3, 5, 8, ..., 17711`"
+    },
+    {
+     "doc": "experiments/rule30/p1-period2-invariant/RESULTS-FORWARD-SURVIVOR-W40.md",
+     "line": 27,
+     "quote": "So the controllable phase is a bijection seed to `rho` prefix, the hard-core filter on it is just the count of hard-core words, and the whole content of the census is in the free phase."
+    },
+    {
+     "doc": "experiments/rule30/p1-period2-invariant/RESULTS-FORWARD-BOUNDARY-CENSUS.md",
+     "line": 14,
+     "quote": "the number surviving `k` even steps is exactly `2^(w-1-k)` for `k <= floor((w-2)/2)`, one bit of the seed per even step"
+    },
+    {
+     "doc": "docs/rule30/RESULTS-other/RESULTS-load-bearing-seam-audit.md",
+     "line": 105,
+     "quote": "By Cayley-Hamilton, the same moments vanish for every j>=0."
+    },
+    {
+     "doc": "docs/rule30/RESULTS-other/RESULTS-load-bearing-seam-audit.md",
+     "line": 110,
+     "quote": "checking a long finite list alone would not supply one."
+    },
+    {
+     "doc": "experiments/rule30/p1-period2-invariant/RESULTS-HC-COMPOSITION-CHARGE.md",
+     "line": 21,
+     "quote": "Sources are enumerated through the same trie with the no-`11` clause only, `F(n+2)` words at length `n`."
+    }
+   ]
+  },
+  {
+   "id": "lossless-recoding",
+   "name": "Lossless recoding or equivalence that excludes nothing",
+   "kind": "method",
+   "definition": "A theorem states that two formulations are equivalent (an iff, bijection or lossless encoding) with no added hypothesis, so a statement about one holds exactly when the other does.",
+   "mechanism": "Changing coordinates makes different tools available (run lengths, single-word wedge, retained-bit form) but transports the same difficulty; the equivalence itself implies none of the open targets.",
+   "test": "The document proves or states an iff between formulations and also states that the new form is as hard, is 'the same scan in different notation', or implies none of the target statements.",
+   "evades_or_limits": "Adds no exclusion; useful only if the new coordinates expose a proved term or a tool the old form lacked. Diagnostic: if the equivalent form is a restatement of P1 (R1 = P1), the route is not a subgoal.",
+   "typical_targets": [
+    "rw",
+    "sep",
+    "pt2",
+    "p1"
+   ],
+   "examples": [
+    {
+     "doc": "experiments/rule30/p1-period2-invariant/RESULTS-DLP-ROTATED-WEDGE.md",
+     "line": 5,
+     "quote": "DLP NOW HAS A LOSSLESS SINGLE-WORD FORMULATION."
+    },
+    {
+     "doc": "experiments/rule30/p1-period2-invariant/RESULTS-RUNLENGTH.md",
+     "line": 7,
+     "quote": "Full run-length encoding is lossless and remains viable as a coordinate system."
+    },
+    {
+     "doc": "docs/rule30/RESULTS-other/RESULTS-subword-complexity-extended.md",
+     "line": 25,
+     "quote": "the two are the *same scan in different notation*"
+    },
+    {
+     "doc": "docs/rule30/RESULTS-other/RESULTS-four-convergent-statements.md",
+     "line": 12,
+     "quote": "R1 is not a reduction of `P1` to anything weaker;"
+    },
+    {
+     "doc": "experiments/rule30/p1-period2-invariant/uc/r1-quadratic-prove-retained-bit-form-structural-verify-obstruction/VERDICT.md",
+     "line": 16,
+     "quote": "The lemma is an identity between adjacent columns of the four-state kernel."
+    }
+   ]
+  },
+  {
+   "id": "conditional-reduction",
+   "name": "Exact reduction of a target to one named unproved lemma",
+   "kind": "method",
+   "definition": "A proved implication L => T is established for all lengths, where L is a single explicit statement (crossing inequality, Hall lemma, contrapositive, token injection) that is not proved but passes a frozen held-out corpus.",
+   "mechanism": "Local dynamics are fully classified (finite rewrites, event alphabets), which collapses the open content of T to one global inequality; the held-out pass is only falsifier evidence for L.",
+   "test": "The header states 'reduced to' or 'would suffice' plus 'not proved' and 'remains open', names exactly one residual obligation, and cites a held-out or preregistered check of it.",
+   "evades_or_limits": "Progress only when L is itself proved; the reduction may relocate rather than shrink the difficulty, and successive reductions have each ended in a new single lemma. Escape: a proof of L, or evidence that L is equivalent to T.",
+   "typical_targets": [
+    "pt2",
+    "sep",
+    "rw",
+    "mortality"
+   ],
+   "examples": [
+    {
+     "doc": "experiments/rule30/p1-period2-invariant/RESULTS-MIXED-ORIGIN-RETREAT.md",
+     "line": 8,
+     "quote": "THE BOTTOM-FEATURE CROSSING INEQUALITY IS NOT PROVED, SO PERIOD TWO REMAINS OPEN."
+    },
+    {
+     "doc": "experiments/rule30/p1-period2-invariant/RESULTS-PULL-RAY.md",
+     "line": 6,
+     "quote": "THE BOTTOM-FEATURE CROSSING BOUND PASSES ITS FROZEN HELD-OUT CORPUS BUT IS NOT PROVED."
+    },
+    {
+     "doc": "experiments/rule30/p1-period2-invariant/RESULTS-PROJECTED-SUPPORT-DISPOSITION.md",
+     "line": 5,
+     "quote": "THE PROJECTED-SUPPORT ROUTE IS REDUCED TO ONE FULL-QUEUE CONTRAPOSITIVE."
+    },
+    {
+     "doc": "experiments/rule30/p1-period2-invariant/RESULTS-ENDPOINT-EVENT-BRIDGE.md",
+     "line": 6,
+     "quote": "A WEAKER ORDERED-TOKEN INJECTION WOULD STILL SUFFICE, BUT IS NOT PROVED."
+    },
+    {
+     "doc": "experiments/rule30/p1-period2-invariant/RESULTS-DYADIC-ROUTE-DISPOSITION.md",
+     "line": 6,
+     "quote": "THE EXACT RANK DESCENT REDUCES ITS ENTIRE ACCEPTED INTERSECTION TO THE RANK-ZERO SEPARATOR."
+    },
+    {
+     "doc": "experiments/rule30/p1-period2-invariant/RESULTS-PHASE-GAP-HALL.md",
+     "line": 8,
+     "quote": "`d(r)->infinity` AND PERIOD TWO REMAIN OPEN."
+    }
+   ]
+  },
+  {
+   "id": "strict-descent-inherited",
+   "name": "All-length strict descent of inherited coordinates",
+   "kind": "method",
+   "definition": "A well-founded order (colex, Peel rank, ancestry depth) is proved to strictly decrease at every update on the inherited coordinates of a queue or word, for every length, by finite synchronous products or an inverse-subsystem argument.",
+   "mechanism": "Inherited cells are governed by a finite local rule, so a monotone potential exists; the newly appended boundary symbol is outside that rule and can reset the potential.",
+   "test": "The document proves a strict decrease or bound valid for words of every length and, in the same statement, says the growing or appended boundary prevents it from being a mortality proof.",
+   "evades_or_limits": "Yields mortality only if the potential accounts for the appended boundary symbol. Escape: a joint potential over inherited and boundary coordinates, or a lower bound on how often the boundary can reset.",
+   "typical_targets": [
+    "sep",
+    "mortality",
+    "pt2"
+   ],
+   "examples": [
+    {
+     "doc": "experiments/rule30/p1-period2-invariant/RESULTS-COLEX-DESCENT.md",
+     "line": 5,
+     "quote": "A STRICT ORDERED ONE-STEP DESCENT IS PROVED FOR WORDS OF EVERY LENGTH."
+    },
+    {
+     "doc": "experiments/rule30/p1-period2-invariant/RESULTS-FOLDED-OVERLAY.md",
+     "line": 7,
+     "quote": "A NEW ALL-WORD DUAL COLEX DESCENT IS PROVED, BUT THE GROWING BOUNDARY STILL PREVENTS MORTALITY."
+    },
+    {
+     "doc": "experiments/rule30/p1-period2-invariant/RESULTS-DYADIC-ROUTE-DISPOSITION.md",
+     "line": 23,
+     "quote": "P^m(x) is eventually zero,"
+    },
+    {
+     "doc": "experiments/rule30/p1-period2-invariant/RESULTS-PULL-ANCESTRY-DEPTH.md",
+     "line": 5,
+     "quote": "THE TEMPORAL DEPTH RECURRENCE IS PROVED FOR QUEUES OF EVERY LENGTH."
+    },
+    {
+     "doc": "experiments/rule30/p1-period2-invariant/RESULTS-ACTUAL-RIGHT-FRONTIER.md",
+     "line": 7,
+     "quote": "RANK DESCENT CAN ADD AN ARTIFICIAL FINITE ENDPOINT PREFIX"
+    }
+   ]
+  },
+  {
+   "id": "closed-finite-object-lift",
+   "name": "Closed finite object lifting a check to all lengths or continuations",
+   "kind": "method",
+   "definition": "A finite automaton, product, or torus certificate closed under its transitions is exhibited, so a statement checked on the finite object holds for every length, onset or right continuation.",
+   "mechanism": "Closure replaces a census by an all-length calculation, but the finite object is closed only at a fixed width or block size, so the exclusion is uniform in length and not in the width.",
+   "test": "The document builds a closed graph or product (15,424-state subset graph, 16-state block alphabet, periodic cylinder) and states a universal conclusion for a named family, with a note on what the object does not reach.",
+   "evades_or_limits": "Stops at the width or family fixed in the construction: the recurrent language of the closed graph still exceeds the target tori, and a family can survive uniformly. Escape: increase width with a uniform structure theorem, or a closed object that is width-free.",
+   "typical_targets": [
+    "settled_traces",
+    "p1",
+    "pt2",
+    "sep"
+   ],
+   "examples": [
+    {
+     "doc": "docs/rule30/RESULTS-other/RESULTS-gap-set-automaton.md",
+     "line": 55,
+     "quote": "The closed graph gives an all-length calculation, rather than a census of"
+    },
+    {
+     "doc": "docs/rule30/RESULTS-other/RESULTS-gap-set-automaton.md",
+     "line": 5,
+     "quote": "The complete width-24 subset graph closes at 15,424 states. It does not prove the terminal-period theorem."
+    },
+    {
+     "doc": "experiments/rule30/p1-period2-invariant/RESULTS-PHASE-GAP-HALL.md",
+     "line": 6,
+     "quote": "A FINITE PRODUCT CLASSIFIES ZERO-FREE EPOCHS AND AN EXACT REGULAR PREIMAGE CALCULATION"
+    },
+    {
+     "doc": "docs/rule30/RESULTS-r1/RESULTS-r1-cylinder-deadlines.md",
+     "line": 7,
+     "quote": "that two finite right prefixes force periodic neighbours under an alternating centre drive, for every continuation to the right."
+    },
+    {
+     "doc": "docs/rule30/RESULTS-r1/RESULTS-r1-ether-separators.md",
+     "line": 27,
+     "quote": "The mechanism is an exact partial map on eight-cell blocks."
+    },
+    {
+     "doc": "docs/rule30/RESULTS-other/RESULTS-gap-set-automaton.md",
+     "line": 76,
+     "quote": "the survival of `(2,4^m)` for all m>=3 is a uniform limitation of this width"
+    }
+   ]
+  },
+  {
+   "id": "scoped-jump-identity",
+   "name": "Exact jump or power identity valid under a guard, without expanding the segment",
+   "kind": "method",
+   "definition": "A closed-form identity skips a structured segment of the evolution (a power of an action word, a zero corridor, a fixed Newton strip, a time shear), with exact hypotheses stating when it applies.",
+   "mechanism": "Algebraic structure of the local map (finite orbit of root digits, affine block monoid, triangular matrix) gives polynomial or exponent-reduced cost per query, but the guard or round count grows with the query index.",
+   "test": "The document proves an identity with an explicit applicability condition and then states that it does not yield a faster general center query because a linear number of advances, a residual, or growing rounds remain.",
+   "evades_or_limits": "Gives no sublinear center query while the guard fails on the actual core or the required rounds grow with n. Escape: a scheduling theorem making the guarded jumps cover the center query in o(n) steps.",
+   "typical_targets": [
+    "p3_sections",
+    "p3_power",
+    "p3_supplied_shortcuts",
+    "p3_total_cost",
+    "p3"
+   ],
+   "examples": [
+    {
+     "doc": "docs/rule30/RESULTS-p3/RESULTS-p3-power-node-sections.md",
+     "line": 3,
+     "quote": "A power node can be sectioned by dividing its exponent along the exact root-digit orbit, without expanding that exponent."
+    },
+    {
+     "doc": "docs/rule30/RESULTS-p3/RESULTS-p3-power-node-sections.md",
+     "line": 6,
+     "quote": "does not close the family of return words or skip the linear number of digit advances in the current singleton query."
+    },
+    {
+     "doc": "docs/rule30/RESULTS-p3/RESULTS-p3-zero-corridor-jump.md",
+     "line": 3,
+     "quote": "A guarded bulk identity is proved, with an explicit four-step residual and actual-core counterexamples."
+    },
+    {
+     "doc": "docs/rule30/RESULTS-p3/RESULTS-p3-newton-strip-floquet.md",
+     "line": 8,
+     "quote": "the proved sufficient number of Newton rounds grows with that index."
+    },
+    {
+     "doc": "docs/rule30/RESULTS-p3/RESULTS-p3-contextual-query-rewriting.md",
+     "line": 22,
+     "quote": "Power reduction is equality at a finite precision for every input."
+    },
+    {
+     "doc": "docs/rule30/RESULTS-r1/RESULTS-r1-z-k-recurrence-gap.md",
+     "line": 6,
+     "quote": "The reversed zero-cost map has an exact relation to the comoving Rule 30 map `K`, but this relation does not supply the finite recurrent point"
+    }
+   ]
+  },
+  {
+   "id": "shared-structure-size-measurement",
+   "name": "Exact interned or tabulated structure with measured size scaling",
+   "kind": "method",
+   "definition": "The evolution or query is represented exactly as a shared expression graph, quadtree DAG or paid block table, and node counts or operation counts are measured or bounded as a function of n.",
+   "mechanism": "Sharing reduces cost by a constant or polylog factor (n^2/log^2 n) or shows large but super-polylogarithmic reuse; the required doubling or composition law is not supplied by interning alone.",
+   "test": "The document reports node counts or a proved operation bound with construction charged, compares against a control, and states the missing composition or scheduling theorem.",
+   "evades_or_limits": "Cannot beat the barrier inside the dense fixed-tiling model, and a rewrite can cost more nodes than the original (244 vs 205). Escape: an exact state type with a doubling law of size poly(log n), the contract the ARM7 document states.",
+   "typical_targets": [
+    "p3_summary",
+    "p3_extension",
+    "p3_total_cost",
+    "p3_construction_bound"
+   ],
+   "examples": [
+    {
+     "doc": "docs/rule30/RESULTS-p3/RESULTS-p3-contextual-query-rewriting.md",
+     "line": 106,
+     "quote": "nodes, still above the original205."
+    },
+    {
+     "doc": "docs/rule30/ARCHITECTURE/ARM7-dyadic-spacetime-grammar.md",
+     "line": 5,
+     "quote": "Exact dyadic tiles repeat much more often than in a matched random triangle, but the measured state vocabulary is still super-polylogarithmic"
+    },
+    {
+     "doc": "docs/rule30/RESULTS-p3/RESULTS-p3-macroblocks.md",
+     "line": 3,
+     "quote": "a uniform `O(n\u00b2/log\u00b2(n+2))` word-RAM upper bound is proved**, with all table construction charged."
+    },
+    {
+     "doc": "docs/rule30/RESULTS-p3/RESULTS-p3-macroblocks.md",
+     "line": 4,
+     "quote": "A matching-order lower bound is proved only for the explicitly defined exhaustive fixed-size macrotable tiling model"
+    }
+   ]
+  },
+  {
+   "id": "left-permutive-inversion",
+   "name": "Left-permutive inversion of the local rule",
+   "kind": "method",
+   "definition": "Rule 30 s(t+1,x)=s(t,x-1) XOR (s(t,x) OR s(t,x+1)) is solved for the left neighbour, so a center trace together with right data determines the left cells and earlier rows by a branch-free triangular recursion.",
+   "mechanism": "Triangular inversion gives exact reconstruction and sharp deadlines (first-failure times d+7, d+10) from finite prefixes, but only in the direction the rule is invertible.",
+   "test": "The document uses the inverse of the rule (INV[30], identity I, inverse trace, pin c_t=1 determines l_t) to reconstruct or bound cells, or cites left permutivity as the source of the reconstruction.",
+   "evades_or_limits": "Needs right-side data or a pinned centre; bounded exhaustion of horizons is not a nonperiodicity proof, and the inversion does not control the right continuation. Escape: an argument that forces right data from the centre column.",
+   "typical_targets": [
+    "pt2",
+    "p1",
+    "settled_traces",
+    "xhat_infinite"
+   ],
+   "examples": [
+    {
+     "doc": "docs/rule30/RESULTS-other/RESULTS-right-cone.md",
+     "line": 20,
+     "quote": "The inverse-trace reconstruction itself is left permutivity and is not new"
+    },
+    {
+     "doc": "docs/rule30/RESULTS-other/RESULTS-right-cone.md",
+     "line": 13,
+     "quote": "a branch-free, bit-parallel inverse-trace reconstruction that solves an entire exponential family of right parts in `O(depth^2)` bigint operations"
+    },
+    {
+     "doc": "docs/rule30/RESULTS-r1/RESULTS-r1-cylinder-deadlines.md",
+     "line": 11,
+     "quote": "This is a corollary of those certificates and the existing left-permutive trace reconstruction"
+    },
+    {
+     "doc": "experiments/rule30/p1-period2-invariant/uc/r1-r1zero/RESULTS-IDENTITY-AUDIT.md",
+     "line": 18,
+     "quote": "c_{t+1} = l_t XOR (c_t OR r_t)"
+    },
+    {
+     "doc": "experiments/rule30/p1_constrained_attack/p1_agent2_pincascade.md",
+     "line": 9,
+     "quote": "`INV[30](an, a, b) = an ^ (a | b)` is the forward rule at `(t, x)` solved for `s(t, x-1)`"
+    },
+    {
+     "doc": "docs/rule30/RESULTS-other/RESULTS-right-cone.md",
+     "line": 6,
+     "quote": "Bounded exhaustion is not a nonperiodicity proof."
+    }
+   ]
+  },
+  {
+   "id": "known-answer-control",
+   "name": "Instrument validated against a known answer before it is trusted",
+   "kind": "method",
+   "definition": "An encoding, filter, code path or measurement is run on a case whose answer is independently known (Rule 90, a recorded earlier range, a known O(n^2) exponent, a previous construction) and must reproduce it before new output is read.",
+   "mechanism": "A control separates instrument error from a finding; a filter that fails the control (destroys the Rule 90 diagram) is Rule 30 specific, and a control passing certifies soundness only, not that the target property holds.",
+   "test": "The document names a control or gate (Rule 90 control, gate at width 30, --check-r0, recovered exponent) and reports its outcome before or beside the new result.",
+   "evades_or_limits": "A passing control does not advance the target: the exponent document states it is validation, not a finding. A failing control means the encoding is not a sound model of the target system.",
+   "typical_targets": [
+    "r1",
+    "pt2",
+    "p3",
+    "p2"
+   ],
+   "examples": [
+    {
+     "doc": "experiments/rule30/p1_constrained_attack/p1_agent2_pincascade.md",
+     "line": 5,
+     "quote": "It flips no verdict, and it destroys the Rule 90 control."
+    },
+    {
+     "doc": "docs/rule30/RESULTS-other/RESULTS-arm3-run1.md",
+     "line": 16,
+     "quote": "The instrument recovers the known O(n^2) exponent to three decimal places with R^2 = 1.00000. That is validation of the measurement, not a finding about rule 30."
+    },
+    {
+     "doc": "docs/rule30/RESULTS-p2/RESULTS-p2-sparse-difference-correlations.md",
+     "line": 149,
+     "quote": "For the actual Rule 90 singleton control, c_0=1 and c_t=0 for t>=1."
+    },
+    {
+     "doc": "experiments/rule30/p1-period2-invariant/RESULTS-PSI-ANCESTRY-R-EXTENSION.md",
+     "line": 12,
+     "quote": "At `r=0` this is checked to reproduce `psi_kernel.psi` exactly (`--check-r0`, verified through n=9)"
+    },
+    {
+     "doc": "experiments/rule30/p1-period2-invariant/RESULTS-HC-COMPOSITION-CHARGE.md",
+     "line": 23,
+     "quote": "recorded `s_c` was gated, not assumed"
+    },
+    {
+     "doc": "experiments/rule30/p1-period2-invariant/RESULTS-FORWARD-SURVIVOR-W40.md",
+     "line": 23,
+     "quote": "the width-30 gate passed"
+    }
+   ]
+  },
+  {
+   "id": "independent-reimplementation-audit",
+   "name": "Independent re-derivation or re-implementation of a proved claim",
+   "kind": "method",
+   "definition": "A claimed lemma, search routine or discrepancy is re-derived by a second party using no shared code (fresh triangle builder, independent counts, hand step-by-step check) and receives a verdict with stated coverage.",
+   "mechanism": "Agreement of two independent constructions rules out a shared bug; disagreement locates the defect (false-extinction paths, a mis-specified identity, an index off by r+2).",
+   "test": "The document reports a SOUND/FAIL verdict or an exact count agreement from code that does not reuse the original, and lists the coverage checked.",
+   "evades_or_limits": "Certifies the identity audited, not the target: the SOUND verdicts state the lemma implies none of RW, SEP, PT2 or P1. Audits are bounded by the named coverage.",
+   "typical_targets": [
+    "rw",
+    "pt2",
+    "sep",
+    "bwh"
+   ],
+   "examples": [
+    {
+     "doc": "experiments/rule30/p1-period2-invariant/uc/r1-quadratic-prove-retained-bit-form-structural-verify-obstruction/VERDICT.md",
+     "line": 13,
+     "quote": "re-implemented every identity from the lemma statement alone with no shared code, and reran the lemma's own named kill tests; nothing fired."
+    },
+    {
+     "doc": "experiments/rule30/p1-period2-invariant/uc/r1-quadratic-prove-retained-bit-form-direct-verify-obstruction/VERDICT.md",
+     "line": 11,
+     "quote": "re-checked by an independent script that does not reuse the prover's triangle builder."
+    },
+    {
+     "doc": "docs/rule30/RESULTS-other/RESULTS-load-bearing-seam-audit.md",
+     "line": 15,
+     "quote": "**FAIL, repaired**: depth cap and unrecognized cross-edge cycle"
+    },
+    {
+     "doc": "experiments/rule30/p1-period2-invariant/uc/r1-r1zero/RESULTS-IDENTITY-AUDIT.md",
+     "line": 37,
+     "quote": "But that is not because the models are wrong. Fed the true centre column they are"
+    },
+    {
+     "doc": "experiments/rule30/p1-period2-invariant/RESULTS-MEASURE-SUPPRESSION.md",
+     "line": 18,
+     "quote": "the two constructions die at the identical level for every single word, 0 mismatches out of 512 (`n=9`)"
+    },
+    {
+     "doc": "experiments/rule30/p1-period2-invariant/uc/r1-quadratic-prove-retained-bit-form-direct-verify-logic/VERDICT.md",
+     "line": 8,
+     "quote": "Every inference in Lemmas 1 to 12 and Corollary 6.1 was checked step by step"
+    }
+   ]
+  },
+  {
+   "id": "correlation-sufficient-criterion",
+   "name": "Correlation or Fourier sufficient criterion with a null measurement",
+   "kind": "method",
+   "definition": "An elementary inequality (Cauchy-Schwarz, van der Corput, geometric-series decay) shows that a limsup condition on a correlation or Fourier statistic of the center column implies P1 or P2, and the statistic is then measured on the actual column.",
+   "mechanism": "The implication is a proved standard argument whose hypothesis is a strong pseudorandomness statement; the finite measurement lands at the noise scale, so it neither supports nor kills the hypothesis.",
+   "test": "The document proves an implication of the form limsup statistic condition => P1/P2 and reports a finite-horizon measurement without drift or peak, with no Rule 30 estimate proved.",
+   "evades_or_limits": "The hypothesis is itself as hard as the target and a finite measurement cannot establish a limsup. Escape: a proof of decay for a sparse lag family from the dynamics, not from generic randomness.",
+   "typical_targets": [
+    "p2",
+    "energy",
+    "fixed_window",
+    "spatial_potential",
+    "p1"
+   ],
+   "examples": [
+    {
+     "doc": "docs/rule30/RESULTS-p2/RESULTS-p2-sparse-difference-correlations.md",
+     "line": 10,
+     "quote": "This is a specialization of the same elementary Cauchy--Schwarz / van der Corput argument, not a new general analytic method."
+    },
+    {
+     "doc": "docs/rule30/RESULTS-p2/RESULTS-p2-dyadic-lag-drift.md",
+     "line": 18,
+     "quote": "proves that if `limsup_N C_N(h)/N <= 0` for every `h` in"
+    },
+    {
+     "doc": "docs/rule30/RESULTS-p2/RESULTS-p2-dyadic-lag-drift.md",
+     "line": 27,
+     "quote": "since Wolfram 1985, so correlations at the noise scale are expected and are"
+    },
+    {
+     "doc": "docs/rule30/RESULTS-other/RESULTS-fundamental-frequency-search.md",
+     "line": 25,
+     "quote": "Consequently, a proved `limsup |C_N(alpha)|>0` at a fixed irrational alpha"
+    },
+    {
+     "doc": "docs/rule30/RESULTS-other/RESULTS-quarter-wave-coherence-barrier.md",
+     "line": 5,
+     "quote": "Neither inequality proves the accumulated loss required on the Rule 30 lone-seed orbit."
+    }
+   ]
+  },
+  {
+   "id": "explicit-witness-refutation",
+   "name": "Explicit finite witness refuting a candidate invariant or lemma",
+   "kind": "method",
+   "definition": "A proposed feature, summary, charge or lemma is refuted by an exact finite object on which it fails (a reachable collision, a two-word counterexample, a length-77 feature counterexample), replayed exactly.",
+   "mechanism": "Exact transition data or exhaustive search finds a pair of states the candidate cannot separate or a word violating it, closing a whole feature class rather than one instance.",
+   "test": "The document names a candidate statement and gives a concrete counterexample (words, lengths, origins) and marks the earlier claim false or superseded.",
+   "evades_or_limits": "Kills only the specific class refuted; a counterexample may lie outside the actual language (neither counterexample is an RW counterexample). Escape: a refined statement on the narrower actual language.",
+   "typical_targets": [
+    "rw",
+    "mortality",
+    "budget",
+    "bwh",
+    "p2"
+   ],
+   "examples": [
+    {
+     "doc": "experiments/rule30/p1-period2-invariant/RESULTS-RUNLENGTH.md",
+     "line": 8,
+     "quote": "The registered bounded-digit summaries and natural run/gap rankings were falsified by exact reachable transitions."
+    },
+    {
+     "doc": "experiments/rule30/p1-period2-invariant/RESULTS-RW-GUARDED-SEAM-DESCENT.md",
+     "line": 5,
+     "quote": "Two exact counterexamples refute completion of the proposed descent from"
+    },
+    {
+     "doc": "experiments/rule30/p1-period2-invariant/RESULTS-PULL-ANCESTRY-DEPTH.md",
+     "line": 6,
+     "quote": "THE ONE-CHAIN FEATURE BOUND, ITS RAW-RESERVE STRENGTHENING, AND THE"
+    },
+    {
+     "doc": "experiments/rule30/p1-period2-invariant/RESULTS-ENDPOINT-EVENT-BRIDGE.md",
+     "line": 5,
+     "quote": "THE LITERAL INITIAL-ENDPOINT `12` CHARGE IS FALSE."
+    },
+    {
+     "doc": "docs/rule30/AUDIT/AUDIT-counting-route-scope.md",
+     "line": 184,
+     "quote": "provides 2^m words at r=5+5m, contradicting such a bound for large m."
+    },
+    {
+     "doc": "docs/rule30/RESULTS-p2/RESULTS-p2-sparse-difference-correlations.md",
+     "line": 142,
+     "quote": "This is an exact counterexample to a generic powers-of-two-only implication."
+    }
+   ]
+  },
+  {
+   "id": "phase-carrying-composition",
+   "name": "Exact composition law in a finite group or affine phase",
+   "kind": "method",
+   "definition": "Successive local rewrites act on the newest cut cell by elements of a finite group or affine map (alpha,beta,gamma), (D8 phase), and an exact composition law or a quotient (abelianization) carries the claim.",
+   "mechanism": "Phase bookkeeping is finite for a fixed zero tail, so equality refinement closes there; for the alternating trace the phase-carrying law is exact but the memory it needs is unbounded, so no finite quotient closes.",
+   "test": "The document tracks a group or affine phase (alpha,beta,gamma), (D8) through compositions and states a homomorphism, quotient or composition law together with whether the refinement closes.",
+   "evades_or_limits": "A quotient statement (C3 holds in the abelianization) reduces the target to two GF(2)-affine functionals but proves nothing by itself; unbounded phase memory blocks finite closure for TP2.",
+   "typical_targets": [
+    "bwh",
+    "pt2",
+    "sep",
+    "rw"
+   ],
+   "examples": [
+    {
+     "doc": "experiments/rule30/p1-period2-invariant/RESULTS-TP3-011-VS-TP2-CLOSURE.md",
+     "line": 81,
+     "quote": "Equations (1)--(3) are an exact phase-carrying composition law across the"
+    },
+    {
+     "doc": "experiments/rule30/p1-period2-invariant/RESULTS-C3-ABELIANIZATION.md",
+     "line": 8,
+     "quote": "Since the quotient map is a homomorphism, this is a STRICTLY"
+    },
+    {
+     "doc": "experiments/rule30/p1-period2-invariant/RESULTS-PROJECTED-SUPPORT-DISPOSITION.md",
+     "line": 18,
+     "quote": "let `A_(j,k)=(alpha,beta,gamma)` be the newest endpoint-to-cut affine map at"
+    },
+    {
+     "doc": "experiments/rule30/p1-period2-invariant/RESULTS-ACTUAL-RIGHT-FRONTIER.md",
+     "line": 138,
+     "quote": "Augment a frontier path by the exact affine `D8` product on its newest fiber."
+    },
+    {
+     "doc": "experiments/rule30/p1-period2-invariant/RESULTS-FOLDED-OVERLAY.md",
+     "line": 90,
+     "quote": "rendering artifact: it is precisely the `D8` phase data."
+    }
+   ]
+  },
+  {
+   "id": "transfer-operator-factorization",
+   "name": "Exact tensor, transfer or message factorization of a guarded count",
+   "kind": "method",
+   "definition": "A count or probability over guarded histories is written exactly as a product of local matrices or messages (guarded-history MPO/MPS, Walsh product, least-majorant message envelope), and the bond dimension or envelope precision is the measured quantity.",
+   "mechanism": "Exact factorization can shrink the representation (bond 1,082 to 594) and certify inequalities on saved examples, but a representation bound is not a lower bound against algorithms and simpler message families provably lose precision.",
+   "test": "The document states an exact representation (proved factorization, envelope theorem) with a size or certificate on examples, and disclaims mortality or period-two consequences.",
+   "evades_or_limits": "Certificates hold on saved examples, not uniformly; prefix-only, additive and fixed-depth messages are proved insufficient. Escape: a uniform message family whose precision does not grow with the history length.",
+   "typical_targets": [
+    "count_control",
+    "budget",
+    "mortality",
+    "cap18"
+   ],
+   "examples": [
+    {
+     "doc": "docs/rule30/REFERENCE/NOTE-tensor-graph-crypto-route.md",
+     "line": 17,
+     "quote": "Our backward message `h_b = T_n^b g_alpha` counts completions to one exact"
+    },
+    {
+     "doc": "docs/rule30/REFERENCE/NOTE-tensor-graph-crypto-route.md",
+     "line": 28,
+     "quote": "Even an operator bond lower bound is a statement about a specified"
+    },
+    {
+     "doc": "docs/rule30/RESULTS-other/RESULTS-disjoint-cone-mps.md",
+     "line": 3,
+     "quote": "Status: **proved exact representation change**, with a bounded positive"
+    },
+    {
+     "doc": "docs/rule30/RESULTS-other/RESULTS-guarded-message-certificates.md",
+     "line": 10,
+     "quote": "a least-upper-envelope theorem for messages expressed as a minimum of"
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "id": "self-corroborating-check",
+   "name": "self-corroborating-check",
+   "kind": "failure_mode",
+   "definition": "A verification whose pass criterion is derived from the same statement (or the same wrong criterion) it verifies, so it can only confirm and cannot expose an error in the claim. Re-running a claim's identities without re-deriving its argument reproduces the original defect.",
+   "examples": [
+    {
+     "doc": "docs/rule30/REFERENCE/CROSS-ARCHIVE-2026-09-07.md",
+     "ln": 126,
+     "q": "same statement it is checking, it can only confirm.  A negative result whose"
+    }
+   ]
+  },
+  {
+   "id": "glue-error-budget",
+   "name": "glue-error-budget",
+   "kind": "failure_mode",
+   "definition": "Two half-planes evolved from zero data under a prescribed drive c form the true singleton orbit exactly when the centre error bit e_t vanishes. For a P-periodic drive, subtracting centre equations at t and t+P gives l_(t+P) XOR l_t = (e_(t+P) XOR e_t) XOR ((1-c_t)(r_(t+P) XOR r_t)), so a guaranteed left mismatch in every interval [T,2T+P-1] forces a logarithmic lower bound on the right-mismatch count plus twice the glue-error count.",
+   "examples": [
+    {
+     "doc": "docs/rule30/RESULTS-r1/RESULTS-r1-mismatch-followup.md",
+     "ln": 35,
+     "q": "For any `T>=T0`, the finite-origin theorem guarantees a left mismatch"
+    }
+   ]
+  },
+  {
+   "id": "dense-coupling-no-small-parameter",
+   "name": "dense-coupling-no-small-parameter",
+   "kind": "failure_mode",
+   "definition": "A background-plus-defect or perturbative decomposition needs the coupling or defect set to be sparse or isolated so that a small parameter exists. Here the coupled-site density is measured near 1/2 in every region of the light cone, so the background is not a perturbation base and the decomposition cannot decouple.",
+   "examples": [
+    {
+     "doc": "docs/rule30/RESULTS-other/RESULTS-spacetime-tiling.md",
+     "ln": 78,
+     "q": "So the sublattices are coupled at half of all sites, everywhere, with no sparse"
+    }
+   ]
+  },
+  {
+   "id": "gauge-classified-variety-obstruction",
+   "name": "gauge-classified-variety-obstruction",
+   "kind": "failure_mode",
+   "definition": "A tractable-class algorithm (matchgate or Pfaffian) applies only if each local tensor, under some invertible edge basis, satisfies the class's polynomial identities. Classify every basis that makes the equality tensor admissible (forced to Hadamard-phase form) and show the gate tensor then violates parity or a Plucker identity, so no gauge works.",
+   "examples": [
+    {
+     "doc": "docs/rule30/RESULTS-p3/RESULTS-p3-holographic-local-compatibility.md",
+     "ln": 100,
+     "q": "This proves the complete classification under four independent bases."
+    }
+   ]
+  },
+  {
+   "id": "empty-sample-vacuous-pass",
+   "name": "empty-sample-vacuous-pass",
+   "kind": "failure_mode",
+   "definition": "A bound is reported as held because a filter admits no instances, so the tested statistic stays at its initializer and the check cannot fail. It arises when the generator of candidates never satisfies the filter, and is detectable by the count of instances tested being zero.",
+   "examples": [
+    {
+     "doc": "experiments/rule30/p1-period2-invariant/uc/r1-skeptic/FIB-SOURCE-REPRO.md",
+     "ln": 11,
+     "q": "hard-core Fibonacci factors tested: 0; max (run - 0.6n) = 0.0 at None"
+    }
+   ]
+  },
+  {
+   "id": "object-conflation",
+   "name": "Verdict or census computed for a different object than the target",
+   "kind": "failure_mode",
+   "definition": "Two verdicts are read as conflicting although they quantify different sets: one is emptiness of an omega-language with an existentially quantified unbounded transient, the other is a census of finite words whose continuation is uniquely forced. Emptiness of the second set does not imply emptiness of the first, so no argument may be built on their supposed tension.",
+   "examples": [
+    {
+     "doc": "experiments/rule30/r1-zero-set-attack/RESULTS-R7-WITNESS-EXTENSION.md",
+     "ln": 23,
+     "q": "the object-conflation trap of `RESULTS-FIB-ABSENT-M8-M9-M10.md` in a new"
+    },
+    {
+     "doc": "experiments/rule30/p1-period2-invariant/RESULTS-FIB-ABSENT-M8-M9-M10.md",
+     "ln": 10,
+     "q": "H-bit-forced `(BWH+)`/`Psi_n` object, **not** the `literal_extension`-based"
+    }
+   ]
+  },
+  {
+   "id": "full-shift-conjugacy-blindness",
+   "name": "full-shift-conjugacy-blindness",
+   "kind": "failure_mode",
+   "definition": "A route computes an invariant (topological entropy, natural extension, horseshoe, knot or template data) of the dynamical system (F, config space) after conjugating it to a system whose invariants are shared by every full-shift-conjugate system. The invariant is then identical for all such systems, so all Rule 30 content is confined to the coordinate change and the image of the finite configurations.",
+   "examples": [
+    {
+     "doc": "experiments/rule30/p1-period2-invariant/r-structure/theory-s3/refute-knot-theory.md",
+     "ln": 14,
+     "q": "Every such invariant is an invariant of `sigma`, identical for every system conjugate to the full shift, and so carries no Rule 30 information."
+    }
+   ]
+  },
+  {
+   "id": "target-class-closed-under-the-rule-s-own-nonlinearity",
+   "name": "Target class closed under the rule's own nonlinearity",
+   "kind": "failure_mode",
+   "definition": "The only nonlinearity of Rule 30 is a coefficientwise (Hadamard) product, and the class of algebraic power series over F_2 is closed under Hadamard product (Sharif-Woodcock). Hence any argument that only exhibits the presence of the nonlinearity cannot place the centre series outside that class; what must fail is uniformity of degree or height under iteration.",
+   "examples": [
+    {
+     "doc": "docs/rule30/early-reports/RESULTS-automaticity.md",
+     "ln": 87,
+     "q": "the coefficientwise product c*r, a Hadamard product, and by Sharif-Woodcock (J. London Math."
+    }
+   ]
+  },
+  {
+   "id": "reset-word-of-the-inverse-pair-automaton-forces-a-unique-pre",
+   "name": "Reset word of the inverse pair automaton forces a unique preimage",
+   "kind": "failure_mode",
+   "definition": "The backward Rule 30 maps on the four (left,centre) pair states have a finite output word (1010) sending every state to one pair, so any target row containing that block, arbitrarily far right, has at most one preimage. Hence no two disjoint cylinders can both cover a common target cylinder.",
+   "examples": [
+    {
+     "doc": "docs/rule30/RESULTS-r1/RESULTS-r1-cylinder-cover-obstruction.md",
+     "ln": 59,
+     "q": "Thus the output block forces `(x_(i-1),x_i)=01`, independently of"
+    }
+   ]
+  },
+  {
+   "id": "invertible-local-transport-collapses-to-commuting-scalars",
+   "name": "Invertible local transport collapses to commuting scalars",
+   "kind": "failure_mode",
+   "definition": "A proposed block-transport encoding assigns group elements L_g to states and M_d to digits with the local identity L_g M_d = M_e L_psi(e) over an arbitrary group. Right and left cancellation on the tiles that occur force all L_g equal and all M_d equal with LM=ML, so the encoded product depends only on word length and forgets every digit.",
+   "examples": [
+    {
+     "doc": "docs/rule30/RESULTS-p3/RESULTS-p3-multiplicative-transport.md",
+     "ln": 75,
+     "q": "All state elements and all digit elements have collapsed as claimed."
+    }
+   ]
+  },
+  {
+   "id": "invariant-reads-a-column-the-periodicity-hypothesis-leaves-f",
+   "name": "Invariant reads a column the periodicity hypothesis leaves free",
+   "kind": "failure_mode",
+   "definition": "A proposed invariant of a backward reconstruction (count of OR-saturating steps) is a function of the neighbouring column at centre-zero slots, which any centre-period hypothesis leaves unconstrained. Different period-p-consistent reconstructions then give different invariant values, so the hypothesis cannot force closure.",
+   "examples": [
+    {
+     "doc": "docs/rule30/RESULTS-followup/RESULTS-followup2-comma-winding.md",
+     "ln": 45,
+     "q": "**Algebra first.** In one layer, whether time-step `t` is s-type depends on"
+    }
+   ]
+  },
+  {
+   "id": "explicit-boolean-bezout-cofactors-from-a-vanishing-set-indic",
+   "name": "Explicit Boolean Bezout cofactors from a vanishing-set indicator",
+   "kind": "failure_mode",
+   "definition": "If a target polynomial t equals one on the common zero set of generators g_i, then H = 1 + prod(1+g_j) is the indicator of the complement of that set and (1+t)(1+H) = 0, which gives the explicit unit-ideal identity 1 = t + sum (1+t)P_i g_i with P_i = prod_{j<i}(1+g_j). The degree and support of the cofactors then measure how much history the contradiction actually uses, with no Groebner search.",
+   "examples": [
+    {
+     "doc": "experiments/rule30/p1-period2-invariant/RESULTS-PLATEAU-BEZOUT.md",
+     "ln": 78,
+     "q": "1 = t + sum_i (1+t)P_i g_i."
+    }
+   ]
+  },
+  {
+   "id": "valuation-depth-obstruction-to-affine-conjugacy",
+   "name": "Valuation-depth obstruction to affine conjugacy",
+   "kind": "failure_mode",
+   "definition": "A prefix-compatible bijection of Z_2 preserves the 2-adic valuation of differences, so it preserves the depth v_2(G^m(1)-1) at which a seed return first changes a bit. For an odd affine map F and m=2^k with k>=1, v_2(F^(2m)(z)-z) = v_2(F^m(z)-z)+1, so any orbit whose return depth jumps by other than one on doubling (here 4 to 6) is not conjugate to an affine map.",
+   "examples": [
+    {
+     "doc": "docs/rule30/RESULTS-p3/RESULTS-p3-dyadic-sections.md",
+     "ln": 145,
+     "q": "For odd a and k>=1, `a^(2^k)=1 mod8`, so `v_2(1+a^(2^k))=1`."
+    }
+   ]
+  },
+  {
+   "id": "liveness-lost-under-nested-closed-set-intersection",
+   "name": "Liveness lost under nested-closed-set intersection",
+   "kind": "failure_mode",
+   "definition": "A nested family of closed, shift-invariant safety constraints Y_R can each contain a word with infinitely many events (a periodic word (1 0^R)^omega) while the intersection contains none. Hence a finite-depth witness for every R does not yield an infinite witness, and eventual-periodicity or Buchi conditions are not closed under limits.",
+   "examples": [
+    {
+     "doc": "experiments/rule30/ladder-rung3/logic_audit.md",
+     "ln": 213,
+     "q": "abstract counterexample to an unqualified compactness step is the nested"
+    }
+   ]
+  },
+  {
+   "id": "growth-arithmetic-falsification-artifact",
+   "name": "Growth-arithmetic falsification artifact",
+   "kind": "failure_mode",
+   "definition": "On an object that gains one symbol per step and lives only a few steps, any extensive count or length-normalised density changes by a fixed +-1 or first-appearance step, so its non-monotonicity is forced by arithmetic and carries no dynamical information. Such candidate potentials are untestable at those orbit lengths and their falsification does not count against a potential of another shape.",
+   "examples": [
+    {
+     "doc": "experiments/rule30/p1-period2-invariant/RESULTS-LYAPUNOV-POTENTIAL-SEARCH.md",
+     "ln": 91,
+     "q": "Because the queue length strictly increases every step, any **extensive**"
+    }
+   ]
+  },
+  {
+   "id": "right-half-forgetting-only-for-constant-traces",
+   "name": "Right-half forgetting only for constant traces",
+   "kind": "failure_mode",
+   "definition": "A proof of impossibility for a target trace works because the forced left half becomes independent of the right part after a short transient (a checkerboard for the constant traces). For nonconstant periodic targets the forced left half depends on the right part at essentially every depth, so the template has no analogue.",
+   "examples": [
+    {
+     "doc": "docs/rule30/RESULTS-other/RESULTS-diagonal-periodicity.md",
+     "ln": 253,
+     "q": "That forgetting is special to constant traces."
+    }
+   ]
+  },
+  {
+   "id": "covariate-matched-null-removes-apparent-signal",
+   "name": "Covariate-matched null removes apparent signal",
+   "kind": "failure_mode",
+   "definition": "A preregistered statistic beats its naive null by a large margin, but each null matched on one nuisance covariate (forced-row depth, survival length) removes a different part of the excess, so no cell survives both matched nulls. The elevated agreement is then attributed to generic covariates, not to the hypothesised structure.",
+   "examples": [
+    {
+     "doc": "experiments/rule30/p2-needle-attack/krow_RESULTS.md",
+     "ln": 25,
+     "q": "**+0.60** \u2014 which looks like the convergence the alignment was designed to"
+    }
+   ]
+  },
+  {
+   "id": "nonuniform-continuity-transfer",
+   "name": "Nonuniform continuity transfer",
+   "kind": "failure_mode",
+   "definition": "A configuration y_M agreeing with the seed on [-M,M] is shown to violate a property at a time t_M that grows with M. Continuity of the cellular automaton only gives c_y[t] -> c_seed[t] for each fixed t, so no violation is transferred to the seed.",
+   "examples": [
+    {
+     "doc": "docs/rule30/REFUTATION/REFUTATION-fradkin-rule30-resolved.md",
+     "ln": 57,
+     "q": "`t ~ n`, the violation sits at a time whose light cone reaches far outside the"
+    }
+   ]
+  },
+  {
+   "id": "fixed-input-bound-misapplied",
+   "name": "Variable-input or worst-case bound applied to the fixed lone seed",
+   "kind": "failure_mode",
+   "definition": "A lower bound quantified over all inputs of a family (worst-case decision-tree or query complexity) is applied to computing the answer on one fixed known input, the lone seed. The worst-case bound says nothing about a single known instance.",
+   "examples": [
+    {
+     "doc": "docs/rule30/REFUTATION/REFUTATION-fradkin-rule30-resolved.md",
+     "ln": 74,
+     "q": "compute `c(n)` on **one fixed known input**. Same quantifier error."
+    },
+    {
+     "doc": "docs/rule30/AUDIT/AUDIT-pasquali-quantized-cage.md",
+     "ln": 211,
+     "q": "an `\u03a9(n)` read requirement is compatible with every possible answer to whether an `O(n^2)` simulation can be beaten."
+    },
+    {
+     "doc": "experiments/rule30/p3_circuit_attack/P3_ASSESSMENT.md",
+     "ln": 25,
+     "q": "Evaluated \"along the single-seed line\" the input is a single fixed point, the function is a constant, and every one of these measures is 0."
+    }
+   ]
+  },
+  {
+   "id": "column-overwrite-insensitivity",
+   "name": "Statistic unchanged when the centre column is overwritten",
+   "kind": "failure_mode",
+   "definition": "A statistic of the 2D diagram is recomputed after overwriting the centre column by a periodic word; if it changes only by O(1/width), it is determined by the bulk of the diagram and cannot detect a property of the centre column. Passing this gate is necessary for any diagram-window discriminator of P1.",
+   "examples": [
+    {
+     "doc": "docs/rule30/RESULTS-followup/RESULTS-followup3-ball-fission-topology.md",
+     "ln": 134,
+     "q": "column 0 (`x=0`) only, at every `t`, with a periodic word, leaving every"
+    },
+    {
+     "doc": "docs/rule30/RESULTS-other/RESULTS-discriminator-sweep.md",
+     "ln": 41,
+     "q": "for anything the single-column-sensitivity filter kills) against `relAC`"
+    }
+   ]
+  },
+  {
+   "id": "erasure-caps-accumulation",
+   "name": "erasure-caps-accumulation",
+   "kind": "failure_mode",
+   "definition": "A proposed conserved charge is shown to be annihilated by every occurrence of a symbol (a center 1) that a nonconstant periodic word must contain. Its accumulation is therefore bounded by the word's longest zero-run, independent of time and period, so no global contradiction can be forced.",
+   "examples": [
+    {
+     "doc": "docs/rule30/RESULTS-followup/RESULTS-followup3-craquelure-charge.md",
+     "ln": 163,
+     "q": "A \"conserved charge\" ... would require `kappa` to never be annihilated. It is annihilated by construction every time the center hits 1."
+    }
+   ]
+  },
+  {
+   "id": "coupled-parameter-descent-break",
+   "name": "coupled-parameter-descent-break",
+   "kind": "failure_mode",
+   "definition": "A minimal-counterexample descent needs a map W to W' with |W'|<|W| that preserves membership in the survivor set. When a length-dependent parameter (padding 0^n) is coupled to |W|, deleting a boundary symbol also changes the padding and the initial condition of the causal recursion, so no shift identity holds beyond a vanishing fraction of words (7 matching words of 377 at n=12).",
+   "examples": [
+    {
+     "doc": "experiments/rule30/p1-period2-invariant/MEMO-RW-DESCENT-EXPLORATION.md",
+     "ln": 15,
+     "q": "so shortening `W` by one symbol necessarily also reshapes the padding, and the two changes do not cancel."
+    }
+   ]
+  },
+  {
+   "id": "derivation-size-mistaken-for-algorithmic-lower-bound",
+   "name": "Derivation size mistaken for algorithmic lower bound",
+   "kind": "failure_mode",
+   "definition": "A bound on the number of terms, sections or constraints used by one particular derivation or unfolding of a_n is presented as a lower bound on the work of every algorithm computing a_n. A fixed derivation existing with size s is compatible with another representation of much smaller cost, so the derivation size is only an upper bound on this formula.",
+   "examples": [
+    {
+     "doc": "docs/rule30/RESULTS-followup/RESULTS-followup-bilinear-rank.md",
+     "ln": 11,
+     "q": "at best it bounds the size of *this particular* variation-of-constants derivation"
+    }
+   ]
+  }
+ ]
+}

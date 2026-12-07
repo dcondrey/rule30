@@ -1,0 +1,3569 @@
+{
+ "docs_read": 110,
+ "docs_with": 57,
+ "skipped": 293,
+ "annotations": [
+  {
+   "label": "Four periodic tori: col_0 exactly 01-alternating, col_-1 of minimal period 4,6,10,14",
+   "space": "seed_family",
+   "seed_note": "spatially periodic N x T tori (T=4,6,10,14), not the lone seed",
+   "region": {
+    "kind": "columns",
+    "x0": -1,
+    "x1": 0,
+    "side": null,
+    "d": null,
+    "t0": 0,
+    "t1": null
+   },
+   "status": "proved",
+   "extent": "all_t",
+   "quote": "Four explicit `N x T` tori are Rule 30 diagrams with `col_0` exactly `01`-alternating and `col_{-1}` of minimal period 4, 6, 10, 14",
+   "records": [
+    "16d3f67f2f955eba"
+   ],
+   "ladder_target": null,
+   "line": 29,
+   "doc": "docs/rule30/RESULTS-other/RESULTS-ladder-rung2-periodic-realizability.md",
+   "id": "g000"
+  },
+  {
+   "label": "a7 i.o. lemma: col_1(t)=1 i.o. when col_0(t)=0 in X(k,01); proved per correction",
+   "space": "seed_family",
+   "seed_note": "a7 diagram X(k,01), centre 01-alternating from onset",
+   "region": {
+    "kind": "column",
+    "x0": 1,
+    "x1": 1,
+    "side": null,
+    "d": null,
+    "t0": 0,
+    "t1": null
+   },
+   "status": "proved",
+   "extent": "all_t",
+   "quote": "Section 1's \"i.o. lemma (a7, unproved)\" is also stale: it was proved in",
+   "records": [],
+   "ladder_target": null,
+   "line": 468,
+   "doc": "docs/rule30/RESULTS-other/RESULTS-ladder-rung2-periodic-realizability.md",
+   "id": "g001"
+  },
+  {
+   "label": "Lone-seed left edge x=-t is 1: col_x(|x|)=1 (rule sends 100 -> 1)",
+   "space": "lone_seed",
+   "seed_note": "",
+   "region": {
+    "kind": "diagonal",
+    "x0": null,
+    "x1": null,
+    "side": "left",
+    "d": 0,
+    "t0": 0,
+    "t1": null
+   },
+   "status": "proved",
+   "extent": "all_t",
+   "quote": "`col_x(|x|) = 1` on both edges (rule 30 sends `001 -> 1` and `100 -> 1`);",
+   "records": [],
+   "ladder_target": null,
+   "line": 200,
+   "doc": "docs/rule30/RESULTS-other/RESULTS-ladder-rung2-periodic-realizability.md",
+   "id": "g002"
+  },
+  {
+   "label": "Lone-seed right edge x=t is 1: col_x(|x|)=1 (rule sends 001 -> 1)",
+   "space": "lone_seed",
+   "seed_note": "",
+   "region": {
+    "kind": "diagonal",
+    "x0": null,
+    "x1": null,
+    "side": "right",
+    "d": 0,
+    "t0": 0,
+    "t1": null
+   },
+   "status": "proved",
+   "extent": "all_t",
+   "quote": "`col_x(|x|) = 1` on both edges (rule 30 sends `001 -> 1` and `100 -> 1`);",
+   "records": [],
+   "ladder_target": null,
+   "line": 200,
+   "doc": "docs/rule30/RESULTS-other/RESULTS-ladder-rung2-periodic-realizability.md",
+   "id": "g003"
+  },
+  {
+   "label": "Run-reach identity checked on lone seed, depths k<=9, T=4000, zero exceptions",
+   "space": "lone_seed",
+   "seed_note": "",
+   "region": {
+    "kind": "window",
+    "x0": -9,
+    "x1": -1,
+    "side": null,
+    "d": null,
+    "t0": 0,
+    "t1": 4000
+   },
+   "status": "computed",
+   "extent": "checked",
+   "quote": "On the lone seed to `T = 4000`, the identity holds with",
+   "records": [
+    "7323270831c33325"
+   ],
+   "ladder_target": null,
+   "line": 51,
+   "doc": "docs/rule30/REFERENCE/NEXT-DIRECTIONS-post-rung2.md",
+   "id": "g004"
+  },
+  {
+   "label": "Exact centre-forced reach: max depth 31 for t<2000 (depths tested to 63)",
+   "space": "lone_seed",
+   "seed_note": "",
+   "region": {
+    "kind": "window",
+    "x0": -31,
+    "x1": -1,
+    "side": null,
+    "d": null,
+    "t0": 0,
+    "t1": 4095
+   },
+   "status": "computed",
+   "extent": "checked",
+   "quote": "Measured maxima over the lone seed, depths",
+   "records": [
+    "1d5c9bc248f8f8f6"
+   ],
+   "ladder_target": null,
+   "line": 86,
+   "doc": "docs/rule30/REFERENCE/NEXT-DIRECTIONS-post-rung2.md",
+   "id": "g005"
+  },
+  {
+   "label": "Centre column forces col_{-31}(1046)=1 over all 2^31 right rows",
+   "space": "lone_seed",
+   "seed_note": "",
+   "region": {
+    "kind": "window",
+    "x0": -31,
+    "x1": -31,
+    "side": null,
+    "d": null,
+    "t0": 1046,
+    "t1": 1046
+   },
+   "status": "computed",
+   "extent": "checked",
+   "quote": "`t=1046` forces `col_{-31} = 1` and",
+   "records": [
+    "1d5c9bc248f8f8f6"
+   ],
+   "ladder_target": null,
+   "line": 97,
+   "doc": "docs/rule30/REFERENCE/NEXT-DIRECTIONS-post-rung2.md",
+   "id": "g006"
+  },
+  {
+   "label": "Centre column forces col_{-31}(1987)=0 over all 2^31 right rows",
+   "space": "lone_seed",
+   "seed_note": "",
+   "region": {
+    "kind": "window",
+    "x0": -31,
+    "x1": -31,
+    "side": null,
+    "d": null,
+    "t0": 1987,
+    "t1": 1987
+   },
+   "status": "computed",
+   "extent": "checked",
+   "quote": "`t=1987` forces `col_{-31} = 0`, both over all `2^31 = 2,147,483,648` right",
+   "records": [
+    "1d5c9bc248f8f8f6"
+   ],
+   "ladder_target": null,
+   "line": 98,
+   "doc": "docs/rule30/REFERENCE/NEXT-DIRECTIONS-post-rung2.md",
+   "id": "g007"
+  },
+  {
+   "label": "Saturating branch col_{-1}(t)=NOT c(t+1) holds 481/481 for t<1000 on lone seed",
+   "space": "lone_seed",
+   "seed_note": "",
+   "region": {
+    "kind": "column",
+    "x0": -1,
+    "x1": -1,
+    "side": null,
+    "d": null,
+    "t0": 0,
+    "t1": 999
+   },
+   "status": "computed",
+   "extent": "checked",
+   "quote": "cell on the lone seed \u2014 the saturating branch `col_{-1}(t) = NOT c(t+1)` holds",
+   "records": [],
+   "ladder_target": null,
+   "line": 128,
+   "doc": "docs/rule30/REFERENCE/NEXT-DIRECTIONS-post-rung2.md",
+   "id": "g008"
+  },
+  {
+   "label": "P1: centre-column nonperiodicity OPEN for the lone seed",
+   "space": "lone_seed",
+   "seed_note": "",
+   "region": {
+    "kind": "column",
+    "x0": 0,
+    "x1": 0,
+    "side": null,
+    "d": null,
+    "t0": 0,
+    "t1": null
+   },
+   "status": "open",
+   "extent": "all_t",
+   "quote": "| P1: center-column nonperiodicity | **OPEN** | R1's OR-specific zero-set obligation; within it, the period-two same-orbit rung |",
+   "records": [],
+   "ladder_target": "p1",
+   "line": 13,
+   "doc": "docs/rule30/REFERENCE/START-HERE.md",
+   "id": "g009"
+  },
+  {
+   "label": "Only eventually constant centre columns (zero tail, one tail) are excluded",
+   "space": "lone_seed",
+   "seed_note": "",
+   "region": {
+    "kind": "column",
+    "x0": 0,
+    "x1": 0,
+    "side": null,
+    "d": null,
+    "t0": 0,
+    "t1": null
+   },
+   "status": "proved",
+   "extent": "all_t",
+   "quote": "Proved prize-adjacent results exclude eventually constant centers only:",
+   "records": [],
+   "ladder_target": "constants",
+   "line": 17,
+   "doc": "docs/rule30/REFERENCE/START-HERE.md",
+   "id": "g010"
+  },
+  {
+   "label": "Period-two rung: Tr_0(y) != Tr_0(F^2(y)) for nonzero finite y, remaining phase 0101",
+   "space": "all_finite_seeds",
+   "seed_note": "",
+   "region": {
+    "kind": "column",
+    "x0": 0,
+    "x1": 0,
+    "side": null,
+    "d": null,
+    "t0": 0,
+    "t1": null
+   },
+   "status": "open",
+   "extent": "all_t",
+   "quote": "Tr_0(y) != Tr_0(F^2(y)).",
+   "records": [
+    "efc2968ef935bc81"
+   ],
+   "ladder_target": "pt2",
+   "line": 190,
+   "doc": "docs/rule30/REFERENCE/START-HERE.md",
+   "id": "g011"
+  },
+  {
+   "label": "P2 measurements through the 2^25-row cache consistent with sqrt cancellation, unproved",
+   "space": "lone_seed",
+   "seed_note": "",
+   "region": {
+    "kind": "column",
+    "x0": 0,
+    "x1": 0,
+    "side": null,
+    "d": null,
+    "t0": 0,
+    "t1": 33554432
+   },
+   "status": "computed",
+   "extent": "checked",
+   "quote": "the lone seed directly.  Measurements through the exact `2^25`-row cache are",
+   "records": [],
+   "ladder_target": "p2",
+   "line": 144,
+   "doc": "docs/rule30/REFERENCE/START-HERE.md",
+   "id": "g012"
+  },
+  {
+   "label": "Centre 0101...: no five consecutive zero col_1 samples at centre-zero times (max run 4)",
+   "space": "seed_family",
+   "seed_note": "centre column eventually periodic, word 01",
+   "region": {
+    "kind": "column",
+    "x0": 1,
+    "x1": 1,
+    "side": null,
+    "d": null,
+    "t0": 0,
+    "t1": null
+   },
+   "status": "proved",
+   "extent": "all_t",
+   "quote": "| Generalized five-zero quantity at `p=2`: max forced run of zero rho-samples is exactly 4 (reproduces the known theorem) |",
+   "records": [],
+   "ladder_target": null,
+   "line": 22,
+   "doc": "docs/rule30/RESULTS-r1/RESULTS-r1-general-period.md",
+   "id": "g013"
+  },
+  {
+   "label": "Centre word 0^(p-1)1: max forced col_1 zero-run is p+2 for p=2,5..10, unbounded p=3,4",
+   "space": "seed_family",
+   "seed_note": "centre column eventually periodic, word 0^(p-1)1",
+   "region": {
+    "kind": "column",
+    "x0": 1,
+    "x1": 1,
+    "side": null,
+    "d": null,
+    "t0": 0,
+    "t1": null
+   },
+   "status": "proved",
+   "extent": "all_t",
+   "quote": "| Single-isolated-one family (`0^(p-1)1`): bound is exactly `p+2` for `p=2` and `p=5..10`; **unbounded** at `p=3,4`",
+   "records": [
+    "a09844403c7a21f5"
+   ],
+   "ladder_target": null,
+   "line": 26,
+   "doc": "docs/rule30/RESULTS-r1/RESULTS-r1-general-period.md",
+   "id": "g014"
+  },
+  {
+   "label": "Pin: col_-1 eventually periodic iff col_1 periodic on centre-zero times (periodic centre)",
+   "space": "seed_family",
+   "seed_note": "centre column eventually periodic",
+   "region": {
+    "kind": "columns",
+    "x0": -1,
+    "x1": 1,
+    "side": null,
+    "d": null,
+    "t0": 0,
+    "t1": null
+   },
+   "status": "proved",
+   "extent": "all_t",
+   "quote": "column -1 eventually periodic  <=>  r restricted to {t : c_t = 0} eventually periodic",
+   "records": [],
+   "ladder_target": null,
+   "line": 41,
+   "doc": "docs/rule30/RESULTS-r1/RESULTS-r1-general-period.md",
+   "id": "g015"
+  },
+  {
+   "label": "Recentered tori (space 12/time 3, space 7/time 4) have c=r=001 and c=r=0001",
+   "space": "seed_family",
+   "seed_note": "spatially periodic tori, not left-finite",
+   "region": {
+    "kind": "columns",
+    "x0": 0,
+    "x1": 1,
+    "side": null,
+    "d": null,
+    "t0": 0,
+    "t1": null
+   },
+   "status": "proved",
+   "extent": "all_t",
+   "quote": "space-12/time-3 and space-7/time-4 tori have `c=r=001` and `c=r=0001`,",
+   "records": [],
+   "ladder_target": null,
+   "line": 263,
+   "doc": "docs/rule30/RESULTS-r1/RESULTS-r1-general-period.md",
+   "id": "g016"
+  },
+  {
+   "label": "Left diagonal 87,867 cells in from the left edge: first non-16-periodic, minimal period 32",
+   "space": "lone_seed",
+   "seed_note": "",
+   "region": {
+    "kind": "diagonal",
+    "x0": null,
+    "x1": null,
+    "side": "left",
+    "d": 87867,
+    "t0": 0,
+    "t1": 212608
+   },
+   "status": "computed",
+   "extent": "checked",
+   "quote": "trace is not 16-periodic at exactly **`j = 87,867`** \u2014 the published depth,",
+   "records": [
+    "0cd427e4095fa230"
+   ],
+   "ladder_target": null,
+   "line": 71,
+   "doc": "docs/rule30/RESULTS-other/RESULTS-ordered-wedge-glide.md",
+   "id": "g017"
+  },
+  {
+   "label": "Right diagonal at offset 16 has minimal period 256 (band recurrence)",
+   "space": "lone_seed",
+   "seed_note": "",
+   "region": {
+    "kind": "diagonal",
+    "x0": null,
+    "x1": null,
+    "side": "right",
+    "d": 16,
+    "t0": 0,
+    "t1": 212608
+   },
+   "status": "computed",
+   "extent": "checked",
+   "quote": "| right period | 1 | 256 | > 4096 | > 4096 | > 4096 | > 4096 | > 4096 | > 4096 | > 4096 |",
+   "records": [
+    "0cd427e4095fa230"
+   ],
+   "ladder_target": null,
+   "line": 92,
+   "doc": "docs/rule30/RESULTS-other/RESULTS-ordered-wedge-glide.md",
+   "id": "g018"
+  },
+  {
+   "label": "Col_1 zero-phase gap word 2,2,3 impossible at any onset (alternating centre)",
+   "space": "seed_family",
+   "seed_note": "centre column eventually 01-alternating, any right half-plane",
+   "region": {
+    "kind": "column",
+    "x0": 1,
+    "x1": 1,
+    "side": null,
+    "d": null,
+    "t0": 0,
+    "t1": null
+   },
+   "status": "proved",
+   "extent": "all_t",
+   "quote": "| `2,2,3` is right-unrealizable at any onset |",
+   "records": [
+    "4a4bae7003c88c8b"
+   ],
+   "ladder_target": null,
+   "line": 21,
+   "doc": "docs/rule30/RESULTS-other/RESULTS-gap3-impossibility.md",
+   "id": "g019"
+  },
+  {
+   "label": "Col_1 gap word 4,4,3 impossible at any onset (alternating centre)",
+   "space": "seed_family",
+   "seed_note": "centre column eventually 01-alternating, any right half-plane",
+   "region": {
+    "kind": "column",
+    "x0": 1,
+    "x1": 1,
+    "side": null,
+    "d": null,
+    "t0": 0,
+    "t1": null
+   },
+   "status": "proved",
+   "extent": "all_t",
+   "quote": "| `4,4,3` is right-unrealizable at any onset |",
+   "records": [
+    "69afc456dab6e089"
+   ],
+   "ladder_target": null,
+   "line": 23,
+   "doc": "docs/rule30/RESULTS-other/RESULTS-gap3-impossibility.md",
+   "id": "g020"
+  },
+  {
+   "label": "Col_1 mixed gap words 2,4,3 and 4,2,3 impossible at any onset",
+   "space": "seed_family",
+   "seed_note": "centre column eventually 01-alternating, any right half-plane",
+   "region": {
+    "kind": "column",
+    "x0": 1,
+    "x1": 1,
+    "side": null,
+    "d": null,
+    "t0": 0,
+    "t1": null
+   },
+   "status": "proved",
+   "extent": "all_t",
+   "quote": "| `2,4,3` and `4,2,3` (mixed single blocks) are right-unrealizable at any onset |",
+   "records": [
+    "5c4b047d1b7e5798"
+   ],
+   "ladder_target": null,
+   "line": 24,
+   "doc": "docs/rule30/RESULTS-other/RESULTS-gap3-impossibility.md",
+   "id": "g021"
+  },
+  {
+   "label": "Candidate cyclic word (4,2,4,4,1)^inf killed by the width-24 strip",
+   "space": "seed_family",
+   "seed_note": "centre column eventually 01-alternating, any right half-plane",
+   "region": {
+    "kind": "column",
+    "x0": 1,
+    "x1": 1,
+    "side": null,
+    "d": null,
+    "t0": 0,
+    "t1": null
+   },
+   "status": "refuted",
+   "extent": "all_t",
+   "quote": "`(4,2,4,4,1)^inf` candidate survives widths 16-22, empty at width 24",
+   "records": [
+    "b352f720cd0a052f"
+   ],
+   "ladder_target": null,
+   "line": 27,
+   "doc": "docs/rule30/RESULTS-other/RESULTS-gap3-impossibility.md",
+   "id": "g022"
+  },
+  {
+   "label": "Candidate (1)^m 3 (4,1)^inf survives the strip through width 24; realizability unresolved",
+   "space": "seed_family",
+   "seed_note": "centre column eventually 01-alternating, any right half-plane",
+   "region": {
+    "kind": "column",
+    "x0": 1,
+    "x1": 1,
+    "side": null,
+    "d": null,
+    "t0": 0,
+    "t1": null
+   },
+   "status": "open",
+   "extent": "all_t",
+   "quote": "`(1)^m 3 (4,1)^inf`-style candidate survives the strip through width 24",
+   "records": [],
+   "ladder_target": null,
+   "line": 26,
+   "doc": "docs/rule30/RESULTS-other/RESULTS-gap3-impossibility.md",
+   "id": "g023"
+  },
+  {
+   "label": "Original a7 i.o. lemma holds: col_1(t)=1 infinitely often with col_0(t)=0 in X(k,01)",
+   "space": "seed_family",
+   "seed_note": "a7 diagram X(k,01): right half zero, centre 01 from T0=2k+1",
+   "region": {
+    "kind": "column",
+    "x0": 1,
+    "x1": 1,
+    "side": null,
+    "d": null,
+    "t0": 0,
+    "t1": null
+   },
+   "status": "proved",
+   "extent": "all_t",
+   "quote": "`col_1(t)=1` for infinitely many `t` with `col_0(t)=0`, in `X(k,01)`.",
+   "records": [
+    "f0747f030f9ee526"
+   ],
+   "ladder_target": null,
+   "line": 37,
+   "doc": "docs/rule30/RESULTS-other/RESULTS-ladder-rung3-io-and-aperiodicity-audit.md",
+   "id": "g024"
+  },
+  {
+   "label": "Five successive zero-phase zeros of col_1 impossible for any right tail and start time",
+   "space": "seed_family",
+   "seed_note": "centre column alternating 01, arbitrary right tail",
+   "region": {
+    "kind": "column",
+    "x0": 1,
+    "x1": 1,
+    "side": null,
+    "d": null,
+    "t0": 0,
+    "t1": null
+   },
+   "status": "proved",
+   "extent": "all_t",
+   "quote": "Hence five successive zero-phase zeros are impossible, for arbitrary",
+   "records": [
+    "42631811e7474f41"
+   ],
+   "ladder_target": null,
+   "line": 101,
+   "doc": "docs/rule30/RESULTS-other/RESULTS-ladder-rung3-io-and-aperiodicity-audit.md",
+   "id": "g025"
+  },
+  {
+   "label": "Fibonacci-prescribed rho on col_1 is not right-realizable (forbidden factor 101001)",
+   "space": "seed_family",
+   "seed_note": "alternating-centre right half-plane",
+   "region": {
+    "kind": "column",
+    "x0": 1,
+    "x1": 1,
+    "side": null,
+    "d": null,
+    "t0": 0,
+    "t1": null
+   },
+   "status": "refuted",
+   "extent": "all_t",
+   "quote": "`no 11` and `no 00000`: Fibonacci obeys both but contains `101001`.",
+   "records": [
+    "62d5381eda61f16a"
+   ],
+   "ladder_target": null,
+   "line": 175,
+   "doc": "docs/rule30/RESULTS-other/RESULTS-ladder-rung3-io-and-aperiodicity-audit.md",
+   "id": "g026"
+  },
+  {
+   "label": "Open: for every h, rho_n != rho_(n+h) infinitely often in X(k,01) (needed for q=420)",
+   "space": "seed_family",
+   "seed_note": "a7 diagram X(k,01): right half zero, centre 01 from T0=2k+1",
+   "region": {
+    "kind": "column",
+    "x0": 1,
+    "x1": 1,
+    "side": null,
+    "d": null,
+    "t0": 0,
+    "t1": null
+   },
+   "status": "open",
+   "extent": "all_t",
+   "quote": "for every N, some n>=N has rho_n != rho_(n+h).",
+   "records": [],
+   "ladder_target": null,
+   "line": 227,
+   "doc": "docs/rule30/RESULTS-other/RESULTS-ladder-rung3-io-and-aperiodicity-audit.md",
+   "id": "g027"
+  },
+  {
+   "label": "Two orbits equal at centre at t,t+1: D_t(-1)=(1 XOR a_t(0)) AND D_t(1)",
+   "space": "seed_family",
+   "seed_note": "pair of Rule 30 orbits with equal centre columns (defect field D)",
+   "region": {
+    "kind": "columns",
+    "x0": -1,
+    "x1": 1,
+    "side": null,
+    "d": null,
+    "t0": 0,
+    "t1": null
+   },
+   "status": "proved",
+   "extent": "all_t",
+   "quote": "D_t(-1) = (1 XOR a_t(0)) AND D_t(1)      [identical to RESULTS-eventual-period.md]",
+   "records": [
+    "59416a450649d549"
+   ],
+   "ladder_target": null,
+   "line": 155,
+   "doc": "docs/rule30/RESULTS-followup/RESULTS-followup3-craquelure-charge.md",
+   "id": "g028"
+  },
+  {
+   "label": "Centre-column BM linear complexity at maximal ceiling on every prefix through 16384",
+   "space": "lone_seed",
+   "seed_note": "",
+   "region": {
+    "kind": "column",
+    "x0": 0,
+    "x1": 0,
+    "side": null,
+    "d": null,
+    "t0": 0,
+    "t1": 16384
+   },
+   "status": "computed",
+   "extent": "checked",
+   "quote": "sits at the maximal-complexity ceiling on every prefix through 16384, reproduced",
+   "records": [],
+   "ladder_target": null,
+   "line": 382,
+   "doc": "docs/rule30/REFERENCE/SEARCH-ARCH-AIR.md",
+   "id": "g029"
+  },
+  {
+   "label": "Centre bit at step t has ANF degree exactly 2t-1 in its 2t+1 row-0 cells, t<=10",
+   "space": "all_finite_seeds",
+   "seed_note": "arbitrary initial row inside the light cone",
+   "region": {
+    "kind": "column",
+    "x0": 0,
+    "x1": 0,
+    "side": null,
+    "d": null,
+    "t0": 1,
+    "t1": 10
+   },
+   "status": "computed",
+   "extent": "checked",
+   "quote": "function of its `2t+1` row-0 light-cone cells: ANF degree exactly `2t-1`, two",
+   "records": [],
+   "ladder_target": null,
+   "line": 47,
+   "doc": "docs/rule30/REFERENCE/SEARCH-ARCH-AIR.md",
+   "id": "g030"
+  },
+  {
+   "label": "Right diagonal x=t-20 periodic in time, period 256 (offsets 0..20 tabulated)",
+   "space": "lone_seed",
+   "seed_note": "",
+   "region": {
+    "kind": "diagonal",
+    "x0": null,
+    "x1": null,
+    "side": "right",
+    "d": 20,
+    "t0": 0,
+    "t1": null
+   },
+   "status": "proved",
+   "extent": "all_t",
+   "quote": "rule 30 diagonal periods j=0..20: [1, 2, 2, 4, 8, 8, 16, 32, 32, 64, 64, 64, 64, 64, 64, 128, 256, 256, 256, 256, 256]",
+   "line": 120,
+   "records": [
+    "0c546ee4186754be"
+   ],
+   "ladder_target": null,
+   "doc": "docs/rule30/RESULTS-followup/RESULTS-followup-fiber-rigidity.md",
+   "id": "g031"
+  },
+  {
+   "label": "Eventually-zero and eventually-one centre columns are excluded",
+   "space": "lone_seed",
+   "seed_note": "",
+   "region": {
+    "kind": "column",
+    "x0": 0,
+    "x1": 0,
+    "side": null,
+    "d": null,
+    "t0": 0,
+    "t1": null
+   },
+   "status": "proved",
+   "extent": "all_t",
+   "quote": "Zero and one center tails excluded (`U`)",
+   "line": 79,
+   "records": [],
+   "ladder_target": null,
+   "doc": "docs/rule30/REFERENCE/EXPERIMENT-ATLAS.md",
+   "id": "g032"
+  },
+  {
+   "label": "Column 0: tallest p-consistent patch is 21 rows (p=1) to T=10^6, ~log T growth",
+   "space": "lone_seed",
+   "seed_note": "",
+   "region": {
+    "kind": "column",
+    "x0": 0,
+    "x1": 0,
+    "side": null,
+    "d": null,
+    "t0": 0,
+    "t1": 1000000
+   },
+   "status": "computed",
+   "extent": "checked",
+   "quote": "| 1 | 12 | 15 | 20 | 20 | 21 | **1.38** |",
+   "line": 66,
+   "records": [
+    "r30-ps-column0-patch-height-log-growth"
+   ],
+   "ladder_target": null,
+   "doc": "docs/rule30/RESULTS-other/RESULTS-patch-scan.md",
+   "id": "g033"
+  },
+  {
+   "label": "Widest strip |x|<=w with a period-2-consistent patch has w=9 at T=10^6",
+   "space": "lone_seed",
+   "seed_note": "",
+   "region": {
+    "kind": "window",
+    "x0": -9,
+    "x1": 9,
+    "side": null,
+    "d": null,
+    "t0": 0,
+    "t1": 1000000
+   },
+   "status": "computed",
+   "extent": "checked",
+   "quote": "| reach | 6 | 7 | 7 | 8 | 9 |",
+   "line": 76,
+   "records": [
+    "r30-ps-width-reach-extrapolation"
+   ],
+   "ladder_target": null,
+   "doc": "docs/rule30/RESULTS-other/RESULTS-patch-scan.md",
+   "id": "g034"
+  },
+  {
+   "label": "Period-2 centre-column tail needs a transient beyond the 10^9-bit prize data check",
+   "space": "lone_seed",
+   "seed_note": "",
+   "region": {
+    "kind": "column",
+    "x0": 0,
+    "x1": 0,
+    "side": null,
+    "d": null,
+    "t0": 0,
+    "t1": 1000000000
+   },
+   "status": "computed",
+   "extent": "checked",
+   "quote": "witness needs a transient longer than the 10^9-bit prize data check",
+   "line": 165,
+   "records": [],
+   "ladder_target": null,
+   "doc": "experiments/rule30/r1-zero-set-attack/RESULTS-R7-WITNESS-EXTENSION.md",
+   "id": "g035"
+  },
+  {
+   "label": "No Rule 30 diagram meeting the wedge constraints has an eventually constant centre column",
+   "space": "lone_seed",
+   "seed_note": "",
+   "region": {
+    "kind": "column",
+    "x0": 0,
+    "x1": 0,
+    "side": null,
+    "d": null,
+    "t0": 0,
+    "t1": null
+   },
+   "status": "proved",
+   "extent": "all_t",
+   "quote": "diagram satisfying the wedge constraints has an eventually constant centre",
+   "line": 63,
+   "records": [
+    "1e94f4a19d667bd1"
+   ],
+   "ladder_target": null,
+   "doc": "docs/rule30/RESULTS-other/RESULTS-ladder-rung0.md",
+   "id": "g036"
+  },
+  {
+   "label": "Right half-plane x>=1 is a deterministic function of the centre column",
+   "space": "lone_seed",
+   "seed_note": "",
+   "region": {
+    "kind": "columns",
+    "x0": 1,
+    "x1": null,
+    "side": null,
+    "d": null,
+    "t0": 0,
+    "t1": null
+   },
+   "status": "proved",
+   "extent": "all_t",
+   "quote": "> **The entire right half-plane of the lone-seed diagram is a deterministic",
+   "line": 27,
+   "records": [
+    "5dbb95855f9a32a3"
+   ],
+   "ladder_target": null,
+   "doc": "docs/rule30/RESULTS-other/RESULTS-lock-driven-halfline.md",
+   "id": "g037"
+  },
+  {
+   "label": "Columns 0,1: (a_t,r_t)->r_(t+1) not a function; 49,797 collisions in 199,999 steps",
+   "space": "lone_seed",
+   "seed_note": "",
+   "region": {
+    "kind": "columns",
+    "x0": 0,
+    "x1": 1,
+    "side": null,
+    "d": null,
+    "t0": 0,
+    "t1": 200000
+   },
+   "status": "refuted",
+   "extent": "checked",
+   "quote": "has 49,797 collisions out of 199,999 transitions",
+   "line": 63,
+   "records": [
+    "aaa80ab7b2f6530d"
+   ],
+   "ladder_target": null,
+   "doc": "docs/rule30/RESULTS-followup/RESULTS-followup-skew-product-cocycle.md",
+   "id": "g038"
+  },
+  {
+   "label": "Column 1 has density of ones 0.5007 over the first 200,000 rows",
+   "space": "lone_seed",
+   "seed_note": "",
+   "region": {
+    "kind": "column",
+    "x0": 1,
+    "x1": 1,
+    "side": null,
+    "d": null,
+    "t0": 0,
+    "t1": 200000
+   },
+   "status": "computed",
+   "extent": "checked",
+   "quote": "0.5007; Rule 90, 0.000085.",
+   "line": 192,
+   "records": [],
+   "ladder_target": null,
+   "doc": "docs/rule30/RESULTS-followup/RESULTS-followup-skew-product-cocycle.md",
+   "id": "g039"
+  },
+  {
+   "label": "Column 1 is not a function of a length-k window of column 0 history for k<=20",
+   "space": "lone_seed",
+   "seed_note": "",
+   "region": {
+    "kind": "columns",
+    "x0": 0,
+    "x1": 1,
+    "side": null,
+    "d": null,
+    "t0": 0,
+    "t1": 200000
+   },
+   "status": "refuted",
+   "extent": "checked",
+   "quote": "for Rule 30, collisions persist through `k = 20`",
+   "line": 196,
+   "records": [],
+   "ladder_target": null,
+   "doc": "docs/rule30/RESULTS-followup/RESULTS-followup-skew-product-cocycle.md",
+   "id": "g040"
+  },
+  {
+   "label": "The 1-cells of the whole lone-seed diagram form one connected component at every time",
+   "space": "lone_seed",
+   "seed_note": "",
+   "region": {
+    "kind": "cone",
+    "x0": null,
+    "x1": null,
+    "side": null,
+    "d": null,
+    "t0": 0,
+    "t1": null
+   },
+   "status": "proved",
+   "extent": "all_t",
+   "quote": "edges, back to the single seed cell. Hence **the whole diagram's 1s form",
+   "line": 69,
+   "records": [
+    "40b53acad8ec3f7f"
+   ],
+   "ladder_target": null,
+   "doc": "docs/rule30/RESULTS-followup/RESULTS-followup3-ball-fission-topology.md",
+   "id": "g041"
+  },
+  {
+   "label": "Run tracking t<=300: 1937 fissions, 4984 merges, 0 annihilations",
+   "space": "lone_seed",
+   "seed_note": "",
+   "region": {
+    "kind": "cone",
+    "x0": null,
+    "x1": null,
+    "side": null,
+    "d": null,
+    "t0": 0,
+    "t1": 300
+   },
+   "status": "computed",
+   "extent": "checked",
+   "quote": "| Rule 30 | 1937 | 4984 | **0** | 0 |",
+   "line": 102,
+   "records": [
+    "dce811ccfe2f6bc7"
+   ],
+   "ladder_target": null,
+   "doc": "docs/rule30/RESULTS-followup/RESULTS-followup3-ball-fission-topology.md",
+   "id": "g042"
+  },
+  {
+   "label": "Centre column, 3,000,000 rows: all 2^k factors occur for k<=16, 94.2% at k=20",
+   "space": "lone_seed",
+   "seed_note": "",
+   "region": {
+    "kind": "column",
+    "x0": 0,
+    "x1": 0,
+    "side": null,
+    "d": null,
+    "t0": 0,
+    "t1": 3000000
+   },
+   "status": "computed",
+   "extent": "checked",
+   "quote": "Rule 30, same pipeline, `n` up to 3,000,000:",
+   "line": 123,
+   "records": [],
+   "ladder_target": null,
+   "doc": "docs/rule30/ARCHITECTURE/ARM9-factor-complexity.md",
+   "id": "g043"
+  },
+  {
+   "label": "Eventually-zero and eventually-one centre tails are excluded",
+   "space": "lone_seed",
+   "seed_note": "",
+   "region": {
+    "kind": "column",
+    "x0": 0,
+    "x1": 0,
+    "side": null,
+    "d": null,
+    "t0": 0,
+    "t1": null
+   },
+   "status": "proved",
+   "extent": "all_t",
+   "quote": "Eventually-zero and eventually-one center tails are excluded.",
+   "line": 21,
+   "records": [],
+   "ladder_target": null,
+   "doc": "docs/rule30/RESULTS-other/RESULTS-cross-route-synthesis-2026-09-02.md",
+   "id": "g044"
+  },
+  {
+   "label": "Row population tends to infinity for every nonempty finite initial row",
+   "space": "all_finite_seeds",
+   "seed_note": "",
+   "region": {
+    "kind": "rows",
+    "x0": null,
+    "x1": null,
+    "side": null,
+    "d": null,
+    "t0": 0,
+    "t1": null
+   },
+   "status": "proved",
+   "extent": "all_t",
+   "quote": "**Corollary (U).** For every nonempty finite initial Rule 30 row `D`,",
+   "line": 23,
+   "records": [
+    "d4eb3c50a1952a8a"
+   ],
+   "ladder_target": null,
+   "doc": "docs/rule30/RESULTS-r1/RESULTS-r1-doubling-latch-recurrence.md",
+   "id": "g045"
+  },
+  {
+   "label": "Every right-cone diagonal of every finite row is purely periodic, power-of-two period",
+   "space": "all_finite_seeds",
+   "seed_note": "",
+   "region": {
+    "kind": "cone",
+    "x0": null,
+    "x1": null,
+    "side": null,
+    "d": null,
+    "t0": 0,
+    "t1": null
+   },
+   "status": "proved",
+   "extent": "all_t",
+   "records": [
+    "acd26b6e17e5e750",
+    "147273845465ea08"
+   ],
+   "ladder_target": null,
+   "quote": "every right-cone diagonal\n   of every finite row is *purely* periodic in time with a power-of-two period.",
+   "line": 10,
+   "doc": "docs/rule30/RESULTS-other/RESULTS-diagonal-periodicity.md",
+   "id": "g046"
+  },
+  {
+   "label": "Exact periods of right diagonals d<=64 computed, lone seed; drawn at d=64 (period 2^27)",
+   "space": "lone_seed",
+   "seed_note": "",
+   "region": {
+    "kind": "diagonal",
+    "x0": null,
+    "x1": null,
+    "side": "right",
+    "d": 64,
+    "t0": 0,
+    "t1": 134217728
+   },
+   "status": "computed",
+   "extent": "checked",
+   "records": [],
+   "ladder_target": null,
+   "quote": "the exact periods for the lone seed through diagonal\n   64, reproducing the published sequence term for term.",
+   "line": 14,
+   "doc": "docs/rule30/RESULTS-other/RESULTS-diagonal-periodicity.md",
+   "id": "g047"
+  },
+  {
+   "label": "Centre cell at t sits inside first period of its diagonal, Q_t > t, 3<=t<=64 (lone seed)",
+   "space": "lone_seed",
+   "seed_note": "",
+   "region": {
+    "kind": "column",
+    "x0": 0,
+    "x1": 0,
+    "side": null,
+    "d": null,
+    "t0": 3,
+    "t1": 64
+   },
+   "status": "computed",
+   "extent": "checked",
+   "records": [
+    "9f39a8e04423632f"
+   ],
+   "ladder_target": null,
+   "quote": "* **Computed:** `Q_j > j` for `3 <= j <= 64`, exactly, by the engine.",
+   "line": 196,
+   "doc": "docs/rule30/RESULTS-other/RESULTS-diagonal-periodicity.md",
+   "id": "g048"
+  },
+  {
+   "label": "Q_j>j extended to 3<=j<2^27 for centre reads, conditional on Q_j nondecreasing (unproved)",
+   "space": "lone_seed",
+   "seed_note": "",
+   "region": {
+    "kind": "column",
+    "x0": 0,
+    "x1": 0,
+    "side": null,
+    "d": null,
+    "t0": 3,
+    "t1": 134217727
+   },
+   "status": "conjectured",
+   "extent": "all_t",
+   "records": [
+    "2dc5e28f4411f6ae",
+    "1dba0741ff55422b"
+   ],
+   "ladder_target": null,
+   "quote": "* **Conditional on `Q_j` being nondecreasing:** `Q_64 = 2^27` would give\n  `Q_j >= 2^27 > j` for every `j` in `[64, 2^27)` with no further computation,\n  extending the claim to all `3 <= j < 134217728`.",
+   "line": 199,
+   "doc": "docs/rule30/RESULTS-other/RESULTS-diagonal-periodicity.md",
+   "id": "g049"
+  },
+  {
+   "label": "Centre c_t = partial parity of two diagonal sequences, verified against simulation t<=200",
+   "space": "lone_seed",
+   "seed_note": "",
+   "region": {
+    "kind": "column",
+    "x0": 0,
+    "x1": 0,
+    "side": null,
+    "d": null,
+    "t0": 1,
+    "t1": 200
+   },
+   "status": "computed",
+   "extent": "checked",
+   "records": [],
+   "ladder_target": null,
+   "quote": "Verified against the naive evaluator for `t <= 200`",
+   "line": 235,
+   "doc": "docs/rule30/RESULTS-other/RESULTS-diagonal-periodicity.md",
+   "id": "g050"
+  },
+  {
+   "label": "Literal Pascal-kernel Duhamel identity for centre column fails at 96 of 221 rows, t=0..220",
+   "space": "lone_seed",
+   "seed_note": "",
+   "region": {
+    "kind": "column",
+    "x0": 0,
+    "x1": 0,
+    "side": null,
+    "d": null,
+    "t0": 0,
+    "t1": 220
+   },
+   "status": "refuted",
+   "extent": "checked",
+   "records": [
+    "5b2e2dd0cf18f00a"
+   ],
+   "ladder_target": null,
+   "quote": "Result: **96 mismatches out of 221 checked t-values (t=0..220)**.",
+   "line": 22,
+   "doc": "docs/rule30/RESULTS-followup/RESULTS-followup-bilinear-rank.md",
+   "id": "g051"
+  },
+  {
+   "label": "Corrected Rule 150 Duhamel identity for centre column: 0 mismatches for t=1..220",
+   "space": "lone_seed",
+   "seed_note": "",
+   "region": {
+    "kind": "column",
+    "x0": 0,
+    "x1": 0,
+    "side": null,
+    "d": null,
+    "t0": 1,
+    "t1": 220
+   },
+   "status": "computed",
+   "extent": "checked",
+   "records": [
+    "497877870cf1b045"
+   ],
+   "ladder_target": null,
+   "quote": "Result: **0 mismatches out of 220 (T=220)**. **VERDICT: the corrected identity holds exactly** for every t=1..220 tested.",
+   "line": 28,
+   "doc": "docs/rule30/RESULTS-followup/RESULTS-followup-bilinear-rank.md",
+   "id": "g052"
+  },
+  {
+   "label": "Count of left initial bits reproducing centre prefix a_0..a_{t-1} is exactly 2, all t",
+   "space": "lone_seed",
+   "seed_note": "",
+   "region": {
+    "kind": "column",
+    "x0": 0,
+    "x1": 0,
+    "side": null,
+    "d": null,
+    "t0": 0,
+    "t1": null
+   },
+   "status": "proved",
+   "extent": "all_t",
+   "records": [
+    "e963ca25c1053ec4"
+   ],
+   "ladder_target": null,
+   "quote": "P(t) = 2   for every t >= 1, for every left-permutive rule.",
+   "line": 101,
+   "doc": "docs/rule30/RESULTS-followup/RESULTS-followup3-weaver-preimage-count.md",
+   "id": "g053"
+  },
+  {
+   "label": "Centre column rows n<16 need 5 gates: no chain of <=4 computes c(n) (exact SAT)",
+   "space": "lone_seed",
+   "seed_note": "",
+   "region": {
+    "kind": "column",
+    "x0": 0,
+    "x1": 0,
+    "side": null,
+    "d": null,
+    "t0": 0,
+    "t1": 15
+   },
+   "status": "computed",
+   "extent": "checked",
+   "records": [],
+   "ladder_target": null,
+   "quote": "No Boolean chain of 4 or fewer two-input gates\ncomputes `c(n)` for all `n < 16`.",
+   "line": 158,
+   "doc": "docs/rule30/RESULTS-other/RESULTS-bounded-circuit-synthesis.md",
+   "id": "g054"
+  },
+  {
+   "label": "Centre column rows n<32 need at least 7 gates (conditional on a symmetry break), exact SAT",
+   "space": "lone_seed",
+   "seed_note": "",
+   "region": {
+    "kind": "column",
+    "x0": 0,
+    "x1": 0,
+    "side": null,
+    "d": null,
+    "t0": 0,
+    "t1": 31
+   },
+   "status": "computed",
+   "extent": "checked",
+   "records": [],
+   "ladder_target": null,
+   "quote": "No Boolean chain of six or fewer\ntwo-input gates computes `c(n)` for all `n < 32`.",
+   "line": 206,
+   "doc": "docs/rule30/RESULTS-other/RESULTS-bounded-circuit-synthesis.md",
+   "id": "g055"
+  },
+  {
+   "label": "Centre plus another eventually periodic column forces column 1 zero-set sample periodic",
+   "space": "seed_family",
+   "seed_note": "arbitrary full Rule 30 diagrams, not only finite seeds",
+   "region": {
+    "kind": "column",
+    "x0": 1,
+    "x1": 1,
+    "side": null,
+    "d": null,
+    "t0": 0,
+    "t1": null
+   },
+   "status": "proved",
+   "extent": "all_t",
+   "records": [
+    "e9cfd13ab67ddbf3"
+   ],
+   "ladder_target": "r1_zero_set",
+   "quote": "**Proposition.** If a Rule 30 diagram has eventually periodic centre and\nsome other eventually periodic column, its zero-set neighbour is eventually\nperiodic.",
+   "line": 121,
+   "doc": "docs/rule30/RESULTS-r1/RESULTS-r1-isolated-column.md",
+   "id": "g056"
+  },
+  {
+   "label": "Right diagonals reach maximal GF(2) linear complexity by depth 29 (4096 rows, lone seed)",
+   "space": "lone_seed",
+   "seed_note": "",
+   "region": {
+    "kind": "diagonal",
+    "x0": null,
+    "x1": null,
+    "side": "right",
+    "d": 29,
+    "t0": 0,
+    "t1": 4096
+   },
+   "status": "computed",
+   "extent": "checked",
+   "records": [
+    "d0795b0cac753081"
+   ],
+   "ladder_target": null,
+   "quote": "The right boundary saturates to maximal linear complexity by depth 29.",
+   "line": 93,
+   "doc": "docs/rule30/ARCHITECTURE/ARM4-frequency-domain.md",
+   "id": "g057"
+  },
+  {
+   "label": "Left diagonal at depth 31 has linear complexity 39, about d (4096 rows, lone seed)",
+   "space": "lone_seed",
+   "seed_note": "",
+   "region": {
+    "kind": "diagonal",
+    "x0": null,
+    "x1": null,
+    "side": "left",
+    "d": 31,
+    "t0": 0,
+    "t1": 4096
+   },
+   "status": "computed",
+   "extent": "checked",
+   "records": [
+    "faa2223443e47abe"
+   ],
+   "ladder_target": null,
+   "quote": "| 31 | 39 | 0.0190 | 2049 | **1.0005** |",
+   "line": 91,
+   "doc": "docs/rule30/ARCHITECTURE/ARM4-frequency-domain.md",
+   "id": "g058"
+  },
+  {
+   "label": "Centre column has maximal Berlekamp-Massey linear complexity at every prefix through 16384",
+   "space": "lone_seed",
+   "seed_note": "",
+   "region": {
+    "kind": "column",
+    "x0": 0,
+    "x1": 0,
+    "side": null,
+    "d": null,
+    "t0": 0,
+    "t1": 16384
+   },
+   "status": "computed",
+   "extent": "checked",
+   "records": [
+    "ea4c789fd2294772"
+   ],
+   "ladder_target": null,
+   "quote": "Exactly the maximal-complexity profile of a random sequence, at every prefix\nthrough 16384.",
+   "line": 119,
+   "doc": "docs/rule30/ARCHITECTURE/ARM4-frequency-domain.md",
+   "id": "g059"
+  },
+  {
+   "label": "Centre bit at row t has ANF degree exactly 2t-1 over its light-cone row-0 cells, t<=10",
+   "space": "all_finite_seeds",
+   "seed_note": "",
+   "region": {
+    "kind": "column",
+    "x0": 0,
+    "x1": 0,
+    "side": null,
+    "d": null,
+    "t0": 1,
+    "t1": 10
+   },
+   "status": "computed",
+   "extent": "checked",
+   "records": [
+    "cd701a66a1d3ad62"
+   ],
+   "ladder_target": null,
+   "quote": "Degree is exactly `2t-1`, two below the ceiling, at every `t` measured.",
+   "line": 143,
+   "doc": "docs/rule30/ARCHITECTURE/ARM4-frequency-domain.md",
+   "id": "g060"
+  },
+  {
+   "label": "One-step centre identity using columns -1 and 1 holds for all 1999 checked steps",
+   "space": "lone_seed",
+   "seed_note": "",
+   "region": {
+    "kind": "columns",
+    "x0": -1,
+    "x1": 1,
+    "side": null,
+    "d": null,
+    "t0": 0,
+    "t1": 1999
+   },
+   "status": "computed",
+   "extent": "checked",
+   "records": [
+    "e5c3a4eba6a2355d"
+   ],
+   "ladder_target": null,
+   "quote": "- Grok's corrected identity: **holds exactly for all 1999 checked steps**,\n  zero failures.",
+   "line": 40,
+   "doc": "docs/rule30/RESULTS-followup/RESULTS-followup-verify-p3-conservation-kills.md",
+   "id": "g061"
+  },
+  {
+   "label": "external-model's centre-difference identity (uses u_{t,2}) fails from t=3, ~50% of 1999 steps",
+   "space": "lone_seed",
+   "seed_note": "",
+   "region": {
+    "kind": "columns",
+    "x0": 0,
+    "x1": 2,
+    "side": null,
+    "d": null,
+    "t0": 0,
+    "t1": 1999
+   },
+   "status": "refuted",
+   "extent": "checked",
+   "records": [
+    "34442ae79680a2ae"
+   ],
+   "ladder_target": null,
+   "quote": "- external-model's identity: **fails**, first failure at `t=3`, failure rate\n  993/1999 = 49.7%",
+   "line": 38,
+   "doc": "docs/rule30/RESULTS-followup/RESULTS-followup-verify-p3-conservation-kills.md",
+   "id": "g062"
+  },
+  {
+   "label": "Rule 150 plus bilinear defect decomposition of centre a_n matches simulation, n=1..400",
+   "space": "lone_seed",
+   "seed_note": "",
+   "region": {
+    "kind": "column",
+    "x0": 0,
+    "x1": 0,
+    "side": null,
+    "d": null,
+    "t0": 1,
+    "t1": 400
+   },
+   "status": "computed",
+   "extent": "checked",
+   "records": [
+    "db19c035cfaa93ad"
+   ],
+   "ladder_target": null,
+   "quote": "`verify_defect_decomposition.py` verified this decomposition reproduces\ndirect Rule 30 simulation EXACTLY for all `n = 1..400` (zero mismatches),",
+   "line": 121,
+   "doc": "docs/rule30/RESULTS-followup/RESULTS-followup-verify-p3-conservation-kills.md",
+   "id": "g063"
+  },
+  {
+   "label": "Pairwise-defect cell count |I_n| over rows s<n, n<=2000: superlinear, slope ~1.66",
+   "space": "lone_seed",
+   "seed_note": "",
+   "region": {
+    "kind": "cone",
+    "x0": null,
+    "x1": null,
+    "side": null,
+    "d": null,
+    "t0": 0,
+    "t1": 2000
+   },
+   "status": "computed",
+   "extent": "checked",
+   "records": [
+    "dd9e1e9a8da91c10"
+   ],
+   "ladder_target": null,
+   "quote": "from a real Rule 30 simulation, for\n`n` up to 2000:",
+   "line": 182,
+   "doc": "docs/rule30/RESULTS-followup/RESULTS-followup-verify-p3-conservation-kills.md",
+   "id": "g064"
+  },
+  {
+   "label": "Lone seed left edge x=-t is 1, all cells left of it 0 (EDGE law, via Lemma 6)",
+   "space": "lone_seed",
+   "seed_note": "",
+   "region": {
+    "kind": "diagonal",
+    "x0": null,
+    "x1": null,
+    "side": "left",
+    "d": 0,
+    "t0": 0,
+    "t1": null
+   },
+   "status": "proved",
+   "extent": "all_t",
+   "quote": "m_t = a - (t - t_0),   s(t, m_t) = 1,   s(t, x) = 0 for all x < m_t.",
+   "line": 130,
+   "records": [],
+   "ladder_target": null,
+   "doc": "experiments/rule30/p1-period2-invariant/uc/r1-r1zero-prove-driven-lhp-column-minus-one-aperiodic-structural/PROOF.md",
+   "id": "g065"
+  },
+  {
+   "label": "Lone seed: no two columns x<=0 both eventually periodic (Thm 2, via Lemma 6)",
+   "space": "lone_seed",
+   "seed_note": "",
+   "region": {
+    "kind": "columns",
+    "x0": null,
+    "x1": 0,
+    "side": null,
+    "d": null,
+    "t0": 0,
+    "t1": null
+   },
+   "status": "proved",
+   "extent": "all_t",
+   "quote": "there are no `x_1 < x_2 <= 0` such that columns `x_1` and `x_2` are both eventually periodic.",
+   "line": 222,
+   "records": [
+    "c6667219e870b37c"
+   ],
+   "ladder_target": null,
+   "doc": "experiments/rule30/p1-period2-invariant/uc/r1-r1zero-prove-driven-lhp-column-minus-one-aperiodic-structural/PROOF.md",
+   "id": "g066"
+  },
+  {
+   "label": "Driven LHP with eventually periodic centre column: no column x<=-1 eventually periodic",
+   "space": "seed_family",
+   "seed_note": "hypothetical driven LHP_y(c), boundary column x=0 eventually periodic",
+   "region": {
+    "kind": "columns",
+    "x0": null,
+    "x1": -1,
+    "side": null,
+    "d": null,
+    "t0": 0,
+    "t1": null
+   },
+   "status": "proved",
+   "extent": "all_t",
+   "quote": "In particular, if `c` is eventually periodic, no column `x <= -1` of `LHP_y(c)` is eventually",
+   "line": 223,
+   "records": [
+    "c6667219e870b37c"
+   ],
+   "ladder_target": null,
+   "doc": "experiments/rule30/p1-period2-invariant/uc/r1-r1zero-prove-driven-lhp-column-minus-one-aperiodic-structural/PROOF.md",
+   "id": "g067"
+  },
+  {
+   "label": "Lemma 6: lone-seed halves equal driven half-planes, gated cell-for-cell to T=4096",
+   "space": "lone_seed",
+   "seed_note": "",
+   "region": {
+    "kind": "cone",
+    "x0": null,
+    "x1": null,
+    "side": null,
+    "d": null,
+    "t0": 0,
+    "t1": 4096
+   },
+   "status": "computed",
+   "extent": "checked",
+   "quote": "`G4b` (`8394753` cells, `0` mismatches), `T = 4096`.",
+   "line": 271,
+   "records": [],
+   "ladder_target": null,
+   "doc": "experiments/rule30/p1-period2-invariant/uc/r1-r1zero-prove-driven-lhp-column-minus-one-aperiodic-structural/PROOF.md",
+   "id": "g068"
+  },
+  {
+   "label": "PIN and COUPLING relations at centre column checked on true diagram to T=4096",
+   "space": "lone_seed",
+   "seed_note": "",
+   "region": {
+    "kind": "columns",
+    "x0": -1,
+    "x1": 1,
+    "side": null,
+    "d": null,
+    "t0": 0,
+    "t1": 4096
+   },
+   "status": "computed",
+   "extent": "checked",
+   "quote": "Finite gate: `G4c`, `2028` one-times and `2068` zero-times to `T = 4096`, `0`",
+   "line": 281,
+   "records": [],
+   "ladder_target": null,
+   "doc": "experiments/rule30/p1-period2-invariant/uc/r1-r1zero-prove-driven-lhp-column-minus-one-aperiodic-structural/PROOF.md",
+   "id": "g069"
+  },
+  {
+   "label": "Lone seed left edge x=-t is 1, all cells left of it 0 (Lemma A moving edge, a=0)",
+   "space": "lone_seed",
+   "seed_note": "",
+   "region": {
+    "kind": "diagonal",
+    "x0": null,
+    "x1": null,
+    "side": "left",
+    "d": 0,
+    "t0": 0,
+    "t1": null
+   },
+   "status": "proved",
+   "extent": "all_t",
+   "quote": "s(t, e(t)) = 1   and   s(t, x) = 0 for all x < e(t).",
+   "line": 120,
+   "records": [
+    "r30-gap-local-identities-i1-i3"
+   ],
+   "ladder_target": null,
+   "doc": "experiments/rule30/p1-period2-invariant/uc/r1-r1zero-prove-driven-lhp-column-minus-one-aperiodic-direct/PROOF.md",
+   "id": "g070"
+  },
+  {
+   "label": "Driven LHP, eventually periodic centre column: column -1 not eventually periodic",
+   "space": "seed_family",
+   "seed_note": "hypothetical driven LHP_y(c), boundary column x=0 eventually periodic",
+   "region": {
+    "kind": "column",
+    "x0": -1,
+    "x1": -1,
+    "side": null,
+    "d": null,
+    "t0": 0,
+    "t1": null
+   },
+   "status": "proved",
+   "extent": "all_t",
+   "quote": "Then `l_t := s(t,-1)` is not eventually periodic.",
+   "line": 29,
+   "records": [
+    "c4526cb8dfb7eb13"
+   ],
+   "ladder_target": null,
+   "doc": "experiments/rule30/p1-period2-invariant/uc/r1-r1zero-prove-driven-lhp-column-minus-one-aperiodic-direct/PROOF.md",
+   "id": "g071"
+  },
+  {
+   "label": "Lone-seed left half-plane x<=0 equals driven LHP_0(c*), checked cell-for-cell to T=3000",
+   "space": "lone_seed",
+   "seed_note": "",
+   "region": {
+    "kind": "window",
+    "x0": null,
+    "x1": 0,
+    "side": null,
+    "d": null,
+    "t0": 0,
+    "t1": 3000
+   },
+   "status": "computed",
+   "extent": "checked",
+   "quote": "`c*_0 = 1`.  CHECK6 gates this identification cell-for-cell to `T = 3000`",
+   "line": 207,
+   "records": [],
+   "ladder_target": null,
+   "doc": "experiments/rule30/p1-period2-invariant/uc/r1-r1zero-prove-driven-lhp-column-minus-one-aperiodic-direct/PROOF.md",
+   "id": "g072"
+  },
+  {
+   "label": "Driven LHP, y=0, c=1 0^omega: column -1 has no period q<=64 to T=4096",
+   "space": "seed_family",
+   "seed_note": "driven LHP, y=0 on x<=-1, drive c=1 0^omega",
+   "region": {
+    "kind": "column",
+    "x0": -1,
+    "x1": -1,
+    "side": null,
+    "d": null,
+    "t0": 0,
+    "t1": 4096
+   },
+   "status": "computed",
+   "extent": "checked",
+   "quote": "`c = 1 0^omega`: the edge holds and `l` has no period `q <= 64` to `T = 4096`).",
+   "line": 40,
+   "records": [],
+   "ladder_target": null,
+   "doc": "experiments/rule30/p1-period2-invariant/uc/r1-r1zero-prove-driven-lhp-column-minus-one-aperiodic-direct/PROOF.md",
+   "id": "g073"
+  },
+  {
+   "label": "Lone-seed centre column: N_1(T) and N_0(T) grow at least logarithmically, all T>=1",
+   "space": "lone_seed",
+   "seed_note": "",
+   "region": {
+    "kind": "column",
+    "x0": 0,
+    "x1": 0,
+    "side": null,
+    "d": null,
+    "t0": 0,
+    "t1": null
+   },
+   "status": "proved",
+   "extent": "all_t",
+   "quote": "For the single-seed center column a(t) = s(t,0) (OEIS A051023), for all T >= 1:",
+   "line": 16,
+   "records": [
+    "r30-pss-theorem-a-counting-rate"
+   ],
+   "ladder_target": null,
+   "doc": "docs/rule30/early-reports/RESULTS-p2-single-seed.md",
+   "id": "g074"
+  },
+  {
+   "label": "Counting bounds and run-length bounds re-checked for every T < 2^16 (centre column)",
+   "space": "lone_seed",
+   "seed_note": "",
+   "region": {
+    "kind": "column",
+    "x0": 0,
+    "x1": 0,
+    "side": null,
+    "d": null,
+    "t0": 0,
+    "t1": 65535
+   },
+   "status": "computed",
+   "extent": "checked",
+   "quote": "VERIFIED HERE independently: no violation of either inequality for any T < 2^16, and no",
+   "line": 27,
+   "records": [
+    "r30-pss-theorem-a-counting-rate"
+   ],
+   "ladder_target": null,
+   "doc": "docs/rule30/early-reports/RESULTS-p2-single-seed.md",
+   "id": "g075"
+  },
+  {
+   "label": "Centre column longest runs over 2^20 steps: 0-run 19, 1-run 22",
+   "space": "lone_seed",
+   "seed_note": "",
+   "region": {
+    "kind": "column",
+    "x0": 0,
+    "x1": 0,
+    "side": null,
+    "d": null,
+    "t0": 0,
+    "t1": 1048576
+   },
+   "status": "computed",
+   "extent": "checked",
+   "quote": "extremes over 2^20 steps: longest 0-run 19, longest 1-run 22",
+   "line": 29,
+   "records": [
+    "r30-pss-observed-run-extremes"
+   ],
+   "ladder_target": null,
+   "doc": "docs/rule30/early-reports/RESULTS-p2-single-seed.md",
+   "id": "g076"
+  },
+  {
+   "label": "All finite seeds: right diagonals D_k, k=1..4, density exactly 1/2 (drawn at d=4)",
+   "space": "all_finite_seeds",
+   "seed_note": "",
+   "region": {
+    "kind": "diagonal",
+    "x0": null,
+    "x1": null,
+    "side": "right",
+    "d": 4,
+    "t0": 0,
+    "t1": null
+   },
+   "status": "proved",
+   "extent": "all_t",
+   "quote": "Statement: for EVERY finite configuration, D_k has period dividing 8 and density exactly 1/2",
+   "line": 52,
+   "records": [
+    "r30-pss-depth4-diagonal-pinning"
+   ],
+   "ladder_target": null,
+   "doc": "docs/rule30/early-reports/RESULTS-p2-single-seed.md",
+   "id": "g077"
+  },
+  {
+   "label": "Lone seed right diagonal d=5 (D_5) has density 3/8, not 1/2",
+   "space": "lone_seed",
+   "seed_note": "",
+   "region": {
+    "kind": "diagonal",
+    "x0": null,
+    "x1": null,
+    "side": "right",
+    "d": 5,
+    "t0": 0,
+    "t1": null
+   },
+   "status": "proved",
+   "extent": "all_t",
+   "quote": "single-seed D_5 = 3/8 exactly as claimed",
+   "line": 67,
+   "records": [
+    "r30-pss-depth4-diagonal-pinning"
+   ],
+   "ladder_target": null,
+   "doc": "docs/rule30/early-reports/RESULTS-p2-single-seed.md",
+   "id": "g078"
+  },
+  {
+   "label": "Longest alternating block per row measured at t=50..4000 (6,8,11,15,13,13,13)",
+   "space": "lone_seed",
+   "seed_note": "",
+   "region": {
+    "kind": "rows",
+    "x0": null,
+    "x1": null,
+    "side": null,
+    "d": null,
+    "t0": 50,
+    "t1": 4000
+   },
+   "status": "computed",
+   "extent": "checked",
+   "quote": "alternating substring per row): 6, 8, 11, 15, 13, 13, 13 at t = 50, 100, 250, 500, 1000, 2000,",
+   "line": 102,
+   "records": [
+    "r30-pss-alternating-block-growth"
+   ],
+   "ladder_target": null,
+   "doc": "docs/rule30/early-reports/RESULTS-p2-single-seed.md",
+   "id": "g079"
+  },
+  {
+   "label": "Arbitrarily long alternating blocks occur in the diagram: unresolved",
+   "space": "lone_seed",
+   "seed_note": "",
+   "region": {
+    "kind": "rows",
+    "x0": null,
+    "x1": null,
+    "side": null,
+    "d": null,
+    "t0": 0,
+    "t1": null
+   },
+   "status": "open",
+   "extent": "all_t",
+   "quote": "arbitrarily long alternating blocks occur in the diagram. Measured here (single seed, longest",
+   "line": 101,
+   "records": [
+    "r30-pss-alternating-block-growth"
+   ],
+   "ladder_target": null,
+   "doc": "docs/rule30/early-reports/RESULTS-p2-single-seed.md",
+   "id": "g080"
+  },
+  {
+   "label": "Superposition identity for centre cell s_n(0) checked for all n<=512 (banded to 10,000)",
+   "space": "lone_seed",
+   "seed_note": "",
+   "region": {
+    "kind": "column",
+    "x0": 0,
+    "x1": 0,
+    "side": null,
+    "d": null,
+    "t0": 1,
+    "t1": 512
+   },
+   "status": "computed",
+   "extent": "checked",
+   "quote": "for all `n <= 512` and on 37 banded targets to n = 10,000. Both are reusable.",
+   "line": 333,
+   "records": [
+    "5a467325a6241096"
+   ],
+   "ladder_target": null,
+   "doc": "docs/rule30/ARCHITECTURE/ARM5-superposition.md",
+   "id": "g081"
+  },
+  {
+   "label": "Error events E=s(x)&s(x+1): 25,010,461 in 10^8 light-cone cells, density 0.2501",
+   "space": "lone_seed",
+   "seed_note": "",
+   "region": {
+    "kind": "cone",
+    "x0": null,
+    "x1": null,
+    "side": null,
+    "d": null,
+    "t0": 0,
+    "t1": 10000
+   },
+   "status": "computed",
+   "extent": "checked",
+   "quote": "25,010,461 error events over 100,000,000 light-cone cells.",
+   "line": 102,
+   "records": [],
+   "ladder_target": null,
+   "doc": "docs/rule30/ARCHITECTURE/ARM5-superposition.md",
+   "id": "g082"
+  },
+  {
+   "label": "Error density on left edge diagonal d=0 is 0.9999 (n=10,000)",
+   "space": "lone_seed",
+   "seed_note": "",
+   "region": {
+    "kind": "diagonal",
+    "x0": null,
+    "x1": null,
+    "side": "left",
+    "d": 0,
+    "t0": 0,
+    "t1": 10000
+   },
+   "status": "computed",
+   "extent": "checked",
+   "quote": "| 0 | 0.9999 | 0.0000 | 0.1267 |",
+   "line": 113,
+   "records": [],
+   "ladder_target": null,
+   "doc": "docs/rule30/ARCHITECTURE/ARM5-superposition.md",
+   "id": "g083"
+  },
+  {
+   "label": "Left diagonal d=400 (A_400) eventually periodic, period 16, preperiod 498, t<32768",
+   "space": "lone_seed",
+   "seed_note": "",
+   "region": {
+    "kind": "diagonal",
+    "x0": null,
+    "x1": null,
+    "side": "left",
+    "d": 400,
+    "t0": 0,
+    "t1": 32767
+   },
+   "status": "computed",
+   "extent": "checked",
+   "quote": "`1, 2, 4, 8, 16` occur, `8` dominates, and `A_400` is `(16, 498)`. Preperiods",
+   "line": 23,
+   "records": [
+    "2e38255c17a903d8"
+   ],
+   "ladder_target": null,
+   "doc": "experiments/rule30/p1-period2-invariant/RESULTS-A12-COMOVING-COLUMNS-AUDIT.md",
+   "id": "g084"
+  },
+  {
+   "label": "Right diagonal d=33 (D_-33) has exact period 4096, preperiod 0, t<32768",
+   "space": "lone_seed",
+   "seed_note": "",
+   "region": {
+    "kind": "diagonal",
+    "x0": null,
+    "x1": null,
+    "side": "right",
+    "d": 33,
+    "t0": 0,
+    "t1": 32767
+   },
+   "status": "computed",
+   "extent": "checked",
+   "quote": "**`D_-33` reports exactly `4096`, with preperiod `0` \u2014 it sits precisely at the",
+   "line": 53,
+   "records": [
+    "38e05e24c58f0ba9"
+   ],
+   "ladder_target": null,
+   "doc": "experiments/rule30/p1-period2-invariant/RESULTS-A12-COMOVING-COLUMNS-AUDIT.md",
+   "id": "g085"
+  },
+  {
+   "label": "Centre band |x|<=15: patch-occurrence rates measured to T=2^24, no decline",
+   "space": "lone_seed",
+   "seed_note": "",
+   "region": {
+    "kind": "columns",
+    "x0": -15,
+    "x1": 15,
+    "side": null,
+    "d": null,
+    "t0": 0,
+    "t1": 16777216
+   },
+   "status": "computed",
+   "extent": "checked",
+   "quote": "Same object as a3/a22 \u2014 the centre band `x in [-W, W]` of the lone-seed Rule 30",
+   "line": 159,
+   "records": [
+    "206edc832ef9d982"
+   ],
+   "ladder_target": null,
+   "doc": "docs/rule30/RESULTS-other/RESULTS-checkerboard-growth-extended.md",
+   "id": "g086"
+  },
+  {
+   "label": "Band rows |x|<=15 bit-exact against independent numpy run to T=8,000,000",
+   "space": "lone_seed",
+   "seed_note": "",
+   "region": {
+    "kind": "columns",
+    "x0": -15,
+    "x1": 15,
+    "side": null,
+    "d": null,
+    "t0": 0,
+    "t1": 8000000
+   },
+   "status": "computed",
+   "extent": "checked",
+   "quote": "**bit-exact against the C kernel's `2^23` checkpoint over all 8,000,000 rows**",
+   "line": 84,
+   "records": [],
+   "ladder_target": null,
+   "doc": "docs/rule30/RESULTS-other/RESULTS-checkerboard-growth-extended.md",
+   "id": "g087"
+  },
+  {
+   "label": "T_w chained reconstruction of columns -1..-5 matches diagram, T=60",
+   "space": "lone_seed",
+   "seed_note": "",
+   "region": {
+    "kind": "columns",
+    "x0": -5,
+    "x1": -1,
+    "side": null,
+    "d": null,
+    "t0": 0,
+    "t1": 60
+   },
+   "status": "computed",
+   "extent": "checked",
+   "quote": "rule=30 depth=1..5, T=60: 0 mismatches (59..285 cell checks per depth)",
+   "line": 72,
+   "records": [
+    "3f73289230f27e46"
+   ],
+   "ladder_target": null,
+   "doc": "docs/rule30/RESULTS-followup/RESULTS-followup-entropy-gardenofeden.md",
+   "id": "g088"
+  },
+  {
+   "label": "Cone: c=1 implies d=NOT a verified cell by cell to T=2000",
+   "space": "lone_seed",
+   "seed_note": "",
+   "region": {
+    "kind": "cone",
+    "x0": null,
+    "x1": null,
+    "side": null,
+    "d": null,
+    "t0": 0,
+    "t1": 2000
+   },
+   "status": "computed",
+   "extent": "checked",
+   "quote": "The first line is verified cell by cell over the whole interior cone to",
+   "line": 56,
+   "records": [
+    "9843fa6e1db62175"
+   ],
+   "ladder_target": null,
+   "doc": "docs/rule30/RESULTS-other/RESULTS-spacetime-tiling.md",
+   "id": "g089"
+  },
+  {
+   "label": "Cone: coupling density measured to T=4000; no limit proved",
+   "space": "lone_seed",
+   "seed_note": "",
+   "region": {
+    "kind": "cone",
+    "x0": null,
+    "x1": null,
+    "side": null,
+    "d": null,
+    "t0": 0,
+    "t1": 4000
+   },
+   "status": "computed",
+   "extent": "checked",
+   "quote": "* The coupling density is measured on the lone seed to `T = 4000`; no limit is",
+   "line": 176,
+   "records": [],
+   "ladder_target": null,
+   "doc": "docs/rule30/RESULTS-other/RESULTS-spacetime-tiling.md",
+   "id": "g090"
+  },
+  {
+   "label": "Centre column: no period up to cap 4000 over T=20000, density 0.5060",
+   "space": "lone_seed",
+   "seed_note": "",
+   "region": {
+    "kind": "column",
+    "x0": 0,
+    "x1": 0,
+    "side": null,
+    "d": null,
+    "t0": 0,
+    "t1": 20000
+   },
+   "status": "computed",
+   "extent": "checked",
+   "quote": "| plain rule 30 / plain mirror | none / none | 0.5060 |",
+   "line": 129,
+   "records": [],
+   "ladder_target": null,
+   "doc": "docs/rule30/RESULTS-other/RESULTS-spacetime-tiling.md",
+   "id": "g091"
+  },
+  {
+   "label": "Identity I has 0 violations on columns -1..1, T=4096",
+   "space": "lone_seed",
+   "seed_note": "",
+   "region": {
+    "kind": "columns",
+    "x0": -1,
+    "x1": 1,
+    "side": null,
+    "d": null,
+    "t0": 0,
+    "t1": 4096
+   },
+   "status": "computed",
+   "extent": "checked",
+   "quote": "| control A: identity I on the true lone-seed diagram | **0 violations / 4096** |",
+   "line": 71,
+   "records": [
+    "3a85ee4946ae112a"
+   ],
+   "ladder_target": null,
+   "doc": "experiments/rule30/p1-period2-invariant/uc/r1-r1zero/RESULTS-IDENTITY-AUDIT.md",
+   "id": "g092"
+  },
+  {
+   "label": "Driven RHP model reproduces true column x=1, 0 mismatches, T=4096",
+   "space": "lone_seed",
+   "seed_note": "",
+   "region": {
+    "kind": "column",
+    "x0": 1,
+    "x1": 1,
+    "side": null,
+    "d": null,
+    "t0": 0,
+    "t1": 4096
+   },
+   "status": "computed",
+   "extent": "checked",
+   "quote": "| `driven_rhp(true c)` against the true diagram's `r` | **0 / 4097** |",
+   "line": 42,
+   "records": [],
+   "ladder_target": null,
+   "doc": "experiments/rule30/p1-period2-invariant/uc/r1-r1zero/RESULTS-IDENTITY-AUDIT.md",
+   "id": "g093"
+  },
+  {
+   "label": "Driven LHP model reproduces true column x=-1, 0 mismatches, T=4096",
+   "space": "lone_seed",
+   "seed_note": "",
+   "region": {
+    "kind": "column",
+    "x0": -1,
+    "x1": -1,
+    "side": null,
+    "d": null,
+    "t0": 0,
+    "t1": 4096
+   },
+   "status": "computed",
+   "extent": "checked",
+   "quote": "| `driven_lhp(true c)` against the true diagram's `l` | **0 / 4097** |",
+   "line": 43,
+   "records": [],
+   "ladder_target": null,
+   "doc": "experiments/rule30/p1-period2-invariant/uc/r1-r1zero/RESULTS-IDENTITY-AUDIT.md",
+   "id": "g094"
+  },
+  {
+   "label": "Boundary pin col_R=1 => col_{R-1}=NOT col_R(t+1): 0 violations, R=1..4, T=300",
+   "space": "lone_seed",
+   "seed_note": "",
+   "region": {
+    "kind": "columns",
+    "x0": 0,
+    "x1": 4,
+    "side": null,
+    "d": null,
+    "t0": 0,
+    "t1": 300
+   },
+   "status": "computed",
+   "extent": "checked",
+   "quote": "*Regression, T=300, exact simulation:*",
+   "line": 60,
+   "records": [
+    "r30-p1ca-pin-cascade-boundary-localization"
+   ],
+   "ladder_target": null,
+   "doc": "experiments/rule30/p1_constrained_attack/P1_CONSTRAINED_ATTACK.md",
+   "id": "g095"
+  },
+  {
+   "label": "Left-cell seeds matching centre a_0..a_{k-1}: exactly 2 survive, k=1..40",
+   "space": "seed_family",
+   "seed_note": "lone seed plus arbitrary left cells -k..-1, right half zero",
+   "region": {
+    "kind": "column",
+    "x0": 0,
+    "x1": 0,
+    "side": null,
+    "d": null,
+    "t0": 0,
+    "t1": 39
+   },
+   "status": "computed",
+   "extent": "checked",
+   "quote": "**MEASURED, both rules, `k=1..40`:** exactly 2 nodes survive at every level,",
+   "line": 212,
+   "records": [
+    "6d4b0ecbfebb6033"
+   ],
+   "ladder_target": null,
+   "doc": "docs/rule30/RESULTS-followup/RESULTS-followup3-felting-preimage-homology.md",
+   "id": "g096"
+  },
+  {
+   "label": "PT2: centre trace of every nonzero finite seed is never its own two-step shift",
+   "space": "all_finite_seeds",
+   "seed_note": "",
+   "region": {
+    "kind": "column",
+    "x0": 0,
+    "x1": 0,
+    "side": null,
+    "d": null,
+    "t0": 0,
+    "t1": null
+   },
+   "status": "open",
+   "extent": "all_t",
+   "quote": "Tr_0(y) != Tr_0(F^2(y)) for every nonzero finite y.",
+   "records": [
+    "d8e8606c1308041e"
+   ],
+   "ladder_target": "pt2",
+   "line": 26,
+   "doc": "experiments/rule30/p1-period2-invariant/PROOF-STATE-CAPSULE.md",
+   "id": "g097"
+  },
+  {
+   "label": "Constant centre traces already excluded for nonzero finite seeds",
+   "space": "all_finite_seeds",
+   "seed_note": "",
+   "region": {
+    "kind": "column",
+    "x0": 0,
+    "x1": 0,
+    "side": null,
+    "d": null,
+    "t0": 0,
+    "t1": null
+   },
+   "status": "proved",
+   "extent": "all_t",
+   "quote": "The constant traces are already excluded.",
+   "records": [
+    "d8e8606c1308041e"
+   ],
+   "ladder_target": null,
+   "line": 29,
+   "doc": "experiments/rule30/p1-period2-invariant/PROOF-STATE-CAPSULE.md",
+   "id": "g098"
+  },
+  {
+   "label": "Right edge diagonal x=B+t is 1 for every finite row (B=right end; B=0 for lone seed)",
+   "space": "all_finite_seeds",
+   "seed_note": "",
+   "region": {
+    "kind": "diagonal",
+    "x0": null,
+    "x1": null,
+    "side": "right",
+    "d": 0,
+    "t0": 0,
+    "t1": null
+   },
+   "status": "proved",
+   "extent": "all_t",
+   "quote": "s(t, B+t)   = 1",
+   "records": [
+    "bd8b31a1839fdca8"
+   ],
+   "ladder_target": null,
+   "line": 68,
+   "doc": "docs/rule30/RESULTS-other/RESULTS-right-cone.md",
+   "id": "g099"
+  },
+  {
+   "label": "Diagonal x=B+t-1 equals a(B-1) XOR (t mod 2) for every finite row (B=0 for lone seed)",
+   "space": "all_finite_seeds",
+   "seed_note": "",
+   "region": {
+    "kind": "diagonal",
+    "x0": null,
+    "x1": null,
+    "side": "right",
+    "d": 1,
+    "t0": 0,
+    "t1": null
+   },
+   "status": "proved",
+   "extent": "all_t",
+   "quote": "s(t, B+t-1) = a(B-1) XOR (t mod 2)",
+   "records": [
+    "bd8b31a1839fdca8"
+   ],
+   "ladder_target": null,
+   "line": 69,
+   "doc": "docs/rule30/RESULTS-other/RESULTS-right-cone.md",
+   "id": "g100"
+  },
+  {
+   "label": "Diagonal x=B+t-2 equals a(B-2) XOR (t mod 2) for every finite row (B=0 for lone seed)",
+   "space": "all_finite_seeds",
+   "seed_note": "",
+   "region": {
+    "kind": "diagonal",
+    "x0": null,
+    "x1": null,
+    "side": "right",
+    "d": 2,
+    "t0": 0,
+    "t1": null
+   },
+   "status": "proved",
+   "extent": "all_t",
+   "quote": "s(t, B+t-2) = a(B-2) XOR (t mod 2)",
+   "records": [
+    "bd8b31a1839fdca8"
+   ],
+   "ladder_target": null,
+   "line": 70,
+   "doc": "docs/rule30/RESULTS-other/RESULTS-right-cone.md",
+   "id": "g101"
+  },
+  {
+   "label": "Row with right end <=16, left end > -233: centre never p-periodic (p=2..6) through t=256",
+   "space": "seed_family",
+   "seed_note": "finite rows, right end <=16, left end above -min_deepest_one",
+   "region": {
+    "kind": "column",
+    "x0": 0,
+    "x1": 0,
+    "side": null,
+    "d": null,
+    "t0": 0,
+    "t1": 256
+   },
+   "status": "computed",
+   "extent": "checked",
+   "quote": "Sweep: rule 30, `depth=256`, periods 2 through 6, all 114 nonconstant words,",
+   "records": [
+    "8febe26ee9d47505"
+   ],
+   "ladder_target": null,
+   "line": 179,
+   "doc": "docs/rule30/RESULTS-other/RESULTS-right-cone.md",
+   "id": "g102"
+  },
+  {
+   "label": "Eventually constant lone-seed centre column excluded (period one)",
+   "space": "lone_seed",
+   "seed_note": "",
+   "region": {
+    "kind": "column",
+    "x0": 0,
+    "x1": 0,
+    "side": null,
+    "d": null,
+    "t0": 0,
+    "t1": null
+   },
+   "status": "proved",
+   "extent": "all_t",
+   "quote": "constant lone-seed centre outright, PROVED in repo (row 26: the all-one trace",
+   "records": [
+    "41a4b895ecf4f8da"
+   ],
+   "ladder_target": null,
+   "line": 177,
+   "doc": "docs/rule30/RESULTS-other/RESULTS-four-convergent-statements.md",
+   "id": "g103"
+  },
+  {
+   "label": "P1: lone-seed centre column is not eventually periodic (equivalent to S1)",
+   "space": "lone_seed",
+   "seed_note": "",
+   "region": {
+    "kind": "column",
+    "x0": 0,
+    "x1": 0,
+    "side": null,
+    "d": null,
+    "t0": 0,
+    "t1": null
+   },
+   "status": "open",
+   "extent": "all_t",
+   "quote": "`P1` is \"the lone seed's `c` is not eventually periodic\".",
+   "records": [
+    "73a5bb062873a7de"
+   ],
+   "ladder_target": "p1",
+   "line": 162,
+   "doc": "docs/rule30/RESULTS-other/RESULTS-four-convergent-statements.md",
+   "id": "g104"
+  },
+  {
+   "label": "P1(2): lone-seed centre column is not eventually (01)-alternating",
+   "space": "lone_seed",
+   "seed_note": "",
+   "region": {
+    "kind": "column",
+    "x0": 0,
+    "x1": 0,
+    "side": null,
+    "d": null,
+    "t0": 0,
+    "t1": null
+   },
+   "status": "open",
+   "extent": "all_t",
+   "quote": "`P1(2)` = \"the lone seed's centre column is not eventually `(01)`-alternating\".",
+   "records": [],
+   "ladder_target": "pt2",
+   "line": 288,
+   "doc": "docs/rule30/RESULTS-other/RESULTS-four-convergent-statements.md",
+   "id": "g105"
+  },
+  {
+   "label": "Block-frequency test of lone-seed centre, first 2,000,000 terms: consistent with iid",
+   "space": "lone_seed",
+   "seed_note": "",
+   "region": {
+    "kind": "column",
+    "x0": 0,
+    "x1": 0,
+    "side": null,
+    "d": null,
+    "t0": 0,
+    "t1": 2000000
+   },
+   "status": "computed",
+   "extent": "checked",
+   "quote": "T = 2,000,000 is the registered target length.",
+   "records": [
+    "r30-ocd-slopes-inside-iid-range",
+    "r30-ocd-criteria-do-not-fire"
+   ],
+   "ladder_target": null,
+   "line": 134,
+   "doc": "docs/rule30/RESULTS-other/RESULTS-orbit-closure-diagnostic.md",
+   "id": "g106"
+  },
+  {
+   "label": "External count: 500,025,038 ones in first 10^9 cells of centre column (prize announcement)",
+   "space": "lone_seed",
+   "seed_note": "",
+   "region": {
+    "kind": "column",
+    "x0": 0,
+    "x1": 0,
+    "side": null,
+    "d": null,
+    "t0": 0,
+    "t1": 1000000000
+   },
+   "status": "computed",
+   "extent": "checked",
+   "quote": "500,025,038 ones in the first 10^9 cells",
+   "records": [],
+   "ladder_target": null,
+   "line": 81,
+   "doc": "docs/rule30/RESULTS-other/RESULTS-orbit-closure-diagnostic.md",
+   "id": "g107"
+  },
+  {
+   "label": "Count of right=centre=1 cells over whole lone-seed triangle to N=16384 (Das numerator)",
+   "space": "lone_seed",
+   "seed_note": "",
+   "region": {
+    "kind": "cone",
+    "x0": null,
+    "x1": null,
+    "side": null,
+    "d": null,
+    "t0": 0,
+    "t1": 16384
+   },
+   "status": "computed",
+   "extent": "checked",
+   "quote": "RULE30 N=16384 ones=67096383 total=268435456 randomness_count=0.2499535047",
+   "records": [],
+   "ladder_target": null,
+   "line": 128,
+   "doc": "docs/rule30/REFUTATION/REFUTATION-das-solving-the-chaos.md",
+   "id": "g108"
+  },
+  {
+   "label": "Driven left half-plane, periodic centre drive: column -1 not eventually periodic",
+   "space": "seed_family",
+   "seed_note": "driven x<=0 half-plane, finite-support y, eventually periodic drive",
+   "region": {
+    "kind": "column",
+    "x0": -1,
+    "x1": -1,
+    "side": null,
+    "d": null,
+    "t0": 0,
+    "t1": null
+   },
+   "status": "proved",
+   "extent": "all_t",
+   "quote": "# Verdict (LOGIC lens): driven-lhp-column-minus-one-aperiodic, direct proof",
+   "records": [
+    "r30-verdict-driven-lhp-direct-verify-logic"
+   ],
+   "ladder_target": null,
+   "line": 1,
+   "doc": "experiments/rule30/p1-period2-invariant/uc/r1-r1zero-prove-driven-lhp-column-minus-one-aperiodic-direct-verify-logic/VERDICT.md",
+   "id": "g109"
+  },
+  {
+   "label": "Lone seed: if centre column is eventually periodic then column -1 is not (conditional)",
+   "space": "lone_seed",
+   "seed_note": "",
+   "region": {
+    "kind": "column",
+    "x0": -1,
+    "x1": -1,
+    "side": null,
+    "d": null,
+    "t0": 0,
+    "t1": null
+   },
+   "status": "proved",
+   "extent": "all_t",
+   "quote": "`c*` ev. periodic implies `l*` not ev. periodic",
+   "records": [
+    "r30-verdict-driven-lhp-direct-verify-logic"
+   ],
+   "ladder_target": null,
+   "line": 38,
+   "doc": "experiments/rule30/p1-period2-invariant/uc/r1-r1zero-prove-driven-lhp-column-minus-one-aperiodic-direct-verify-logic/VERDICT.md",
+   "id": "g110"
+  },
+  {
+   "label": "Lone seed on x<=0 matches driven left half-plane through T=400, 0 mismatches",
+   "space": "lone_seed",
+   "seed_note": "",
+   "region": {
+    "kind": "window",
+    "x0": null,
+    "x1": 0,
+    "side": null,
+    "d": null,
+    "t0": 0,
+    "t1": 400
+   },
+   "status": "computed",
+   "extent": "checked",
+   "quote": "V3 re-gated independently to `T=400`, 161,603 cells, 0 mismatches",
+   "records": [],
+   "ladder_target": null,
+   "line": 37,
+   "doc": "experiments/rule30/p1-period2-invariant/uc/r1-r1zero-prove-driven-lhp-column-minus-one-aperiodic-direct-verify-logic/VERDICT.md",
+   "id": "g111"
+  },
+  {
+   "label": "Centre column of any nonzero finite seed cannot be eventually constant (period one)",
+   "space": "all_finite_seeds",
+   "seed_note": "",
+   "region": {
+    "kind": "column",
+    "x0": 0,
+    "x1": 0,
+    "side": null,
+    "d": null,
+    "t0": 0,
+    "t1": null
+   },
+   "status": "proved",
+   "extent": "all_t",
+   "quote": "column cannot be *eventually constant*",
+   "records": [
+    "269928fd7f63d4c8"
+   ],
+   "ladder_target": null,
+   "line": 44,
+   "doc": "docs/rule30/AUDIT/AUDIT-wryan2986-rule30-lab.md",
+   "id": "g112"
+  },
+  {
+   "label": "Centre column reproduced to n=1,000,000: 500,768 ones, D=1,536",
+   "space": "lone_seed",
+   "seed_note": "",
+   "region": {
+    "kind": "column",
+    "x0": 0,
+    "x1": 0,
+    "side": null,
+    "d": null,
+    "t0": 0,
+    "t1": 1000000
+   },
+   "status": "computed",
+   "extent": "checked",
+   "quote": "n=1000000 ones=500768 zeros=499232 D=1536",
+   "records": [
+    "6b1265f5a0b7f9ae"
+   ],
+   "ladder_target": null,
+   "line": 193,
+   "doc": "docs/rule30/AUDIT/AUDIT-wryan2986-rule30-lab.md",
+   "id": "g113"
+  },
+  {
+   "label": "Row {-8,-1,6}: centre trace matches 0101... through t=14, fails at 15",
+   "space": "seed_family",
+   "seed_note": "single finite row with ones at -8,-1,6",
+   "region": {
+    "kind": "column",
+    "x0": 0,
+    "x1": 0,
+    "side": null,
+    "d": null,
+    "t0": 0,
+    "t1": 14
+   },
+   "status": "computed",
+   "extent": "checked",
+   "quote": "| Rule 30 row `{-8,-1,6}` | Matches `0101...` through time 14, fails at 15 |",
+   "line": 28,
+   "records": [],
+   "ladder_target": null,
+   "doc": "docs/rule30/REFERENCE/FACT-INDEX.md",
+   "id": "g114"
+  },
+  {
+   "label": "No radius-8 finite row keeps an alternating centre trace past t=14 (all 131,071)",
+   "space": "seed_family",
+   "seed_note": "all 131,071 nonzero finite rows of radius 8",
+   "region": {
+    "kind": "column",
+    "x0": 0,
+    "x1": 0,
+    "side": null,
+    "d": null,
+    "t0": 0,
+    "t1": 15
+   },
+   "status": "computed",
+   "extent": "checked",
+   "quote": "| Radius-eight finite rows | 131,071 nonzero rows; maximum alternating inclusive horizon 14 |",
+   "line": 29,
+   "records": [],
+   "ladder_target": null,
+   "doc": "docs/rule30/REFERENCE/FACT-INDEX.md",
+   "id": "g115"
+  },
+  {
+   "label": "No nonzero finite row has identically zero centre trace",
+   "space": "all_finite_seeds",
+   "seed_note": "",
+   "region": {
+    "kind": "column",
+    "x0": 0,
+    "x1": 0,
+    "side": null,
+    "d": null,
+    "t0": 0,
+    "t1": null
+   },
+   "status": "proved",
+   "extent": "all_t",
+   "quote": "No nonzero finite row has identically zero center trace",
+   "line": 419,
+   "records": [],
+   "ladder_target": null,
+   "doc": "docs/rule30/REFERENCE/FACT-INDEX.md",
+   "id": "g116"
+  },
+  {
+   "label": "OR-latch pin: s(t,x)=1 implies s(t,x-1)=NOT s(t+1,x) at every cell",
+   "space": "all_finite_seeds",
+   "seed_note": "",
+   "region": {
+    "kind": "cone",
+    "x0": null,
+    "x1": null,
+    "side": null,
+    "d": null,
+    "t0": 0,
+    "t1": null
+   },
+   "status": "proved",
+   "extent": "all_t",
+   "quote": "s(t,x)=1 => s(t,x-1)=NOT s(t+1,x).",
+   "line": 46,
+   "records": [
+    "9d4433eb486996b2"
+   ],
+   "ladder_target": null,
+   "doc": "docs/rule30/REFERENCE/FACT-INDEX.md",
+   "id": "g117"
+  },
+  {
+   "label": "Forward (H,E) pair law: 0 failures on lone seed to T=2000",
+   "space": "lone_seed",
+   "seed_note": "",
+   "region": {
+    "kind": "cone",
+    "x0": null,
+    "x1": null,
+    "side": null,
+    "d": null,
+    "t0": 0,
+    "t1": 2000
+   },
+   "status": "computed",
+   "extent": "checked",
+   "quote": "| `forward_pair_law.py` | exhaustive 16-case check of the forward `(H,E)` law; lone seed `T=2000` | 0 failures on all three checks (3996+3996+1023) |",
+   "line": 32,
+   "records": [
+    "842c887c7bcb2634"
+   ],
+   "ladder_target": null,
+   "doc": "experiments/rule30/p1-period2-invariant/RESULTS-R1-ZERO-SET-INVENTORY.md",
+   "id": "g118"
+  },
+  {
+   "label": "Pin and pass identities, 0 failures, lone seed T=400, left half-plane x in [-400,-1]",
+   "space": "lone_seed",
+   "seed_note": "",
+   "region": {
+    "kind": "window",
+    "x0": -400,
+    "x1": -1,
+    "side": null,
+    "d": null,
+    "t0": 0,
+    "t1": 400
+   },
+   "status": "computed",
+   "extent": "checked",
+   "quote": "`scratchpad/verify_lhp_closure.py`, lone seed, `T=400`, full LHP window",
+   "line": 42,
+   "records": [
+    "fba07914125268de"
+   ],
+   "ladder_target": null,
+   "doc": "experiments/rule30/p1-period2-invariant/RESULTS-R1-ZERO-SET-INVENTORY.md",
+   "id": "g119"
+  },
+  {
+   "label": "Left half-plane x<=-1 is a function of the centre column and its own t=0 data",
+   "space": "all_finite_seeds",
+   "seed_note": "",
+   "region": {
+    "kind": "columns",
+    "x0": null,
+    "x1": -1,
+    "side": null,
+    "d": null,
+    "t0": 0,
+    "t1": null
+   },
+   "status": "proved",
+   "extent": "all_t",
+   "quote": "> **The entire left half-plane `x <= -1` is a function of the centre column `c`",
+   "line": 54,
+   "records": [
+    "fba07914125268de"
+   ],
+   "ladder_target": null,
+   "doc": "experiments/rule30/p1-period2-invariant/RESULTS-R1-ZERO-SET-INVENTORY.md",
+   "id": "g120"
+  },
+  {
+   "label": "Lone-seed centre: no period p<=64 with onset <=T/2 at T=20000",
+   "space": "lone_seed",
+   "seed_note": "",
+   "region": {
+    "kind": "column",
+    "x0": 0,
+    "x1": 0,
+    "side": null,
+    "d": null,
+    "t0": 0,
+    "t1": 20000
+   },
+   "status": "refuted",
+   "extent": "checked",
+   "quote": "seed, no period `p <= 64` has any onset `<= T/2`.",
+   "line": 102,
+   "records": [
+    "1241bcf9e68ce3a1"
+   ],
+   "ladder_target": null,
+   "doc": "experiments/rule30/p1-period2-invariant/RESULTS-R1-ZERO-SET-INVENTORY.md",
+   "id": "g121"
+  },
+  {
+   "label": "Lone-seed centre column symbol density 0.500362 over T=200000",
+   "space": "lone_seed",
+   "seed_note": "",
+   "region": {
+    "kind": "column",
+    "x0": 0,
+    "x1": 0,
+    "side": null,
+    "d": null,
+    "t0": 0,
+    "t1": 200000
+   },
+   "status": "computed",
+   "extent": "checked",
+   "quote": "**0.500362 over `T = 200000`** (10.6 s) \u2014 consistent with 1/2 and unrelated to",
+   "line": 166,
+   "records": [],
+   "ladder_target": null,
+   "doc": "experiments/rule30/p1-period2-invariant/RESULTS-R1-ZERO-SET-INVENTORY.md",
+   "id": "g122"
+  },
+  {
+   "label": "Finite row on [-w,0] matching (01)^inf centre trace to horizon H=w+O(1), w=300 (H=302)",
+   "space": "seed_family",
+   "seed_note": "finite row, support [-300,0], empty right half, built for (01)^inf trace",
+   "region": {
+    "kind": "column",
+    "x0": 0,
+    "x1": 0,
+    "side": null,
+    "d": null,
+    "t0": 0,
+    "t1": 302
+   },
+   "status": "computed",
+   "extent": "checked",
+   "quote": "`H - w` stays in `{1,2,3,5}` out to `w = 300`, so empirically",
+   "line": 221,
+   "records": [],
+   "ladder_target": null,
+   "doc": "experiments/rule30/p1-period2-invariant/RESULTS-R1-ZERO-SET-INVENTORY.md",
+   "id": "g123"
+  },
+  {
+   "label": "Lone-seed centre c_t = theta(t) XOR R_t for t>=1 (Thue-Morse plus projected defects)",
+   "space": "lone_seed",
+   "seed_note": "",
+   "region": {
+    "kind": "column",
+    "x0": 0,
+    "x1": 0,
+    "side": null,
+    "d": null,
+    "t0": 1,
+    "t1": null
+   },
+   "status": "proved",
+   "extent": "all_t",
+   "quote": "c_t = theta(t) XOR R_t,    t>=1,",
+   "line": 16,
+   "records": [
+    "0081391386ad06b3"
+   ],
+   "ladder_target": null,
+   "doc": "docs/rule30/RESULTS-other/RESULTS-duhamel-left-edge-thue-morse.md",
+   "id": "g124"
+  },
+  {
+   "label": "Leftmost occupied cell x_-t^t = 1 for every t>=0 (left edge diagonal)",
+   "space": "lone_seed",
+   "seed_note": "",
+   "region": {
+    "kind": "diagonal",
+    "x0": null,
+    "x1": null,
+    "side": "left",
+    "d": 0,
+    "t0": 0,
+    "t1": null
+   },
+   "status": "proved",
+   "extent": "all_t",
+   "quote": "001 and 100 both output one, so x_-t^t=x_t^t=1 for every t>=0.",
+   "line": 54,
+   "records": [],
+   "ladder_target": null,
+   "doc": "docs/rule30/RESULTS-other/RESULTS-duhamel-left-edge-thue-morse.md",
+   "id": "g125"
+  },
+  {
+   "label": "Rightmost occupied cell x_t^t = 1 for every t>=0 (right edge diagonal)",
+   "space": "lone_seed",
+   "seed_note": "",
+   "region": {
+    "kind": "diagonal",
+    "x0": null,
+    "x1": null,
+    "side": "right",
+    "d": 0,
+    "t0": 0,
+    "t1": null
+   },
+   "status": "proved",
+   "extent": "all_t",
+   "quote": "001 and 100 both output one, so x_-t^t=x_t^t=1 for every t>=0.",
+   "line": 54,
+   "records": [],
+   "ladder_target": null,
+   "doc": "docs/rule30/RESULTS-other/RESULTS-duhamel-left-edge-thue-morse.md",
+   "id": "g126"
+  },
+  {
+   "label": "Second cell from left x_(-t+1)^t = 1 and source N_-t^t = 1 for every t>=1",
+   "space": "lone_seed",
+   "seed_note": "",
+   "region": {
+    "kind": "diagonal",
+    "x0": null,
+    "x1": null,
+    "side": "left",
+    "d": 1,
+    "t0": 1,
+    "t1": null
+   },
+   "status": "proved",
+   "extent": "all_t",
+   "quote": "x_-t^t = x_(-t+1)^t = 1, and N_-t^t=1, for every t>=1.",
+   "line": 65,
+   "records": [
+    "62cbdaac53d214f5"
+   ],
+   "ladder_target": null,
+   "doc": "docs/rule30/RESULTS-other/RESULTS-duhamel-left-edge-thue-morse.md",
+   "id": "g127"
+  },
+  {
+   "label": "Full-row Duhamel decomposition checked through time 8192",
+   "space": "lone_seed",
+   "seed_note": "",
+   "region": {
+    "kind": "cone",
+    "x0": null,
+    "x1": null,
+    "side": null,
+    "d": null,
+    "t0": 0,
+    "t1": 8192
+   },
+   "status": "computed",
+   "extent": "checked",
+   "quote": "response, and remaining response, through time 8192;",
+   "line": 197,
+   "records": [],
+   "ladder_target": null,
+   "doc": "docs/rule30/RESULTS-other/RESULTS-duhamel-left-edge-thue-morse.md",
+   "id": "g128"
+  },
+  {
+   "label": "Residual R_t equals 1 at 4,147 of times 1..8192 (centre column)",
+   "space": "lone_seed",
+   "seed_note": "",
+   "region": {
+    "kind": "column",
+    "x0": 0,
+    "x1": 0,
+    "side": null,
+    "d": null,
+    "t0": 1,
+    "t1": 8192
+   },
+   "status": "computed",
+   "extent": "checked",
+   "quote": "Measured, not asymptotic conclusions: R_t=1 at 4,147 of the times 1,...,8192.",
+   "line": 203,
+   "records": [],
+   "ladder_target": null,
+   "doc": "docs/rule30/RESULTS-other/RESULTS-duhamel-left-edge-thue-morse.md",
+   "id": "g129"
+  },
+  {
+   "label": "Walsh(b_k)(u) = -Walsh(a_k)(u XOR m) on centre shells t=2^k+j, k>=1",
+   "space": "lone_seed",
+   "seed_note": "",
+   "region": {
+    "kind": "column",
+    "x0": 0,
+    "x1": 0,
+    "side": null,
+    "d": null,
+    "t0": 2,
+    "t1": null
+   },
+   "status": "proved",
+   "extent": "all_t",
+   "quote": "Walsh(b_k)(u) = -Walsh(a_k)(u XOR m).",
+   "line": 284,
+   "records": [
+    "4cdee047bcdb8c0d"
+   ],
+   "ladder_target": null,
+   "doc": "docs/rule30/RESULTS-other/RESULTS-duhamel-left-edge-thue-morse.md",
+   "id": "g130"
+  },
+  {
+   "label": "Shell Walsh coefficients verified on shells k=1..12 (t up to 2^13-1=8191, converted)",
+   "space": "lone_seed",
+   "seed_note": "",
+   "region": {
+    "kind": "column",
+    "x0": 0,
+    "x1": 0,
+    "side": null,
+    "d": null,
+    "t0": 2,
+    "t1": 8191
+   },
+   "status": "computed",
+   "extent": "checked",
+   "quote": "The verifier now checks all 8,190 coefficients on shells k=1,...,12,",
+   "line": 300,
+   "records": [
+    "4cdee047bcdb8c0d"
+   ],
+   "ladder_target": null,
+   "doc": "docs/rule30/RESULTS-other/RESULTS-duhamel-left-edge-thue-morse.md",
+   "id": "g131"
+  },
+  {
+   "label": "Driven 0001 wake: columns 1..3 have eventual time period 4 (T=2048)",
+   "space": "seed_family",
+   "seed_note": "driven half-plane x>=1, zero row, column 0 = (0001)^inf",
+   "region": {
+    "kind": "columns",
+    "x0": 1,
+    "x1": 3,
+    "side": null,
+    "d": null,
+    "t0": 0,
+    "t1": 2048
+   },
+   "status": "computed",
+   "extent": "checked",
+   "quote": "period 4 for `x = 1, 2, 3`, period 8 for `x = 4, ..., 11`, and no period",
+   "line": 23,
+   "records": [
+    "r30-wc-boundary-layer-width-eleven"
+   ],
+   "ladder_target": null,
+   "doc": "docs/rule30/RESULTS-r1/RESULTS-r1-0001-wake-cone.md",
+   "id": "g132"
+  },
+  {
+   "label": "Driven 0001 wake: columns 4..11 have eventual time period 8 (T=2048)",
+   "space": "seed_family",
+   "seed_note": "driven half-plane x>=1, zero row, column 0 = (0001)^inf",
+   "region": {
+    "kind": "columns",
+    "x0": 4,
+    "x1": 11,
+    "side": null,
+    "d": null,
+    "t0": 0,
+    "t1": 2048
+   },
+   "status": "computed",
+   "extent": "checked",
+   "quote": "period 4 for `x = 1, 2, 3`, period 8 for `x = 4, ..., 11`, and no period",
+   "line": 23,
+   "records": [
+    "r30-wc-boundary-layer-width-eleven"
+   ],
+   "ladder_target": null,
+   "doc": "docs/rule30/RESULTS-r1/RESULTS-r1-0001-wake-cone.md",
+   "id": "g133"
+  },
+  {
+   "label": "No observed-prefix cylinder invariant closes at width 4..22 (prefix cols 1..L, T=4096)",
+   "space": "seed_family",
+   "seed_note": "driven half-plane x>=1, zero row, column 0 = (0001)^inf",
+   "region": {
+    "kind": "columns",
+    "x0": 1,
+    "x1": 22,
+    "side": null,
+    "d": null,
+    "t0": 8,
+    "t1": 4088
+   },
+   "status": "computed",
+   "extent": "checked",
+   "quote": "## 2. No prefix cylinder invariant of width 4 to 22 closes",
+   "line": 39,
+   "records": [
+    "r30-wc-no-prefix-closure-through-width-22"
+   ],
+   "ladder_target": null,
+   "doc": "docs/rule30/RESULTS-r1/RESULTS-r1-0001-wake-cone.md",
+   "id": "g134"
+  },
+  {
+   "label": "Exact four-element affine time-block monoid on diagonal traces d_k(t)=u(t,k-t)",
+   "space": "lone_seed",
+   "seed_note": "",
+   "region": {
+    "kind": "cone",
+    "x0": null,
+    "x1": null,
+    "side": null,
+    "d": null,
+    "t0": 0,
+    "t1": null
+   },
+   "status": "proved",
+   "extent": "all_t",
+   "quote": "Status: **an exact constant-size time-composition law is proved, and two",
+   "line": 3,
+   "records": [
+    "r30-p3-aggregate-affine-blocks-monoid"
+   ],
+   "ladder_target": null,
+   "doc": "docs/rule30/RESULTS-p3/RESULTS-p3-aggregate-affine-blocks.md",
+   "id": "g135"
+  },
+  {
+   "label": "Spatial affine closure (6) fails: k=6,7 collide on [4,6); bounding box of diagonals k=4..8",
+   "space": "lone_seed",
+   "seed_note": "",
+   "region": {
+    "kind": "window",
+    "x0": -2,
+    "x1": 4,
+    "side": null,
+    "d": null,
+    "t0": 4,
+    "t1": 6
+   },
+   "status": "refuted",
+   "extent": "checked",
+   "quote": "Such a translation-invariant rule does not exist, even on actual singleton",
+   "line": 86,
+   "records": [
+    "r30-p3-aggregate-affine-blocks-spatial-nonclosure"
+   ],
+   "ladder_target": null,
+   "doc": "docs/rule30/RESULTS-p3/RESULTS-p3-aggregate-affine-blocks.md",
+   "id": "g136"
+  },
+  {
+   "label": "Coupled two-bit closure (9) fails at L=3: k=3,8 collide on [6,9); box of diagonals k=2..10",
+   "space": "lone_seed",
+   "seed_note": "",
+   "region": {
+    "kind": "window",
+    "x0": -7,
+    "x1": 4,
+    "side": null,
+    "d": null,
+    "t0": 6,
+    "t1": 9
+   },
+   "status": "refuted",
+   "extent": "checked",
+   "quote": "**Actual singleton failure at `L=3`.** On the same interval `[6,9)`,",
+   "line": 165,
+   "records": [
+    "r30-p3-aggregate-affine-blocks-coupled-nonclosure"
+   ],
+   "ladder_target": null,
+   "doc": "docs/rule30/RESULTS-p3/RESULTS-p3-aggregate-affine-blocks.md",
+   "id": "g137"
+  },
+  {
+   "label": "Verifier singleton controls run to time 28",
+   "space": "lone_seed",
+   "seed_note": "",
+   "region": {
+    "kind": "cone",
+    "x0": null,
+    "x1": null,
+    "side": null,
+    "d": null,
+    "t0": 0,
+    "t1": 28
+   },
+   "status": "computed",
+   "extent": "checked",
+   "quote": "Its longest singleton control ends at time 28. The",
+   "line": 245,
+   "records": [],
+   "ladder_target": null,
+   "doc": "docs/rule30/RESULTS-p3/RESULTS-p3-aggregate-affine-blocks.md",
+   "id": "g138"
+  },
+  {
+   "label": "Centre shell Walsh maxima W_k exact for shells k=8..18 (t=256..2^19-1, converted)",
+   "space": "lone_seed",
+   "seed_note": "",
+   "region": {
+    "kind": "column",
+    "x0": 0,
+    "x1": 0,
+    "side": null,
+    "d": null,
+    "t0": 256,
+    "t1": 524287
+   },
+   "status": "computed",
+   "extent": "checked",
+   "quote": "--min-k 8 --max-k 18",
+   "line": 328,
+   "records": [],
+   "ladder_target": null,
+   "doc": "docs/rule30/RESULTS-p2/RESULTS-p2-time-index-walsh.md",
+   "id": "g139"
+  },
+  {
+   "label": "Time-index ANF degree is k or k-1 for shells k=4..20 (t=16..2^21-1, converted)",
+   "space": "lone_seed",
+   "seed_note": "",
+   "region": {
+    "kind": "column",
+    "x0": 0,
+    "x1": 0,
+    "side": null,
+    "d": null,
+    "t0": 16,
+    "t1": 2097151
+   },
+   "status": "computed",
+   "extent": "checked",
+   "quote": "`20`, their degree is always `k` or `k-1`; their term density approaches",
+   "line": 287,
+   "records": [],
+   "ladder_target": null,
+   "doc": "docs/rule30/RESULTS-p2/RESULTS-p2-time-index-walsh.md",
+   "id": "g140"
+  },
+  {
+   "label": "Centre column: no eventual period with r+q <= 8,388,564 (8,388,608-bit prefix)",
+   "space": "lone_seed",
+   "seed_note": "",
+   "region": {
+    "kind": "column",
+    "x0": 0,
+    "x1": 0,
+    "side": null,
+    "d": null,
+    "t0": 0,
+    "t1": 8388607
+   },
+   "status": "computed",
+   "extent": "checked",
+   "quote": "The center column of Rule 30 is not eventually periodic with preperiod `r`",
+   "records": [
+    "70faaffe0b04ef36"
+   ],
+   "ladder_target": null,
+   "line": 272,
+   "doc": "docs/rule30/RESULTS-other/RESULTS-subword-complexity-extended.md",
+   "id": "g141"
+  },
+  {
+   "label": "Generator agrees bit-exactly with Wolfram's published 10^6 centre bits",
+   "space": "lone_seed",
+   "seed_note": "",
+   "region": {
+    "kind": "column",
+    "x0": 0,
+    "x1": 0,
+    "side": null,
+    "d": null,
+    "t0": 0,
+    "t1": 999999
+   },
+   "status": "computed",
+   "extent": "checked",
+   "quote": "**Wolfram's own** \"A Million Bits of the Center Column of the Rule 30 Cellular Automaton\", Wolfram Data Repository 2017, doi:10.24097/wolfram.25316.data, CSV export | **1,000,000 bits** | **PASS**",
+   "records": [],
+   "ladder_target": null,
+   "line": 213,
+   "doc": "docs/rule30/RESULTS-other/RESULTS-subword-complexity-extended.md",
+   "id": "g142"
+  },
+  {
+   "label": "No left-depth <=24 configuration has centre trace (01)^inf or (10)^inf (certificate)",
+   "space": "seed_family",
+   "seed_note": "initial rows zero left of -24; right half arbitrary",
+   "region": {
+    "kind": "column",
+    "x0": 0,
+    "x1": 0,
+    "side": null,
+    "d": null,
+    "t0": 0,
+    "t1": null
+   },
+   "status": "proved",
+   "extent": "all_t",
+   "quote": "* No configuration with left depth `<= 24` has central trace exactly",
+   "records": [],
+   "ladder_target": null,
+   "line": 83,
+   "doc": "docs/rule30/RESULTS-other/RESULTS-alt-trace-fiber.md",
+   "id": "g143"
+  },
+  {
+   "label": "No row with <=26 ones at negative x has an alternating centre trace (certificate)",
+   "space": "seed_family",
+   "seed_note": "at most 26 ones at negative positions, right half arbitrary",
+   "region": {
+    "kind": "column",
+    "x0": 0,
+    "x1": 0,
+    "side": null,
+    "d": null,
+    "t0": 0,
+    "t1": null
+   },
+   "status": "proved",
+   "extent": "all_t",
+   "quote": "Together these exclude an infinite alternating centre, either phase, for every",
+   "records": [],
+   "ladder_target": null,
+   "line": 142,
+   "doc": "docs/rule30/RESULTS-other/RESULTS-alt-trace-fiber.md",
+   "id": "g144"
+  },
+  {
+   "label": "Forced left half 7-periodic to depth 1024 at t=0 (right half {1,4}, phase 01)",
+   "space": "seed_family",
+   "seed_note": "left-infinite row with right half {1,4}, alternating centre phase 01",
+   "region": {
+    "kind": "window",
+    "x0": -1024,
+    "x1": -1,
+    "side": null,
+    "d": null,
+    "t0": 0,
+    "t1": 0
+   },
+   "status": "computed",
+   "extent": "checked",
+   "quote": "is spatially 7-periodic, word `0110010` repeating from depth 1, verified to",
+   "records": [],
+   "ladder_target": null,
+   "line": 971,
+   "doc": "docs/rule30/RESULTS-other/RESULTS-alt-trace-fiber.md",
+   "id": "g145"
+  },
+  {
+   "label": "Lone seed T=4000: c_t=1 density 0.4956, frost density 0.7481 (A), 0.2539 (B)",
+   "space": "lone_seed",
+   "seed_note": "",
+   "region": {
+    "kind": "columns",
+    "x0": 0,
+    "x1": 1,
+    "side": null,
+    "d": null,
+    "t0": 0,
+    "t1": 3999
+   },
+   "status": "computed",
+   "extent": "checked",
+   "quote": "`frost_densities`, lone seed, `T=4000`, single run (deterministic, so",
+   "records": [],
+   "ladder_target": null,
+   "line": 141,
+   "doc": "docs/rule30/RESULTS-followup/RESULTS-followup2-dendro-frost-year.md",
+   "id": "g146"
+  },
+  {
+   "label": "Dyadic-lag correlations on centre column: no drift, prefixes N=2^22..2^29",
+   "space": "lone_seed",
+   "seed_note": "",
+   "region": {
+    "kind": "column",
+    "x0": 0,
+    "x1": 0,
+    "side": null,
+    "d": null,
+    "t0": 0,
+    "t1": 536870911
+   },
+   "status": "computed",
+   "extent": "checked",
+   "quote": "Eight nested prefixes `N = 2^22 .. 2^29` of the `wdr_billion.bin` cache,",
+   "records": [
+    "r30-dld-no-drift-to-2-29",
+    "r30-dld-dyadic-family-not-special"
+   ],
+   "ladder_target": null,
+   "line": 38,
+   "doc": "docs/rule30/RESULTS-p2/RESULTS-p2-dyadic-lag-drift.md",
+   "id": "g147"
+  },
+  {
+   "label": "Lone seed: sum_{t<T} D_t (adjacent 11 pairs) <= (2T^2+4T-6)/5, every T>=1",
+   "space": "lone_seed",
+   "seed_note": "",
+   "region": {
+    "kind": "cone",
+    "x0": null,
+    "x1": null,
+    "side": null,
+    "d": null,
+    "t0": 0,
+    "t1": null
+   },
+   "status": "proved",
+   "extent": "all_t",
+   "quote": "\\sum_{t=0}^{T-1} D_t\\le \\frac{2T^2+4T-6}{5},\\qquad T\\ge1,",
+   "records": [
+    "e9a7445e62c99b6b"
+   ],
+   "ladder_target": null,
+   "line": 15,
+   "doc": "docs/rule30/RESULTS-other/RESULTS-defect-frequency-polytope.md",
+   "id": "g148"
+  },
+  {
+   "label": "Defect-sum bound checked for every prefix T<=1024 (rows 0..1023)",
+   "space": "lone_seed",
+   "seed_note": "",
+   "region": {
+    "kind": "cone",
+    "x0": null,
+    "x1": null,
+    "side": null,
+    "d": null,
+    "t0": 0,
+    "t1": 1023
+   },
+   "status": "computed",
+   "extent": "checked",
+   "quote": "The telescoped identity and seed bound pass every prefix through T=1024;",
+   "records": [
+    "e9a7445e62c99b6b"
+   ],
+   "ladder_target": null,
+   "line": 265,
+   "doc": "docs/rule30/RESULTS-other/RESULTS-defect-frequency-polytope.md",
+   "id": "g149"
+  },
+  {
+   "label": "Literal PIN-Pi false: drive 110^inf satisfies the centre pin at every time",
+   "space": "seed_family",
+   "seed_note": "zero-initial driven left half-plane, eventually periodic centre drive c with c_0=1",
+   "region": {
+    "kind": "columns",
+    "x0": -1,
+    "x1": 0,
+    "side": null,
+    "d": null,
+    "t0": 0,
+    "t1": null
+   },
+   "status": "refuted",
+   "extent": "all_t",
+   "quote": "zero-initial LHP satisfy PIN at every time. **That literal statement is",
+   "records": [
+    "r30-prs-pin-pi-literal-refuted"
+   ],
+   "ladder_target": null,
+   "line": 24,
+   "doc": "docs/rule30/RESULTS-r1/RESULTS-r1-periodic-realization-scope.md",
+   "id": "g150"
+  },
+  {
+   "label": "No two adjacent columns of a nonzero left-finite diagram both eventually P-periodic",
+   "space": "seed_family",
+   "seed_note": "nonzero left-finite initial rows, right side may be infinite",
+   "region": {
+    "kind": "columns",
+    "x0": null,
+    "x1": null,
+    "side": null,
+    "d": null,
+    "t0": 0,
+    "t1": null
+   },
+   "status": "proved",
+   "extent": "all_t",
+   "quote": "If two adjacent columns of a nonzero left-finite diagram are",
+   "records": [
+    "r30-prs-left-finite-adjacent-period-obstruction"
+   ],
+   "ladder_target": null,
+   "line": 100,
+   "doc": "docs/rule30/RESULTS-r1/RESULTS-r1-periodic-realization-scope.md",
+   "id": "g151"
+  },
+  {
+   "label": "Torus (spatial period 12): centre and right column both 001 for all t",
+   "space": "seed_family",
+   "seed_note": "bi-infinite spatially periodic torus, not a finite seed",
+   "region": {
+    "kind": "columns",
+    "x0": 0,
+    "x1": 1,
+    "side": null,
+    "d": null,
+    "t0": 0,
+    "t1": null
+   },
+   "status": "proved",
+   "extent": "all_t",
+   "quote": "Centre and right column both 001, spatial period 12:",
+   "records": [
+    "r30-prs-generic-right-half-realizations"
+   ],
+   "ladder_target": null,
+   "line": 64,
+   "doc": "docs/rule30/RESULTS-r1/RESULTS-r1-periodic-realization-scope.md",
+   "id": "g152"
+  }
+ ]
+}

@@ -1,0 +1,49 @@
+{
+  "status": "kernel_checked",
+  "source": "experiments/rule30/activation-delay-defects/FiniteOrigin.lean",
+  "source_sha256": "0314b0a59024ba507065e915d3ac4d4589eecc0f6dd26ad188234a4c22b6c7b7",
+  "dependency": "experiments/rule30/activation-delay-defects/DelayMetric.lean",
+  "dependency_sha256": "dfd90f0641dc0ef101ffe61a3ad9608406b331d03da038931c2749900eb283d2",
+  "dependency_build_command": "lean -o /tmp/rule30-activation-delay-lean/DelayMetric.olean experiments/rule30/activation-delay-defects/DelayMetric.lean",
+  "command": "LEAN_PATH=/tmp/rule30-activation-delay-lean lean experiments/rule30/activation-delay-defects/FiniteOrigin.lean",
+  "lean_version": "Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "exit_code": 0,
+  "stdout": "'FiniteOrigin.advancing_edge' depends on axioms: [propext, Quot.sound]\n'FiniteOrigin.mismatch_window' depends on axioms: [propext, Classical.choice, Quot.sound]\n'FiniteOrigin.left_derivative' depends on axioms: [propext, Quot.sound]\n'FiniteOrigin.paired_window' depends on axioms: [propext, Classical.choice, Quot.sound]\n'FiniteOrigin.dyadic_count' depends on axioms: [propext, Classical.choice, Quot.sound]\n'FiniteOrigin.finite_horizon_bound' depends on axioms: [propext, Classical.choice, Quot.sound]\n'FiniteOrigin.period_multiple_bound' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+  "axioms": {
+    "advancing_edge": [
+      "propext",
+      "Quot.sound"
+    ],
+    "mismatch_window": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "left_derivative": [
+      "propext",
+      "Quot.sound"
+    ],
+    "paired_window": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "dyadic_count": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "finite_horizon_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "period_multiple_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "scope": "The negative-half Rule 30 update and singleton initial data imply the exact advancing edge and finite-origin mismatch window. With the actual center equation and an eventual center period, the proof derives the column-minus-two derivative, two events per center-one endpoint interval, and the arbitrary-horizon doubled lower bound at every positive period multiple. No upper bound or prize conclusion is assumed proved.",
+  "written_only": "Extraction of activation-delay coordinates; exact block count (11); logarithm notation for the largest eligible dyadic scale; independent-halves glue-error budget (18)."
+}

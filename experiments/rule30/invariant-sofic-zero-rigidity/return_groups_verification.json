@@ -1,0 +1,153 @@
+{
+  "artifacts": {
+    "RESULTS.md": "39acc271bb76ddd187df14a99b4d53072265cc26761384935c3e66676276f372",
+    "verify_return_groups.py": "4e9a58ee13c7bfc64684824da95957cf4aaa6ce7f4732c81c699705208717c59"
+  },
+  "negative_controls": {
+    "different_vertex_pooling_fails": true,
+    "one_return_not_transitive_at_width_at_least_three": true,
+    "second_return_still_flips_root_for_p_two": true,
+    "two_chosen_returns_fix_root_for_p_four": true
+  },
+  "proof_scope": {
+    "common_vertex_transport": "Written proof for every positive iterate and block length.",
+    "finite_checks": "Independent numbered-rule gates and exact finite probability controls only.",
+    "open": "Transitivity within a common hidden vertex of an arbitrary invariant sofic support; P1, P2, P3.",
+    "unrestricted_two_tail_transitivity": "Written all-level proof for G itself, not every G^p."
+  },
+  "rule30_level_controls": [
+    {
+      "combined_orbit": 2,
+      "single_orbits": [
+        2,
+        2
+      ],
+      "width": 1
+    },
+    {
+      "combined_orbit": 4,
+      "single_orbits": [
+        2,
+        4
+      ],
+      "width": 2
+    },
+    {
+      "combined_orbit": 8,
+      "single_orbits": [
+        4,
+        4
+      ],
+      "width": 3
+    },
+    {
+      "combined_orbit": 16,
+      "single_orbits": [
+        8,
+        8
+      ],
+      "width": 4
+    },
+    {
+      "combined_orbit": 32,
+      "single_orbits": [
+        8,
+        16
+      ],
+      "width": 5
+    },
+    {
+      "combined_orbit": 64,
+      "single_orbits": [
+        16,
+        16
+      ],
+      "width": 6
+    },
+    {
+      "combined_orbit": 128,
+      "single_orbits": [
+        32,
+        32
+      ],
+      "width": 7
+    },
+    {
+      "combined_orbit": 256,
+      "single_orbits": [
+        32,
+        32
+      ],
+      "width": 8
+    },
+    {
+      "combined_orbit": 512,
+      "single_orbits": [
+        64,
+        32
+      ],
+      "width": 9
+    },
+    {
+      "combined_orbit": 1024,
+      "single_orbits": [
+        64,
+        32
+      ],
+      "width": 10
+    }
+  ],
+  "rule30_tails": {
+    "0010^infinity": {
+      "least_period": 2,
+      "return": "CA"
+    },
+    "10^infinity": {
+      "least_period": 1,
+      "return": "C"
+    }
+  },
+  "rule90_same_vertex_controls": [
+    {
+      "combined_zero_orbit": 2,
+      "support_size": 2,
+      "width": 1
+    },
+    {
+      "combined_zero_orbit": 2,
+      "support_size": 2,
+      "width": 2
+    },
+    {
+      "combined_zero_orbit": 4,
+      "support_size": 4,
+      "width": 3
+    },
+    {
+      "combined_zero_orbit": 4,
+      "support_size": 4,
+      "width": 4
+    },
+    {
+      "combined_zero_orbit": 8,
+      "support_size": 8,
+      "width": 5
+    },
+    {
+      "combined_zero_orbit": 8,
+      "support_size": 8,
+      "width": 6
+    },
+    {
+      "combined_zero_orbit": 16,
+      "support_size": 16,
+      "width": 7
+    },
+    {
+      "combined_zero_orbit": 16,
+      "support_size": 16,
+      "width": 8
+    }
+  ],
+  "status": "passed"
+}

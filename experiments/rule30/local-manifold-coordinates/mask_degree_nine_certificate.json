@@ -1,0 +1,172 @@
+{
+  "saved_query_sha256": "61afe31a06e49513aee08cfb1527efe673239800af0483b474bd98459bb021e3",
+  "scalar_rule30_replays": 16,
+  "quadratic_feature_parities_verified": 46,
+  "cube": "Z=(a,0,0,b,1,0,0,c,0)",
+  "original_center_prefix": "0110010010",
+  "original_output": "b+c+bc+abc",
+  "full_driven_center": "C_0...C_8=011001001; C_t=1 for every t>=9",
+  "full_driven_masks": "the nine-bit cube masks followed by zeros forever",
+  "full_driven_output": "1+b+c+bc+abc",
+  "witnesses": [
+    {
+      "parameters": [
+        0,
+        0,
+        0
+      ],
+      "mask_prefix": "000010000",
+      "right_seed": "000001001",
+      "initial_ones": [
+        -9,
+        -8,
+        -5,
+        -3,
+        -2,
+        -1,
+        6,
+        9
+      ],
+      "value": 1
+    },
+    {
+      "parameters": [
+        0,
+        0,
+        1
+      ],
+      "mask_prefix": "000010010",
+      "right_seed": "000000000",
+      "initial_ones": [
+        -5,
+        -3,
+        -2,
+        -1
+      ],
+      "value": 0
+    },
+    {
+      "parameters": [
+        0,
+        1,
+        0
+      ],
+      "mask_prefix": "000110000",
+      "right_seed": "011101001",
+      "initial_ones": [
+        -8,
+        -6,
+        -5,
+        -4,
+        -3,
+        -2,
+        -1,
+        2,
+        3,
+        4,
+        6,
+        9
+      ],
+      "value": 0
+    },
+    {
+      "parameters": [
+        0,
+        1,
+        1
+      ],
+      "mask_prefix": "000110010",
+      "right_seed": "010001001",
+      "initial_ones": [
+        -6,
+        -5,
+        -4,
+        -3,
+        -2,
+        -1,
+        2,
+        6,
+        9
+      ],
+      "value": 0
+    },
+    {
+      "parameters": [
+        1,
+        0,
+        0
+      ],
+      "mask_prefix": "100010000",
+      "right_seed": "111110010",
+      "initial_ones": [
+        -9,
+        -8,
+        -5,
+        -4,
+        1,
+        2,
+        3,
+        4,
+        5,
+        8
+      ],
+      "value": 1
+    },
+    {
+      "parameters": [
+        1,
+        0,
+        1
+      ],
+      "mask_prefix": "100010010",
+      "right_seed": "111100110",
+      "initial_ones": [
+        -5,
+        -4,
+        1,
+        2,
+        3,
+        4,
+        7,
+        8
+      ],
+      "value": 0
+    },
+    {
+      "parameters": [
+        1,
+        1,
+        0
+      ],
+      "mask_prefix": "100110000",
+      "right_seed": "100010010",
+      "initial_ones": [
+        -8,
+        -7,
+        1,
+        5,
+        8
+      ],
+      "value": 0
+    },
+    {
+      "parameters": [
+        1,
+        1,
+        1
+      ],
+      "mask_prefix": "100110010",
+      "right_seed": "100101001",
+      "initial_ones": [
+        -9,
+        -7,
+        1,
+        4,
+        6,
+        9
+      ],
+      "value": 1
+    }
+  ],
+  "scope": "Finite full rows share ten center bits only. Complete prescribed-center driven masks share one infinite C; their reconstructed initial left halves need not be finite."
+}

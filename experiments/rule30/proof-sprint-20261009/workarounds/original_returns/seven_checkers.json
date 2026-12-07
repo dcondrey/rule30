@@ -1,0 +1,46 @@
+{
+  "verified": true,
+  "checks": [
+    {
+      "command": "uv run --offline --no-project python experiments/rule30/p3-regeneration-transfer/check.py",
+      "exit_code": 0,
+      "receipt_sha256": "9308623425c24b4a4068f9d22ebab8fadeb26b7bd48d6d7cf0496db3e46388e0"
+    },
+    {
+      "command": "uv run --offline --no-project python experiments/rule30/p3-regeneration-transfer/query-restricted/check_restricted_rectangle.py",
+      "exit_code": 0,
+      "receipt_sha256": "b7eac50b9d47c9deb30ea326f9baf577f4235e34a38b700638b36a00f9be3781"
+    },
+    {
+      "command": "uv run --offline --no-project python experiments/rule30/p3-regeneration-transfer/query-restricted/check_axis_observer.py",
+      "exit_code": 0,
+      "receipt_sha256": "a70a07705ce1518c2ed62fe315da0c2727427f717ca74ac1d377a85b32c686af"
+    },
+    {
+      "command": "uv run --offline --no-project python experiments/rule30/p3-regeneration-transfer/cylinder-linear-lift/check_cylinder.py",
+      "exit_code": 0,
+      "receipt_sha256": "dc41b8f9e18af9c1354a37d17739393d4514219ca42c30dd5f4b4c692f265faf"
+    },
+    {
+      "command": "uv run --offline --no-project python experiments/rule30/p3-regeneration-transfer/query-restricted/check_defect_consumer.py",
+      "exit_code": 0,
+      "receipt_sha256": "2673cac4a2b0d9f0e1c4e48847c0e5cbd03e6ea92a4e552117ff2dc7c0255f08"
+    },
+    {
+      "command": "uv run --offline --no-project python experiments/rule30/p3-regeneration-transfer/query-restricted/check_local_linear_factor.py",
+      "exit_code": 0,
+      "receipt_sha256": "b32d543f6230ffc9d2e9b0ea49b9bd82084ae7c46ee13edd2b2505116706d3ed"
+    },
+    {
+      "command": "uv run --offline --no-project python experiments/rule30/p3-regeneration-transfer/query-restricted/check_blocked_consumer.py",
+      "exit_code": 0,
+      "receipt_sha256": "4fac1a8a7d42abe506716ea78b0ade82ae7c1b409805319255e649e88ff46f8e"
+    }
+  ],
+  "live_protection": {
+    "protected_files": 41,
+    "guard_digest_sha256": "b613b1940b8f7e4b8a979a4f9993d173a1f3ef7481542d573b6be74abd6eae18",
+    "canonical_D1_sha256": "3c37c9b1dfb23e13bd2a467cf1f249c8d0802dec00d25a24da48e3f82a180cb5"
+  },
+  "snapshot": "/Volumes/A/.rule30-snapshots/period4-workarounds-0226e3178f15"
+}

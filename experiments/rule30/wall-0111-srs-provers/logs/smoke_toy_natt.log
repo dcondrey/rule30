@@ -1,0 +1,13 @@
+# tool=natt image=akihisayamada/natt:termcomp2025.1 digest=akihisayamada/natt@sha256:4a478987d0412c0cb92104b982b2a68990458c33fd90332d6f372c219b804c3b
+# problem=experiments/rule30/wall-0111-srs-provers/srs/toy_relative_yes.ari sha256=732c22be701b07f88f2d4d59ff207e5147b873c2ae31d6542d1b01b3819d2969 timeout=60 cert=no
+# start=2026-10-07T07:14:46Z
+Input TRS:
+    1: a(b(x)) -> b(x)
+    2: b(x) ->= b(b(x))
+Number of strict rules: 1
+Direct Order(PosReal,>,Poly) ... removes: 1
+     a(x1)	weight: (/ 1 2) + x1
+     b(x1)	weight: x1
+Number of strict rules: 0
+YES
+# exit=0 wall_seconds=7 end=2026-10-07T07:14:53Z

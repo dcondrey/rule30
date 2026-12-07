@@ -1,0 +1,43 @@
+{
+  "evidence": "U+C",
+  "frozen_ladder_sha256": "589ab8443e8e61a604561823335d1066eeac5d6b093800a70e8d4a1f943ff96e",
+  "legal_observed_edges": {
+    "m3_rule30": 14,
+    "m3_rule90": 32,
+    "m4_rule30": 22,
+    "m4_rule90": 64
+  },
+  "rule90_extension": "For arbitrary temporal pair(L,M), choose N_t=L_t XOR M_(t+1); the full graph extends right exactly.",
+  "unchanged_rule90_control": [
+    {
+      "T": 2,
+      "L90_bijective": true,
+      "max_col_m1_period": 2,
+      "V": "00",
+      "spatial_period": 6,
+      "torus_ok": true,
+      "msg": "ok",
+      "col_m1": "10"
+    },
+    {
+      "T": 4,
+      "L90_bijective": true,
+      "max_col_m1_period": 4,
+      "V": "1000",
+      "spatial_period": 12,
+      "torus_ok": true,
+      "msg": "ok",
+      "col_m1": "0010"
+    },
+    {
+      "T": 6,
+      "L90_bijective": true,
+      "max_col_m1_period": 6,
+      "V": "100000",
+      "spatial_period": 30,
+      "torus_ok": true,
+      "msg": "ok",
+      "col_m1": "001010"
+    }
+  ]
+}

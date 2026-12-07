@@ -1,0 +1,485 @@
+{
+  "evidence": "U reduction, C exact finite-state arithmetic; restricted separator class only",
+  "base_cycle": [
+    7,
+    19,
+    123,
+    18,
+    126
+  ],
+  "symbolic_states": [
+    0,
+    1,
+    6,
+    7,
+    18,
+    19,
+    22,
+    23,
+    96,
+    97,
+    100,
+    101,
+    122,
+    123,
+    126,
+    127
+  ],
+  "complete_local_calibration": {
+    "initial_states": 128,
+    "drives_per_state": 8
+  },
+  "state_pruning_counts": [
+    16,
+    11,
+    9
+  ],
+  "live_states": [
+    0,
+    1,
+    7,
+    18,
+    19,
+    96,
+    101,
+    123,
+    126
+  ],
+  "transitions": [
+    {
+      "state": 0,
+      "input": 0,
+      "next": 0
+    },
+    {
+      "state": 0,
+      "input": 1,
+      "next": 1
+    },
+    {
+      "state": 1,
+      "input": 0,
+      "next": 7
+    },
+    {
+      "state": 7,
+      "input": 0,
+      "next": 19
+    },
+    {
+      "state": 7,
+      "input": 1,
+      "next": 18
+    },
+    {
+      "state": 18,
+      "input": 0,
+      "next": 126
+    },
+    {
+      "state": 19,
+      "input": 0,
+      "next": 123
+    },
+    {
+      "state": 96,
+      "input": 0,
+      "next": 96
+    },
+    {
+      "state": 101,
+      "input": 0,
+      "next": 123
+    },
+    {
+      "state": 123,
+      "input": 0,
+      "next": 19
+    },
+    {
+      "state": 123,
+      "input": 1,
+      "next": 18
+    },
+    {
+      "state": 126,
+      "input": 1,
+      "next": 7
+    }
+  ],
+  "constant_one_pair_graph": {
+    "vertices": 25,
+    "edges": 25,
+    "pruning_counts": [
+      25,
+      18,
+      13,
+      9,
+      7
+    ],
+    "live_pairs": [
+      [
+        7,
+        7
+      ],
+      [
+        7,
+        123
+      ],
+      [
+        18,
+        18
+      ],
+      [
+        19,
+        19
+      ],
+      [
+        123,
+        7
+      ],
+      [
+        123,
+        123
+      ],
+      [
+        126,
+        126
+      ]
+    ]
+  },
+  "complementary_first_bit_graph": {
+    "vertices": 12,
+    "edges": 10,
+    "pruning_counts": [
+      12,
+      10,
+      6,
+      2,
+      0
+    ]
+  },
+  "full_time_driver_transducer": [
+    {
+      "input_defects": [],
+      "results": [
+        {
+          "initial": 0,
+          "status": "dead",
+          "failed_update_time": 6,
+          "states": [
+            0,
+            0,
+            0,
+            1,
+            7,
+            18,
+            126
+          ]
+        },
+        {
+          "initial": 1,
+          "status": "dead",
+          "failed_update_time": 2,
+          "states": [
+            1,
+            7,
+            19
+          ]
+        },
+        {
+          "initial": 7,
+          "status": "infinite",
+          "output_defects": [],
+          "states": [
+            7,
+            19,
+            123,
+            18,
+            126
+          ]
+        },
+        {
+          "initial": 18,
+          "status": "dead",
+          "failed_update_time": 1,
+          "states": [
+            18,
+            126
+          ]
+        },
+        {
+          "initial": 19,
+          "status": "dead",
+          "failed_update_time": 2,
+          "states": [
+            19,
+            123,
+            19
+          ]
+        },
+        {
+          "initial": 96,
+          "status": "dead",
+          "failed_update_time": 2,
+          "states": [
+            96,
+            96,
+            96
+          ]
+        },
+        {
+          "initial": 101,
+          "status": "dead",
+          "failed_update_time": 2,
+          "states": [
+            101,
+            123,
+            19
+          ]
+        },
+        {
+          "initial": 123,
+          "status": "infinite",
+          "output_defects": [
+            0
+          ],
+          "states": [
+            123,
+            19,
+            123,
+            18,
+            126,
+            7
+          ]
+        },
+        {
+          "initial": 126,
+          "status": "dead",
+          "failed_update_time": 0,
+          "states": [
+            126
+          ]
+        }
+      ]
+    },
+    {
+      "input_defects": [
+        0
+      ],
+      "results": [
+        {
+          "initial": 0,
+          "status": "infinite",
+          "output_defects": [
+            2
+          ],
+          "states": [
+            0,
+            1,
+            7,
+            18,
+            126,
+            7,
+            19,
+            123
+          ]
+        },
+        {
+          "initial": 1,
+          "status": "dead",
+          "failed_update_time": 0,
+          "states": [
+            1
+          ]
+        },
+        {
+          "initial": 7,
+          "status": "dead",
+          "failed_update_time": 4,
+          "states": [
+            7,
+            18,
+            126,
+            7,
+            19
+          ]
+        },
+        {
+          "initial": 18,
+          "status": "dead",
+          "failed_update_time": 0,
+          "states": [
+            18
+          ]
+        },
+        {
+          "initial": 19,
+          "status": "dead",
+          "failed_update_time": 0,
+          "states": [
+            19
+          ]
+        },
+        {
+          "initial": 96,
+          "status": "dead",
+          "failed_update_time": 0,
+          "states": [
+            96
+          ]
+        },
+        {
+          "initial": 101,
+          "status": "dead",
+          "failed_update_time": 0,
+          "states": [
+            101
+          ]
+        },
+        {
+          "initial": 123,
+          "status": "dead",
+          "failed_update_time": 4,
+          "states": [
+            123,
+            18,
+            126,
+            7,
+            19
+          ]
+        },
+        {
+          "initial": 126,
+          "status": "dead",
+          "failed_update_time": 2,
+          "states": [
+            126,
+            7,
+            19
+          ]
+        }
+      ]
+    },
+    {
+      "input_defects": [
+        2
+      ],
+      "results": [
+        {
+          "initial": 0,
+          "status": "dead",
+          "failed_update_time": 7,
+          "states": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            7,
+            19
+          ]
+        },
+        {
+          "initial": 1,
+          "status": "dead",
+          "failed_update_time": 4,
+          "states": [
+            1,
+            7,
+            19,
+            123,
+            19
+          ]
+        },
+        {
+          "initial": 7,
+          "status": "dead",
+          "failed_update_time": 6,
+          "states": [
+            7,
+            19,
+            123,
+            19,
+            123,
+            18,
+            126
+          ]
+        },
+        {
+          "initial": 18,
+          "status": "dead",
+          "failed_update_time": 1,
+          "states": [
+            18,
+            126
+          ]
+        },
+        {
+          "initial": 19,
+          "status": "dead",
+          "failed_update_time": 4,
+          "states": [
+            19,
+            123,
+            19,
+            123,
+            19
+          ]
+        },
+        {
+          "initial": 96,
+          "status": "dead",
+          "failed_update_time": 4,
+          "states": [
+            96,
+            96,
+            96,
+            96,
+            96
+          ]
+        },
+        {
+          "initial": 101,
+          "status": "dead",
+          "failed_update_time": 4,
+          "states": [
+            101,
+            123,
+            19,
+            123,
+            19
+          ]
+        },
+        {
+          "initial": 123,
+          "status": "dead",
+          "failed_update_time": 6,
+          "states": [
+            123,
+            19,
+            123,
+            19,
+            123,
+            18,
+            126
+          ]
+        },
+        {
+          "initial": 126,
+          "status": "dead",
+          "failed_update_time": 0,
+          "states": [
+            126
+          ]
+        }
+      ]
+    }
+  ],
+  "rule90_counterexample": {
+    "initial_block": 85,
+    "next_block": 0,
+    "violates_rule30_state_classification": true
+  }
+}

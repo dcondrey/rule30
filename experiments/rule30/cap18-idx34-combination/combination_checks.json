@@ -1,0 +1,120 @@
+{
+ "date": "2026-09-29",
+ "triangular": {
+  "A": true,
+  "A^-1": true,
+  "B": true,
+  "B^-1": true,
+  "C": true,
+  "C^-1": true,
+  "D": true,
+  "D^-1": true
+ },
+ "orders": [
+  {
+   "depth": 1,
+   "A": 2,
+   "B": 4,
+   "D": 2
+  },
+  {
+   "depth": 2,
+   "A": 4,
+   "B": 8,
+   "D": 8
+  },
+  {
+   "depth": 3,
+   "A": 8,
+   "B": 32,
+   "D": 16
+  },
+  {
+   "depth": 4,
+   "A": 32,
+   "B": 64,
+   "D": 32
+  },
+  {
+   "depth": 5,
+   "A": 64,
+   "B": 64,
+   "D": 64
+  },
+  {
+   "depth": 6,
+   "A": 64,
+   "B": 256,
+   "D": 128
+  },
+  {
+   "depth": 7,
+   "A": 256,
+   "B": 512,
+   "D": 256
+  },
+  {
+   "depth": 8,
+   "A": 512,
+   "B": 1024,
+   "D": 512
+  }
+ ],
+ "frontier_columns": {
+  "frontiers": 2730,
+  "max_lifetime": 7,
+  "r_max": 6
+ },
+ "zero_continuation": {
+  "histories_checked": 3559,
+  "L_max": 12,
+  "suffix_heads": {
+   "legal": 3559,
+   "one": 0,
+   "all_zero": 0
+  }
+ },
+ "strip": {
+  "strip_checks": 43688,
+  "one_headed_words": 5461,
+  "n_max": 7
+ },
+ "seam34_prefix_period": [
+  {
+   "depth": 1,
+   "order_D": 2,
+   "order_A": 2,
+   "pairs_checked": 16
+  },
+  {
+   "depth": 2,
+   "order_D": 8,
+   "order_A": 4,
+   "pairs_checked": 128
+  },
+  {
+   "depth": 3,
+   "order_D": 16,
+   "order_A": 8,
+   "pairs_checked": 512
+  },
+  {
+   "depth": 4,
+   "order_D": 32,
+   "order_A": 32,
+   "pairs_checked": 4096
+  },
+  {
+   "depth": 5,
+   "order_D": 64,
+   "order_A": 64,
+   "pairs_checked": 16384
+  },
+  {
+   "depth": 6,
+   "order_D": 128,
+   "order_A": 64,
+   "pairs_checked": 32768
+  }
+ ]
+}

@@ -1,0 +1,169 @@
+{
+  "status": "passed",
+  "scope": "Exact local lift and two scoped failed assemblies; no prize solution.",
+  "source_sha256": "65ec821ec2d684082602a4dd97d95b4afd460486367f46f76e0103b7385d51ed",
+  "local_lift": {
+    "involution": "symbolically verified",
+    "cubic_invariant": "symbolically verified",
+    "jacobian_determinant": -1,
+    "unrestricted_parity_difference": "-2*x - 2*y*z",
+    "numeric_rule30_truth_table_cases": 8,
+    "incorrect_parity_lift_rejected_cases": 8,
+    "same_parity_noninvariant_lift_difference": "2*a*(b*c + 1)"
+  },
+  "geometry": {
+    "complete_critical_point_list": [
+      {
+        "point": [
+          "-2",
+          "-2",
+          "5/2"
+        ],
+        "level": "23/4"
+      },
+      {
+        "point": [
+          "-2",
+          "5/2",
+          "-2"
+        ],
+        "level": "23/4"
+      },
+      {
+        "point": [
+          "1",
+          "1",
+          "1"
+        ],
+        "level": "-1"
+      },
+      {
+        "point": [
+          "5/2",
+          "-2",
+          "-2"
+        ],
+        "level": "23/4"
+      }
+    ],
+    "graph_h_derivative": -1
+  },
+  "parallel_row_assembly": {
+    "integer_first_row_nonbackground_entries": [
+      [
+        -1,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        2
+      ]
+    ],
+    "center_triple_invariant_before_after": [
+      0,
+      2
+    ],
+    "single_gate_invariant_before_after": [
+      0,
+      0
+    ],
+    "summed_charge_before_after": [
+      3,
+      9
+    ],
+    "first_row_charges": [
+      1,
+      1,
+      3,
+      3,
+      1
+    ],
+    "local_integer_updates_evaluated": 3
+  },
+  "scalar_cube_extension": {
+    "difference_factor": "(a - b)*(c*(a*b - x + 1) - 1)",
+    "lower_initial_values_x_a_b_c": [
+      0,
+      0,
+      1,
+      0
+    ],
+    "three_lower_face_values": [
+      1,
+      1,
+      1
+    ],
+    "three_upper_face_values": [
+      2,
+      1,
+      2
+    ],
+    "three_upper_face_parities": [
+      0,
+      1,
+      0
+    ],
+    "cube_consistent": false
+  },
+  "unbounded_periodic_parity_control": {
+    "integer_initial_triples": [
+      [
+        0,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        2
+      ],
+      [
+        1,
+        2,
+        2
+      ],
+      [
+        2,
+        2,
+        4
+      ]
+    ],
+    "constant_surface_level": 0,
+    "growth_increment": "1 + (b-2)*c + (c-a) >= 1 when 2<=a<=b<=c",
+    "closed_parity_cycle": [
+      [
+        0,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        0
+      ],
+      [
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1
+      ]
+    ],
+    "scalar_parity_period": "01100",
+    "scalar_parity_density": "2/5",
+    "is_rule30_row_update": false
+  },
+  "long_trajectory_or_spectral_scans": 0
+}

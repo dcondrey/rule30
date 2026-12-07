@@ -1,0 +1,173 @@
+{
+  "artifacts": {
+    "RESULTS.md": "7ece7f4e6b1c0ae61b6d2e8ece2108552e42a7dcd5aead88735d4613aaf007af",
+    "verify_triple_return.py": "8783f1ba305c36342a7b52867c85bc0207d62caa412ec4be15ffe9e52e6c7903"
+  },
+  "base_state": [
+    "DAB",
+    "10111011"
+  ],
+  "code_edges_checked": 30,
+  "code_length": 15,
+  "codewords": [
+    "101110110111011",
+    "101101110111011"
+  ],
+  "core_states": {
+    "A": [
+      0,
+      1
+    ],
+    "B": [
+      0,
+      2
+    ],
+    "C": [
+      0,
+      3
+    ],
+    "D": [
+      1,
+      2
+    ]
+  },
+  "entropy_lower_bound": "1/15 bits per spatial site",
+  "following_token_seams_checked": 4,
+  "loop_track_labels": {
+    "u": [
+      "1011",
+      "1101",
+      "1110"
+    ],
+    "v": [
+      "10110111011",
+      "11011111101",
+      "11101110000"
+    ]
+  },
+  "loops": {
+    "u": [
+      [
+        "DAB",
+        "10111011",
+        "111"
+      ],
+      [
+        "CDA",
+        "01110111",
+        "011"
+      ],
+      [
+        "BCD",
+        "11101110",
+        "101"
+      ],
+      [
+        "ABC",
+        "11011101",
+        "110"
+      ]
+    ],
+    "v": [
+      [
+        "DAB",
+        "10111011",
+        "111"
+      ],
+      [
+        "BDA",
+        "01110111",
+        "011"
+      ],
+      [
+        "ACD",
+        "11101110",
+        "101"
+      ],
+      [
+        "DBC",
+        "11011101",
+        "110"
+      ],
+      [
+        "CAB",
+        "10111011",
+        "011"
+      ],
+      [
+        "BDA",
+        "01110110",
+        "111"
+      ],
+      [
+        "ABD",
+        "11101101",
+        "111"
+      ],
+      [
+        "DAC",
+        "11011011",
+        "110"
+      ],
+      [
+        "CDC",
+        "10110111",
+        "010"
+      ],
+      [
+        "BCC",
+        "01101110",
+        "100"
+      ],
+      [
+        "ABC",
+        "11011101",
+        "110"
+      ]
+    ]
+  },
+  "negative_controls": [
+    "corrupted_fourth_time_label",
+    "corrupted_seam_buffer",
+    "corrupted_input_label"
+  ],
+  "numbered_rule_output_comparisons": 360,
+  "one_site_marginals_at_times_0_2_4": [
+    "11/15",
+    "12/15",
+    "9/15"
+  ],
+  "ordered_seams_checked": [
+    [
+      0,
+      0
+    ],
+    [
+      0,
+      1
+    ],
+    [
+      1,
+      0
+    ],
+    [
+      1,
+      1
+    ]
+  ],
+  "reset_cone": [
+    "0011101",
+    "11000",
+    "010"
+  ],
+  "rule": 30,
+  "scope": {
+    "all_length_proof": "The written concatenation argument covers arbitrary bi-infinite code sequences and membership at times 0, 2, 4.",
+    "excluded_claims": "No infinite return schedule, conclusion for larger fixed K, or prize solution is asserted.",
+    "finite_certificate": "Two complete return words preserve three exact inverse-core paths and the eight-bit input buffer; all four code seams are checked.",
+    "fourth_visit_exclusion": "Every coded row has recurrent 010 at time six and therefore lies outside the exact ambiguity event at its fourth equally spaced observation.",
+    "noninvariance": "The spatially stationary coded law has one-site marginals 11/15 and 12/15 at times zero and two, so it is not F-squared invariant or F-invariant."
+  },
+  "status": "passed",
+  "time_six_reset_cones_checked": 8
+}

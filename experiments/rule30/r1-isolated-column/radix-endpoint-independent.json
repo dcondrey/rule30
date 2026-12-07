@@ -1,0 +1,39 @@
+{
+  "evidence": "C complete independent endpoint relations for every listed padded transition table",
+  "method": "Coarse digit-difference graph followed by all fixed low words; no production carry or folding helper",
+  "regressions": [
+    {
+      "base": 3,
+      "states": 1,
+      "tables": 1,
+      "endpoint_pairs": 1,
+      "coarse_product_states": 4,
+      "scalar_witness_checks": 2
+    },
+    {
+      "base": 3,
+      "states": 2,
+      "tables": 32,
+      "endpoint_pairs": 93,
+      "coarse_product_states": 208,
+      "scalar_witness_checks": 186
+    },
+    {
+      "base": 3,
+      "states": 3,
+      "tables": 6561,
+      "endpoint_pairs": 40979,
+      "coarse_product_states": 65084,
+      "scalar_witness_checks": 81958
+    },
+    {
+      "base": 4,
+      "states": 2,
+      "tables": 128,
+      "endpoint_pairs": 445,
+      "coarse_product_states": 918,
+      "scalar_witness_checks": 890
+    }
+  ],
+  "scope": "Automatic-sequence certificate audit, not a Rule 30 construction"
+}

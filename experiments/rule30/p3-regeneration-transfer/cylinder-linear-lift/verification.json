@@ -1,0 +1,327 @@
+{
+  "status": "PASS",
+  "schema": "rule30.cylinder-linear-lift.v1",
+  "source_sha256": "1598d9d7a1ae80bdc971355dbfe48e83f69c5649ae752ad0e9e534e84d638ebe",
+  "local": {
+    "ring_truth_cases": 378,
+    "superposition_cases": 64,
+    "two_step_truth_cases": 32,
+    "two_step_anf_variables": [
+      "a",
+      "b",
+      "c",
+      "d",
+      "e"
+    ],
+    "two_step_anf": [
+      [
+        0
+      ],
+      [
+        3
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        4
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        2,
+        4
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        1,
+        3,
+        4
+      ],
+      [
+        2,
+        3,
+        4
+      ]
+    ],
+    "adjacent_product_truth_cases": 16,
+    "adjacent_product_anf_variables": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "adjacent_product_anf": [
+      [
+        1
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        2
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        0,
+        2,
+        3
+      ],
+      [
+        1,
+        2,
+        3
+      ]
+    ]
+  },
+  "doubling": {
+    "linear_jump_cases": 4160,
+    "nilpotent_cases": 276,
+    "singleton_point_cases": 4485,
+    "huge_clock": "1208925819614629174706176",
+    "huge_clock_bit_iterations": 81,
+    "rule90_singleton_dyadic_variance": "V_k=1 for every k>=1"
+  },
+  "folding": {
+    "finite_row_identity_cases": 1536,
+    "first_parity_fold_failure": {
+      "entering_time": 1,
+      "output_time": 2,
+      "predicted_fold_bits": 1,
+      "actual_fold_bits": 2
+    },
+    "adjacent_correlation_closure_witness": {
+      "width": 2,
+      "phase_modulus": 8,
+      "times": [
+        2,
+        10
+      ],
+      "common_moments": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "next_moments": [
+        [
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ]
+      ],
+      "second_next_fold": [
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "current_physical_centers": [
+        0,
+        0
+      ],
+      "second_next_physical_centers": [
+        1,
+        0
+      ],
+      "physical_rows": [
+        {
+          "time": 0,
+          "origin": 0,
+          "length": 1,
+          "bits": 1,
+          "center": 1
+        },
+        {
+          "time": 1,
+          "origin": -1,
+          "length": 3,
+          "bits": 7,
+          "center": 1
+        },
+        {
+          "time": 2,
+          "origin": -2,
+          "length": 5,
+          "bits": 19,
+          "center": 0
+        },
+        {
+          "time": 3,
+          "origin": -3,
+          "length": 7,
+          "bits": 123,
+          "center": 1
+        },
+        {
+          "time": 4,
+          "origin": -4,
+          "length": 9,
+          "bits": 275,
+          "center": 1
+        },
+        {
+          "time": 5,
+          "origin": -5,
+          "length": 11,
+          "bits": 1915,
+          "center": 1
+        },
+        {
+          "time": 6,
+          "origin": -6,
+          "length": 13,
+          "bits": 4627,
+          "center": 0
+        },
+        {
+          "time": 7,
+          "origin": -7,
+          "length": 15,
+          "bits": 32379,
+          "center": 0
+        },
+        {
+          "time": 8,
+          "origin": -8,
+          "length": 17,
+          "bits": 67347,
+          "center": 1
+        },
+        {
+          "time": 9,
+          "origin": -9,
+          "length": 19,
+          "bits": 463739,
+          "center": 1
+        },
+        {
+          "time": 10,
+          "origin": -10,
+          "length": 21,
+          "bits": 1276435,
+          "center": 0
+        },
+        {
+          "time": 11,
+          "origin": -11,
+          "length": 23,
+          "bits": 8001147,
+          "center": 0
+        },
+        {
+          "time": 12,
+          "origin": -12,
+          "length": 25,
+          "bits": 18245395,
+          "center": 0
+        }
+      ]
+    }
+  },
+  "cylinders": {
+    "singleton_cylinders": [
+      {
+        "width": 1,
+        "onset": 1,
+        "period": 1,
+        "retained_orbit_records": 2,
+        "truth_cell_updates": 2,
+        "first_center_divergence_through_64": 1
+      },
+      {
+        "width": 2,
+        "onset": 0,
+        "period": 1,
+        "retained_orbit_records": 1,
+        "truth_cell_updates": 2,
+        "first_center_divergence_through_64": 2
+      },
+      {
+        "width": 3,
+        "onset": 2,
+        "period": 1,
+        "retained_orbit_records": 3,
+        "truth_cell_updates": 9,
+        "first_center_divergence_through_64": 3
+      },
+      {
+        "width": 4,
+        "onset": 0,
+        "period": 8,
+        "retained_orbit_records": 8,
+        "truth_cell_updates": 32,
+        "first_center_divergence_through_64": 4
+      },
+      {
+        "width": 8,
+        "onset": 1,
+        "period": 40,
+        "retained_orbit_records": 41,
+        "truth_cell_updates": 328,
+        "first_center_divergence_through_64": 10
+      },
+      {
+        "width": 16,
+        "onset": 58,
+        "period": 6016,
+        "retained_orbit_records": 6074,
+        "truth_cell_updates": 97184,
+        "first_center_divergence_through_64": 16
+      }
+    ],
+    "center_transfer_guarantee": "0<=time<width"
+  },
+  "universality_front": {
+    "localized_difference_front_cases": 189,
+    "time_horizon": 8,
+    "proved_right_front_speed": 1,
+    "scope": "finite perturbations of the same evolving background on the infinite line"
+  },
+  "figure_sha256": "675c7ee651be59f7bab435402f22207d21618068e1c6ff71b13893efe15b3d1c"
+}

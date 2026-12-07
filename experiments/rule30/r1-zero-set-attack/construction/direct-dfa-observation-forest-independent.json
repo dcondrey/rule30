@@ -1,0 +1,68 @@
+{
+  "evidence": "U spanning-forest equivalence; C exhaustive graph/label calibration",
+  "method": "Independent connectivity and bit-packed truth tables for every C/R labelling",
+  "rows": [
+    {
+      "vertices_per_phase": 1,
+      "phases": 1,
+      "loop_free_graphs": 1,
+      "labels_per_graph": 4,
+      "complete_C_R_assignments": 4,
+      "centre_EP_and_mask_aper_assignments": 0,
+      "all_loops_added_checks": 1,
+      "individually_zero_loop_predicates": 1
+    },
+    {
+      "vertices_per_phase": 2,
+      "phases": 1,
+      "loop_free_graphs": 2,
+      "labels_per_graph": 16,
+      "complete_C_R_assignments": 32,
+      "centre_EP_and_mask_aper_assignments": 2,
+      "all_loops_added_checks": 2,
+      "individually_zero_loop_predicates": 2
+    },
+    {
+      "vertices_per_phase": 3,
+      "phases": 1,
+      "loop_free_graphs": 8,
+      "labels_per_graph": 64,
+      "complete_C_R_assignments": 512,
+      "centre_EP_and_mask_aper_assignments": 48,
+      "all_loops_added_checks": 8,
+      "individually_zero_loop_predicates": 3
+    },
+    {
+      "vertices_per_phase": 4,
+      "phases": 1,
+      "loop_free_graphs": 64,
+      "labels_per_graph": 256,
+      "complete_C_R_assignments": 16384,
+      "centre_EP_and_mask_aper_assignments": 1192,
+      "all_loops_added_checks": 64,
+      "individually_zero_loop_predicates": 4
+    },
+    {
+      "vertices_per_phase": 5,
+      "phases": 1,
+      "loop_free_graphs": 1024,
+      "labels_per_graph": 1024,
+      "complete_C_R_assignments": 1048576,
+      "centre_EP_and_mask_aper_assignments": 42000,
+      "all_loops_added_checks": 1024,
+      "individually_zero_loop_predicates": 5
+    },
+    {
+      "vertices_per_phase": 3,
+      "phases": 2,
+      "loop_free_graphs": 64,
+      "labels_per_graph": 4096,
+      "complete_C_R_assignments": 262144,
+      "centre_EP_and_mask_aper_assignments": 19200,
+      "all_loops_added_checks": 64,
+      "individually_zero_loop_predicates": 6
+    }
+  ],
+  "loop_scope": "Every loop has identically zero mismatch/equality-violation predicates; adding every loop preserves the computed forest. Hence arbitrary loop subsets also have no effect.",
+  "scope": "Exact compression of the conditional observation predicate, not a Rule30 existence or nonexistence theorem"
+}

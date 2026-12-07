@@ -1,0 +1,82 @@
+{
+  "evidence": "U exact DFAO quotient and distinguishability; C full-coordinate control",
+  "old_state_blocks": [
+    [
+      0
+    ],
+    [
+      2,
+      4
+    ],
+    [
+      1,
+      3
+    ]
+  ],
+  "transitions": [
+    [
+      0,
+      2,
+      1,
+      0
+    ],
+    [
+      2,
+      1,
+      1,
+      0
+    ],
+    [
+      2,
+      2,
+      2,
+      2
+    ]
+  ],
+  "output": [
+    1,
+    0,
+    0
+  ],
+  "transition_projection_checks": 20,
+  "output_projection_checks": 10,
+  "all_coordinate_equality_by_projection": true,
+  "numeric_coordinate_checks": 16384,
+  "minimal_ordinary_Moore_states": 3,
+  "reachable_time_axis_states": 3,
+  "full_gate_states": 4660,
+  "exact_observation": {
+    "centre_eventually_periodic": true,
+    "masked_neighbour_aperiodic": true,
+    "R1_countermodel_observation": true,
+    "axis_order": [
+      0,
+      1,
+      2
+    ],
+    "augmented_states": 15,
+    "product_states": 6743,
+    "endpoint_pairs": 13,
+    "actual_onset_bound": 262144,
+    "actual_period_bound": 94466211840,
+    "actual_observation_pairs_checked": 104,
+    "centre_failure": null,
+    "masked_witness": {
+      "times": [
+        524287,
+        94466736127
+      ],
+      "observations": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    }
+  },
+  "scope": "Rule90 positive control only; ordinary DFAO minimality does not cover extra lookup clocks."
+}

@@ -1,0 +1,4839 @@
+{
+  "status": "passed",
+  "scope": "Three-valued difference-field runs decide, for every tail, the gate-free walk and the entry word after a landing (the wake) and the next entry state from every gate entry (the transfer); the gate response is at most 13 from residue 4 and 14 from residue 3; the gate automaton on the twenty entry states, its falls and its negative cycles. No settling theorem.",
+  "parameters": {
+    "max_cells": 32,
+    "max_blocks": 8
+  },
+  "engine": {
+    "residues": 7,
+    "pattern_cells": 10,
+    "microsteps": 8,
+    "runs": 7168,
+    "agrees": true
+  },
+  "exactness": {
+    "extensions_per_leaf": 20,
+    "tail_cells": 12,
+    "extensions_checked": 48480,
+    "stable": true
+  },
+  "retreat_bounds": {
+    "(3,1)": {
+      "pattern_cells": 14,
+      "lattice_pairs_right_of_front": "11,11,11,11,11,10,01,11,11",
+      "max_retreat_by_lattice": 9
+    },
+    "(2,1)": {
+      "pattern_cells": 14,
+      "lattice_pairs_right_of_front": "00,01,10,00,01,11,10,00,01",
+      "max_retreat_by_lattice": 7
+    }
+  },
+  "block_shapes": {
+    "4": {
+      "shapes": [
+        [
+          0,
+          -1,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          -1,
+          1,
+          1,
+          2
+        ],
+        [
+          0,
+          -1,
+          2,
+          1,
+          2
+        ],
+        [
+          0,
+          -1,
+          3,
+          2,
+          2
+        ],
+        [
+          0,
+          -1,
+          3,
+          2,
+          3
+        ],
+        [
+          0,
+          -1,
+          4,
+          4,
+          5
+        ],
+        [
+          0,
+          -1,
+          4,
+          4,
+          6
+        ],
+        [
+          0,
+          -1,
+          4,
+          4,
+          7
+        ],
+        [
+          0,
+          -1,
+          4,
+          4,
+          8
+        ],
+        [
+          0,
+          -1,
+          4,
+          4,
+          9
+        ],
+        [
+          0,
+          -1,
+          4,
+          4,
+          10
+        ],
+        [
+          0,
+          -1,
+          4,
+          4,
+          11
+        ],
+        [
+          0,
+          -1,
+          4,
+          4,
+          12
+        ],
+        [
+          0,
+          -1,
+          4,
+          4,
+          13
+        ],
+        [
+          0,
+          -1,
+          4,
+          6,
+          6
+        ],
+        [
+          0,
+          -1,
+          4,
+          6,
+          7
+        ],
+        [
+          0,
+          -1,
+          4,
+          7,
+          7
+        ],
+        [
+          0,
+          -1,
+          4,
+          7,
+          8
+        ],
+        [
+          0,
+          -1,
+          4,
+          9,
+          9
+        ],
+        [
+          0,
+          -1,
+          4,
+          9,
+          10
+        ]
+      ],
+      "count": 20,
+      "two_one_retreats": [
+        2,
+        3,
+        5
+      ],
+      "max_two_one_retreat": 5
+    },
+    "3": {
+      "shapes": [
+        [
+          0,
+          0,
+          2,
+          2,
+          2
+        ],
+        [
+          0,
+          0,
+          2,
+          2,
+          3
+        ],
+        [
+          0,
+          0,
+          3,
+          2,
+          3
+        ],
+        [
+          0,
+          0,
+          4,
+          3,
+          3
+        ],
+        [
+          0,
+          0,
+          4,
+          3,
+          4
+        ],
+        [
+          0,
+          0,
+          5,
+          5,
+          6
+        ],
+        [
+          0,
+          0,
+          5,
+          5,
+          7
+        ],
+        [
+          0,
+          0,
+          5,
+          5,
+          8
+        ],
+        [
+          0,
+          0,
+          5,
+          5,
+          9
+        ],
+        [
+          0,
+          0,
+          5,
+          5,
+          10
+        ],
+        [
+          0,
+          0,
+          5,
+          5,
+          11
+        ],
+        [
+          0,
+          0,
+          5,
+          5,
+          12
+        ],
+        [
+          0,
+          0,
+          5,
+          5,
+          13
+        ],
+        [
+          0,
+          0,
+          5,
+          5,
+          14
+        ],
+        [
+          0,
+          0,
+          5,
+          7,
+          7
+        ],
+        [
+          0,
+          0,
+          5,
+          7,
+          8
+        ],
+        [
+          0,
+          0,
+          6,
+          6,
+          5
+        ]
+      ],
+      "count": 17,
+      "two_one_retreats": [
+        2
+      ],
+      "max_two_one_retreat": 2
+    }
+  },
+  "residue_six_wake": {
+    "fronts": [
+      0,
+      -1,
+      -2,
+      -3,
+      -2
+    ],
+    "first_cell_from_no_prefix": 0,
+    "second_cell_on_every_three_cell_prefix": 0,
+    "hand_proof": "d_{G-1}(4) = d_{G-1}(3) AND d_G(3) = 0; d_G(4) = d_{G-1}(3) XOR (d_G(3) AND d_{G+1}(3)) = (NOT d_{G+1}(2)) AND d_{G+1}(2) AND d_{G+2}(2) = 0"
+  },
+  "wake": {
+    "0": {
+      "-2--2--2--2--2": {
+        "entry_residue": 4,
+        "site": -10,
+        "blocks": 5,
+        "index_change": -1,
+        "words": {
+          "0010": 35
+        },
+        "deciding_cells": [
+          2,
+          8
+        ],
+        "forced_prefix": "0010"
+      },
+      "unrealized_walks": [
+        "-2--2"
+      ]
+    },
+    "1": {
+      "-2--2": {
+        "entry_residue": 4,
+        "site": -4,
+        "blocks": 2,
+        "index_change": -1,
+        "words": {
+          "0000": 3,
+          "0010": 10
+        },
+        "deciding_cells": [
+          2,
+          7
+        ],
+        "forced_prefix": "00"
+      }
+    },
+    "2": {
+      "-3--2": {
+        "entry_residue": 4,
+        "site": -5,
+        "blocks": 2,
+        "index_change": -1,
+        "words": {
+          "0000": 2,
+          "0001": 1,
+          "0010": 5,
+          "0011": 5
+        },
+        "deciding_cells": [
+          3,
+          7
+        ],
+        "forced_prefix": "00"
+      },
+      "-2--2--2--2--2--2": {
+        "entry_residue": 4,
+        "site": -12,
+        "blocks": 6,
+        "index_change": -2,
+        "words": {
+          "0010": 41
+        },
+        "deciding_cells": [
+          3,
+          9
+        ],
+        "forced_prefix": "0010"
+      },
+      "unrealized_walks": [
+        "-2--2--2"
+      ]
+    },
+    "3": {
+      "-2--2--2": {
+        "entry_residue": 4,
+        "site": -6,
+        "blocks": 3,
+        "index_change": -1,
+        "words": {
+          "0010": 34
+        },
+        "deciding_cells": [
+          3,
+          8
+        ],
+        "forced_prefix": "0010"
+      }
+    },
+    "5": {
+      "-2": {
+        "entry_residue": 3,
+        "site": -2,
+        "blocks": 1,
+        "index_change": 0,
+        "words": {
+          "0000": 3,
+          "0001": 2,
+          "0011": 1
+        },
+        "deciding_cells": [
+          4,
+          6
+        ],
+        "forced_prefix": "00"
+      },
+      "-2--2--2--2": {
+        "entry_residue": 4,
+        "site": -8,
+        "blocks": 4,
+        "index_change": -1,
+        "words": {
+          "0010": 25
+        },
+        "deciding_cells": [
+          3,
+          7
+        ],
+        "forced_prefix": "0010"
+      }
+    },
+    "6": {
+      "-2": {
+        "entry_residue": 4,
+        "site": -2,
+        "blocks": 1,
+        "index_change": 0,
+        "words": {
+          "0000": 3,
+          "0001": 1,
+          "0010": 7,
+          "0011": 4
+        },
+        "deciding_cells": [
+          2,
+          6
+        ],
+        "forced_prefix": "00"
+      }
+    }
+  },
+  "transfer": {
+    "4:0000": {
+      "entry_residue": 4,
+      "word": "0000",
+      "landing": 2,
+      "leaves": 19,
+      "max_deciding_cells": 11,
+      "responses": [
+        2
+      ],
+      "outcomes": [
+        {
+          "response": 2,
+          "walk": [
+            -2
+          ],
+          "entry_residue": 4,
+          "word": "0000",
+          "site": 0,
+          "blocks": 2,
+          "index_change": 0,
+          "prefixes": 5,
+          "deciding_cells": [
+            6,
+            10
+          ]
+        },
+        {
+          "response": 2,
+          "walk": [
+            -2
+          ],
+          "entry_residue": 4,
+          "word": "0001",
+          "site": 0,
+          "blocks": 2,
+          "index_change": 0,
+          "prefixes": 2,
+          "deciding_cells": [
+            9,
+            10
+          ]
+        },
+        {
+          "response": 2,
+          "walk": [
+            -2
+          ],
+          "entry_residue": 4,
+          "word": "0010",
+          "site": 0,
+          "blocks": 2,
+          "index_change": 0,
+          "prefixes": 10,
+          "deciding_cells": [
+            7,
+            11
+          ]
+        },
+        {
+          "response": 2,
+          "walk": [
+            -2
+          ],
+          "entry_residue": 4,
+          "word": "0011",
+          "site": 0,
+          "blocks": 2,
+          "index_change": 0,
+          "prefixes": 2,
+          "deciding_cells": [
+            7,
+            8
+          ]
+        }
+      ]
+    },
+    "4:0001": {
+      "entry_residue": 4,
+      "word": "0001",
+      "landing": 4,
+      "leaves": 1127,
+      "max_deciding_cells": 25,
+      "responses": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "outcomes": [
+        {
+          "response": 5,
+          "walk": [
+            -3,
+            -2
+          ],
+          "entry_residue": 4,
+          "word": "0000",
+          "site": 0,
+          "blocks": 3,
+          "index_change": 0,
+          "prefixes": 26,
+          "deciding_cells": [
+            8,
+            14
+          ]
+        },
+        {
+          "response": 5,
+          "walk": [
+            -3,
+            -2
+          ],
+          "entry_residue": 4,
+          "word": "0001",
+          "site": 0,
+          "blocks": 3,
+          "index_change": 0,
+          "prefixes": 4,
+          "deciding_cells": [
+            11,
+            14
+          ]
+        },
+        {
+          "response": 5,
+          "walk": [
+            -3,
+            -2
+          ],
+          "entry_residue": 4,
+          "word": "0010",
+          "site": 0,
+          "blocks": 3,
+          "index_change": 0,
+          "prefixes": 36,
+          "deciding_cells": [
+            10,
+            15
+          ]
+        },
+        {
+          "response": 5,
+          "walk": [
+            -3,
+            -2
+          ],
+          "entry_residue": 4,
+          "word": "0011",
+          "site": 0,
+          "blocks": 3,
+          "index_change": 0,
+          "prefixes": 17,
+          "deciding_cells": [
+            11,
+            13
+          ]
+        },
+        {
+          "response": 5,
+          "walk": [
+            -2,
+            -2,
+            -2,
+            -2,
+            -2,
+            -2
+          ],
+          "entry_residue": 4,
+          "word": "0010",
+          "site": -7,
+          "blocks": 7,
+          "index_change": -1,
+          "prefixes": 87,
+          "deciding_cells": [
+            12,
+            18
+          ],
+          "deciding_prefixes": [
+            "000110010000",
+            "0001100100010000",
+            "0001100100010001",
+            "00011001000100100",
+            "00011001000100101",
+            "000110010001001100",
+            "000110010001001101",
+            "00011001000100111",
+            "00011001000101",
+            "0001100100011",
+            "00011001001000",
+            "00011001001001",
+            "0001100100101",
+            "000110010011000",
+            "000110010011001",
+            "0001100100110100",
+            "0001100100110101",
+            "00011001001101100",
+            "00011001001101101",
+            "0001100100110111",
+            "0001100100111",
+            "000110010100",
+            "00011001010100",
+            "0001100101010100",
+            "0001100101010101",
+            "00011001010101100",
+            "00011001010101101",
+            "0001100101010111",
+            "000110010101100",
+            "000110010101101",
+            "0001100101011100",
+            "0001100101011101",
+            "000110010101111",
+            "00011001011000",
+            "00011001011001",
+            "000110010110100",
+            "000110010110101",
+            "00011001011011",
+            "0001100101110",
+            "0001100101111",
+            "0001100110000000",
+            "0001100110000001",
+            "000110011000001",
+            "00011001100001",
+            "000110011000100",
+            "000110011000101",
+            "0001100110001100",
+            "0001100110001101",
+            "00011001100011100",
+            "00011001100011101",
+            "0001100110001111",
+            "000110011001000",
+            "000110011001001",
+            "00011001100101",
+            "0001100110011",
+            "00011001101000",
+            "00011001101001",
+            "000110011010100",
+            "000110011010101",
+            "0001100110101100",
+            "0001100110101101",
+            "000110011010111",
+            "000110011011000",
+            "000110011011001",
+            "00011001101101",
+            "0001100110111",
+            "000110011100",
+            "0001100111010000",
+            "0001100111010001",
+            "000110011101001",
+            "00011001110101",
+            "0001100111011",
+            "0001100111100000",
+            "0001100111100001",
+            "000110011110001",
+            "00011001111001",
+            "000110011110100",
+            "000110011110101",
+            "00011001111011",
+            "0001100111110",
+            "00011001111110000",
+            "00011001111110001",
+            "0001100111111001",
+            "000110011111101",
+            "0001100111111100",
+            "0001100111111101",
+            "000110011111111"
+          ]
+        },
+        {
+          "response": 6,
+          "walk": [],
+          "entry_residue": 3,
+          "word": "0000",
+          "site": 6,
+          "blocks": 1,
+          "index_change": 1,
+          "prefixes": 9,
+          "deciding_cells": [
+            12,
+            14
+          ]
+        },
+        {
+          "response": 6,
+          "walk": [],
+          "entry_residue": 3,
+          "word": "0001",
+          "site": 6,
+          "blocks": 1,
+          "index_change": 1,
+          "prefixes": 6,
+          "deciding_cells": [
+            12,
+            14
+          ]
+        },
+        {
+          "response": 6,
+          "walk": [],
+          "entry_residue": 3,
+          "word": "0011",
+          "site": 6,
+          "blocks": 1,
+          "index_change": 1,
+          "prefixes": 3,
+          "deciding_cells": [
+            11,
+            12
+          ]
+        },
+        {
+          "response": 6,
+          "walk": [
+            -2,
+            -2,
+            -2
+          ],
+          "entry_residue": 4,
+          "word": "0010",
+          "site": 0,
+          "blocks": 4,
+          "index_change": 0,
+          "prefixes": 128,
+          "deciding_cells": [
+            10,
+            18
+          ]
+        },
+        {
+          "response": 7,
+          "walk": [],
+          "entry_residue": 4,
+          "word": "0000",
+          "site": 7,
+          "blocks": 1,
+          "index_change": 1,
+          "prefixes": 2,
+          "deciding_cells": [
+            14,
+            15
+          ]
+        },
+        {
+          "response": 7,
+          "walk": [],
+          "entry_residue": 4,
+          "word": "0001",
+          "site": 7,
+          "blocks": 1,
+          "index_change": 1,
+          "prefixes": 2,
+          "deciding_cells": [
+            14,
+            15
+          ]
+        },
+        {
+          "response": 7,
+          "walk": [],
+          "entry_residue": 4,
+          "word": "0011",
+          "site": 7,
+          "blocks": 1,
+          "index_change": 1,
+          "prefixes": 2,
+          "deciding_cells": [
+            13,
+            14
+          ]
+        },
+        {
+          "response": 7,
+          "walk": [],
+          "entry_residue": 4,
+          "word": "0100",
+          "site": 7,
+          "blocks": 1,
+          "index_change": 1,
+          "prefixes": 3,
+          "deciding_cells": [
+            12,
+            13
+          ]
+        },
+        {
+          "response": 7,
+          "walk": [],
+          "entry_residue": 4,
+          "word": "0101",
+          "site": 7,
+          "blocks": 1,
+          "index_change": 1,
+          "prefixes": 5,
+          "deciding_cells": [
+            12,
+            14
+          ]
+        },
+        {
+          "response": 7,
+          "walk": [],
+          "entry_residue": 4,
+          "word": "0110",
+          "site": 7,
+          "blocks": 1,
+          "index_change": 1,
+          "prefixes": 5,
+          "deciding_cells": [
+            12,
+            15
+          ]
+        },
+        {
+          "response": 7,
+          "walk": [],
+          "entry_residue": 4,
+          "word": "0111",
+          "site": 7,
+          "blocks": 1,
+          "index_change": 1,
+          "prefixes": 4,
+          "deciding_cells": [
+            13,
+            15
+          ]
+        },
+        {
+          "response": 7,
+          "walk": [],
+          "entry_residue": 4,
+          "word": "1000",
+          "site": 7,
+          "blocks": 1,
+          "index_change": 1,
+          "prefixes": 19,
+          "deciding_cells": [
+            13,
+            15
+          ]
+        },
+        {
+          "response": 7,
+          "walk": [],
+          "entry_residue": 4,
+          "word": "1001",
+          "site": 7,
+          "blocks": 1,
+          "index_change": 1,
+          "prefixes": 20,
+          "deciding_cells": [
+            11,
+            15
+          ]
+        },
+        {
+          "response": 7,
+          "walk": [],
+          "entry_residue": 4,
+          "word": "1010",
+          "site": 7,
+          "blocks": 1,
+          "index_change": 1,
+          "prefixes": 5,
+          "deciding_cells": [
+            12,
+            15
+          ]
+        },
+        {
+          "response": 7,
+          "walk": [],
+          "entry_residue": 4,
+          "word": "1011",
+          "site": 7,
+          "blocks": 1,
+          "index_change": 1,
+          "prefixes": 9,
+          "deciding_cells": [
+            12,
+            15
+          ]
+        },
+        {
+          "response": 7,
+          "walk": [],
+          "entry_residue": 4,
+          "word": "1100",
+          "site": 7,
+          "blocks": 1,
+          "index_change": 1,
+          "prefixes": 3,
+          "deciding_cells": [
+            13,
+            15
+          ]
+        },
+        {
+          "response": 7,
+          "walk": [],
+          "entry_residue": 4,
+          "word": "1101",
+          "site": 7,
+          "blocks": 1,
+          "index_change": 1,
+          "prefixes": 7,
+          "deciding_cells": [
+            13,
+            15
+          ]
+        },
+        {
+          "response": 7,
+          "walk": [],
+          "entry_residue": 4,
+          "word": "1110",
+          "site": 7,
+          "blocks": 1,
+          "index_change": 1,
+          "prefixes": 23,
+          "deciding_cells": [
+            12,
+            15
+          ]
+        },
+        {
+          "response": 7,
+          "walk": [],
+          "entry_residue": 4,
+          "word": "1111",
+          "site": 7,
+          "blocks": 1,
+          "index_change": 1,
+          "prefixes": 10,
+          "deciding_cells": [
+            13,
+            15
+          ]
+        },
+        {
+          "response": 8,
+          "walk": [
+            -2
+          ],
+          "entry_residue": 3,
+          "word": "0000",
+          "site": 6,
+          "blocks": 2,
+          "index_change": 1,
+          "prefixes": 12,
+          "deciding_cells": [
+            14,
+            18
+          ]
+        },
+        {
+          "response": 8,
+          "walk": [
+            -2
+          ],
+          "entry_residue": 3,
+          "word": "0001",
+          "site": 6,
+          "blocks": 2,
+          "index_change": 1,
+          "prefixes": 7,
+          "deciding_cells": [
+            15,
+            18
+          ]
+        },
+        {
+          "response": 8,
+          "walk": [
+            -2,
+            -2,
+            -2,
+            -2
+          ],
+          "entry_residue": 4,
+          "word": "0010",
+          "site": 0,
+          "blocks": 5,
+          "index_change": 0,
+          "prefixes": 128,
+          "deciding_cells": [
+            13,
+            19
+          ]
+        },
+        {
+          "response": 9,
+          "walk": [
+            -2
+          ],
+          "entry_residue": 4,
+          "word": "0000",
+          "site": 7,
+          "blocks": 2,
+          "index_change": 1,
+          "prefixes": 13,
+          "deciding_cells": [
+            13,
+            17
+          ]
+        },
+        {
+          "response": 9,
+          "walk": [
+            -2
+          ],
+          "entry_residue": 4,
+          "word": "0001",
+          "site": 7,
+          "blocks": 2,
+          "index_change": 1,
+          "prefixes": 9,
+          "deciding_cells": [
+            14,
+            17
+          ]
+        },
+        {
+          "response": 9,
+          "walk": [
+            -2
+          ],
+          "entry_residue": 4,
+          "word": "0010",
+          "site": 7,
+          "blocks": 2,
+          "index_change": 1,
+          "prefixes": 58,
+          "deciding_cells": [
+            13,
+            18
+          ]
+        },
+        {
+          "response": 9,
+          "walk": [
+            -2
+          ],
+          "entry_residue": 4,
+          "word": "0011",
+          "site": 7,
+          "blocks": 2,
+          "index_change": 1,
+          "prefixes": 31,
+          "deciding_cells": [
+            13,
+            18
+          ]
+        },
+        {
+          "response": 10,
+          "walk": [
+            -2,
+            -2,
+            -2,
+            -2,
+            -2
+          ],
+          "entry_residue": 4,
+          "word": "0010",
+          "site": 0,
+          "blocks": 6,
+          "index_change": 0,
+          "prefixes": 154,
+          "deciding_cells": [
+            13,
+            22
+          ]
+        },
+        {
+          "response": 11,
+          "walk": [
+            -2,
+            -2
+          ],
+          "entry_residue": 4,
+          "word": "0000",
+          "site": 7,
+          "blocks": 3,
+          "index_change": 1,
+          "prefixes": 5,
+          "deciding_cells": [
+            16,
+            17
+          ]
+        },
+        {
+          "response": 12,
+          "walk": [
+            -3,
+            -2
+          ],
+          "entry_residue": 4,
+          "word": "0000",
+          "site": 7,
+          "blocks": 3,
+          "index_change": 1,
+          "prefixes": 3,
+          "deciding_cells": [
+            18,
+            19
+          ]
+        },
+        {
+          "response": 12,
+          "walk": [
+            -3,
+            -2
+          ],
+          "entry_residue": 4,
+          "word": "0001",
+          "site": 7,
+          "blocks": 3,
+          "index_change": 1,
+          "prefixes": 1,
+          "deciding_cells": [
+            20,
+            20
+          ]
+        },
+        {
+          "response": 12,
+          "walk": [
+            -3,
+            -2
+          ],
+          "entry_residue": 4,
+          "word": "0010",
+          "site": 7,
+          "blocks": 3,
+          "index_change": 1,
+          "prefixes": 12,
+          "deciding_cells": [
+            20,
+            23
+          ]
+        },
+        {
+          "response": 12,
+          "walk": [
+            -3,
+            -2
+          ],
+          "entry_residue": 4,
+          "word": "0011",
+          "site": 7,
+          "blocks": 3,
+          "index_change": 1,
+          "prefixes": 12,
+          "deciding_cells": [
+            19,
+            23
+          ]
+        },
+        {
+          "response": 12,
+          "walk": [
+            -2,
+            -2,
+            -2,
+            -2,
+            -2,
+            -2
+          ],
+          "entry_residue": 4,
+          "word": "0010",
+          "site": 0,
+          "blocks": 7,
+          "index_change": 0,
+          "prefixes": 173,
+          "deciding_cells": [
+            18,
+            25
+          ]
+        },
+        {
+          "response": 13,
+          "walk": [],
+          "entry_residue": 3,
+          "word": "0000",
+          "site": 13,
+          "blocks": 1,
+          "index_change": 2,
+          "prefixes": 2,
+          "deciding_cells": [
+            18,
+            19
+          ]
+        },
+        {
+          "response": 13,
+          "walk": [],
+          "entry_residue": 3,
+          "word": "0001",
+          "site": 13,
+          "blocks": 1,
+          "index_change": 2,
+          "prefixes": 2,
+          "deciding_cells": [
+            19,
+            20
+          ]
+        },
+        {
+          "response": 13,
+          "walk": [],
+          "entry_residue": 3,
+          "word": "0010",
+          "site": 13,
+          "blocks": 1,
+          "index_change": 2,
+          "prefixes": 5,
+          "deciding_cells": [
+            19,
+            21
+          ]
+        },
+        {
+          "response": 13,
+          "walk": [],
+          "entry_residue": 3,
+          "word": "0011",
+          "site": 13,
+          "blocks": 1,
+          "index_change": 2,
+          "prefixes": 9,
+          "deciding_cells": [
+            19,
+            21
+          ]
+        },
+        {
+          "response": 13,
+          "walk": [
+            -2,
+            -2,
+            -2
+          ],
+          "entry_residue": 4,
+          "word": "0010",
+          "site": 7,
+          "blocks": 4,
+          "index_change": 1,
+          "prefixes": 56,
+          "deciding_cells": [
+            18,
+            24
+          ]
+        }
+      ]
+    },
+    "4:0010": {
+      "entry_residue": 4,
+      "word": "0010",
+      "landing": 3,
+      "leaves": 26,
+      "max_deciding_cells": 11,
+      "responses": [
+        2
+      ],
+      "outcomes": [
+        {
+          "response": 2,
+          "walk": [
+            -2
+          ],
+          "entry_residue": 4,
+          "word": "0000",
+          "site": 0,
+          "blocks": 2,
+          "index_change": 0,
+          "prefixes": 3,
+          "deciding_cells": [
+            7,
+            10
+          ]
+        },
+        {
+          "response": 2,
+          "walk": [
+            -2
+          ],
+          "entry_residue": 4,
+          "word": "0001",
+          "site": 0,
+          "blocks": 2,
+          "index_change": 0,
+          "prefixes": 3,
+          "deciding_cells": [
+            8,
+            10
+          ]
+        },
+        {
+          "response": 2,
+          "walk": [
+            -2
+          ],
+          "entry_residue": 4,
+          "word": "0010",
+          "site": 0,
+          "blocks": 2,
+          "index_change": 0,
+          "prefixes": 9,
+          "deciding_cells": [
+            8,
+            11
+          ]
+        },
+        {
+          "response": 2,
+          "walk": [
+            -2
+          ],
+          "entry_residue": 4,
+          "word": "0011",
+          "site": 0,
+          "blocks": 2,
+          "index_change": 0,
+          "prefixes": 11,
+          "deciding_cells": [
+            7,
+            10
+          ]
+        }
+      ]
+    },
+    "4:0011": {
+      "entry_residue": 4,
+      "word": "0011",
+      "landing": 3,
+      "leaves": 37,
+      "max_deciding_cells": 14,
+      "responses": [
+        2,
+        3
+      ],
+      "outcomes": [
+        {
+          "response": 2,
+          "walk": [
+            -2
+          ],
+          "entry_residue": 4,
+          "word": "0010",
+          "site": 0,
+          "blocks": 2,
+          "index_change": 0,
+          "prefixes": 2,
+          "deciding_cells": [
+            9,
+            10
+          ]
+        },
+        {
+          "response": 2,
+          "walk": [
+            -2
+          ],
+          "entry_residue": 4,
+          "word": "0011",
+          "site": 0,
+          "blocks": 2,
+          "index_change": 0,
+          "prefixes": 3,
+          "deciding_cells": [
+            7,
+            10
+          ]
+        },
+        {
+          "response": 3,
+          "walk": [
+            -2,
+            -2,
+            -2,
+            -2,
+            -2
+          ],
+          "entry_residue": 4,
+          "word": "0010",
+          "site": -7,
+          "blocks": 6,
+          "index_change": -1,
+          "prefixes": 32,
+          "deciding_cells": [
+            6,
+            14
+          ],
+          "deciding_prefixes": [
+            "0011000",
+            "00110010000",
+            "00110010001",
+            "0011001001",
+            "001100101",
+            "0011001100",
+            "0011001101",
+            "00110011100",
+            "00110011101",
+            "001100111100",
+            "001100111101",
+            "00110011111",
+            "001101000000",
+            "001101000001",
+            "00110100001",
+            "0011010001",
+            "001101001",
+            "00110101",
+            "001101100",
+            "001101101",
+            "0011011100",
+            "0011011101",
+            "00110111100",
+            "00110111101",
+            "001101111100",
+            "001101111101",
+            "00110111111000",
+            "00110111111001",
+            "0011011111101",
+            "0011011111110",
+            "0011011111111",
+            "001111"
+          ]
+        }
+      ]
+    },
+    "4:0100": {
+      "entry_residue": 4,
+      "word": "0100",
+      "landing": 2,
+      "leaves": 15,
+      "max_deciding_cells": 10,
+      "responses": [
+        2
+      ],
+      "outcomes": [
+        {
+          "response": 2,
+          "walk": [
+            -2
+          ],
+          "entry_residue": 4,
+          "word": "0000",
+          "site": 0,
+          "blocks": 2,
+          "index_change": 0,
+          "prefixes": 9,
+          "deciding_cells": [
+            6,
+            9
+          ]
+        },
+        {
+          "response": 2,
+          "walk": [
+            -2
+          ],
+          "entry_residue": 4,
+          "word": "0010",
+          "site": 0,
+          "blocks": 2,
+          "index_change": 0,
+          "prefixes": 6,
+          "deciding_cells": [
+            8,
+            10
+          ]
+        }
+      ]
+    },
+    "4:0101": {
+      "entry_residue": 4,
+      "word": "0101",
+      "landing": 2,
+      "leaves": 1,
+      "max_deciding_cells": 4,
+      "responses": [
+        2
+      ],
+      "outcomes": [
+        {
+          "response": 2,
+          "walk": [
+            -2
+          ],
+          "entry_residue": 4,
+          "word": "0000",
+          "site": 0,
+          "blocks": 2,
+          "index_change": 0,
+          "prefixes": 1,
+          "deciding_cells": [
+            4,
+            4
+          ]
+        }
+      ]
+    },
+    "4:0110": {
+      "entry_residue": 4,
+      "word": "0110",
+      "landing": 2,
+      "leaves": 8,
+      "max_deciding_cells": 9,
+      "responses": [
+        2
+      ],
+      "outcomes": [
+        {
+          "response": 2,
+          "walk": [
+            -2
+          ],
+          "entry_residue": 4,
+          "word": "0000",
+          "site": 0,
+          "blocks": 2,
+          "index_change": 0,
+          "prefixes": 6,
+          "deciding_cells": [
+            5,
+            9
+          ]
+        },
+        {
+          "response": 2,
+          "walk": [
+            -2
+          ],
+          "entry_residue": 4,
+          "word": "0011",
+          "site": 0,
+          "blocks": 2,
+          "index_change": 0,
+          "prefixes": 2,
+          "deciding_cells": [
+            8,
+            9
+          ]
+        }
+      ]
+    },
+    "4:0111": {
+      "entry_residue": 4,
+      "word": "0111",
+      "landing": 2,
+      "leaves": 15,
+      "max_deciding_cells": 10,
+      "responses": [
+        2
+      ],
+      "outcomes": [
+        {
+          "response": 2,
+          "walk": [
+            -2
+          ],
+          "entry_residue": 4,
+          "word": "0000",
+          "site": 0,
+          "blocks": 2,
+          "index_change": 0,
+          "prefixes": 4,
+          "deciding_cells": [
+            6,
+            8
+          ]
+        },
+        {
+          "response": 2,
+          "walk": [
+            -2
+          ],
+          "entry_residue": 4,
+          "word": "0010",
+          "site": 0,
+          "blocks": 2,
+          "index_change": 0,
+          "prefixes": 10,
+          "deciding_cells": [
+            8,
+            10
+          ]
+        },
+        {
+          "response": 2,
+          "walk": [
+            -2
+          ],
+          "entry_residue": 4,
+          "word": "0011",
+          "site": 0,
+          "blocks": 2,
+          "index_change": 0,
+          "prefixes": 1,
+          "deciding_cells": [
+            7,
+            7
+          ]
+        }
+      ]
+    },
+    "4:1000": {
+      "entry_residue": 4,
+      "word": "1000",
+      "landing": 2,
+      "leaves": 12,
+      "max_deciding_cells": 10,
+      "responses": [
+        2
+      ],
+      "outcomes": [
+        {
+          "response": 2,
+          "walk": [
+            -2
+          ],
+          "entry_residue": 4,
+          "word": "0000",
+          "site": 0,
+          "blocks": 2,
+          "index_change": 0,
+          "prefixes": 4,
+          "deciding_cells": [
+            5,
+            9
+          ]
+        },
+        {
+          "response": 2,
+          "walk": [
+            -2
+          ],
+          "entry_residue": 4,
+          "word": "0010",
+          "site": 0,
+          "blocks": 2,
+          "index_change": 0,
+          "prefixes": 5,
+          "deciding_cells": [
+            9,
+            10
+          ]
+        },
+        {
+          "response": 2,
+          "walk": [
+            -2
+          ],
+          "entry_residue": 4,
+          "word": "0011",
+          "site": 0,
+          "blocks": 2,
+          "index_change": 0,
+          "prefixes": 3,
+          "deciding_cells": [
+            8,
+            9
+          ]
+        }
+      ]
+    },
+    "4:1001": {
+      "entry_residue": 4,
+      "word": "1001",
+      "landing": 2,
+      "leaves": 27,
+      "max_deciding_cells": 11,
+      "responses": [
+        2
+      ],
+      "outcomes": [
+        {
+          "response": 2,
+          "walk": [
+            -2
+          ],
+          "entry_residue": 4,
+          "word": "0000",
+          "site": 0,
+          "blocks": 2,
+          "index_change": 0,
+          "prefixes": 6,
+          "deciding_cells": [
+            7,
+            9
+          ]
+        },
+        {
+          "response": 2,
+          "walk": [
+            -2
+          ],
+          "entry_residue": 4,
+          "word": "0001",
+          "site": 0,
+          "blocks": 2,
+          "index_change": 0,
+          "prefixes": 2,
+          "deciding_cells": [
+            7,
+            8
+          ]
+        },
+        {
+          "response": 2,
+          "walk": [
+            -2
+          ],
+          "entry_residue": 4,
+          "word": "0010",
+          "site": 0,
+          "blocks": 2,
+          "index_change": 0,
+          "prefixes": 19,
+          "deciding_cells": [
+            8,
+            11
+          ]
+        }
+      ]
+    },
+    "4:1010": {
+      "entry_residue": 4,
+      "word": "1010",
+      "landing": 1,
+      "leaves": 28,
+      "max_deciding_cells": 11,
+      "responses": [
+        1
+      ],
+      "outcomes": [
+        {
+          "response": 1,
+          "walk": [
+            -2
+          ],
+          "entry_residue": 3,
+          "word": "0000",
+          "site": -1,
+          "blocks": 2,
+          "index_change": 0,
+          "prefixes": 5,
+          "deciding_cells": [
+            9,
+            11
+          ]
+        },
+        {
+          "response": 1,
+          "walk": [
+            -2
+          ],
+          "entry_residue": 3,
+          "word": "0001",
+          "site": -1,
+          "blocks": 2,
+          "index_change": 0,
+          "prefixes": 15,
+          "deciding_cells": [
+            7,
+            11
+          ]
+        },
+        {
+          "response": 1,
+          "walk": [
+            -2,
+            -2,
+            -2,
+            -2
+          ],
+          "entry_residue": 4,
+          "word": "0010",
+          "site": -7,
+          "blocks": 5,
+          "index_change": -1,
+          "prefixes": 8,
+          "deciding_cells": [
+            7,
+            10
+          ],
+          "deciding_prefixes": [
+            "1010101",
+            "1010110000",
+            "1010110001",
+            "101011001",
+            "10101101",
+            "101011100",
+            "101011101",
+            "10101111"
+          ]
+        }
+      ]
+    },
+    "4:1011": {
+      "entry_residue": 4,
+      "word": "1011",
+      "landing": 1,
+      "leaves": 35,
+      "max_deciding_cells": 11,
+      "responses": [
+        1
+      ],
+      "outcomes": [
+        {
+          "response": 1,
+          "walk": [
+            -2
+          ],
+          "entry_residue": 3,
+          "word": "0000",
+          "site": -1,
+          "blocks": 2,
+          "index_change": 0,
+          "prefixes": 7,
+          "deciding_cells": [
+            8,
+            11
+          ]
+        },
+        {
+          "response": 1,
+          "walk": [
+            -2
+          ],
+          "entry_residue": 3,
+          "word": "0001",
+          "site": -1,
+          "blocks": 2,
+          "index_change": 0,
+          "prefixes": 10,
+          "deciding_cells": [
+            8,
+            11
+          ]
+        },
+        {
+          "response": 1,
+          "walk": [
+            -2
+          ],
+          "entry_residue": 3,
+          "word": "0011",
+          "site": -1,
+          "blocks": 2,
+          "index_change": 0,
+          "prefixes": 2,
+          "deciding_cells": [
+            7,
+            8
+          ]
+        },
+        {
+          "response": 1,
+          "walk": [
+            -2,
+            -2,
+            -2,
+            -2
+          ],
+          "entry_residue": 4,
+          "word": "0010",
+          "site": -7,
+          "blocks": 5,
+          "index_change": -1,
+          "prefixes": 16,
+          "deciding_cells": [
+            8,
+            11
+          ],
+          "deciding_prefixes": [
+            "10110000000",
+            "10110000001",
+            "1011000001",
+            "101100001",
+            "10110001",
+            "1011110000",
+            "1011110001",
+            "101111001",
+            "10111101",
+            "101111100",
+            "101111101",
+            "1011111100",
+            "1011111101",
+            "10111111100",
+            "10111111101",
+            "1011111111"
+          ]
+        }
+      ]
+    },
+    "4:1100": {
+      "entry_residue": 4,
+      "word": "1100",
+      "landing": 1,
+      "leaves": 27,
+      "max_deciding_cells": 11,
+      "responses": [
+        1
+      ],
+      "outcomes": [
+        {
+          "response": 1,
+          "walk": [
+            -2
+          ],
+          "entry_residue": 3,
+          "word": "0000",
+          "site": -1,
+          "blocks": 2,
+          "index_change": 0,
+          "prefixes": 5,
+          "deciding_cells": [
+            8,
+            10
+          ]
+        },
+        {
+          "response": 1,
+          "walk": [
+            -2
+          ],
+          "entry_residue": 3,
+          "word": "0001",
+          "site": -1,
+          "blocks": 2,
+          "index_change": 0,
+          "prefixes": 5,
+          "deciding_cells": [
+            8,
+            10
+          ]
+        },
+        {
+          "response": 1,
+          "walk": [
+            -2
+          ],
+          "entry_residue": 3,
+          "word": "0011",
+          "site": -1,
+          "blocks": 2,
+          "index_change": 0,
+          "prefixes": 1,
+          "deciding_cells": [
+            8,
+            8
+          ]
+        },
+        {
+          "response": 1,
+          "walk": [
+            -2,
+            -2,
+            -2,
+            -2
+          ],
+          "entry_residue": 4,
+          "word": "0010",
+          "site": -7,
+          "blocks": 5,
+          "index_change": -1,
+          "prefixes": 16,
+          "deciding_cells": [
+            7,
+            11
+          ],
+          "deciding_prefixes": [
+            "110000000",
+            "110000001",
+            "1100000100",
+            "1100000101",
+            "11000001100",
+            "11000001101",
+            "1100000111",
+            "1100001",
+            "11000100",
+            "11000101",
+            "1100011",
+            "110010100",
+            "110010101",
+            "1100101100",
+            "1100101101",
+            "110010111"
+          ]
+        }
+      ]
+    },
+    "4:1101": {
+      "entry_residue": 4,
+      "word": "1101",
+      "landing": 1,
+      "leaves": 11,
+      "max_deciding_cells": 9,
+      "responses": [
+        1
+      ],
+      "outcomes": [
+        {
+          "response": 1,
+          "walk": [
+            -2,
+            -2,
+            -2,
+            -2
+          ],
+          "entry_residue": 4,
+          "word": "0010",
+          "site": -7,
+          "blocks": 5,
+          "index_change": -1,
+          "prefixes": 11,
+          "deciding_cells": [
+            6,
+            9
+          ],
+          "deciding_prefixes": [
+            "1101000",
+            "1101001",
+            "11010100",
+            "11010101",
+            "110101100",
+            "110101101",
+            "11010111",
+            "11011000",
+            "11011001",
+            "1101101",
+            "110111"
+          ]
+        }
+      ]
+    },
+    "4:1110": {
+      "entry_residue": 4,
+      "word": "1110",
+      "landing": 1,
+      "leaves": 16,
+      "max_deciding_cells": 10,
+      "responses": [
+        1,
+        2
+      ],
+      "outcomes": [
+        {
+          "response": 1,
+          "walk": [
+            -2,
+            -2,
+            -2,
+            -2
+          ],
+          "entry_residue": 4,
+          "word": "0010",
+          "site": -7,
+          "blocks": 5,
+          "index_change": -1,
+          "prefixes": 5,
+          "deciding_cells": [
+            6,
+            9
+          ],
+          "deciding_prefixes": [
+            "111010000",
+            "111010001",
+            "11101001",
+            "1110101",
+            "111011"
+          ]
+        },
+        {
+          "response": 2,
+          "walk": [
+            -2
+          ],
+          "entry_residue": 4,
+          "word": "0001",
+          "site": 0,
+          "blocks": 2,
+          "index_change": 0,
+          "prefixes": 2,
+          "deciding_cells": [
+            8,
+            9
+          ]
+        },
+        {
+          "response": 2,
+          "walk": [
+            -2
+          ],
+          "entry_residue": 4,
+          "word": "0010",
+          "site": 0,
+          "blocks": 2,
+          "index_change": 0,
+          "prefixes": 4,
+          "deciding_cells": [
+            8,
+            10
+          ]
+        },
+        {
+          "response": 2,
+          "walk": [
+            -2
+          ],
+          "entry_residue": 4,
+          "word": "0011",
+          "site": 0,
+          "blocks": 2,
+          "index_change": 0,
+          "prefixes": 5,
+          "deciding_cells": [
+            7,
+            10
+          ]
+        }
+      ]
+    },
+    "4:1111": {
+      "entry_residue": 4,
+      "word": "1111",
+      "landing": 1,
+      "leaves": 21,
+      "max_deciding_cells": 11,
+      "responses": [
+        2
+      ],
+      "outcomes": [
+        {
+          "response": 2,
+          "walk": [
+            -2
+          ],
+          "entry_residue": 4,
+          "word": "0000",
+          "site": 0,
+          "blocks": 2,
+          "index_change": 0,
+          "prefixes": 4,
+          "deciding_cells": [
+            6,
+            9
+          ]
+        },
+        {
+          "response": 2,
+          "walk": [
+            -2
+          ],
+          "entry_residue": 4,
+          "word": "0001",
+          "site": 0,
+          "blocks": 2,
+          "index_change": 0,
+          "prefixes": 1,
+          "deciding_cells": [
+            7,
+            7
+          ]
+        },
+        {
+          "response": 2,
+          "walk": [
+            -2
+          ],
+          "entry_residue": 4,
+          "word": "0010",
+          "site": 0,
+          "blocks": 2,
+          "index_change": 0,
+          "prefixes": 12,
+          "deciding_cells": [
+            9,
+            11
+          ]
+        },
+        {
+          "response": 2,
+          "walk": [
+            -2
+          ],
+          "entry_residue": 4,
+          "word": "0011",
+          "site": 0,
+          "blocks": 2,
+          "index_change": 0,
+          "prefixes": 4,
+          "deciding_cells": [
+            8,
+            10
+          ]
+        }
+      ]
+    },
+    "3:0000": {
+      "entry_residue": 3,
+      "word": "0000",
+      "landing": null,
+      "leaves": 39,
+      "max_deciding_cells": 12,
+      "responses": [
+        2,
+        3
+      ],
+      "outcomes": [
+        {
+          "response": 2,
+          "walk": [
+            -2
+          ],
+          "entry_residue": 3,
+          "word": "0000",
+          "site": 0,
+          "blocks": 2,
+          "index_change": 0,
+          "prefixes": 4,
+          "deciding_cells": [
+            10,
+            12
+          ]
+        },
+        {
+          "response": 2,
+          "walk": [
+            -2
+          ],
+          "entry_residue": 3,
+          "word": "0001",
+          "site": 0,
+          "blocks": 2,
+          "index_change": 0,
+          "prefixes": 6,
+          "deciding_cells": [
+            8,
+            12
+          ]
+        },
+        {
+          "response": 2,
+          "walk": [
+            -2,
+            -2,
+            -2,
+            -2
+          ],
+          "entry_residue": 4,
+          "word": "0010",
+          "site": -6,
+          "blocks": 5,
+          "index_change": -1,
+          "prefixes": 16,
+          "deciding_cells": [
+            7,
+            12
+          ],
+          "deciding_prefixes": [
+            "00000000",
+            "00000001",
+            "000000100",
+            "000000101",
+            "00000011",
+            "00001000",
+            "000011000",
+            "000011001",
+            "000011010000",
+            "000011010001",
+            "00001101001",
+            "0000110101",
+            "00001101100",
+            "00001101101",
+            "0000110111",
+            "0000111"
+          ]
+        },
+        {
+          "response": 3,
+          "walk": [
+            -2
+          ],
+          "entry_residue": 4,
+          "word": "0000",
+          "site": 1,
+          "blocks": 2,
+          "index_change": 0,
+          "prefixes": 2,
+          "deciding_cells": [
+            8,
+            10
+          ]
+        },
+        {
+          "response": 3,
+          "walk": [
+            -2
+          ],
+          "entry_residue": 4,
+          "word": "0001",
+          "site": 1,
+          "blocks": 2,
+          "index_change": 0,
+          "prefixes": 3,
+          "deciding_cells": [
+            9,
+            10
+          ]
+        },
+        {
+          "response": 3,
+          "walk": [
+            -2
+          ],
+          "entry_residue": 4,
+          "word": "0010",
+          "site": 1,
+          "blocks": 2,
+          "index_change": 0,
+          "prefixes": 5,
+          "deciding_cells": [
+            11,
+            12
+          ]
+        },
+        {
+          "response": 3,
+          "walk": [
+            -2
+          ],
+          "entry_residue": 4,
+          "word": "0011",
+          "site": 1,
+          "blocks": 2,
+          "index_change": 0,
+          "prefixes": 3,
+          "deciding_cells": [
+            9,
+            10
+          ]
+        }
+      ]
+    },
+    "3:0001": {
+      "entry_residue": 3,
+      "word": "0001",
+      "landing": null,
+      "leaves": 27,
+      "max_deciding_cells": 11,
+      "responses": [
+        3
+      ],
+      "outcomes": [
+        {
+          "response": 3,
+          "walk": [
+            -2
+          ],
+          "entry_residue": 4,
+          "word": "0000",
+          "site": 1,
+          "blocks": 2,
+          "index_change": 0,
+          "prefixes": 15,
+          "deciding_cells": [
+            6,
+            11
+          ]
+        },
+        {
+          "response": 3,
+          "walk": [
+            -2
+          ],
+          "entry_residue": 4,
+          "word": "0001",
+          "site": 1,
+          "blocks": 2,
+          "index_change": 0,
+          "prefixes": 7,
+          "deciding_cells": [
+            9,
+            11
+          ]
+        },
+        {
+          "response": 3,
+          "walk": [
+            -2
+          ],
+          "entry_residue": 4,
+          "word": "0010",
+          "site": 1,
+          "blocks": 2,
+          "index_change": 0,
+          "prefixes": 5,
+          "deciding_cells": [
+            10,
+            11
+          ]
+        }
+      ]
+    },
+    "3:0010": {
+      "entry_residue": 3,
+      "word": "0010",
+      "landing": null,
+      "leaves": 136,
+      "max_deciding_cells": 15,
+      "responses": [
+        3,
+        4
+      ],
+      "outcomes": [
+        {
+          "response": 3,
+          "walk": [
+            -2
+          ],
+          "entry_residue": 4,
+          "word": "0000",
+          "site": 1,
+          "blocks": 2,
+          "index_change": 0,
+          "prefixes": 3,
+          "deciding_cells": [
+            8,
+            9
+          ]
+        },
+        {
+          "response": 3,
+          "walk": [
+            -2
+          ],
+          "entry_residue": 4,
+          "word": "0001",
+          "site": 1,
+          "blocks": 2,
+          "index_change": 0,
+          "prefixes": 1,
+          "deciding_cells": [
+            10,
+            10
+          ]
+        },
+        {
+          "response": 3,
+          "walk": [
+            -2
+          ],
+          "entry_residue": 4,
+          "word": "0010",
+          "site": 1,
+          "blocks": 2,
+          "index_change": 0,
+          "prefixes": 12,
+          "deciding_cells": [
+            10,
+            13
+          ]
+        },
+        {
+          "response": 3,
+          "walk": [
+            -2
+          ],
+          "entry_residue": 4,
+          "word": "0011",
+          "site": 1,
+          "blocks": 2,
+          "index_change": 0,
+          "prefixes": 12,
+          "deciding_cells": [
+            9,
+            13
+          ]
+        },
+        {
+          "response": 4,
+          "walk": [
+            -2,
+            -2,
+            -2,
+            -2,
+            -2
+          ],
+          "entry_residue": 4,
+          "word": "0010",
+          "site": -6,
+          "blocks": 6,
+          "index_change": -1,
+          "prefixes": 108,
+          "deciding_cells": [
+            8,
+            15
+          ],
+          "deciding_prefixes": [
+            "0010010000000",
+            "001001000000100",
+            "001001000000101",
+            "00100100000011",
+            "001001000001",
+            "00100100001",
+            "0010010001",
+            "00100100100",
+            "00100100101",
+            "001001001100",
+            "001001001101",
+            "00100100111",
+            "00100101",
+            "001010000000",
+            "001010000001",
+            "0010100000100",
+            "0010100000101",
+            "0010100000110",
+            "00101000001110",
+            "00101000001111",
+            "0010100001",
+            "0010100010000",
+            "0010100010001",
+            "001010001001",
+            "00101000101",
+            "001010001100",
+            "001010001101",
+            "0010100011100",
+            "0010100011101",
+            "0010100011110",
+            "00101000111110",
+            "00101000111111",
+            "00101001",
+            "001010100",
+            "001010101",
+            "0010101100",
+            "0010101101000",
+            "00101011010010",
+            "00101011010011",
+            "001010110101",
+            "0010101101100",
+            "0010101101101",
+            "001010110111",
+            "0010101110000",
+            "0010101110001",
+            "001010111001",
+            "00101011101",
+            "001010111100",
+            "001010111101",
+            "0010101111100",
+            "0010101111101",
+            "0010101111110",
+            "00101011111110",
+            "00101011111111",
+            "0010110000000",
+            "0010110000001",
+            "001011000001000",
+            "001011000001001",
+            "00101100000101",
+            "00101100000110",
+            "00101100000111",
+            "00101100001",
+            "001011000100",
+            "001011000101",
+            "0010110001100",
+            "0010110001101",
+            "001011000111",
+            "001011001",
+            "001011010000",
+            "001011010001",
+            "0010110100100",
+            "001011010010100",
+            "001011010010101",
+            "00101101001011",
+            "0010110100110",
+            "00101101001110",
+            "00101101001111",
+            "0010110101",
+            "00101101100",
+            "00101101101",
+            "0010110111",
+            "00101110000",
+            "0010111000100",
+            "0010111000101",
+            "0010111000110",
+            "00101110001110",
+            "00101110001111",
+            "001011100100",
+            "001011100101",
+            "0010111001100",
+            "0010111001101",
+            "001011100111",
+            "001011101",
+            "0010111100",
+            "0010111101000",
+            "00101111010010",
+            "00101111010011",
+            "001011110101",
+            "0010111101100",
+            "0010111101101",
+            "001011110111",
+            "0010111110000",
+            "0010111110001",
+            "001011111001",
+            "00101111101",
+            "001011111100",
+            "001011111101",
+            "00101111111"
+          ]
+        }
+      ]
+    },
+    "3:0011": {
+      "entry_residue": 3,
+      "word": "0011",
+      "landing": null,
+      "leaves": 797,
+      "max_deciding_cells": 26,
+      "responses": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "outcomes": [
+        {
+          "response": 4,
+          "walk": [
+            -2,
+            -2,
+            -2,
+            -2,
+            -2
+          ],
+          "entry_residue": 4,
+          "word": "0010",
+          "site": -6,
+          "blocks": 6,
+          "index_change": -1,
+          "prefixes": 47,
+          "deciding_cells": [
+            9,
+            15
+          ],
+          "deciding_prefixes": [
+            "0011010000000",
+            "00110100000010",
+            "00110100000011",
+            "001101000001",
+            "0011010000100",
+            "0011010000101",
+            "0011010000110",
+            "00110100001110",
+            "00110100001111",
+            "0011010001",
+            "001101001",
+            "0011010100000",
+            "00110101000010",
+            "00110101000011",
+            "001101010001",
+            "00110101001",
+            "0011010101000",
+            "00110101010010",
+            "00110101010011",
+            "001101010101",
+            "0011010101100",
+            "0011010101101",
+            "001101010111000",
+            "001101010111001",
+            "00110101011101",
+            "00110101011110",
+            "00110101011111",
+            "0011010110000",
+            "001101011000100",
+            "001101011000101",
+            "00110101100011",
+            "001101011001",
+            "00110101101",
+            "0011010111",
+            "00110110000",
+            "00110110001",
+            "0011011001000",
+            "00110110010010",
+            "00110110010011",
+            "001101100101",
+            "0011011001100",
+            "0011011001101",
+            "001101100111",
+            "001101101",
+            "0011011100",
+            "0011011101",
+            "001101111"
+          ]
+        },
+        {
+          "response": 5,
+          "walk": [
+            -2,
+            -2
+          ],
+          "entry_residue": 4,
+          "word": "0000",
+          "site": 1,
+          "blocks": 3,
+          "index_change": 0,
+          "prefixes": 13,
+          "deciding_cells": [
+            8,
+            11
+          ]
+        },
+        {
+          "response": 5,
+          "walk": [
+            -2,
+            -2
+          ],
+          "entry_residue": 4,
+          "word": "0010",
+          "site": 1,
+          "blocks": 3,
+          "index_change": 0,
+          "prefixes": 39,
+          "deciding_cells": [
+            10,
+            16
+          ]
+        },
+        {
+          "response": 6,
+          "walk": [
+            -3,
+            -2
+          ],
+          "entry_residue": 4,
+          "word": "0000",
+          "site": 1,
+          "blocks": 3,
+          "index_change": 0,
+          "prefixes": 3,
+          "deciding_cells": [
+            10,
+            12
+          ]
+        },
+        {
+          "response": 6,
+          "walk": [
+            -3,
+            -2
+          ],
+          "entry_residue": 4,
+          "word": "0010",
+          "site": 1,
+          "blocks": 3,
+          "index_change": 0,
+          "prefixes": 7,
+          "deciding_cells": [
+            10,
+            13
+          ]
+        },
+        {
+          "response": 6,
+          "walk": [
+            -3,
+            -2
+          ],
+          "entry_residue": 4,
+          "word": "0011",
+          "site": 1,
+          "blocks": 3,
+          "index_change": 0,
+          "prefixes": 6,
+          "deciding_cells": [
+            11,
+            13
+          ]
+        },
+        {
+          "response": 6,
+          "walk": [
+            -2,
+            -2,
+            -2,
+            -2,
+            -2,
+            -2
+          ],
+          "entry_residue": 4,
+          "word": "0010",
+          "site": -6,
+          "blocks": 7,
+          "index_change": -1,
+          "prefixes": 138,
+          "deciding_cells": [
+            13,
+            18
+          ],
+          "deciding_prefixes": [
+            "00111010100000000",
+            "00111010100000001",
+            "0011101010000001",
+            "001110101000001",
+            "0011101010000100",
+            "0011101010000101",
+            "001110101000011",
+            "00111010100010000",
+            "00111010100010001",
+            "0011101010001001",
+            "001110101000101",
+            "0011101010001100",
+            "0011101010001101",
+            "00111010100011100",
+            "00111010100011101",
+            "0011101010001111",
+            "001110101001000",
+            "001110101001001",
+            "00111010100101",
+            "0011101010011000",
+            "0011101010011001",
+            "001110101001101",
+            "00111010100111",
+            "0011101010100",
+            "001110101010100",
+            "001110101010101",
+            "0011101010101100",
+            "0011101010101101",
+            "00111010101011100",
+            "00111010101011101",
+            "0011101010101111",
+            "00111010101100000",
+            "00111010101100001",
+            "0011101010110001",
+            "001110101011001",
+            "0011101010110100",
+            "0011101010110101",
+            "001110101011011",
+            "00111010101110",
+            "001110101011110000",
+            "001110101011110001",
+            "00111010101111001",
+            "0011101010111101",
+            "00111010101111100",
+            "00111010101111101",
+            "0011101010111111",
+            "00111010110000000",
+            "00111010110000001",
+            "0011101011000001",
+            "001110101100001",
+            "0011101011000100",
+            "0011101011000101",
+            "001110101100011",
+            "0011101011001000",
+            "0011101011001001",
+            "00111010110010100",
+            "00111010110010101",
+            "001110101100101100",
+            "001110101100101101",
+            "00111010110010111",
+            "00111010110011",
+            "001110101101000",
+            "001110101101001",
+            "0011101011010100",
+            "0011101011010101",
+            "00111010110101100",
+            "00111010110101101",
+            "0011101011010111",
+            "0011101011011000",
+            "0011101011011001",
+            "00111010110110100",
+            "00111010110110101",
+            "001110101101101100",
+            "001110101101101101",
+            "00111010110110111",
+            "00111010110111",
+            "0011101011100",
+            "00111010111010000",
+            "00111010111010001",
+            "0011101011101001",
+            "001110101110101",
+            "001110101110110000",
+            "001110101110110001",
+            "00111010111011001",
+            "0011101011101101",
+            "00111010111011100",
+            "00111010111011101",
+            "0011101011101111",
+            "001110101111000",
+            "001110101111001",
+            "0011101011110100",
+            "0011101011110101",
+            "00111010111101100",
+            "00111010111101101",
+            "001110101111011100",
+            "001110101111011101",
+            "00111010111101111",
+            "00111010111110",
+            "00111010111111",
+            "00111011000000000",
+            "00111011000000001",
+            "0011101100000001",
+            "001110110000001",
+            "0011101100000100",
+            "0011101100000101",
+            "001110110000011",
+            "001110110000100000",
+            "001110110000100001",
+            "00111011000010001",
+            "0011101100001001",
+            "001110110000101",
+            "00111011000011",
+            "001110110001000",
+            "001110110001001",
+            "00111011000101",
+            "0011101100011000",
+            "0011101100011001",
+            "001110110001101",
+            "00111011000111",
+            "0011101100100",
+            "001110110010100",
+            "001110110010101",
+            "0011101100101100",
+            "0011101100101101",
+            "00111011001011100",
+            "00111011001011101",
+            "0011101100101111",
+            "001110110011000",
+            "001110110011001",
+            "0011101100110100",
+            "0011101100110101",
+            "00111011001101100",
+            "00111011001101101",
+            "001110110011011100",
+            "001110110011011101",
+            "00111011001101111",
+            "00111011001110",
+            "00111011001111"
+          ]
+        },
+        {
+          "response": 7,
+          "walk": [],
+          "entry_residue": 3,
+          "word": "0000",
+          "site": 7,
+          "blocks": 1,
+          "index_change": 1,
+          "prefixes": 6,
+          "deciding_cells": [
+            13,
+            15
+          ]
+        },
+        {
+          "response": 7,
+          "walk": [],
+          "entry_residue": 3,
+          "word": "0001",
+          "site": 7,
+          "blocks": 1,
+          "index_change": 1,
+          "prefixes": 9,
+          "deciding_cells": [
+            12,
+            15
+          ]
+        },
+        {
+          "response": 7,
+          "walk": [],
+          "entry_residue": 3,
+          "word": "0011",
+          "site": 7,
+          "blocks": 1,
+          "index_change": 1,
+          "prefixes": 6,
+          "deciding_cells": [
+            12,
+            14
+          ]
+        },
+        {
+          "response": 7,
+          "walk": [
+            -2,
+            -2,
+            -2
+          ],
+          "entry_residue": 4,
+          "word": "0010",
+          "site": 1,
+          "blocks": 4,
+          "index_change": 0,
+          "prefixes": 130,
+          "deciding_cells": [
+            11,
+            19
+          ]
+        },
+        {
+          "response": 8,
+          "walk": [],
+          "entry_residue": 4,
+          "word": "0000",
+          "site": 8,
+          "blocks": 1,
+          "index_change": 1,
+          "prefixes": 8,
+          "deciding_cells": [
+            13,
+            16
+          ]
+        },
+        {
+          "response": 8,
+          "walk": [],
+          "entry_residue": 4,
+          "word": "0001",
+          "site": 8,
+          "blocks": 1,
+          "index_change": 1,
+          "prefixes": 7,
+          "deciding_cells": [
+            13,
+            16
+          ]
+        },
+        {
+          "response": 8,
+          "walk": [],
+          "entry_residue": 4,
+          "word": "0010",
+          "site": 8,
+          "blocks": 1,
+          "index_change": 1,
+          "prefixes": 7,
+          "deciding_cells": [
+            14,
+            16
+          ]
+        },
+        {
+          "response": 8,
+          "walk": [],
+          "entry_residue": 4,
+          "word": "0011",
+          "site": 8,
+          "blocks": 1,
+          "index_change": 1,
+          "prefixes": 3,
+          "deciding_cells": [
+            14,
+            16
+          ]
+        },
+        {
+          "response": 8,
+          "walk": [],
+          "entry_residue": 4,
+          "word": "0100",
+          "site": 8,
+          "blocks": 1,
+          "index_change": 1,
+          "prefixes": 16,
+          "deciding_cells": [
+            13,
+            16
+          ]
+        },
+        {
+          "response": 8,
+          "walk": [],
+          "entry_residue": 4,
+          "word": "0101",
+          "site": 8,
+          "blocks": 1,
+          "index_change": 1,
+          "prefixes": 9,
+          "deciding_cells": [
+            13,
+            16
+          ]
+        },
+        {
+          "response": 8,
+          "walk": [],
+          "entry_residue": 4,
+          "word": "1000",
+          "site": 8,
+          "blocks": 1,
+          "index_change": 1,
+          "prefixes": 5,
+          "deciding_cells": [
+            15,
+            16
+          ]
+        },
+        {
+          "response": 8,
+          "walk": [],
+          "entry_residue": 4,
+          "word": "1001",
+          "site": 8,
+          "blocks": 1,
+          "index_change": 1,
+          "prefixes": 8,
+          "deciding_cells": [
+            13,
+            16
+          ]
+        },
+        {
+          "response": 8,
+          "walk": [],
+          "entry_residue": 4,
+          "word": "1010",
+          "site": 8,
+          "blocks": 1,
+          "index_change": 1,
+          "prefixes": 6,
+          "deciding_cells": [
+            14,
+            16
+          ]
+        },
+        {
+          "response": 8,
+          "walk": [],
+          "entry_residue": 4,
+          "word": "1011",
+          "site": 8,
+          "blocks": 1,
+          "index_change": 1,
+          "prefixes": 10,
+          "deciding_cells": [
+            13,
+            16
+          ]
+        },
+        {
+          "response": 8,
+          "walk": [],
+          "entry_residue": 4,
+          "word": "1110",
+          "site": 8,
+          "blocks": 1,
+          "index_change": 1,
+          "prefixes": 4,
+          "deciding_cells": [
+            12,
+            14
+          ]
+        },
+        {
+          "response": 9,
+          "walk": [
+            -2,
+            -2,
+            -2,
+            -2
+          ],
+          "entry_residue": 4,
+          "word": "0010",
+          "site": 1,
+          "blocks": 5,
+          "index_change": 0,
+          "prefixes": 10,
+          "deciding_cells": [
+            14,
+            16
+          ]
+        },
+        {
+          "response": 10,
+          "walk": [
+            -2
+          ],
+          "entry_residue": 4,
+          "word": "0000",
+          "site": 8,
+          "blocks": 2,
+          "index_change": 1,
+          "prefixes": 3,
+          "deciding_cells": [
+            15,
+            17
+          ]
+        },
+        {
+          "response": 10,
+          "walk": [
+            -2
+          ],
+          "entry_residue": 4,
+          "word": "0011",
+          "site": 8,
+          "blocks": 2,
+          "index_change": 1,
+          "prefixes": 7,
+          "deciding_cells": [
+            15,
+            17
+          ]
+        },
+        {
+          "response": 11,
+          "walk": [
+            -2,
+            -2,
+            -2,
+            -2,
+            -2
+          ],
+          "entry_residue": 4,
+          "word": "0010",
+          "site": 1,
+          "blocks": 6,
+          "index_change": 0,
+          "prefixes": 96,
+          "deciding_cells": [
+            16,
+            23
+          ]
+        },
+        {
+          "response": 12,
+          "walk": [
+            -2,
+            -2
+          ],
+          "entry_residue": 4,
+          "word": "0000",
+          "site": 8,
+          "blocks": 3,
+          "index_change": 1,
+          "prefixes": 3,
+          "deciding_cells": [
+            17,
+            19
+          ]
+        },
+        {
+          "response": 12,
+          "walk": [
+            -2,
+            -2
+          ],
+          "entry_residue": 4,
+          "word": "0010",
+          "site": 8,
+          "blocks": 3,
+          "index_change": 1,
+          "prefixes": 7,
+          "deciding_cells": [
+            17,
+            19
+          ]
+        },
+        {
+          "response": 13,
+          "walk": [
+            -3,
+            -2
+          ],
+          "entry_residue": 4,
+          "word": "0000",
+          "site": 8,
+          "blocks": 3,
+          "index_change": 1,
+          "prefixes": 4,
+          "deciding_cells": [
+            19,
+            22
+          ]
+        },
+        {
+          "response": 13,
+          "walk": [
+            -3,
+            -2
+          ],
+          "entry_residue": 4,
+          "word": "0001",
+          "site": 8,
+          "blocks": 3,
+          "index_change": 1,
+          "prefixes": 2,
+          "deciding_cells": [
+            21,
+            22
+          ]
+        },
+        {
+          "response": 13,
+          "walk": [
+            -3,
+            -2
+          ],
+          "entry_residue": 4,
+          "word": "0010",
+          "site": 8,
+          "blocks": 3,
+          "index_change": 1,
+          "prefixes": 10,
+          "deciding_cells": [
+            20,
+            24
+          ]
+        },
+        {
+          "response": 13,
+          "walk": [
+            -3,
+            -2
+          ],
+          "entry_residue": 4,
+          "word": "0011",
+          "site": 8,
+          "blocks": 3,
+          "index_change": 1,
+          "prefixes": 10,
+          "deciding_cells": [
+            20,
+            24
+          ]
+        },
+        {
+          "response": 13,
+          "walk": [
+            -2,
+            -2,
+            -2,
+            -2,
+            -2,
+            -2
+          ],
+          "entry_residue": 4,
+          "word": "0010",
+          "site": 1,
+          "blocks": 7,
+          "index_change": 0,
+          "prefixes": 40,
+          "deciding_cells": [
+            19,
+            26
+          ]
+        },
+        {
+          "response": 14,
+          "walk": [],
+          "entry_residue": 3,
+          "word": "0010",
+          "site": 14,
+          "blocks": 1,
+          "index_change": 2,
+          "prefixes": 8,
+          "deciding_cells": [
+            20,
+            22
+          ]
+        },
+        {
+          "response": 14,
+          "walk": [],
+          "entry_residue": 3,
+          "word": "0011",
+          "site": 14,
+          "blocks": 1,
+          "index_change": 2,
+          "prefixes": 5,
+          "deciding_cells": [
+            21,
+            22
+          ]
+        },
+        {
+          "response": 14,
+          "walk": [
+            -2,
+            -2,
+            -2
+          ],
+          "entry_residue": 4,
+          "word": "0010",
+          "site": 8,
+          "blocks": 4,
+          "index_change": 1,
+          "prefixes": 105,
+          "deciding_cells": [
+            20,
+            25
+          ]
+        }
+      ]
+    }
+  },
+  "automaton": {
+    "states": [
+      "3:0000",
+      "3:0001",
+      "3:0010",
+      "3:0011",
+      "4:0000",
+      "4:0001",
+      "4:0010",
+      "4:0011",
+      "4:0100",
+      "4:0101",
+      "4:0110",
+      "4:0111",
+      "4:1000",
+      "4:1001",
+      "4:1010",
+      "4:1011",
+      "4:1100",
+      "4:1101",
+      "4:1110",
+      "4:1111"
+    ],
+    "edges": 139,
+    "falls": [
+      {
+        "from": "4:0001",
+        "to": "4:0010",
+        "response": 5,
+        "index_change": -1,
+        "blocks": 7
+      },
+      {
+        "from": "4:0011",
+        "to": "4:0010",
+        "response": 3,
+        "index_change": -1,
+        "blocks": 6
+      },
+      {
+        "from": "4:1010",
+        "to": "4:0010",
+        "response": 1,
+        "index_change": -1,
+        "blocks": 5
+      },
+      {
+        "from": "4:1011",
+        "to": "4:0010",
+        "response": 1,
+        "index_change": -1,
+        "blocks": 5
+      },
+      {
+        "from": "4:1100",
+        "to": "4:0010",
+        "response": 1,
+        "index_change": -1,
+        "blocks": 5
+      },
+      {
+        "from": "4:1101",
+        "to": "4:0010",
+        "response": 1,
+        "index_change": -1,
+        "blocks": 5
+      },
+      {
+        "from": "4:1110",
+        "to": "4:0010",
+        "response": 1,
+        "index_change": -1,
+        "blocks": 5
+      },
+      {
+        "from": "3:0000",
+        "to": "4:0010",
+        "response": 2,
+        "index_change": -1,
+        "blocks": 5
+      },
+      {
+        "from": "3:0010",
+        "to": "4:0010",
+        "response": 4,
+        "index_change": -1,
+        "blocks": 6
+      },
+      {
+        "from": "3:0011",
+        "to": "4:0010",
+        "response": 4,
+        "index_change": -1,
+        "blocks": 6
+      },
+      {
+        "from": "3:0011",
+        "to": "4:0010",
+        "response": 6,
+        "index_change": -1,
+        "blocks": 7
+      }
+    ],
+    "fall_targets": [
+      "4:0010"
+    ],
+    "rise_sources": [
+      "3:0011",
+      "4:0001"
+    ],
+    "index_changes": [
+      -1,
+      0,
+      1,
+      2
+    ],
+    "states_reached": [
+      "3:0000",
+      "3:0001",
+      "3:0010",
+      "3:0011",
+      "4:0000",
+      "4:0001",
+      "4:0010",
+      "4:0011",
+      "4:0100",
+      "4:0101",
+      "4:0110",
+      "4:0111",
+      "4:1000",
+      "4:1001",
+      "4:1010",
+      "4:1011",
+      "4:1100",
+      "4:1101",
+      "4:1110",
+      "4:1111"
+    ],
+    "states_unreached": [],
+    "negative_cycles": [
+      {
+        "states": [
+          "4:0001",
+          "4:0010",
+          "4:0001"
+        ],
+        "responses": [
+          5,
+          2
+        ],
+        "index_changes": [
+          -1,
+          0
+        ],
+        "total": -1
+      },
+      {
+        "states": [
+          "4:0010",
+          "4:0011",
+          "4:0010"
+        ],
+        "responses": [
+          2,
+          3
+        ],
+        "index_changes": [
+          0,
+          -1
+        ],
+        "total": -1
+      },
+      {
+        "states": [
+          "4:0000",
+          "4:0001",
+          "4:0010",
+          "4:0000"
+        ],
+        "responses": [
+          2,
+          5,
+          2
+        ],
+        "index_changes": [
+          0,
+          -1,
+          0
+        ],
+        "total": -1
+      },
+      {
+        "states": [
+          "4:0000",
+          "4:0011",
+          "4:0010",
+          "4:0000"
+        ],
+        "responses": [
+          2,
+          3,
+          2
+        ],
+        "index_changes": [
+          0,
+          -1,
+          0
+        ],
+        "total": -1
+      },
+      {
+        "states": [
+          "4:0001",
+          "4:0011",
+          "4:0010",
+          "4:0001"
+        ],
+        "responses": [
+          5,
+          3,
+          2
+        ],
+        "index_changes": [
+          0,
+          -1,
+          0
+        ],
+        "total": -1
+      },
+      {
+        "states": [
+          "4:0000",
+          "4:0001",
+          "4:0011",
+          "4:0010",
+          "4:0000"
+        ],
+        "responses": [
+          2,
+          5,
+          3,
+          2
+        ],
+        "index_changes": [
+          0,
+          0,
+          -1,
+          0
+        ],
+        "total": -1
+      },
+      {
+        "states": [
+          "4:0000",
+          "4:0011",
+          "4:0010",
+          "4:0001",
+          "4:0000"
+        ],
+        "responses": [
+          2,
+          3,
+          2,
+          5
+        ],
+        "index_changes": [
+          0,
+          -1,
+          0,
+          0
+        ],
+        "total": -1
+      }
+    ]
+  },
+  "edges": [
+    {
+      "from": "4:0000",
+      "to": "4:0000",
+      "response": 2,
+      "index_change": 0,
+      "blocks": 2
+    },
+    {
+      "from": "4:0000",
+      "to": "4:0001",
+      "response": 2,
+      "index_change": 0,
+      "blocks": 2
+    },
+    {
+      "from": "4:0000",
+      "to": "4:0010",
+      "response": 2,
+      "index_change": 0,
+      "blocks": 2
+    },
+    {
+      "from": "4:0000",
+      "to": "4:0011",
+      "response": 2,
+      "index_change": 0,
+      "blocks": 2
+    },
+    {
+      "from": "4:0001",
+      "to": "4:0000",
+      "response": 5,
+      "index_change": 0,
+      "blocks": 3
+    },
+    {
+      "from": "4:0001",
+      "to": "4:0001",
+      "response": 5,
+      "index_change": 0,
+      "blocks": 3
+    },
+    {
+      "from": "4:0001",
+      "to": "4:0010",
+      "response": 5,
+      "index_change": 0,
+      "blocks": 3
+    },
+    {
+      "from": "4:0001",
+      "to": "4:0011",
+      "response": 5,
+      "index_change": 0,
+      "blocks": 3
+    },
+    {
+      "from": "4:0001",
+      "to": "4:0010",
+      "response": 5,
+      "index_change": -1,
+      "blocks": 7
+    },
+    {
+      "from": "4:0001",
+      "to": "3:0000",
+      "response": 6,
+      "index_change": 1,
+      "blocks": 1
+    },
+    {
+      "from": "4:0001",
+      "to": "3:0001",
+      "response": 6,
+      "index_change": 1,
+      "blocks": 1
+    },
+    {
+      "from": "4:0001",
+      "to": "3:0011",
+      "response": 6,
+      "index_change": 1,
+      "blocks": 1
+    },
+    {
+      "from": "4:0001",
+      "to": "4:0010",
+      "response": 6,
+      "index_change": 0,
+      "blocks": 4
+    },
+    {
+      "from": "4:0001",
+      "to": "4:0000",
+      "response": 7,
+      "index_change": 1,
+      "blocks": 1
+    },
+    {
+      "from": "4:0001",
+      "to": "4:0001",
+      "response": 7,
+      "index_change": 1,
+      "blocks": 1
+    },
+    {
+      "from": "4:0001",
+      "to": "4:0011",
+      "response": 7,
+      "index_change": 1,
+      "blocks": 1
+    },
+    {
+      "from": "4:0001",
+      "to": "4:0100",
+      "response": 7,
+      "index_change": 1,
+      "blocks": 1
+    },
+    {
+      "from": "4:0001",
+      "to": "4:0101",
+      "response": 7,
+      "index_change": 1,
+      "blocks": 1
+    },
+    {
+      "from": "4:0001",
+      "to": "4:0110",
+      "response": 7,
+      "index_change": 1,
+      "blocks": 1
+    },
+    {
+      "from": "4:0001",
+      "to": "4:0111",
+      "response": 7,
+      "index_change": 1,
+      "blocks": 1
+    },
+    {
+      "from": "4:0001",
+      "to": "4:1000",
+      "response": 7,
+      "index_change": 1,
+      "blocks": 1
+    },
+    {
+      "from": "4:0001",
+      "to": "4:1001",
+      "response": 7,
+      "index_change": 1,
+      "blocks": 1
+    },
+    {
+      "from": "4:0001",
+      "to": "4:1010",
+      "response": 7,
+      "index_change": 1,
+      "blocks": 1
+    },
+    {
+      "from": "4:0001",
+      "to": "4:1011",
+      "response": 7,
+      "index_change": 1,
+      "blocks": 1
+    },
+    {
+      "from": "4:0001",
+      "to": "4:1100",
+      "response": 7,
+      "index_change": 1,
+      "blocks": 1
+    },
+    {
+      "from": "4:0001",
+      "to": "4:1101",
+      "response": 7,
+      "index_change": 1,
+      "blocks": 1
+    },
+    {
+      "from": "4:0001",
+      "to": "4:1110",
+      "response": 7,
+      "index_change": 1,
+      "blocks": 1
+    },
+    {
+      "from": "4:0001",
+      "to": "4:1111",
+      "response": 7,
+      "index_change": 1,
+      "blocks": 1
+    },
+    {
+      "from": "4:0001",
+      "to": "3:0000",
+      "response": 8,
+      "index_change": 1,
+      "blocks": 2
+    },
+    {
+      "from": "4:0001",
+      "to": "3:0001",
+      "response": 8,
+      "index_change": 1,
+      "blocks": 2
+    },
+    {
+      "from": "4:0001",
+      "to": "4:0010",
+      "response": 8,
+      "index_change": 0,
+      "blocks": 5
+    },
+    {
+      "from": "4:0001",
+      "to": "4:0000",
+      "response": 9,
+      "index_change": 1,
+      "blocks": 2
+    },
+    {
+      "from": "4:0001",
+      "to": "4:0001",
+      "response": 9,
+      "index_change": 1,
+      "blocks": 2
+    },
+    {
+      "from": "4:0001",
+      "to": "4:0010",
+      "response": 9,
+      "index_change": 1,
+      "blocks": 2
+    },
+    {
+      "from": "4:0001",
+      "to": "4:0011",
+      "response": 9,
+      "index_change": 1,
+      "blocks": 2
+    },
+    {
+      "from": "4:0001",
+      "to": "4:0010",
+      "response": 10,
+      "index_change": 0,
+      "blocks": 6
+    },
+    {
+      "from": "4:0001",
+      "to": "4:0000",
+      "response": 11,
+      "index_change": 1,
+      "blocks": 3
+    },
+    {
+      "from": "4:0001",
+      "to": "4:0000",
+      "response": 12,
+      "index_change": 1,
+      "blocks": 3
+    },
+    {
+      "from": "4:0001",
+      "to": "4:0001",
+      "response": 12,
+      "index_change": 1,
+      "blocks": 3
+    },
+    {
+      "from": "4:0001",
+      "to": "4:0010",
+      "response": 12,
+      "index_change": 1,
+      "blocks": 3
+    },
+    {
+      "from": "4:0001",
+      "to": "4:0011",
+      "response": 12,
+      "index_change": 1,
+      "blocks": 3
+    },
+    {
+      "from": "4:0001",
+      "to": "4:0010",
+      "response": 12,
+      "index_change": 0,
+      "blocks": 7
+    },
+    {
+      "from": "4:0001",
+      "to": "3:0000",
+      "response": 13,
+      "index_change": 2,
+      "blocks": 1
+    },
+    {
+      "from": "4:0001",
+      "to": "3:0001",
+      "response": 13,
+      "index_change": 2,
+      "blocks": 1
+    },
+    {
+      "from": "4:0001",
+      "to": "3:0010",
+      "response": 13,
+      "index_change": 2,
+      "blocks": 1
+    },
+    {
+      "from": "4:0001",
+      "to": "3:0011",
+      "response": 13,
+      "index_change": 2,
+      "blocks": 1
+    },
+    {
+      "from": "4:0001",
+      "to": "4:0010",
+      "response": 13,
+      "index_change": 1,
+      "blocks": 4
+    },
+    {
+      "from": "4:0010",
+      "to": "4:0000",
+      "response": 2,
+      "index_change": 0,
+      "blocks": 2
+    },
+    {
+      "from": "4:0010",
+      "to": "4:0001",
+      "response": 2,
+      "index_change": 0,
+      "blocks": 2
+    },
+    {
+      "from": "4:0010",
+      "to": "4:0010",
+      "response": 2,
+      "index_change": 0,
+      "blocks": 2
+    },
+    {
+      "from": "4:0010",
+      "to": "4:0011",
+      "response": 2,
+      "index_change": 0,
+      "blocks": 2
+    },
+    {
+      "from": "4:0011",
+      "to": "4:0010",
+      "response": 2,
+      "index_change": 0,
+      "blocks": 2
+    },
+    {
+      "from": "4:0011",
+      "to": "4:0011",
+      "response": 2,
+      "index_change": 0,
+      "blocks": 2
+    },
+    {
+      "from": "4:0011",
+      "to": "4:0010",
+      "response": 3,
+      "index_change": -1,
+      "blocks": 6
+    },
+    {
+      "from": "4:0100",
+      "to": "4:0000",
+      "response": 2,
+      "index_change": 0,
+      "blocks": 2
+    },
+    {
+      "from": "4:0100",
+      "to": "4:0010",
+      "response": 2,
+      "index_change": 0,
+      "blocks": 2
+    },
+    {
+      "from": "4:0101",
+      "to": "4:0000",
+      "response": 2,
+      "index_change": 0,
+      "blocks": 2
+    },
+    {
+      "from": "4:0110",
+      "to": "4:0000",
+      "response": 2,
+      "index_change": 0,
+      "blocks": 2
+    },
+    {
+      "from": "4:0110",
+      "to": "4:0011",
+      "response": 2,
+      "index_change": 0,
+      "blocks": 2
+    },
+    {
+      "from": "4:0111",
+      "to": "4:0000",
+      "response": 2,
+      "index_change": 0,
+      "blocks": 2
+    },
+    {
+      "from": "4:0111",
+      "to": "4:0010",
+      "response": 2,
+      "index_change": 0,
+      "blocks": 2
+    },
+    {
+      "from": "4:0111",
+      "to": "4:0011",
+      "response": 2,
+      "index_change": 0,
+      "blocks": 2
+    },
+    {
+      "from": "4:1000",
+      "to": "4:0000",
+      "response": 2,
+      "index_change": 0,
+      "blocks": 2
+    },
+    {
+      "from": "4:1000",
+      "to": "4:0010",
+      "response": 2,
+      "index_change": 0,
+      "blocks": 2
+    },
+    {
+      "from": "4:1000",
+      "to": "4:0011",
+      "response": 2,
+      "index_change": 0,
+      "blocks": 2
+    },
+    {
+      "from": "4:1001",
+      "to": "4:0000",
+      "response": 2,
+      "index_change": 0,
+      "blocks": 2
+    },
+    {
+      "from": "4:1001",
+      "to": "4:0001",
+      "response": 2,
+      "index_change": 0,
+      "blocks": 2
+    },
+    {
+      "from": "4:1001",
+      "to": "4:0010",
+      "response": 2,
+      "index_change": 0,
+      "blocks": 2
+    },
+    {
+      "from": "4:1010",
+      "to": "3:0000",
+      "response": 1,
+      "index_change": 0,
+      "blocks": 2
+    },
+    {
+      "from": "4:1010",
+      "to": "3:0001",
+      "response": 1,
+      "index_change": 0,
+      "blocks": 2
+    },
+    {
+      "from": "4:1010",
+      "to": "4:0010",
+      "response": 1,
+      "index_change": -1,
+      "blocks": 5
+    },
+    {
+      "from": "4:1011",
+      "to": "3:0000",
+      "response": 1,
+      "index_change": 0,
+      "blocks": 2
+    },
+    {
+      "from": "4:1011",
+      "to": "3:0001",
+      "response": 1,
+      "index_change": 0,
+      "blocks": 2
+    },
+    {
+      "from": "4:1011",
+      "to": "3:0011",
+      "response": 1,
+      "index_change": 0,
+      "blocks": 2
+    },
+    {
+      "from": "4:1011",
+      "to": "4:0010",
+      "response": 1,
+      "index_change": -1,
+      "blocks": 5
+    },
+    {
+      "from": "4:1100",
+      "to": "3:0000",
+      "response": 1,
+      "index_change": 0,
+      "blocks": 2
+    },
+    {
+      "from": "4:1100",
+      "to": "3:0001",
+      "response": 1,
+      "index_change": 0,
+      "blocks": 2
+    },
+    {
+      "from": "4:1100",
+      "to": "3:0011",
+      "response": 1,
+      "index_change": 0,
+      "blocks": 2
+    },
+    {
+      "from": "4:1100",
+      "to": "4:0010",
+      "response": 1,
+      "index_change": -1,
+      "blocks": 5
+    },
+    {
+      "from": "4:1101",
+      "to": "4:0010",
+      "response": 1,
+      "index_change": -1,
+      "blocks": 5
+    },
+    {
+      "from": "4:1110",
+      "to": "4:0010",
+      "response": 1,
+      "index_change": -1,
+      "blocks": 5
+    },
+    {
+      "from": "4:1110",
+      "to": "4:0001",
+      "response": 2,
+      "index_change": 0,
+      "blocks": 2
+    },
+    {
+      "from": "4:1110",
+      "to": "4:0010",
+      "response": 2,
+      "index_change": 0,
+      "blocks": 2
+    },
+    {
+      "from": "4:1110",
+      "to": "4:0011",
+      "response": 2,
+      "index_change": 0,
+      "blocks": 2
+    },
+    {
+      "from": "4:1111",
+      "to": "4:0000",
+      "response": 2,
+      "index_change": 0,
+      "blocks": 2
+    },
+    {
+      "from": "4:1111",
+      "to": "4:0001",
+      "response": 2,
+      "index_change": 0,
+      "blocks": 2
+    },
+    {
+      "from": "4:1111",
+      "to": "4:0010",
+      "response": 2,
+      "index_change": 0,
+      "blocks": 2
+    },
+    {
+      "from": "4:1111",
+      "to": "4:0011",
+      "response": 2,
+      "index_change": 0,
+      "blocks": 2
+    },
+    {
+      "from": "3:0000",
+      "to": "3:0000",
+      "response": 2,
+      "index_change": 0,
+      "blocks": 2
+    },
+    {
+      "from": "3:0000",
+      "to": "3:0001",
+      "response": 2,
+      "index_change": 0,
+      "blocks": 2
+    },
+    {
+      "from": "3:0000",
+      "to": "4:0010",
+      "response": 2,
+      "index_change": -1,
+      "blocks": 5
+    },
+    {
+      "from": "3:0000",
+      "to": "4:0000",
+      "response": 3,
+      "index_change": 0,
+      "blocks": 2
+    },
+    {
+      "from": "3:0000",
+      "to": "4:0001",
+      "response": 3,
+      "index_change": 0,
+      "blocks": 2
+    },
+    {
+      "from": "3:0000",
+      "to": "4:0010",
+      "response": 3,
+      "index_change": 0,
+      "blocks": 2
+    },
+    {
+      "from": "3:0000",
+      "to": "4:0011",
+      "response": 3,
+      "index_change": 0,
+      "blocks": 2
+    },
+    {
+      "from": "3:0001",
+      "to": "4:0000",
+      "response": 3,
+      "index_change": 0,
+      "blocks": 2
+    },
+    {
+      "from": "3:0001",
+      "to": "4:0001",
+      "response": 3,
+      "index_change": 0,
+      "blocks": 2
+    },
+    {
+      "from": "3:0001",
+      "to": "4:0010",
+      "response": 3,
+      "index_change": 0,
+      "blocks": 2
+    },
+    {
+      "from": "3:0010",
+      "to": "4:0000",
+      "response": 3,
+      "index_change": 0,
+      "blocks": 2
+    },
+    {
+      "from": "3:0010",
+      "to": "4:0001",
+      "response": 3,
+      "index_change": 0,
+      "blocks": 2
+    },
+    {
+      "from": "3:0010",
+      "to": "4:0010",
+      "response": 3,
+      "index_change": 0,
+      "blocks": 2
+    },
+    {
+      "from": "3:0010",
+      "to": "4:0011",
+      "response": 3,
+      "index_change": 0,
+      "blocks": 2
+    },
+    {
+      "from": "3:0010",
+      "to": "4:0010",
+      "response": 4,
+      "index_change": -1,
+      "blocks": 6
+    },
+    {
+      "from": "3:0011",
+      "to": "4:0010",
+      "response": 4,
+      "index_change": -1,
+      "blocks": 6
+    },
+    {
+      "from": "3:0011",
+      "to": "4:0000",
+      "response": 5,
+      "index_change": 0,
+      "blocks": 3
+    },
+    {
+      "from": "3:0011",
+      "to": "4:0010",
+      "response": 5,
+      "index_change": 0,
+      "blocks": 3
+    },
+    {
+      "from": "3:0011",
+      "to": "4:0000",
+      "response": 6,
+      "index_change": 0,
+      "blocks": 3
+    },
+    {
+      "from": "3:0011",
+      "to": "4:0010",
+      "response": 6,
+      "index_change": 0,
+      "blocks": 3
+    },
+    {
+      "from": "3:0011",
+      "to": "4:0011",
+      "response": 6,
+      "index_change": 0,
+      "blocks": 3
+    },
+    {
+      "from": "3:0011",
+      "to": "4:0010",
+      "response": 6,
+      "index_change": -1,
+      "blocks": 7
+    },
+    {
+      "from": "3:0011",
+      "to": "3:0000",
+      "response": 7,
+      "index_change": 1,
+      "blocks": 1
+    },
+    {
+      "from": "3:0011",
+      "to": "3:0001",
+      "response": 7,
+      "index_change": 1,
+      "blocks": 1
+    },
+    {
+      "from": "3:0011",
+      "to": "3:0011",
+      "response": 7,
+      "index_change": 1,
+      "blocks": 1
+    },
+    {
+      "from": "3:0011",
+      "to": "4:0010",
+      "response": 7,
+      "index_change": 0,
+      "blocks": 4
+    },
+    {
+      "from": "3:0011",
+      "to": "4:0000",
+      "response": 8,
+      "index_change": 1,
+      "blocks": 1
+    },
+    {
+      "from": "3:0011",
+      "to": "4:0001",
+      "response": 8,
+      "index_change": 1,
+      "blocks": 1
+    },
+    {
+      "from": "3:0011",
+      "to": "4:0010",
+      "response": 8,
+      "index_change": 1,
+      "blocks": 1
+    },
+    {
+      "from": "3:0011",
+      "to": "4:0011",
+      "response": 8,
+      "index_change": 1,
+      "blocks": 1
+    },
+    {
+      "from": "3:0011",
+      "to": "4:0100",
+      "response": 8,
+      "index_change": 1,
+      "blocks": 1
+    },
+    {
+      "from": "3:0011",
+      "to": "4:0101",
+      "response": 8,
+      "index_change": 1,
+      "blocks": 1
+    },
+    {
+      "from": "3:0011",
+      "to": "4:1000",
+      "response": 8,
+      "index_change": 1,
+      "blocks": 1
+    },
+    {
+      "from": "3:0011",
+      "to": "4:1001",
+      "response": 8,
+      "index_change": 1,
+      "blocks": 1
+    },
+    {
+      "from": "3:0011",
+      "to": "4:1010",
+      "response": 8,
+      "index_change": 1,
+      "blocks": 1
+    },
+    {
+      "from": "3:0011",
+      "to": "4:1011",
+      "response": 8,
+      "index_change": 1,
+      "blocks": 1
+    },
+    {
+      "from": "3:0011",
+      "to": "4:1110",
+      "response": 8,
+      "index_change": 1,
+      "blocks": 1
+    },
+    {
+      "from": "3:0011",
+      "to": "4:0010",
+      "response": 9,
+      "index_change": 0,
+      "blocks": 5
+    },
+    {
+      "from": "3:0011",
+      "to": "4:0000",
+      "response": 10,
+      "index_change": 1,
+      "blocks": 2
+    },
+    {
+      "from": "3:0011",
+      "to": "4:0011",
+      "response": 10,
+      "index_change": 1,
+      "blocks": 2
+    },
+    {
+      "from": "3:0011",
+      "to": "4:0010",
+      "response": 11,
+      "index_change": 0,
+      "blocks": 6
+    },
+    {
+      "from": "3:0011",
+      "to": "4:0000",
+      "response": 12,
+      "index_change": 1,
+      "blocks": 3
+    },
+    {
+      "from": "3:0011",
+      "to": "4:0010",
+      "response": 12,
+      "index_change": 1,
+      "blocks": 3
+    },
+    {
+      "from": "3:0011",
+      "to": "4:0000",
+      "response": 13,
+      "index_change": 1,
+      "blocks": 3
+    },
+    {
+      "from": "3:0011",
+      "to": "4:0001",
+      "response": 13,
+      "index_change": 1,
+      "blocks": 3
+    },
+    {
+      "from": "3:0011",
+      "to": "4:0010",
+      "response": 13,
+      "index_change": 1,
+      "blocks": 3
+    },
+    {
+      "from": "3:0011",
+      "to": "4:0011",
+      "response": 13,
+      "index_change": 1,
+      "blocks": 3
+    },
+    {
+      "from": "3:0011",
+      "to": "4:0010",
+      "response": 13,
+      "index_change": 0,
+      "blocks": 7
+    },
+    {
+      "from": "3:0011",
+      "to": "3:0010",
+      "response": 14,
+      "index_change": 2,
+      "blocks": 1
+    },
+    {
+      "from": "3:0011",
+      "to": "3:0011",
+      "response": 14,
+      "index_change": 2,
+      "blocks": 1
+    },
+    {
+      "from": "3:0011",
+      "to": "4:0010",
+      "response": 14,
+      "index_change": 1,
+      "blocks": 4
+    }
+  ],
+  "lemmas": {
+    "max_response": {
+      "4": 13,
+      "3": 14
+    },
+    "three_one_retreat": 9,
+    "two_one_retreat": 5,
+    "wake_from_residue_6": "00",
+    "wake_from_residue_1": [
+      "0000",
+      "0010"
+    ],
+    "wake_through_residue_3": "0010",
+    "residue_3_gate_fires_only_from_residue_5": [
+      "0000",
+      "0001",
+      "0011"
+    ],
+    "falls_end_at": "4:0010",
+    "fall_edges": [
+      [
+        "3:0000",
+        2
+      ],
+      [
+        "3:0010",
+        4
+      ],
+      [
+        "3:0011",
+        4
+      ],
+      [
+        "3:0011",
+        6
+      ],
+      [
+        "4:0001",
+        5
+      ],
+      [
+        "4:0011",
+        3
+      ],
+      [
+        "4:1010",
+        1
+      ],
+      [
+        "4:1011",
+        1
+      ],
+      [
+        "4:1100",
+        1
+      ],
+      [
+        "4:1101",
+        1
+      ],
+      [
+        "4:1110",
+        1
+      ]
+    ],
+    "direct_landings": [
+      [
+        "3:0011",
+        8
+      ],
+      [
+        "4:0001",
+        7
+      ]
+    ],
+    "plus_one_words": [
+      "4:1010",
+      "4:1011",
+      "4:1100",
+      "4:1101",
+      "4:1110"
+    ],
+    "negative_cycles": 7,
+    "negative_cycle_states": [
+      "4:0000",
+      "4:0001",
+      "4:0010",
+      "4:0011"
+    ],
+    "negative_cycle_falls": [
+      [
+        "4:0001",
+        5
+      ],
+      [
+        "4:0011",
+        3
+      ]
+    ],
+    "states_unreached": []
+  },
+  "sha256": {
+    "RESULTS.md": "148208c4f33782b4610d9d14c4b22b8ccb2326b1cee467b1d09df6e2bb189c59",
+    "gate_transfer.py": "6bde82950e3d9f30caae7cc892990af265027685c5d52f38ce142eb98a0e2ea6",
+    "test_gate_transfer.py": "97fd4466204a535fd120e5f8b477172e72c0fdddf514708bc190901b52938021",
+    "gate_block.py": "a72ec2fa2f11997917cb238de7910c37aece5989cf1b4abdda1b57e98511f965",
+    "front_kinematics.py": "1f01f1a62e4367c3596f4eedfac5635e89a4aaa703b94e83cae8b6f3a1e423c5",
+    "lattice_frame.py": "be185bc62f030f899b6c3c6cfb4fa50991e2fb79eee90cf9c7dd8b00112142e2",
+    "survivors.py": "3a79e7f04f7f69a88b061d85187a227c6cc67a93b87c23f82c6f204561e9a075",
+    "verify.py": "c44b56f34239dd4dc3fa14ef0194be6fe440a8c405f1a2911f9c18304771eef4"
+  },
+  "cap_sha256": "90313885ec5ddcf4513dce996fce93c655e06b7343e62cdb348c6ace1a30d38b"
+}

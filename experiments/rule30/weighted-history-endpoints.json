@@ -1,0 +1,376 @@
+{
+  "schema": "rule30.weighted-history-endpoints.v1",
+  "complete": true,
+  "scope": {
+    "epsilon_three_halves_with_c_one_refuted": true,
+    "one_bit_candidate_refuted": false,
+    "arbitrary_prefactor_positive_rate_refuted": false,
+    "unrestricted_mortality_proved": false,
+    "seed_reachability_claimed": false
+  },
+  "prefix_count_records": [
+    {
+      "prefix_length": 1,
+      "weighted_records": 2,
+      "original_prefixes": "2"
+    },
+    {
+      "prefix_length": 2,
+      "weighted_records": 4,
+      "original_prefixes": "8"
+    },
+    {
+      "prefix_length": 3,
+      "weighted_records": 10,
+      "original_prefixes": "32"
+    },
+    {
+      "prefix_length": 4,
+      "weighted_records": 22,
+      "original_prefixes": "128"
+    },
+    {
+      "prefix_length": 5,
+      "weighted_records": 44,
+      "original_prefixes": "512"
+    },
+    {
+      "prefix_length": 6,
+      "weighted_records": 84,
+      "original_prefixes": "2048"
+    },
+    {
+      "prefix_length": 7,
+      "weighted_records": 168,
+      "original_prefixes": "8192"
+    },
+    {
+      "prefix_length": 8,
+      "weighted_records": 342,
+      "original_prefixes": "32768"
+    },
+    {
+      "prefix_length": 9,
+      "weighted_records": 696,
+      "original_prefixes": "131072"
+    },
+    {
+      "prefix_length": 10,
+      "weighted_records": 1366,
+      "original_prefixes": "524288"
+    },
+    {
+      "prefix_length": 11,
+      "weighted_records": 2648,
+      "original_prefixes": "2097152"
+    },
+    {
+      "prefix_length": 12,
+      "weighted_records": 4974,
+      "original_prefixes": "8388608"
+    },
+    {
+      "prefix_length": 13,
+      "weighted_records": 9212,
+      "original_prefixes": "33554432"
+    },
+    {
+      "prefix_length": 14,
+      "weighted_records": 16952,
+      "original_prefixes": "134217728"
+    },
+    {
+      "prefix_length": 15,
+      "weighted_records": 31188,
+      "original_prefixes": "536870912"
+    },
+    {
+      "prefix_length": 16,
+      "weighted_records": 56814,
+      "original_prefixes": "2147483648"
+    }
+  ],
+  "witnesses": [
+    {
+      "initial_length": 22,
+      "full_target_tape": "00011111111111000",
+      "tape_length": 17,
+      "repeats": 14,
+      "ancestors": 4919292,
+      "legal_original_frontiers": "8796093022208",
+      "epsilon_three_halves_squared_ratio": "1512464611329/1099511627776",
+      "one_bit_weighted_ratio": "1229823/134217728",
+      "counts_along_target_prefixes": {
+        "000111111": 14955516,
+        "0001111111": 8164152,
+        "00011111111": 8164152,
+        "000111111111": 4919292,
+        "0001111111111": 4919292,
+        "00011111111111": 4919292,
+        "000111111111110": 4919292,
+        "0001111111111100": 4919292,
+        "00011111111111000": 4919292
+      },
+      "constant_ancestor_set_from_prefix": "000111111111",
+      "repeats_during_unchanged_ancestor_set": 4,
+      "endpoint_classes_after_nine_updates": [
+        {
+          "endpoint": "2121032121212132030303030303032",
+          "original_ancestors": 2422224,
+          "full_scalar_tape": "00011111111"
+        },
+        {
+          "endpoint": "2121213203102132030303030303032",
+          "original_ancestors": 250776,
+          "full_scalar_tape": "0001111110"
+        },
+        {
+          "endpoint": "3210213121212132030303030303032",
+          "original_ancestors": 6540588,
+          "full_scalar_tape": "000111111"
+        },
+        {
+          "endpoint": "3210213203102132030303030303032",
+          "original_ancestors": 822636,
+          "full_scalar_tape": "00011111111"
+        },
+        {
+          "endpoint": "3210303121212132030303030303032",
+          "original_ancestors": 4919292,
+          "full_scalar_tape": "00011111111111000"
+        }
+      ],
+      "selected_endpoints": [
+        {
+          "endpoint": "3210303121212132030303030303032",
+          "original_ancestors": 4919292,
+          "independent_count": {
+            "ancestors": 4919292,
+            "oracle_recomputed_edges": 5196,
+            "column_class_widths": [
+              1,
+              1,
+              4,
+              8,
+              4,
+              8,
+              18,
+              36,
+              12,
+              26,
+              28,
+              58,
+              80,
+              164,
+              120,
+              110,
+              85,
+              142,
+              88,
+              146,
+              160,
+              294
+            ],
+            "accepted_terminal_columns": [
+              419096
+            ],
+            "example_original_words": [
+              "3133313102121000021021"
+            ]
+          },
+          "states_from_time_n": [
+            "3210303121212132030303030303032",
+            "30312121320310303030303030303032",
+            "321021321212130303030303030303032",
+            "3031321213203030303030303030303032",
+            "32103031030303030303030303030303032",
+            "303121213030303030303030303030303032",
+            "3210213210321032103210321032103210303",
+            "30313212130322121303221213032212130303",
+            "321030310321210212121213210303203030303"
+          ],
+          "full_scalar_tape": "00011111111111000"
+        }
+      ],
+      "future_update_oracle_comparisons": 18
+    },
+    {
+      "initial_length": 24,
+      "full_target_tape": "00011100001111111100",
+      "tape_length": 20,
+      "repeats": 15,
+      "ancestors": 55885140,
+      "legal_original_frontiers": "140737488355328",
+      "epsilon_three_halves_squared_ratio": "195196804551225/35184372088832",
+      "one_bit_weighted_ratio": "13971285/1073741824",
+      "counts_along_target_prefixes": {
+        "000111000": 380628720,
+        "0001110000": 62426052,
+        "00011100001": 55885140,
+        "000111000011": 55885140,
+        "0001110000111": 55885140,
+        "00011100001111": 55885140,
+        "000111000011111": 55885140,
+        "0001110000111111": 55885140,
+        "00011100001111111": 55885140,
+        "000111000011111111": 55885140,
+        "0001110000111111110": 55885140,
+        "00011100001111111100": 55885140
+      },
+      "constant_ancestor_set_from_prefix": "00011100001",
+      "repeats_during_unchanged_ancestor_set": 8,
+      "endpoint_classes_after_nine_updates": [
+        {
+          "endpoint": "212103212130322121310303203030303",
+          "original_ancestors": 85812048,
+          "full_scalar_tape": "000111000"
+        },
+        {
+          "endpoint": "212103220303222121310303203030303",
+          "original_ancestors": 883548,
+          "full_scalar_tape": "000111000"
+        },
+        {
+          "endpoint": "212103221213222121310303203030303",
+          "original_ancestors": 6368544,
+          "full_scalar_tape": "0001110001"
+        },
+        {
+          "endpoint": "212121321030322121310303203030303",
+          "original_ancestors": 64447488,
+          "full_scalar_tape": "000111000"
+        },
+        {
+          "endpoint": "213203032030322121310303203030303",
+          "original_ancestors": 682344,
+          "full_scalar_tape": "000111000"
+        },
+        {
+          "endpoint": "213221212130322121310303203030303",
+          "original_ancestors": 1143072,
+          "full_scalar_tape": "0001110000"
+        },
+        {
+          "endpoint": "213221213030322121310303203030303",
+          "original_ancestors": 22622976,
+          "full_scalar_tape": "000111000100"
+        },
+        {
+          "endpoint": "213221213032222121310303203030303",
+          "original_ancestors": 10163232,
+          "full_scalar_tape": "000111000"
+        },
+        {
+          "endpoint": "303132102132222121310303203030303",
+          "original_ancestors": 56749248,
+          "full_scalar_tape": "00011100010"
+        },
+        {
+          "endpoint": "303132121303222121310303203030303",
+          "original_ancestors": 48914280,
+          "full_scalar_tape": "000111000"
+        },
+        {
+          "endpoint": "321021321030322121310303203030303",
+          "original_ancestors": 55885140,
+          "full_scalar_tape": "00011100001111111100"
+        },
+        {
+          "endpoint": "321030310213222121310303203030303",
+          "original_ancestors": 5397840,
+          "full_scalar_tape": "0001110000"
+        },
+        {
+          "endpoint": "321030313030322121310303203030303",
+          "original_ancestors": 16100208,
+          "full_scalar_tape": "000111000"
+        },
+        {
+          "endpoint": "321030313032222121310303203030303",
+          "original_ancestors": 5458752,
+          "full_scalar_tape": "000111000"
+        }
+      ],
+      "selected_endpoints": [
+        {
+          "endpoint": "321021321030322121310303203030303",
+          "original_ancestors": 55885140,
+          "independent_count": {
+            "ancestors": 55885140,
+            "oracle_recomputed_edges": 7464,
+            "column_class_widths": [
+              1,
+              1,
+              4,
+              8,
+              10,
+              18,
+              36,
+              42,
+              52,
+              76,
+              72,
+              100,
+              178,
+              144,
+              72,
+              110,
+              138,
+              210,
+              212,
+              92,
+              68,
+              126,
+              96,
+              158
+            ],
+            "accepted_terminal_columns": [
+              460056
+            ],
+            "example_original_words": [
+              "310333131311233123331121"
+            ]
+          },
+          "states_from_time_n": [
+            "321021321030322121310303203030303",
+            "3031321213030303103221030303030303",
+            "32103031032103210030322103210321032",
+            "303121213032212131212121303221213032",
+            "3210213210303203031021321030320303032",
+            "30313212130303210322030322103030303032",
+            "321030310321030312121212121303030303032",
+            "3031212130322103203102132030303030303032",
+            "32102132103032212121310303030303030303032",
+            "303132121303030310212130303030303030303032",
+            "3210303103210321002132103210321032103210303",
+            "30312121303221213132121303221213032212130303"
+          ],
+          "full_scalar_tape": "00011100001111111100"
+        }
+      ],
+      "future_update_oracle_comparisons": 33
+    }
+  ],
+  "synchronization_controls": {
+    "initial_lengths": [
+      1,
+      6
+    ],
+    "original_words": 2730,
+    "nonempty_history_classes": 43,
+    "nonempty_extensions_after_synchronization_checked": 4,
+    "r_minus_one_need_not_synchronize": {
+      "r": 3,
+      "tape": "00",
+      "endpoint_counts": {
+        "21303": 6,
+        "30303": 2
+      }
+    }
+  },
+  "source_sha256": {
+    "weighted_history_endpoints.py": "bfc6b3be19bbc4ce67ce8867365e65c8395ea17410f13e58366e9764cc08f35c",
+    "cumulative_history_transfer.py": "63fbc2090b863a47feca1f8e995ea2d2e88ebfd0b4029434f8b8cf1199edb1c2",
+    "cert33.py": "fc723bdceb17641934264d158c49952d89400e207312a11d9ab4007e63e4637f"
+  }
+}

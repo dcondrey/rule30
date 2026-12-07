@@ -1,0 +1,396 @@
+{
+  "evidence": "C",
+  "drive": "011",
+  "definition": "base rho[n]=0 iff n=2**j-1 for some j>=0; phase s reads base[n+s]; base[-1]=1",
+  "scope": "Specified finite prefixes only; no infinite SAT claim.",
+  "cases": [
+    {
+      "name": "dyadic-shift-1",
+      "bit_shift": -1,
+      "queries": [
+        {
+          "sat": false,
+          "samples": 16,
+          "initial_cells": 46,
+          "variables": 1081,
+          "clauses": 8116,
+          "seconds": 0.006233250023797154
+        },
+        {
+          "sat": false,
+          "samples": 8,
+          "initial_cells": 22,
+          "variables": 253,
+          "clauses": 1772,
+          "seconds": 0.0011035000206902623
+        },
+        {
+          "sat": false,
+          "samples": 4,
+          "initial_cells": 10,
+          "variables": 55,
+          "clauses": 328,
+          "seconds": 0.00026333401910960674
+        },
+        {
+          "sat": true,
+          "samples": 2,
+          "initial_cells": 4,
+          "variables": 10,
+          "clauses": 38,
+          "seconds": 9.087496437132359e-05,
+          "initial_right_row": "1110",
+          "forward_verified": true
+        },
+        {
+          "sat": false,
+          "samples": 3,
+          "initial_cells": 7,
+          "variables": 28,
+          "clauses": 147,
+          "seconds": 0.00019054196309298277
+        }
+      ],
+      "sat_lower_bound": 2,
+      "unsat_upper_bound": 3,
+      "status": "shortest_prefix_unsat",
+      "shortest_infeasible_prefix": 3,
+      "forbidden_prefix": "100",
+      "predecessor": {
+        "sat": true,
+        "samples": 2,
+        "initial_cells": 4,
+        "variables": 10,
+        "clauses": 38,
+        "seconds": 9.087496437132359e-05,
+        "initial_right_row": "1110",
+        "forward_verified": true
+      },
+      "proof_verified": true,
+      "certificate": {
+        "sat": false,
+        "samples": 3,
+        "initial_cells": 7,
+        "variables": 28,
+        "clauses": 147,
+        "seconds": 0.0006087910151109099
+      },
+      "files": {
+        "dyadic-gap-certificates/dyadic-shift-1.cnf": "a4fc498e9c553d6b422b88891908d3c01be8c634756031232b3f7086c2ac5961",
+        "dyadic-gap-certificates/dyadic-shift-1.drup": "6dbdf671807d1f8232ce7c2798bc0153d9e8d04483abd4407e1c1837fd66516d",
+        "dyadic-gap-certificates/dyadic-shift-1.drat-trim.log": "e074d25a8115332f856f6ab3de21b0b1889a01a0d7f90eef4dcac18ca59d117c"
+      },
+      "rule90_control": {
+        "sat": true,
+        "samples": 3,
+        "initial_cells": 7,
+        "variables": 28,
+        "clauses": 147,
+        "seconds": 0.0002697499003261328,
+        "initial_right_row": "1111001",
+        "forward_verified": true
+      }
+    },
+    {
+      "name": "dyadic-shift0",
+      "bit_shift": 0,
+      "queries": [
+        {
+          "sat": true,
+          "samples": 16,
+          "initial_cells": 46,
+          "variables": 1081,
+          "clauses": 8116,
+          "seconds": 0.008013417012989521,
+          "initial_right_row": "0000011111001001111110000100000011001111110000",
+          "forward_verified": true
+        },
+        {
+          "sat": false,
+          "samples": 32,
+          "initial_cells": 94,
+          "variables": 4465,
+          "clauses": 34628,
+          "seconds": 0.03025766694918275
+        },
+        {
+          "sat": true,
+          "samples": 24,
+          "initial_cells": 70,
+          "variables": 2485,
+          "clauses": 19068,
+          "seconds": 0.046369750052690506,
+          "initial_right_row": "0000011110100000001001001100100001001011100111001010110100011101000001",
+          "forward_verified": true
+        },
+        {
+          "sat": true,
+          "samples": 28,
+          "initial_cells": 82,
+          "variables": 3403,
+          "clauses": 26272,
+          "seconds": 0.05571337498258799,
+          "initial_right_row": "0000011110111101101101001110011111110110000001111101101111100010001111100110100110",
+          "forward_verified": true
+        },
+        {
+          "sat": true,
+          "samples": 30,
+          "initial_cells": 88,
+          "variables": 3916,
+          "clauses": 30306,
+          "seconds": 0.06768091698177159,
+          "initial_right_row": "0000011111000000111101001111011010001001111111000001101110010011000110100010000001111000",
+          "forward_verified": true
+        },
+        {
+          "sat": false,
+          "samples": 31,
+          "initial_cells": 91,
+          "variables": 4186,
+          "clauses": 32431,
+          "seconds": 0.02809537504799664
+        }
+      ],
+      "sat_lower_bound": 30,
+      "unsat_upper_bound": 31,
+      "status": "shortest_prefix_unsat",
+      "shortest_infeasible_prefix": 31,
+      "forbidden_prefix": "0010111011111110111111111111111",
+      "predecessor": {
+        "sat": true,
+        "samples": 30,
+        "initial_cells": 88,
+        "variables": 3916,
+        "clauses": 30306,
+        "seconds": 0.06768091698177159,
+        "initial_right_row": "0000011111000000111101001111011010001001111111000001101110010011000110100010000001111000",
+        "forward_verified": true
+      },
+      "proof_verified": true,
+      "certificate": {
+        "sat": false,
+        "samples": 31,
+        "initial_cells": 91,
+        "variables": 4186,
+        "clauses": 32431,
+        "seconds": 0.03665304102469236
+      },
+      "files": {
+        "dyadic-gap-certificates/dyadic-shift0.cnf": "09e0a3e740c9d26427a451e1913028c76b3d5465e380de9dd7b9d72e229e4662",
+        "dyadic-gap-certificates/dyadic-shift0.drup": "7cf2da3203296bc28cfc7e3f56711ff8613a94971f03efeb1627b1396b54be1e",
+        "dyadic-gap-certificates/dyadic-shift0.drat-trim.log": "979d8fc67d37b5a7040d5902aab597611ea017750f17acd265e87e963a9ff4fd"
+      },
+      "rule90_control": {
+        "sat": true,
+        "samples": 31,
+        "initial_cells": 91,
+        "variables": 4186,
+        "clauses": 32431,
+        "seconds": 0.07062058406881988,
+        "initial_right_row": "0101000100011001111001100001001000000000110110110010000010010010001110100000010011111000110",
+        "forward_verified": true
+      }
+    },
+    {
+      "name": "dyadic-shift1",
+      "bit_shift": 1,
+      "queries": [
+        {
+          "sat": true,
+          "samples": 16,
+          "initial_cells": 46,
+          "variables": 1081,
+          "clauses": 8116,
+          "seconds": 0.007298082928173244,
+          "initial_right_row": "0111001110100100100000110011100100111111111110",
+          "forward_verified": true
+        },
+        {
+          "sat": false,
+          "samples": 32,
+          "initial_cells": 94,
+          "variables": 4465,
+          "clauses": 34628,
+          "seconds": 0.03260187502019107
+        },
+        {
+          "sat": true,
+          "samples": 24,
+          "initial_cells": 70,
+          "variables": 2485,
+          "clauses": 19068,
+          "seconds": 0.03819391701836139,
+          "initial_right_row": "0110100011111111011000110101101000111111101001100001110011011100110000",
+          "forward_verified": true
+        },
+        {
+          "sat": true,
+          "samples": 28,
+          "initial_cells": 82,
+          "variables": 3403,
+          "clauses": 26272,
+          "seconds": 0.053121833014301956,
+          "initial_right_row": "0110100010011001101110010111110010100110111110101101101011011111110000100001111100",
+          "forward_verified": true
+        },
+        {
+          "sat": false,
+          "samples": 30,
+          "initial_cells": 88,
+          "variables": 3916,
+          "clauses": 30306,
+          "seconds": 0.02836129197385162
+        },
+        {
+          "sat": true,
+          "samples": 29,
+          "initial_cells": 85,
+          "variables": 3655,
+          "clauses": 28253,
+          "seconds": 0.06385250005405396,
+          "initial_right_row": "0110100011101000010001011101111000011110000100001111111111001110011011011011101011100",
+          "forward_verified": true
+        }
+      ],
+      "sat_lower_bound": 29,
+      "unsat_upper_bound": 30,
+      "status": "shortest_prefix_unsat",
+      "shortest_infeasible_prefix": 30,
+      "forbidden_prefix": "010111011111110111111111111111",
+      "predecessor": {
+        "sat": true,
+        "samples": 29,
+        "initial_cells": 85,
+        "variables": 3655,
+        "clauses": 28253,
+        "seconds": 0.06385250005405396,
+        "initial_right_row": "0110100011101000010001011101111000011110000100001111111111001110011011011011101011100",
+        "forward_verified": true
+      },
+      "proof_verified": true,
+      "certificate": {
+        "sat": false,
+        "samples": 30,
+        "initial_cells": 88,
+        "variables": 3916,
+        "clauses": 30306,
+        "seconds": 0.04308979108463973
+      },
+      "files": {
+        "dyadic-gap-certificates/dyadic-shift1.cnf": "336ae9bdf5cb08dcd36f406717e3f5e6b1563dac673dda8b8f05753169823ea3",
+        "dyadic-gap-certificates/dyadic-shift1.drup": "53476ae4ddd1b1745f864e4aec9278b2a89a53c8acb5d5ab79ab280a176dc247",
+        "dyadic-gap-certificates/dyadic-shift1.drat-trim.log": "b2dec21d7fa2bc13bd3c88c5afdec2b7db98bbcab73e5bcc6cc3847af2615442"
+      },
+      "rule90_control": {
+        "sat": true,
+        "samples": 30,
+        "initial_cells": 88,
+        "variables": 3916,
+        "clauses": 30306,
+        "seconds": 0.04314008296933025,
+        "initial_right_row": "0100001101100001000100111110111101111001011100000100110110100100111010011110000101001001",
+        "forward_verified": true
+      }
+    },
+    {
+      "name": "dyadic-shift2",
+      "bit_shift": 2,
+      "queries": [
+        {
+          "sat": true,
+          "samples": 16,
+          "initial_cells": 46,
+          "variables": 1081,
+          "clauses": 8116,
+          "seconds": 0.007059040945023298,
+          "initial_right_row": "1101000100110111010100000101000101000111000000",
+          "forward_verified": true
+        },
+        {
+          "sat": false,
+          "samples": 32,
+          "initial_cells": 94,
+          "variables": 4465,
+          "clauses": 34628,
+          "seconds": 0.03788570896722376
+        },
+        {
+          "sat": true,
+          "samples": 24,
+          "initial_cells": 70,
+          "variables": 2485,
+          "clauses": 19068,
+          "seconds": 0.026828000089153647,
+          "initial_right_row": "1110011111110011111111111110100100110101011011111101101101110000100101",
+          "forward_verified": true
+        },
+        {
+          "sat": true,
+          "samples": 28,
+          "initial_cells": 82,
+          "variables": 3403,
+          "clauses": 26272,
+          "seconds": 0.05721516604535282,
+          "initial_right_row": "1101000110010100100110111001111011111000101000100000011111110101110001111001001100",
+          "forward_verified": true
+        },
+        {
+          "sat": false,
+          "samples": 30,
+          "initial_cells": 88,
+          "variables": 3916,
+          "clauses": 30306,
+          "seconds": 0.029831959051080048
+        },
+        {
+          "sat": false,
+          "samples": 29,
+          "initial_cells": 85,
+          "variables": 3655,
+          "clauses": 28253,
+          "seconds": 0.021574042038992047
+        }
+      ],
+      "sat_lower_bound": 28,
+      "unsat_upper_bound": 29,
+      "status": "shortest_prefix_unsat",
+      "shortest_infeasible_prefix": 29,
+      "forbidden_prefix": "10111011111110111111111111111",
+      "predecessor": {
+        "sat": true,
+        "samples": 28,
+        "initial_cells": 82,
+        "variables": 3403,
+        "clauses": 26272,
+        "seconds": 0.05721516604535282,
+        "initial_right_row": "1101000110010100100110111001111011111000101000100000011111110101110001111001001100",
+        "forward_verified": true
+      },
+      "proof_verified": true,
+      "certificate": {
+        "sat": false,
+        "samples": 29,
+        "initial_cells": 85,
+        "variables": 3655,
+        "clauses": 28253,
+        "seconds": 0.02750075003132224
+      },
+      "files": {
+        "dyadic-gap-certificates/dyadic-shift2.cnf": "52dcbb8bed794b6536ea10e2169f6142836ec80eac22b9d62087cf1fe37e8526",
+        "dyadic-gap-certificates/dyadic-shift2.drup": "5705b62685325f91a8216f1088dd47ad41a379fa8e7997e8e81235d9af46a245",
+        "dyadic-gap-certificates/dyadic-shift2.drat-trim.log": "824b66d5990c68db25bbbcc76a4455eb792e4fdf87b111038ea865fa22c03974"
+      },
+      "rule90_control": {
+        "sat": true,
+        "samples": 29,
+        "initial_cells": 85,
+        "variables": 3655,
+        "clauses": 28253,
+        "seconds": 0.018646999960765243,
+        "initial_right_row": "1011111110011100000000011111001010100100010111111110101010000000000110111111100010001",
+        "forward_verified": true
+      }
+    }
+  ]
+}

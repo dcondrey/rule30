@@ -1,0 +1,130 @@
+{
+  "status": "passed",
+  "scope": "Full-tail drive translation and bounded clean-head returns; eventual cap capture remains unproved.",
+  "translation": {
+    "translation_cones": 16,
+    "invariant_A_cones": 48,
+    "fixtures": [
+      {
+        "inner_seed": 2,
+        "outer_seed": 8,
+        "first_rise_block_within_8": null
+      },
+      {
+        "inner_seed": 14,
+        "outer_seed": 56,
+        "first_rise_block_within_8": 1
+      },
+      {
+        "inner_seed": 18,
+        "outer_seed": 72,
+        "first_rise_block_within_8": 2
+      },
+      {
+        "inner_seed": 138,
+        "outer_seed": 552,
+        "first_rise_block_within_8": null
+      }
+    ]
+  },
+  "gate_cones": 128,
+  "rank_cones": 12288,
+  "rank_distribution": {
+    "1": 528,
+    "2": 160,
+    "3": 57,
+    "4": 14,
+    "5": 9
+  },
+  "maximum_bad_run": 5,
+  "quiet_return_bound_blocks": 6,
+  "return_or_rise_bound_blocks": 7,
+  "return_decision_prefix_bits": 29,
+  "coarse_graph_cycles": [
+    {
+      "width": 5,
+      "cycle": [
+        6,
+        18
+      ],
+      "exteriors": [
+        4,
+        4
+      ]
+    },
+    {
+      "width": 9,
+      "cycle": [
+        390,
+        402
+      ],
+      "exteriors": [
+        1,
+        0
+      ]
+    }
+  ],
+  "return_fixtures": [
+    {
+      "seed": 2,
+      "kind": "clean_return",
+      "block": 1,
+      "row": 34
+    },
+    {
+      "seed": 10,
+      "kind": "clean_return",
+      "block": 1,
+      "row": 162
+    },
+    {
+      "seed": 34,
+      "kind": "clean_return",
+      "block": 1,
+      "row": 522
+    },
+    {
+      "seed": 138,
+      "kind": "clean_return",
+      "block": 1,
+      "row": 2050
+    },
+    {
+      "seed": 522,
+      "kind": "clean_return",
+      "block": 1,
+      "row": 8866
+    },
+    {
+      "seed": 2050,
+      "kind": "clean_return",
+      "block": 1,
+      "row": 35234
+    }
+  ],
+  "sharp_bad_run_fixture": {
+    "seed": 570,
+    "heads": [
+      26,
+      18,
+      6,
+      18,
+      6,
+      2,
+      10
+    ],
+    "first_clean_block": 5,
+    "cap_block": 6,
+    "cap_prefix": 6666,
+    "cap_closure_cones": 240
+  },
+  "rank_sha256": "a6f78c19abb4b2f8ee193a8f8ac67aa634e381f03fafc2cec61e7a1482fe716d",
+  "sha256": {
+    "RESULTS.md": "070d7c754ca60e138008a29e1c1e1ac97927c1fa69bf999098e75c06ebfa1795",
+    "quiet_returns.py": "08ee0dc5a3d85636c757f1483283a16379a3499996883e8fbef3522775c032d4",
+    "survivors.py": "3a79e7f04f7f69a88b061d85187a227c6cc67a93b87c23f82c6f204561e9a075",
+    "verify.py": "c44b56f34239dd4dc3fa14ef0194be6fe440a8c405f1a2911f9c18304771eef4",
+    "test_quiet.py": "b90542706e48f64d6c271e49c27aaa52f57f1f6bf709b5b82ae5bf28e6e5c07b"
+  },
+  "cap_sha256": "90313885ec5ddcf4513dce996fce93c655e06b7343e62cdb348c6ace1a30d38b"
+}

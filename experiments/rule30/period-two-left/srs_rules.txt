@@ -1,0 +1,38 @@
+# zero-wall Rule 30 with the (L1) event rule; start language: L 0 {0,1}* E W
+0 1 E W -> 0 1 Me0 W    # event
+1 0 E W -> 1 0 Me0 W    # event
+O W -> Mo0 W    # odd-start
+0 0 Me0 -> 0 Me0 0    # sweep
+0 0 Me1 -> 0 Me0 1    # sweep
+0 1 Me0 -> 0 Me1 1    # sweep
+0 1 Me1 -> 0 Me1 1    # sweep
+1 0 Me0 -> 1 Me0 1    # sweep
+1 0 Me1 -> 1 Me0 0    # sweep
+1 1 Me0 -> 1 Me1 0    # sweep
+1 1 Me1 -> 1 Me1 0    # sweep
+L 0 Me0 -> L Me0 0    # sweep-left
+L 0 Me1 -> L Me0 1    # sweep-left
+L Me0 -> L 0 Re    # left-end
+L 1 Me0 -> L Me1 1    # sweep-left
+L 1 Me1 -> L Me1 1    # sweep-left
+L Me1 -> L 1 Re    # left-end
+Re 0 -> 0 Re    # return
+Re 1 -> 1 Re    # return
+0 0 Mo0 -> 0 Mo0 0    # sweep
+0 0 Mo1 -> 0 Mo0 1    # sweep
+0 1 Mo0 -> 0 Mo1 1    # sweep
+0 1 Mo1 -> 0 Mo1 1    # sweep
+1 0 Mo0 -> 1 Mo0 1    # sweep
+1 0 Mo1 -> 1 Mo0 0    # sweep
+1 1 Mo0 -> 1 Mo1 0    # sweep
+1 1 Mo1 -> 1 Mo1 0    # sweep
+L 0 Mo0 -> L Mo0 0    # sweep-left
+L 0 Mo1 -> L Mo0 1    # sweep-left
+L Mo0 -> L 0 Ro    # left-end
+L 1 Mo0 -> L Mo1 1    # sweep-left
+L 1 Mo1 -> L Mo1 1    # sweep-left
+L Mo1 -> L 1 Ro    # left-end
+Ro 0 -> 0 Ro    # return
+Ro 1 -> 1 Ro    # return
+Re W -> O W    # return-end
+Ro W -> E W    # return-end

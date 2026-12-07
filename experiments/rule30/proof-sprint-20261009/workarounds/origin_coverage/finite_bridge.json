@@ -1,0 +1,99 @@
+{
+  "cases": [
+    {
+      "onset": 6,
+      "drive": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "origin_encoding": {
+        "initial": "delta_0",
+        "row_bit_zero_position": "-t",
+        "full_rows_hex": [
+          "0x1",
+          "0x7",
+          "0x13",
+          "0x7b",
+          "0x113",
+          "0x77b",
+          "0x1213"
+        ]
+      },
+      "right_seed": "36",
+      "capture_block": 8,
+      "capture_row": "155661971325",
+      "closed_prefix": {
+        "leading_zeros": 0,
+        "relay": 63,
+        "repetitions": 0,
+        "cap": "Y",
+        "cap_state": 3965,
+        "mask": "11"
+      },
+      "response_onset": 38,
+      "response_period": 4,
+      "sufficient_center_compatibility_through": 84,
+      "actual_first_mismatch": 12,
+      "scope": "One actual origin, forced right drive; infinite compatibility is not asserted"
+    },
+    {
+      "onset": 20,
+      "drive": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "origin_encoding": {
+        "initial": "delta_0",
+        "row_bit_zero_position": "-t",
+        "full_rows_hex": [
+          "0x1",
+          "0x7",
+          "0x13",
+          "0x7b",
+          "0x113",
+          "0x77b",
+          "0x1213",
+          "0x7e7b",
+          "0x10713",
+          "0x7137b",
+          "0x137a13",
+          "0x7a167b",
+          "0x1166713",
+          "0x767737b",
+          "0x12723a13",
+          "0x7f3e967b",
+          "0x10385e713",
+          "0x70998737b",
+          "0x133dd93a13",
+          "0x7b889f967b",
+          "0x111bbc1e713"
+        ]
+      },
+      "right_seed": "560606",
+      "capture_block": 59,
+      "capture_row": "57896046852919851062054838314429321972891347484868618185556504330902161718653",
+      "closed_prefix": {
+        "leading_zeros": 0,
+        "relay": 63,
+        "repetitions": 0,
+        "cap": "Y",
+        "cap_state": 7549,
+        "mask": "11"
+      },
+      "response_onset": 256,
+      "response_period": 4,
+      "sufficient_center_compatibility_through": 520,
+      "actual_first_mismatch": 24,
+      "scope": "One actual origin, forced right drive; infinite compatibility is not asserted"
+    }
+  ],
+  "theorem": "For every onset T and response certificate (t0,Q), center matching through 2*t0+2*Q is impossible",
+  "source_sha256": {
+    "finite_bridge.py": "422ac5b0ac3f56993c4cb73c4d13f3ae662a6667055fb54a727b3882d9397b34",
+    "experiments/rule30/safe-invariant-multi/caps.json": "90313885ec5ddcf4513dce996fce93c655e06b7343e62cdb348c6ace1a30d38b"
+  }
+}

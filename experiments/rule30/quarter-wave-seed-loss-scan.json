@@ -1,0 +1,89 @@
+{
+  "status": "PASS",
+  "scope": "Finite census only; no all-time seed loss bound proved",
+  "horizon": 8192,
+  "times": "Every integer 16 <= t <= horizon",
+  "scales": "Every dyadic L with 4 <= L <= floor(sqrt(t))",
+  "row_scale_cases": 35509,
+  "minimum_by_scale": [
+    {
+      "t": 20,
+      "L": 4,
+      "E": 21,
+      "E_double": 67,
+      "boundary_Q": 3,
+      "contrast_D": 11,
+      "V": "21/320",
+      "relative_loss": "17/84"
+    },
+    {
+      "t": 77,
+      "L": 8,
+      "E": 241,
+      "E_double": 616,
+      "boundary_Q": 12,
+      "contrast_D": 324,
+      "V": "241/4928",
+      "relative_loss": "87/241"
+    },
+    {
+      "t": 390,
+      "L": 16,
+      "E": 1951,
+      "E_double": 4804,
+      "boundary_Q": 84,
+      "contrast_D": 2832,
+      "V": "1951/99840",
+      "relative_loss": "750/1951"
+    },
+    {
+      "t": 1155,
+      "L": 32,
+      "E": 11666,
+      "E_double": 29195,
+      "boundary_Q": 181,
+      "contrast_D": 17107,
+      "V": "5833/591360",
+      "relative_loss": "17469/46664"
+    },
+    {
+      "t": 5259,
+      "L": 64,
+      "E": 84280,
+      "E_double": 202644,
+      "boundary_Q": 352,
+      "contrast_D": 133772,
+      "V": "10535/2692608",
+      "relative_loss": "33619/84280"
+    }
+  ],
+  "strict_violations_of_loss_at_least_one_quarter": [
+    {
+      "t": 20,
+      "L": 4,
+      "E": 21,
+      "E_double": 67,
+      "boundary_Q": 3,
+      "contrast_D": 11,
+      "V": "21/320",
+      "relative_loss": "17/84"
+    }
+  ],
+  "time_20_independent_scalar_witness": {
+    "positive_row": "01111011101100010001",
+    "scalar_energies_E_Edouble_Q_D": [
+      21,
+      67,
+      3,
+      11
+    ],
+    "t": 20,
+    "L": 4,
+    "E": 21,
+    "E_double": 67,
+    "boundary_Q": 3,
+    "contrast_D": 11,
+    "V": "21/320",
+    "relative_loss": "17/84"
+  }
+}

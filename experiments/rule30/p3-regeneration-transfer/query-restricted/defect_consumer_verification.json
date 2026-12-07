@@ -1,0 +1,638 @@
+{
+  "status": "PASS",
+  "schema": "rule30.defect-consumer.v1",
+  "bound_sha256": {
+    "experiments/rule30/p3-regeneration-transfer/query-restricted/check_defect_consumer.py": "5aebc89c4b4da2ba602dd3dca03072a22825cd03ee58101296f1e380ae0fb66d",
+    "experiments/rule30/p3-regeneration-transfer/query-restricted/defect_consumer.py": "be32eea449e0df50dc7665e9ccaa6330d950b60a775d7b98b2c634c2b8a0e20a",
+    "experiments/rule30/p3-regeneration-transfer/query-restricted/restricted_rectangle.py": "cb4ebee5e5aefc49ccead539b6e15982fbc56e6504b9fa3c7e0d7d4e1d11b91e",
+    "experiments/rule30/p3-regeneration-transfer/query-restricted/check_restricted_rectangle.py": "702c80234cd8aef9e258fcac6ff7a534b7b3433aca3fdf2a58702bce33aa53eb",
+    "experiments/rule30/p3-regeneration-transfer/query-restricted/defect_consumer_baseline.json": "b56a93009e0bc566528c4b294f09529802c51fe1102cc455075507aa40cda8ab",
+    "docs/rule30/RESULTS-p3/RESULTS-p3-actual-orbit-decoder-causality.md": "3c37c9b1dfb23e13bd2a467cf1f249c8d0802dec00d25a24da48e3f82a180cb5"
+  },
+  "protected_files_unchanged_sha256": {
+    ".DS_Store": "d2192776cd4101bcdd969e65b651856291d26c325a5075d675101cfecd0a4d22",
+    "experiments/rule30/entry-descent/adv_budget_W22.npz": "a27dc4b25221e0bd8de1a454408aac4bc76e790401786c5ec5c6481f1882bda3",
+    "experiments/rule30/p1-period2-invariant/hankel_minor_certificate.py": "0b291ffc826f0d7bdea0cf1fd0e95eb732b8ef62568d095784f328511820f49a",
+    "experiments/rule30/p1-period2-invariant/late_pull_invariant_synthesis.py": "a7b47eb3f8133a99e5ab7d33158d6dd5458ecefcb9b824a378c82429c7ffee31",
+    "experiments/rule30/p1-period2-invariant/overlapping_histories_audit.py": "4e0bcfd217dfae2af1ed2670b0ad32bb7690c101063202c68049aa7d2c82116a",
+    "experiments/rule30/p1-period2-invariant/path_determinant_audit.py": "58e3c53412c23ff34da8bfa68d60b080157538de6de7876aad4a7104c517f64a",
+    "experiments/rule30/p1-period2-invariant/pin_propagation_audit.py": "cbfd94be7215549929f6f84c9f4e86c4818dbb11a61c11f5584c02bb678afbdf",
+    "experiments/rule30/p1-period2-invariant/z3_active_core_invariant.py": "49706568ccae406a1a1620013d951f5c7c837188c6908d1bf8bc6598e69d13c4",
+    "experiments/rule30/p3-regeneration-transfer/check.py": "7eb4eb65e264c0fc32fd02170edd0dfbc07939699d98eff344af1654f2e221b6",
+    "experiments/rule30/p3-regeneration-transfer/cylinder-linear-lift/check_cylinder.py": "1598d9d7a1ae80bdc971355dbfe48e83f69c5649ae752ad0e9e534e84d638ebe",
+    "experiments/rule30/p3-regeneration-transfer/cylinder-linear-lift/cylinder-comparison.svg": "675c7ee651be59f7bab435402f22207d21618068e1c6ff71b13893efe15b3d1c",
+    "experiments/rule30/p3-regeneration-transfer/cylinder-linear-lift/verification.json": "dc41b8f9e18af9c1354a37d17739393d4514219ca42c30dd5f4b4c692f265faf",
+    "experiments/rule30/p3-regeneration-transfer/query-restricted/CONSTRUCTION.md": "d9d141362b5e96ae835bc2b812af99d539bd01c840bf116887491da6d56d0bae",
+    "experiments/rule30/p3-regeneration-transfer/query-restricted/axis_observer.py": "6e8798a930a5c29fad449856b5b9da30b27bd9d8ff53bb7c88a3e592b0f165bc",
+    "experiments/rule30/p3-regeneration-transfer/query-restricted/axis_verification.json": "a70a07705ce1518c2ed62fe315da0c2727427f717ca74ac1d377a85b32c686af",
+    "experiments/rule30/p3-regeneration-transfer/query-restricted/check_axis_observer.py": "830584836e24b76edf729dd203b0c02b7f636f6d6675d3d5df3ba67196a5272f",
+    "experiments/rule30/p3-regeneration-transfer/query-restricted/check_restricted_rectangle.py": "702c80234cd8aef9e258fcac6ff7a534b7b3433aca3fdf2a58702bce33aa53eb",
+    "experiments/rule30/p3-regeneration-transfer/query-restricted/import_baseline.json": "8ec7f80a315c697a950d6fc809d5b12d5a4b160a9341d04490555615436a0a93",
+    "experiments/rule30/p3-regeneration-transfer/query-restricted/import_verification.json": "21bf25d1510c94cdf21994f1971e2474366fbd55edc071ec4a1805b04dd24f81",
+    "experiments/rule30/p3-regeneration-transfer/query-restricted/restricted_rectangle.py": "cb4ebee5e5aefc49ccead539b6e15982fbc56e6504b9fa3c7e0d7d4e1d11b91e",
+    "experiments/rule30/p3-regeneration-transfer/query-restricted/restricted_verification.json": "b7eac50b9d47c9deb30ea326f9baf577f4235e34a38b700638b36a00f9be3781",
+    "experiments/rule30/p3-regeneration-transfer/verification.json": "9308623425c24b4a4068f9d22ebab8fadeb26b7bd48d6d7cf0496db3e46388e0",
+    "experiments/rule30/right-response-target/C2_SOURCE_PACKET_CONTINUATION.md": "ddc2a480aad16708df8004f19ad99556e09524503b003e7731451c591a9932d3",
+    "experiments/rule30/right-response-target/c2_endpoint_lifetime_checks.json": "2387d405d10b26ee38262c92c922d536c639231f4ec667181a78a24284138bd8",
+    "experiments/rule30/right-response-target/c2_source_packet_checks.json": "28f7a9531e493e356b638a8935ddcc261a03d9ae9241bf3b9f92d61c368ed761",
+    "experiments/rule30/right-response-target/check_c2_endpoint_lifetimes.py": "29a02989ac1c61ff9072e5478186cdea7ca7aaaa328c215a1e95c0b4c1141515",
+    "experiments/rule30/right-response-target/check_c2_source_packets.py": "2af887b040added1f0dac202dd10be9b46a39fcb3b156f7d225920228338243f",
+    "experiments/rule30/right-response-target/cross_domain_checks.json": "991c0d9b8084a05212b38b2fb18f2e59243008ffebb68919ce9264995470576b",
+    "experiments/rule30/right-response-target/cross_domain_checks.py": "4f97371649be1689cafcd1e4757235c84f957f80cccff1d8092c595a2ccf237c",
+    "factor_Ln.py": "991a35ec2142da51c10c3cdeb7bfc9ae3355101be7e20ae2c821bf5bcaf5f470",
+    "factor_Ln_exact.py": "9276aa6a790ec26af9b946fcb24e94c2dace0ed824ffb496731d5d6fc48918fa",
+    "print_transitions.py": "46495944c0558b927a191dcd9190eec87241dbb051dab2b76e646dbf9769161a",
+    "test_Mt.py": "c8daceb29dd7f5ba4601662deb7a0b0221b611df36f818bf87c6483896b2e571",
+    "test_Mt_exact.py": "70786d4b30ea706dbf02dc4f2d5aec372b4cf8e0e50322c9112ca901e7f20aa3",
+    "test_core_step.py": "bd6200c02ef4f169be7302a2aa5fab8fa6fc3ddb0ac391b64678fb8b76d7e304",
+    "test_d0.py": "4dee4b52b4da29b05419d1d63933fce4315e5459c8d6d5a44187865e334d57e5",
+    "test_hankel.py": "55b51ca32363d9c1d270f7d114c40633e1486bfc71d888f3f40ec79bd9a4a795",
+    "test_hankel_det.py": "e309e08d7be7bb357fd9a01a8d1689b8fb23c3d5c906bfd3c006f989cac64639",
+    "test_rn.py": "2d8c72afbef399dec03aaa9495932d45f14b213c923bfb8fe188d81fff0738b6",
+    "test_span_d0.py": "d399f08cc98abcd92ef13dab43afcb82c1181a7117ee8acafda68d8eec1f1950",
+    "test_z3_model.py": "f1c47d15defba072265a5b822548432e6db09915f4557fb434d2a32dcd3aa355"
+  },
+  "previous_D1_bytes_preserved": true,
+  "linear": {
+    "original_rule_local_identity_cases": 8,
+    "dyadic_linear_identity_cases": 252
+  },
+  "source": {
+    "complete_source_cell_cases": 1221,
+    "source_defect_cases": 11375,
+    "maximum_cell_clock": 32,
+    "maximum_defect_end": 24,
+    "huge_source_boundary_control": {
+      "time": "1208925819614629174706176",
+      "descriptor_records": 4,
+      "cell_records": 2,
+      "defect_records": 2,
+      "adjacent_product_records": 0,
+      "intermediate_boundary_words": 0,
+      "directory_reads": 8,
+      "stack_frames_created": 4,
+      "stack_iterations": 4,
+      "stack_peak": 1,
+      "descriptor_plans": 4,
+      "source_cell_facts": 2,
+      "child_links_created": 0,
+      "directory_writes": 4,
+      "source_defect_zeros": 2
+    }
+  },
+  "cancellation": {
+    "candidate": "erase off-axis defect terms after pulling the quarter-scale linear consumer",
+    "first_tested_dyadic_failure": 8,
+    "repair": "retain the full recursive defect consumer",
+    "witnesses": [
+      {
+        "quarter_clock": 1,
+        "final_clock": 4,
+        "quarter_center": 1,
+        "actual_center": 1,
+        "linear_sites": [
+          -3,
+          -2,
+          0,
+          2,
+          3
+        ],
+        "linear_values": [
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "full_defect": 0,
+        "central_line_defect": 0,
+        "descriptor_terms": [
+          {
+            "time": 3,
+            "site": 0,
+            "pair_value": 1
+          },
+          {
+            "time": 2,
+            "site": -1,
+            "pair_value": 0
+          },
+          {
+            "time": 2,
+            "site": 0,
+            "pair_value": 0
+          },
+          {
+            "time": 2,
+            "site": 1,
+            "pair_value": 0
+          },
+          {
+            "time": 1,
+            "site": -2,
+            "pair_value": 0
+          },
+          {
+            "time": 1,
+            "site": 0,
+            "pair_value": 1
+          },
+          {
+            "time": 1,
+            "site": 2,
+            "pair_value": 0
+          }
+        ],
+        "complete_physical_rows": [
+          [
+            0
+          ],
+          [
+            -1,
+            0,
+            1
+          ],
+          [
+            -2,
+            -1,
+            2
+          ],
+          [
+            -3,
+            -2,
+            0,
+            1,
+            2,
+            3
+          ],
+          [
+            -4,
+            -3,
+            0,
+            4
+          ]
+        ]
+      },
+      {
+        "quarter_clock": 2,
+        "final_clock": 8,
+        "quarter_center": 0,
+        "actual_center": 1,
+        "linear_sites": [
+          -6,
+          -4,
+          0,
+          4,
+          6
+        ],
+        "linear_values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "full_defect": 1,
+        "central_line_defect": 0,
+        "descriptor_terms": [
+          {
+            "time": 7,
+            "site": 0,
+            "pair_value": 0
+          },
+          {
+            "time": 6,
+            "site": -1,
+            "pair_value": 0
+          },
+          {
+            "time": 6,
+            "site": 0,
+            "pair_value": 0
+          },
+          {
+            "time": 6,
+            "site": 1,
+            "pair_value": 0
+          },
+          {
+            "time": 5,
+            "site": -2,
+            "pair_value": 1
+          },
+          {
+            "time": 5,
+            "site": 0,
+            "pair_value": 1
+          },
+          {
+            "time": 5,
+            "site": 2,
+            "pair_value": 0
+          },
+          {
+            "time": 4,
+            "site": -3,
+            "pair_value": 0
+          },
+          {
+            "time": 4,
+            "site": -2,
+            "pair_value": 0
+          },
+          {
+            "time": 4,
+            "site": 0,
+            "pair_value": 0
+          },
+          {
+            "time": 4,
+            "site": 2,
+            "pair_value": 0
+          },
+          {
+            "time": 4,
+            "site": 3,
+            "pair_value": 0
+          },
+          {
+            "time": 3,
+            "site": -4,
+            "pair_value": 0
+          },
+          {
+            "time": 3,
+            "site": 0,
+            "pair_value": 1
+          },
+          {
+            "time": 3,
+            "site": 4,
+            "pair_value": 0
+          },
+          {
+            "time": 2,
+            "site": -5,
+            "pair_value": 0
+          },
+          {
+            "time": 2,
+            "site": -4,
+            "pair_value": 0
+          },
+          {
+            "time": 2,
+            "site": -3,
+            "pair_value": 0
+          },
+          {
+            "time": 2,
+            "site": -1,
+            "pair_value": 0
+          },
+          {
+            "time": 2,
+            "site": 0,
+            "pair_value": 0
+          },
+          {
+            "time": 2,
+            "site": 1,
+            "pair_value": 0
+          },
+          {
+            "time": 2,
+            "site": 3,
+            "pair_value": 0
+          },
+          {
+            "time": 2,
+            "site": 4,
+            "pair_value": 0
+          },
+          {
+            "time": 2,
+            "site": 5,
+            "pair_value": 0
+          }
+        ],
+        "complete_physical_rows": [
+          [
+            0
+          ],
+          [
+            -1,
+            0,
+            1
+          ],
+          [
+            -2,
+            -1,
+            2
+          ],
+          [
+            -3,
+            -2,
+            0,
+            1,
+            2,
+            3
+          ],
+          [
+            -4,
+            -3,
+            0,
+            4
+          ],
+          [
+            -5,
+            -4,
+            -2,
+            -1,
+            0,
+            1,
+            3,
+            4,
+            5
+          ],
+          [
+            -6,
+            -5,
+            -2,
+            3,
+            6
+          ],
+          [
+            -7,
+            -6,
+            -4,
+            -3,
+            -2,
+            -1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          [
+            -8,
+            -7,
+            -4,
+            0,
+            1,
+            2,
+            8
+          ]
+        ]
+      }
+    ],
+    "scope": "This cancellation candidate fails; no general quarter-scale reduction is refuted"
+  },
+  "centers": {
+    "cold_start_center_cases": 68,
+    "maximum_clock": 129,
+    "dyadic_counts": [
+      {
+        "time": 4,
+        "center": 1,
+        "input_bits": 3,
+        "descriptor_records": 43,
+        "cell_records": 22,
+        "defect_records": 21,
+        "adjacent_product_records": 12,
+        "intermediate_boundary_words": 0,
+        "directory_reads": 172,
+        "stack_frames_created": 43,
+        "stack_iterations": 168,
+        "stack_peak": 8,
+        "descriptor_plans": 43,
+        "child_links_created": 64,
+        "source_cell_facts": 15,
+        "directory_writes": 43,
+        "source_defect_zeros": 9,
+        "consumer_combinations": 19
+      },
+      {
+        "time": 8,
+        "center": 1,
+        "input_bits": 4,
+        "descriptor_records": 181,
+        "cell_records": 74,
+        "defect_records": 107,
+        "adjacent_product_records": 42,
+        "intermediate_boundary_words": 0,
+        "directory_reads": 894,
+        "stack_frames_created": 181,
+        "stack_iterations": 820,
+        "stack_peak": 12,
+        "descriptor_plans": 181,
+        "child_links_created": 356,
+        "source_cell_facts": 45,
+        "directory_writes": 181,
+        "source_defect_zeros": 33,
+        "consumer_combinations": 103
+      },
+      {
+        "time": 16,
+        "center": 1,
+        "input_bits": 5,
+        "descriptor_records": 819,
+        "cell_records": 274,
+        "defect_records": 545,
+        "adjacent_product_records": 150,
+        "intermediate_boundary_words": 0,
+        "directory_reads": 4636,
+        "stack_frames_created": 819,
+        "stack_iterations": 4082,
+        "stack_peak": 15,
+        "descriptor_plans": 819,
+        "child_links_created": 1908,
+        "source_cell_facts": 153,
+        "directory_writes": 819,
+        "source_defect_zeros": 129,
+        "consumer_combinations": 537
+      },
+      {
+        "time": 32,
+        "center": 0,
+        "input_bits": 6,
+        "descriptor_records": 3745,
+        "cell_records": 1058,
+        "defect_records": 2687,
+        "adjacent_product_records": 558,
+        "intermediate_boundary_words": 0,
+        "directory_reads": 23130,
+        "stack_frames_created": 3745,
+        "stack_iterations": 19852,
+        "stack_peak": 18,
+        "descriptor_plans": 3745,
+        "child_links_created": 9692,
+        "source_cell_facts": 561,
+        "directory_writes": 3745,
+        "source_defect_zeros": 513,
+        "consumer_combinations": 2671
+      },
+      {
+        "time": 64,
+        "center": 1,
+        "input_bits": 7,
+        "descriptor_records": 16991,
+        "cell_records": 4162,
+        "defect_records": 12829,
+        "adjacent_product_records": 2142,
+        "intermediate_boundary_words": 0,
+        "directory_reads": 111304,
+        "stack_frames_created": 16991,
+        "stack_iterations": 93934,
+        "stack_peak": 21,
+        "descriptor_plans": 16991,
+        "child_links_created": 47156,
+        "source_cell_facts": 2145,
+        "directory_writes": 16991,
+        "source_defect_zeros": 2049,
+        "consumer_combinations": 12797
+      },
+      {
+        "time": 128,
+        "center": 1,
+        "input_bits": 8,
+        "descriptor_records": 76189,
+        "cell_records": 16514,
+        "defect_records": 59675,
+        "adjacent_product_records": 8382,
+        "intermediate_boundary_words": 0,
+        "directory_reads": 520566,
+        "stack_frames_created": 76189,
+        "stack_iterations": 434176,
+        "stack_peak": 24,
+        "descriptor_plans": 76189,
+        "child_links_created": 222188,
+        "source_cell_facts": 8385,
+        "directory_writes": 76189,
+        "source_defect_zeros": 8193,
+        "consumer_combinations": 59611
+      }
+    ],
+    "linear_descriptor_lower_bound_controls": [
+      {
+        "time": 4,
+        "mandatory_distinct_central_product_records": 2,
+        "descriptor_records": 43,
+        "cell_records": 22,
+        "defect_records": 21,
+        "adjacent_product_records": 12,
+        "intermediate_boundary_words": 0,
+        "directory_reads": 172,
+        "stack_frames_created": 43,
+        "stack_iterations": 168,
+        "stack_peak": 8,
+        "descriptor_plans": 43,
+        "child_links_created": 64,
+        "source_cell_facts": 15,
+        "directory_writes": 43,
+        "source_defect_zeros": 9,
+        "consumer_combinations": 19
+      },
+      {
+        "time": 8,
+        "mandatory_distinct_central_product_records": 4,
+        "descriptor_records": 181,
+        "cell_records": 74,
+        "defect_records": 107,
+        "adjacent_product_records": 42,
+        "intermediate_boundary_words": 0,
+        "directory_reads": 894,
+        "stack_frames_created": 181,
+        "stack_iterations": 820,
+        "stack_peak": 12,
+        "descriptor_plans": 181,
+        "child_links_created": 356,
+        "source_cell_facts": 45,
+        "directory_writes": 181,
+        "source_defect_zeros": 33,
+        "consumer_combinations": 103
+      },
+      {
+        "time": 16,
+        "mandatory_distinct_central_product_records": 8,
+        "descriptor_records": 819,
+        "cell_records": 274,
+        "defect_records": 545,
+        "adjacent_product_records": 150,
+        "intermediate_boundary_words": 0,
+        "directory_reads": 4636,
+        "stack_frames_created": 819,
+        "stack_iterations": 4082,
+        "stack_peak": 15,
+        "descriptor_plans": 819,
+        "child_links_created": 1908,
+        "source_cell_facts": 153,
+        "directory_writes": 819,
+        "source_defect_zeros": 129,
+        "consumer_combinations": 537
+      },
+      {
+        "time": 32,
+        "mandatory_distinct_central_product_records": 16,
+        "descriptor_records": 3745,
+        "cell_records": 1058,
+        "defect_records": 2687,
+        "adjacent_product_records": 558,
+        "intermediate_boundary_words": 0,
+        "directory_reads": 23130,
+        "stack_frames_created": 3745,
+        "stack_iterations": 19852,
+        "stack_peak": 18,
+        "descriptor_plans": 3745,
+        "child_links_created": 9692,
+        "source_cell_facts": 561,
+        "directory_writes": 3745,
+        "source_defect_zeros": 513,
+        "consumer_combinations": 2671
+      },
+      {
+        "time": 64,
+        "mandatory_distinct_central_product_records": 32,
+        "descriptor_records": 16991,
+        "cell_records": 4162,
+        "defect_records": 12829,
+        "adjacent_product_records": 2142,
+        "intermediate_boundary_words": 0,
+        "directory_reads": 111304,
+        "stack_frames_created": 16991,
+        "stack_iterations": 93934,
+        "stack_peak": 21,
+        "descriptor_plans": 16991,
+        "child_links_created": 47156,
+        "source_cell_facts": 2145,
+        "directory_writes": 16991,
+        "source_defect_zeros": 2049,
+        "consumer_combinations": 12797
+      },
+      {
+        "time": 128,
+        "mandatory_distinct_central_product_records": 64,
+        "descriptor_records": 76189,
+        "cell_records": 16514,
+        "defect_records": 59675,
+        "adjacent_product_records": 8382,
+        "intermediate_boundary_words": 0,
+        "directory_reads": 520566,
+        "stack_frames_created": 76189,
+        "stack_iterations": 434176,
+        "stack_peak": 24,
+        "descriptor_plans": 76189,
+        "child_links_created": 222188,
+        "source_cell_facts": 8385,
+        "directory_writes": 76189,
+        "source_defect_zeros": 8193,
+        "consumer_combinations": 59611
+      }
+    ],
+    "invalid_inputs_rejected": 14,
+    "asymptotic_status": "At least n/2 distinct product descriptors for dyadic n>=4 in this evaluator"
+  },
+  "scope": "Exact all-n consumer, failed central-only cancellation, no o(n), gate or prize proof"
+}

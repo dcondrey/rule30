@@ -1,0 +1,95 @@
+{
+  "controls": {
+    "certificate_gate_comparisons": 72,
+    "four_block_concatenations": 16,
+    "graph": {
+      "boundary_states": 16,
+      "cyclic_component_sizes": [
+        50
+      ],
+      "cyclic_internal_edges": 88,
+      "numbered_rule_gate_comparisons": 2048,
+      "reachable_states": 160,
+      "states": 256
+    },
+    "independent_forward_comparisons": 2240,
+    "loops": {
+      "U": {
+        "output": "0110110",
+        "path": [
+          205,
+          70,
+          161,
+          80,
+          160,
+          210,
+          203,
+          205
+        ]
+      },
+      "V": {
+        "output": "1110110011",
+        "path": [
+          205,
+          100,
+          26,
+          5,
+          10,
+          45,
+          188,
+          92,
+          164,
+          218,
+          205
+        ]
+      }
+    },
+    "past_blocks": {
+      "track_0_time_minus_1": {
+        "blocks": {
+          "U": "0100011",
+          "V": "0010100001"
+        },
+        "prefix": "1"
+      },
+      "track_0_time_minus_2": {
+        "blocks": {
+          "U": "1000001",
+          "V": "1010111101"
+        },
+        "prefix": "1"
+      },
+      "track_1_time_minus_1": {
+        "blocks": {
+          "U": "0010100",
+          "V": "0100011010"
+        },
+        "prefix": "0"
+      },
+      "track_1_time_minus_2": {
+        "blocks": {
+          "U": "1010111",
+          "V": "1000001011"
+        },
+        "prefix": "1"
+      }
+    },
+    "prefix_code_first_bits": [
+      "0",
+      "1"
+    ],
+    "prefix_count_bound": "at least 2^m distinct length-(10m+1) current prefixes, for every m>=1",
+    "reflected_loop_path_rejections": 2,
+    "reflected_orientation_rejections": 63,
+    "reset_bearing_immediate_predecessor_blocks": 4,
+    "reset_free_output_seams": 4,
+    "two_atom_completion_control": "X1 is initially 0 and becomes fair after one update; the law is not invariant",
+    "wrong_wall_rejections": 64
+  },
+  "evidence_scope": "Written all-spatial-length construction with two prescribed opposite alternating past updates and a full future periodic-center completion; no finite singleton ancestry, all-depth prehistory, temporal return, or invariant-law counterexample.",
+  "sha256": {
+    "PAIR-AMBIGUITY-CONTROL.md": "2ea155fda6a6adfa461ffe7a7fed00c084e7df8f53ec96cfdc67e1f3dd83d1c9",
+    "verify_phase_history.py": "966027de4eafc8624fdd86bd5d5c1f9d49fd086215163149734222da9f48586a"
+  },
+  "status": "PASS"
+}

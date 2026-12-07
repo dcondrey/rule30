@@ -1,0 +1,30 @@
+forward check, 40 trials, T = 512: centre failures 0
+negative control, completion cell at depth 5 flipped: centre failures 40
+
+named rows, T = 4096: running maximum at depths [8, 16, 32, 64, 128, 256, 512, 1024, 2048]
+1 phase 0 [0, 1, 1, 4, 4, 4, 4, 4, 4]
+1 phase 1 [0, 1, 1, 3, 3, 3, 4, 6, 6]
+1001011 phase 0 [1, 1, 1, 1, 1, 1, 1, 1, 1]
+1001011 phase 1 [0, 1, 1, 2, 2, 3, 5, 5, 5]
+
+200 random rows (widths 8, 16, 32, 64; 25 each; both phases), T = 4096: depth, n, min, median, max
+8 200 0 0 3
+16 200 0 1 3
+32 200 0 1 8
+64 200 0 2 8
+128 200 0 3 8
+256 200 0 3 8
+512 200 0 4 8
+1024 200 0 4 8
+2048 200 0 5 8
+
+24 random rows of width 32, alternating phases, T = 16384, against 400 fair column-pair sequences
+depth | rows: n, min, median, max | null: n, min, median, max
+128 24 2 3 4 | 400 2 3 7
+256 24 2 3 5 | 400 2 4 7
+512 24 3 4 6 | 400 3 4 9
+1024 24 3 4 6 | 400 3 5 10
+2048 24 4 5 6 | 400 4 5 10
+4096 24 4 5 7 | 400 4 6 10
+8192 24 5 6 7 | 400 5 6 11
+rows whose running maximum at depth 8192 exceeds that at depth 512: 22 of 24

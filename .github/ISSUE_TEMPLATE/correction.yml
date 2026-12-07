@@ -1,0 +1,23 @@
+name: Correction
+description: A claim, proof step or citation is wrong or overstated.
+labels: [correction]
+body:
+  - type: input
+    id: where
+    attributes: {label: Record id, file path or atlas link, placeholder: "r30-... or docs/rule30/..."}
+    validations: {required: true}
+  - type: input
+    id: commit
+    attributes: {label: Commit you read, placeholder: "abc1234"}
+    validations: {required: true}
+  - type: textarea
+    id: claim
+    attributes: {label: The statement at issue (quoted)}
+    validations: {required: true}
+  - type: textarea
+    id: problem
+    attributes: {label: What is wrong, and the evidence (counterexample, reference, failing step)}
+    validations: {required: true}
+  - type: dropdown
+    id: credit
+    attributes: {label: Credit in the correction record, options: ["Credit me by my GitHub name", "Do not credit me"]}

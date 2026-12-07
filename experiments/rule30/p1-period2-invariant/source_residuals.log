@@ -1,0 +1,18 @@
+trie to depth 20: 2097150 words, 22.7s
+ p      E(p)  hc-ctrl | S_1(c=2) S_1(c=3) S_2(c=2) S_2(c=3) S_3(c=2) S_3(c=3)
+ 4        13        3 |        12        12        12        12        11        12
+ 5        23        3 |        20        20        20        20        20        20
+ 6        39        3 |        37        37        37        37        37        37
+ 7        73        3 |        69        69        68        69        66        67
+ 8       129        3 |       123       123       122       123       122       122
+ 9       232        3 |       219       219       218       219       217       217
+10       410        3 |       391       391       391       391       390       390
+11       742        3 |       701       701       701       701       696       698
+m=1 c=2: S = [12, 20, 37, 69, 123, 219, 391, 701]; S/E at p=11 = 0.945; KILL (REG-m): residuals track the state, no plateau
+m=1 c=3: S = [12, 20, 37, 69, 123, 219, 391, 701]; S/E at p=11 = 0.945; KILL (REG-m): residuals track the state, no plateau
+m=2 c=2: S = [12, 20, 37, 68, 122, 218, 391, 701]; S/E at p=11 = 0.945; KILL (REG-m): residuals track the state, no plateau
+m=2 c=3: S = [12, 20, 37, 69, 123, 219, 391, 701]; S/E at p=11 = 0.945; KILL (REG-m): residuals track the state, no plateau
+m=3 c=2: S = [11, 20, 37, 66, 122, 217, 390, 696]; S/E at p=11 = 0.938; KILL (REG-m): residuals track the state, no plateau
+m=3 c=3: S = [12, 20, 37, 67, 122, 217, 390, 698]; S/E at p=11 = 0.941; KILL (REG-m): residuals track the state, no plateau
+hard-core control <= 3 at every p: True
+elapsed 27.6s

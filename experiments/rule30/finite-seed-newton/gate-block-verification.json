@@ -1,0 +1,521 @@
+{
+  "status": "passed",
+  "scope": "Scan law of the lattice front at every phase and residue; the residue-4 gate block is decided by the four cells beside the front, lands one to four cells right of it, never gives +4, and ends at +2 whenever it lands on residue 6; the lattice index of the front changes by -1, 0 or +1 between gate entries. No settling theorem.",
+  "scan_law": {
+    "pairs": 28,
+    "pattern_cells": 12,
+    "displacements_checked": 114688,
+    "agrees": true
+  },
+  "residue_4_block": {
+    "pattern_cells": 16,
+    "patterns": 65536,
+    "phase_one_triples": [
+      "000",
+      "001",
+      "010",
+      "011",
+      "100",
+      "101",
+      "111"
+    ],
+    "landing_rule": {
+      "+1": "d1 and (d2 or d3)",
+      "+2": "01, 100 or 0000",
+      "+3": "001",
+      "+4": "0001"
+    },
+    "responses": [
+      1,
+      2,
+      3,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+    ],
+    "block_shapes": {
+      "1": [
+        [
+          0,
+          -1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "2": [
+        [
+          0,
+          -1,
+          1,
+          1,
+          2
+        ],
+        [
+          0,
+          -1,
+          2,
+          1,
+          2
+        ],
+        [
+          0,
+          -1,
+          3,
+          2,
+          2
+        ]
+      ],
+      "3": [
+        [
+          0,
+          -1,
+          3,
+          2,
+          3
+        ]
+      ],
+      "5": [
+        [
+          0,
+          -1,
+          4,
+          4,
+          5
+        ]
+      ],
+      "6": [
+        [
+          0,
+          -1,
+          4,
+          4,
+          6
+        ],
+        [
+          0,
+          -1,
+          4,
+          6,
+          6
+        ]
+      ],
+      "7": [
+        [
+          0,
+          -1,
+          4,
+          4,
+          7
+        ],
+        [
+          0,
+          -1,
+          4,
+          6,
+          7
+        ],
+        [
+          0,
+          -1,
+          4,
+          7,
+          7
+        ]
+      ],
+      "8": [
+        [
+          0,
+          -1,
+          4,
+          4,
+          8
+        ],
+        [
+          0,
+          -1,
+          4,
+          7,
+          8
+        ]
+      ],
+      "9": [
+        [
+          0,
+          -1,
+          4,
+          4,
+          9
+        ],
+        [
+          0,
+          -1,
+          4,
+          9,
+          9
+        ]
+      ],
+      "10": [
+        [
+          0,
+          -1,
+          4,
+          4,
+          10
+        ],
+        [
+          0,
+          -1,
+          4,
+          9,
+          10
+        ]
+      ],
+      "11": [
+        [
+          0,
+          -1,
+          4,
+          4,
+          11
+        ]
+      ],
+      "12": [
+        [
+          0,
+          -1,
+          4,
+          4,
+          12
+        ]
+      ],
+      "13": [
+        [
+          0,
+          -1,
+          4,
+          4,
+          13
+        ]
+      ]
+    },
+    "max_cone_by_response": {
+      "1": 5,
+      "2": 6,
+      "3": 7,
+      "5": 9,
+      "6": 10,
+      "7": 11,
+      "8": 12,
+      "9": 13,
+      "10": 14,
+      "11": 15,
+      "12": 16,
+      "13": 17
+    },
+    "deciding_cylinders": {
+      "1": [
+        "101",
+        "110",
+        "11101"
+      ],
+      "2": [
+        "01",
+        "100",
+        "0000",
+        "0010",
+        "1111",
+        "11100",
+        "001110"
+      ],
+      "3": [
+        "00110",
+        "001111"
+      ],
+      "5": [
+        "000111",
+        "0001000",
+        "0001100"
+      ],
+      "6": [
+        "0001001",
+        "00010100",
+        "000110111",
+        "0001101101"
+      ],
+      "7": [
+        "00010101",
+        "000101100",
+        "000110101",
+        "0001011111",
+        "0001101100",
+        "00010111101",
+        "00011010000"
+      ],
+      "8": [
+        "0001011101",
+        "00010111100",
+        "00011010001"
+      ],
+      "9": [
+        "0001011011",
+        "00010110101",
+        "00010111000",
+        "000110100110",
+        "0001011010010",
+        "0001101001111"
+      ],
+      "10": [
+        "00010111001",
+        "000101101000",
+        "000110100100",
+        "0001011010011",
+        "0001101001110",
+        "00011010010100"
+      ],
+      "11": [
+        "00011010010101"
+      ],
+      "12": [
+        "00011010010110",
+        "0001101001011100"
+      ]
+    },
+    "truncated_cylinders": 2,
+    "response_four": false,
+    "landing_on_residue_6_ends_the_block_at_plus_2": true
+  },
+  "residue_3_gate_block": {
+    "pattern_cells": 16,
+    "phase_one_triples": [
+      "000",
+      "001",
+      "011",
+      "110",
+      "111"
+    ],
+    "block_by_landing": {
+      "2": [
+        2,
+        3
+      ],
+      "3": [
+        3
+      ],
+      "4": [
+        3,
+        4
+      ],
+      "5": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "6": [
+        5
+      ]
+    }
+  },
+  "index_walk": {
+    "core_cells": 14,
+    "cores": 16384,
+    "index_change_in": [
+      -1,
+      0,
+      1
+    ],
+    "index_change_bounds": "-1 <= change <= (b+1) div 7",
+    "cycles_by_response": {
+      "1": [
+        {
+          "blocks": 2,
+          "index_change": 0,
+          "entry_residue": 3,
+          "gate_free_moves": [
+            -2
+          ]
+        },
+        {
+          "blocks": 5,
+          "index_change": -1,
+          "entry_residue": 4,
+          "gate_free_moves": [
+            -2,
+            -2,
+            -2,
+            -2
+          ]
+        }
+      ],
+      "2": [
+        {
+          "blocks": 2,
+          "index_change": 0,
+          "entry_residue": 4,
+          "gate_free_moves": [
+            -2
+          ]
+        }
+      ],
+      "3": [
+        {
+          "blocks": 6,
+          "index_change": -1,
+          "entry_residue": 4,
+          "gate_free_moves": [
+            -2,
+            -2,
+            -2,
+            -2,
+            -2
+          ]
+        }
+      ],
+      "5": [
+        {
+          "blocks": 3,
+          "index_change": 0,
+          "entry_residue": 4,
+          "gate_free_moves": [
+            -3,
+            -2
+          ]
+        },
+        {
+          "blocks": 7,
+          "index_change": -1,
+          "entry_residue": 4,
+          "gate_free_moves": [
+            -2,
+            -2,
+            -2,
+            -2,
+            -2,
+            -2
+          ]
+        }
+      ],
+      "6": [
+        {
+          "blocks": 1,
+          "index_change": 1,
+          "entry_residue": 3,
+          "gate_free_moves": []
+        },
+        {
+          "blocks": 4,
+          "index_change": 0,
+          "entry_residue": 4,
+          "gate_free_moves": [
+            -2,
+            -2,
+            -2
+          ]
+        }
+      ],
+      "7": [
+        {
+          "blocks": 1,
+          "index_change": 1,
+          "entry_residue": 4,
+          "gate_free_moves": []
+        }
+      ],
+      "8": [
+        {
+          "blocks": 2,
+          "index_change": 1,
+          "entry_residue": 3,
+          "gate_free_moves": [
+            -2
+          ]
+        },
+        {
+          "blocks": 5,
+          "index_change": 0,
+          "entry_residue": 4,
+          "gate_free_moves": [
+            -2,
+            -2,
+            -2,
+            -2
+          ]
+        }
+      ],
+      "9": [
+        {
+          "blocks": 2,
+          "index_change": 1,
+          "entry_residue": 4,
+          "gate_free_moves": [
+            -2
+          ]
+        }
+      ],
+      "10": [
+        {
+          "blocks": 6,
+          "index_change": 0,
+          "entry_residue": 4,
+          "gate_free_moves": [
+            -2,
+            -2,
+            -2,
+            -2,
+            -2
+          ]
+        }
+      ],
+      "11": [
+        {
+          "blocks": 3,
+          "index_change": 1,
+          "entry_residue": 4,
+          "gate_free_moves": [
+            -2,
+            -2
+          ]
+        }
+      ],
+      "12": [
+        {
+          "blocks": 7,
+          "index_change": 0,
+          "entry_residue": 4,
+          "gate_free_moves": [
+            -2,
+            -2,
+            -2,
+            -2,
+            -2,
+            -2
+          ]
+        }
+      ]
+    }
+  },
+  "sha256": {
+    "RESULTS.md": "148208c4f33782b4610d9d14c4b22b8ccb2326b1cee467b1d09df6e2bb189c59",
+    "gate_block.py": "a72ec2fa2f11997917cb238de7910c37aece5989cf1b4abdda1b57e98511f965",
+    "test_gate_block.py": "8b5cbbfed914d300e42cdace508bf89bc7fd9dcd8f556d7d3abd759aaf6ef355",
+    "front_kinematics.py": "1f01f1a62e4367c3596f4eedfac5635e89a4aaa703b94e83cae8b6f3a1e423c5",
+    "exact_tails.py": "b46bc882579ecec5d1a67e2bfbdef11c0edbaf27d7018fde99505d85e53980d2",
+    "lattice_frame.py": "be185bc62f030f899b6c3c6cfb4fa50991e2fb79eee90cf9c7dd8b00112142e2",
+    "zero_suffix.py": "b2c7d491665446c3302e9fa2185562f7b7468ff5d10a9047ba9ad79b74b0a165",
+    "survivors.py": "3a79e7f04f7f69a88b061d85187a227c6cc67a93b87c23f82c6f204561e9a075",
+    "verify.py": "c44b56f34239dd4dc3fa14ef0194be6fe440a8c405f1a2911f9c18304771eef4"
+  },
+  "cap_sha256": "90313885ec5ddcf4513dce996fce93c655e06b7343e62cdb348c6ace1a30d38b"
+}

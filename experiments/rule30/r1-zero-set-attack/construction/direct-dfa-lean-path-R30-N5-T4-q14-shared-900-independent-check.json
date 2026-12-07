@@ -1,0 +1,97 @@
+{
+  "evidence": "C independent exact endpoint and necessary-clause replay",
+  "source": "direct-dfa-lean-path-R30-N5-T4-q14-shared-900.json",
+  "source_sha256": "30c54e28324f4690d7c8d3d71678666233cb650d30d2561eb61383e208609d5c",
+  "reported_sat": null,
+  "candidates_checked": 188474,
+  "unique_axis_tables": 13093,
+  "endpoint_pairs_checked": 3474756,
+  "independent_coarse_states": 224810,
+  "path_cuts_checked": 730820,
+  "observation_cuts_checked": 162590,
+  "coordinate_paths": 2916143,
+  "transition_steps": 14095903,
+  "exact_cnf_reconstruction": true,
+  "moore_state_diagnostic": {
+    "evidence": "M candidate diagnostic, not a proof or census of realizable diagrams",
+    "output": "Entire time-phase/spatial-phase output vector at every core state",
+    "histograms": {
+      "all_state_classes": {
+        "5": 188240,
+        "4": 90,
+        "2": 63,
+        "3": 81
+      },
+      "reachable_states": {
+        "5": 188028,
+        "4": 441,
+        "2": 2,
+        "3": 3
+      },
+      "reachable_minimized_states": {
+        "5": 187798,
+        "4": 523,
+        "2": 65,
+        "3": 88
+      }
+    },
+    "new_candidates_histograms": {
+      "all_state_classes": {
+        "5": 148628,
+        "3": 77,
+        "4": 54,
+        "2": 49
+      },
+      "reachable_states": {
+        "5": 148565,
+        "4": 239,
+        "2": 1,
+        "3": 3
+      },
+      "reachable_minimized_states": {
+        "5": 148389,
+        "4": 285,
+        "2": 50,
+        "3": 84
+      }
+    }
+  },
+  "shared_observation_selectors": true,
+  "raw_output_nonconstant_prune": true,
+  "imported_candidates": 39666,
+  "imported_path_cuts": 173742,
+  "imported_observation_cuts": 32996,
+  "semantic_imports_preserved": true,
+  "unchanged_rule90_control": [
+    {
+      "T": 2,
+      "L90_bijective": true,
+      "max_col_m1_period": 2,
+      "V": "00",
+      "spatial_period": 6,
+      "torus_ok": true,
+      "msg": "ok",
+      "col_m1": "10"
+    },
+    {
+      "T": 4,
+      "L90_bijective": true,
+      "max_col_m1_period": 4,
+      "V": "1000",
+      "spatial_period": 12,
+      "torus_ok": true,
+      "msg": "ok",
+      "col_m1": "0010"
+    },
+    {
+      "T": 6,
+      "L90_bijective": true,
+      "max_col_m1_period": 6,
+      "V": "100000",
+      "spatial_period": 30,
+      "torus_ok": true,
+      "msg": "ok",
+      "col_m1": "001010"
+    }
+  ]
+}

@@ -1,0 +1,169 @@
+{
+  "evidence": "U radix lemma; C finite product and exhaustive listed tables; M formula regression",
+  "regressions": [
+    {
+      "base": 2,
+      "states": 1,
+      "exhaustive": true,
+      "cores": 1,
+      "output_labelings": 2,
+      "eventually_periodic": 2,
+      "aperiodic": 0,
+      "endpoint_pairs": 1,
+      "scalar_checks": 4
+    },
+    {
+      "base": 2,
+      "states": 2,
+      "exhaustive": true,
+      "cores": 8,
+      "output_labelings": 32,
+      "eventually_periodic": 28,
+      "aperiodic": 4,
+      "endpoint_pairs": 15,
+      "scalar_checks": 120
+    },
+    {
+      "base": 2,
+      "states": 3,
+      "exhaustive": true,
+      "cores": 243,
+      "output_labelings": 1944,
+      "eventually_periodic": 1372,
+      "aperiodic": 572,
+      "endpoint_pairs": 843,
+      "scalar_checks": 13488
+    },
+    {
+      "base": 3,
+      "states": 1,
+      "exhaustive": true,
+      "cores": 1,
+      "output_labelings": 2,
+      "eventually_periodic": 2,
+      "aperiodic": 0,
+      "endpoint_pairs": 1,
+      "scalar_checks": 4
+    },
+    {
+      "base": 3,
+      "states": 2,
+      "exhaustive": true,
+      "cores": 32,
+      "output_labelings": 128,
+      "eventually_periodic": 90,
+      "aperiodic": 38,
+      "endpoint_pairs": 93,
+      "scalar_checks": 744
+    },
+    {
+      "base": 3,
+      "states": 3,
+      "exhaustive": true,
+      "cores": 6561,
+      "output_labelings": 52488,
+      "eventually_periodic": 22432,
+      "aperiodic": 30056,
+      "endpoint_pairs": 40979,
+      "scalar_checks": 655664
+    },
+    {
+      "base": 4,
+      "states": 2,
+      "exhaustive": true,
+      "cores": 128,
+      "output_labelings": 512,
+      "eventually_periodic": 304,
+      "aperiodic": 208,
+      "endpoint_pairs": 445,
+      "scalar_checks": 3560
+    },
+    {
+      "base": 6,
+      "states": 2,
+      "exhaustive": true,
+      "cores": 2048,
+      "output_labelings": 8192,
+      "eventually_periodic": 4288,
+      "aperiodic": 3904,
+      "endpoint_pairs": 7931,
+      "scalar_checks": 63448
+    }
+  ],
+  "ternary_digit_two_parity": {
+    "formula_checks": 4096,
+    "eventually_periodic": false,
+    "witness": 20,
+    "base": 3,
+    "H": 9,
+    "P": 18,
+    "product_states": 80,
+    "product_bound": 160,
+    "pairs": [
+      {
+        "states": [
+          0,
+          0
+        ],
+        "witness": 9
+      },
+      {
+        "states": [
+          0,
+          1
+        ],
+        "witness": 20
+      },
+      {
+        "states": [
+          1,
+          0
+        ],
+        "witness": 18
+      },
+      {
+        "states": [
+          1,
+          1
+        ],
+        "witness": 11
+      }
+    ]
+  },
+  "unchanged_binary_regression": true,
+  "rule90_forward_samples": 256,
+  "rule90_forward_cells": 66048,
+  "unchanged_rule90_control": [
+    {
+      "T": 2,
+      "L90_bijective": true,
+      "max_col_m1_period": 2,
+      "V": "00",
+      "spatial_period": 6,
+      "torus_ok": true,
+      "msg": "ok",
+      "col_m1": "10"
+    },
+    {
+      "T": 4,
+      "L90_bijective": true,
+      "max_col_m1_period": 4,
+      "V": "1000",
+      "spatial_period": 12,
+      "torus_ok": true,
+      "msg": "ok",
+      "col_m1": "0010"
+    },
+    {
+      "T": 6,
+      "L90_bijective": true,
+      "max_col_m1_period": 6,
+      "V": "100000",
+      "spatial_period": 30,
+      "torus_ok": true,
+      "msg": "ok",
+      "col_m1": "001010"
+    }
+  ],
+  "scope": "No Rule 30 diagram constructed. Rule 90 control remains binary; no base-3 encoding is assumed."
+}

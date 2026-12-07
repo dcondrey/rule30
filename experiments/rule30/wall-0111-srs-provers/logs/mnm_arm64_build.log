@@ -1,0 +1,35 @@
+#1 [internal] load build definition from Dockerfile
+#1 transferring dockerfile: 701B done
+#1 DONE 0.0s
+
+#2 [internal] load metadata for docker.io/library/ubuntu:26.04
+#2 DONE 0.3s
+
+#3 [internal] load .dockerignore
+#3 transferring context: 2B done
+#3 DONE 0.0s
+
+#4 [internal] load build context
+#4 transferring context: 541.61kB done
+#4 DONE 0.0s
+
+#5 [1/4] FROM docker.io/library/ubuntu:26.04@sha256:f144425ff09be612d6d9ad965196e9cdc23dae1f42110a8a11a3e9a8198759f7
+#5 resolve docker.io/library/ubuntu:26.04@sha256:f144425ff09be612d6d9ad965196e9cdc23dae1f42110a8a11a3e9a8198759f7 0.0s done
+#5 DONE 0.0s
+
+#6 [2/4] RUN apt-get update && DEBIAN_FRONTEND=noninteractive apt-get install -y --no-install-recommends highs glpk-utils ca-certificates curl && rm -rf /var/lib/apt/lists/*
+#6 CACHED
+
+#7 [3/4] RUN curl -fsSL -o /tmp/jdk.tgz "https://api.adoptium.net/v3/binary/latest/26/ga/linux/aarch64/jdk/hotspot/normal/eclipse"  && mkdir -p /opt/jdk && tar xzf /tmp/jdk.tgz -C /opt/jdk --strip-components=1 && rm /tmp/jdk.tgz
+#7 CACHED
+
+#8 [4/4] COPY MnM-3.25.0.jar /bin/MnM-3.25.0.jar
+#8 DONE 0.0s
+
+#9 exporting to image
+#9 exporting layers 0.0s done
+#9 exporting manifest sha256:703f7207c23712a35d15b350ce45050df57d85d4d416881ef45396221cfad53f done
+#9 exporting config sha256:1ef74d23da3642161869ea5aade0943e716d3c182d2f7e7048ccfc36353d2c80 done
+#9 naming to docker.io/library/mnm-arm64:3.25.0 done
+#9 unpacking to docker.io/library/mnm-arm64:3.25.0 0.0s done
+#9 DONE 0.1s

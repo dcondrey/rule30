@@ -1,0 +1,99 @@
+{
+  "status": "passed",
+  "scope": "The one-step-realizable game is the game four cells wider; captured windows are closed under every exterior; the exact tail-independent set at window 15 equals the game pullback through 21, so exact fragility holds at window 15. No universal attraction theorem.",
+  "realizable_game": {
+    "window": 14,
+    "state_cells": 18,
+    "states_checked": 65536,
+    "identical_transitions": true
+  },
+  "captured_closure": {
+    "14": 15,
+    "15": 30,
+    "16": 60,
+    "17": 120,
+    "18": 240,
+    "19": 480,
+    "20": 960,
+    "21": 1935
+  },
+  "certificate_check": {
+    "head01_words": 8192,
+    "exact_words": 503,
+    "game_safe_words": 483,
+    "extras": 20,
+    "extras_by_level": {
+      "1": 8,
+      "2": 3,
+      "3": 3,
+      "4": 3,
+      "5": 3
+    },
+    "extensions_of_exact_14": 370,
+    "new_words_at_15": 133,
+    "witnesses": 7689,
+    "longest_witness_blocks": 39,
+    "game_depth_max": 19,
+    "exact_chain": {
+      "sizes": {
+        "15": 503,
+        "14": 185,
+        "13": 65,
+        "12": 17,
+        "11": 6,
+        "10": 1,
+        "9": 0
+      },
+      "members": {
+        "11": [
+          426,
+          674,
+          682,
+          1122,
+          1130,
+          1706
+        ],
+        "10": [
+          682
+        ]
+      },
+      "least_width": 10
+    }
+  },
+  "pullback_sizes": {
+    "15": 483,
+    "16": 491,
+    "17": 494,
+    "18": 497,
+    "19": 500,
+    "20": 503,
+    "21": 503
+  },
+  "search": {
+    "compiler": "Apple clang version 21.0.0 (clang-2100.3.34.2)",
+    "dfs_budget_per_depth": 200000,
+    "dfs_max_blocks": 28,
+    "dfs_witnesses": 7610,
+    "dfs_longest_blocks": 28,
+    "structured_witnesses": 79,
+    "structured_longest_blocks": 39,
+    "structured_free_groups": 2,
+    "structured_continuation_blocks": 300
+  },
+  "certificate": "exact-window-15-certificate.json",
+  "below_certificate": "exact-tail-certificate.json",
+  "certificate_sha256": "3f5a86193873b9c1fc7ac84211363267bb24aeade4955f683c4d8c0d0eb20211",
+  "sha256": {
+    "RESULTS.md": "148208c4f33782b4610d9d14c4b22b8ccb2326b1cee467b1d09df6e2bb189c59",
+    "exact_window.py": "fa4a4b5dec8e4bc80d7b0a526e3eb634458ac85aa82c7623f58860ac4375626b",
+    "exact_tails.py": "b46bc882579ecec5d1a67e2bfbdef11c0edbaf27d7018fde99505d85e53980d2",
+    "search_rising_tails.c": "38e7acc8e33df4072949f37e2cbe45a17de8fe16cf9e97fbd8ce8883aac060d0",
+    "test_exact_window.py": "9d17b4f819951008b5284286112721c1b6eb515259fbd73f0e893c502de011d8",
+    "exact-tail-certificate.json": "ebfa1bc7908fd8ac6243d74d7561312142457dd1b15a342a7825d4fed7471af4",
+    "lattice_frame.py": "be185bc62f030f899b6c3c6cfb4fa50991e2fb79eee90cf9c7dd8b00112142e2",
+    "survivors.py": "3a79e7f04f7f69a88b061d85187a227c6cc67a93b87c23f82c6f204561e9a075",
+    "zero_suffix.py": "b2c7d491665446c3302e9fa2185562f7b7468ff5d10a9047ba9ad79b74b0a165",
+    "verify.py": "c44b56f34239dd4dc3fa14ef0194be6fe440a8c405f1a2911f9c18304771eef4"
+  },
+  "cap_sha256": "90313885ec5ddcf4513dce996fce93c655e06b7343e62cdb348c6ace1a30d38b"
+}

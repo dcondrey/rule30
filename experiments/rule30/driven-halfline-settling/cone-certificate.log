@@ -1,0 +1,36 @@
+capture constant
+  sharp L = 9, witness {'t': 8, 'row_bits_x1_first': '1100100000', 'pair_at_t': '10'}
+single-depth certificates, words 1^L 0
+  1110: certificate None  zero-phase x1 sets [[3, [0, 1]], [7, [0, 1]], [11, [0, 1]], [15, [0, 1]], [19, [0, 1]]]
+  11110: certificate None  zero-phase x1 sets [[4, [0, 1]], [9, [0, 1]], [14, [0, 1]], [19, [0, 1]]]
+  111110: certificate None  zero-phase x1 sets [[5, [0, 1]], [11, [0, 1]], [17, [0, 1]]]
+  1111110: certificate None  zero-phase x1 sets [[6, [0, 1]], [13, [0, 1]], [20, [0, 1]]]
+  11111110: certificate {'depth': 15, 'value': 0}  zero-phase x1 sets [[7, [0, 1]], [15, [0]]]
+  111111110: certificate None  zero-phase x1 sets [[8, [0, 1]], [17, [0, 1]]]
+  1111111110: certificate {'depth': 9, 'value': 0}  zero-phase x1 sets [[9, [0]], [19, [0]]]
+single-depth certificates, every phase of 01111111
+  phase 0 01111111: certificate {'depth': 16, 'value': 0}
+  phase 1 11111110: certificate {'depth': 15, 'value': 0}
+  phase 2 11111101: certificate {'depth': 14, 'value': 0}
+  phase 3 11111011: certificate {'depth': 13, 'value': 0}
+  phase 4 11110111: certificate {'depth': 12, 'value': 0}
+  phase 5 11101111: certificate {'depth': 19, 'value': 0}
+  phase 6 11011111: certificate {'depth': 18, 'value': 0}
+  phase 7 10111111: certificate {'depth': 17, 'value': 0}
+controls
+  rule 90 at 11110111: certificate None
+  rule 210 at 11110111: certificate {'depth': 4, 'value': 1}
+lower bound for 0111
+  0111 W=12: max 404 at seed 2125 (18.0s)
+  0111 W=13: max 404 at seed 2125 (34.4s)
+  0111 W=14: max 460 at seed 9042 (61.8s)
+  0111 W=15: max 520 at seed 30442 (127.3s)
+  lone cell at column 12: 2 zero-phase disagreements [32, 44]
+  lone cell at column 20: 2 zero-phase disagreements [72, 80]
+  lone cell at column 40: 0 zero-phase disagreements []
+  lone cell at column 80: 0 zero-phase disagreements []
+  lone cell at column 160: 0 zero-phase disagreements []
+  lone cell at column 320: 0 zero-phase disagreements []
+  lone cell at column 640: 0 zero-phase disagreements []
+  lone cell at column 1280: 0 zero-phase disagreements []
+wrote cone-certificate.json [244.7s]

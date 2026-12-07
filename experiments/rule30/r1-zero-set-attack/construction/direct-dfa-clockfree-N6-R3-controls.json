@@ -1,0 +1,145 @@
+{
+  "rule90_all_six_states_reachable": true,
+  "rule90_projection": [
+    0,
+    1,
+    2,
+    2,
+    2,
+    2
+  ],
+  "exact_rule90_observation": {
+    "centre_eventually_periodic": true,
+    "masked_neighbour_aperiodic": true,
+    "R1_countermodel_observation": true,
+    "reachable_axis_states": [
+      0,
+      1,
+      2
+    ],
+    "axis_size": 3,
+    "onset_bound": 16,
+    "centre_period_bound": 96,
+    "centre_failure": null,
+    "masked_witness": {
+      "phase": 1,
+      "coarse_time": 31,
+      "times": [
+        63,
+        159
+      ],
+      "values": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    "endpoint_relation": {
+      "onset_bound": 8,
+      "period_bound": 48,
+      "product_states": 131,
+      "product_transitions": 260,
+      "closure_sha256": "c7bcb07c1ee97f9646e6fd796c1283ebabd43cf9e8793d531e3b33a8bb99a5b6",
+      "pairs": [
+        {
+          "left": 1,
+          "right": 1,
+          "n": 15,
+          "shifted": 63
+        },
+        {
+          "left": 1,
+          "right": 2,
+          "n": 31,
+          "shifted": 79
+        },
+        {
+          "left": 2,
+          "right": 1,
+          "n": 79,
+          "shifted": 127
+        },
+        {
+          "left": 2,
+          "right": 2,
+          "n": 8,
+          "shifted": 56
+        }
+      ]
+    }
+  },
+  "complete_rule90_gates": {
+    "valid": true,
+    "states": 317,
+    "terminals": 65,
+    "transitions": 832
+  },
+  "fixed_rule90_parameters_SAT": true,
+  "prefix_control": {
+    "valid": true,
+    "gates": 252
+  },
+  "output_table_equality_coordinate_checks": 8192,
+  "rule90_specification": {
+    "full_states": 6,
+    "maximum_axis_states": 3,
+    "true_lookup_period": 1,
+    "encoded_lookup_period": 2,
+    "spatial_lookup_period": 1,
+    "output_tables_equated": true,
+    "observation": {
+      "variables": 178,
+      "clauses": 953,
+      "naming_clauses": 57,
+      "composition_clauses": 168,
+      "phase_forest_edges": 140,
+      "OR_tail_clauses": 0,
+      "axis_records": 50
+    },
+    "ordinary_seed_gates": 64,
+    "prefix": {
+      "depth": 3,
+      "prefix_states": 6,
+      "symbolic_gates": 252,
+      "added_variables": 3324,
+      "added_clauses": 48912
+    },
+    "variables": 4118,
+    "clauses": 59102,
+    "complete_gate_bound": 20736
+  },
+  "rule30_specification": {
+    "full_states": 6,
+    "maximum_axis_states": 3,
+    "true_lookup_period": 1,
+    "encoded_lookup_period": 2,
+    "spatial_lookup_period": 1,
+    "output_tables_equated": true,
+    "observation": {
+      "variables": 178,
+      "clauses": 1003,
+      "naming_clauses": 57,
+      "composition_clauses": 168,
+      "phase_forest_edges": 140,
+      "OR_tail_clauses": 50,
+      "axis_records": 50
+    },
+    "ordinary_seed_gates": 64,
+    "prefix": {
+      "depth": 3,
+      "prefix_states": 6,
+      "symbolic_gates": 252,
+      "added_variables": 3324,
+      "added_clauses": 48912
+    },
+    "variables": 4118,
+    "clauses": 59152,
+    "complete_gate_bound": 20736
+  },
+  "scope": "Prepared exact class and controls only; no Rule30 construction search."
+}

@@ -1,0 +1,67 @@
+YES
+
+**************************************************
+summary
+**************************************************
+SRS with 1 strict rules and 1 weak rules on 2 letters       relatively RFC-matchbounded for method ROC at bound  Merge with height bound 2 and actual height 2 and with 28 epsilon transitions
+SRS with 0 strict rules and 1 weak rules on 1 letters       no strict rules
+
+**************************************************
+proof
+**************************************************
+property Termination
+has value Just
+  True
+for SRS
+  [a, b] -> [b] {- Input  0 -}
+  [b] ->= [b, b] {- Input  1 -}
+reason
+  right-barren
+    Barren   { method_ = ROC,  bound = 2,  at_bound = Merge,  rule_height = [(0, -1), (1, 2)],  epsilons = [((0, 0, 0), (1, 1, 0)), ((0, 0, 0), (2, 1, 0)), ((0, 1, 0), (1, 1, 0)), ((0, 1, 0), (2, 1, 0)), ((1, 1, 0), (2, 1, 0)), ((2, 1, 0), (2, 1, 0)), ((0, 0, 1), (0, 0, 1)), ((0, 1, 1), (1, 1, 0)), ((0, 1, 1), (2, 1, 0)), ((0, 1, 1), (0, 0, 1)), ((1, 1, 1), (2, 1, 0)), ((1, 1, 1), (0, 0, 1)), ((2, 1, 1), (2, 1, 0)), ((2, 1, 1), (0, 0, 1)), ((1, 1, 2), (1, 1, 0)), ((1, 1, 2), (2, 1, 0)), ((1, 1, 2), (0, 0, 1)), ((1, 1, 2), (0, 1, 1)), ((1, 1, 2), (0, 1, 2)), ((2, 1, 2), (1, 1, 0)), ((2, 1, 2), (2, 1, 0)), ((2, 1, 2), (0, 0, 1)), ((2, 1, 2), (0, 1, 1)), ((2, 1, 2), (1, 1, 1)), ((2, 1, 2), (2, 1, 1)), ((2, 1, 2), (0, 1, 2)), ((2, 1, 2), (1, 1, 2)), ((2, 1, 2), (2, 1, 2))]}
+   property Termination
+has value Just
+  True
+for SRS
+  [b] ->= [b, b] {- Input  1 -}
+reason
+  no strict rules
+
+**************************************************
+skeleton: (1/1,2)\RelRFCmb{2}[]
+**************************************************
+let {slowdown = 1.0}
+in let {done = Worker No_Strict_Rules; barr = \ h -> Worker (Matchbound {method = ROC, implementation = Approximate {at_bound = Merge}, max_height = Just h})}
+  in First_Of ([0.. 6] >>= (\ h -> [ Apply (barr h) done]))
+**************************************************
+summary
+**************************************************
+SRS with 1 strict rules and 1 weak rules on 2 letters       relatively RFC-matchbounded for method ROC at bound  Merge with height bound 2 and actual height 2 and with 28 epsilon transitions
+SRS with 0 strict rules and 1 weak rules on 1 letters       no strict rules
+
+**************************************************
+proof
+**************************************************
+property Termination
+has value Just
+  True
+for SRS
+  [a, b] -> [b] {- Input  0 -}
+  [b] ->= [b, b] {- Input  1 -}
+reason
+  right-barren
+    Barren   { method_ = ROC,  bound = 2,  at_bound = Merge,  rule_height = [(0, -1), (1, 2)],  epsilons = [((0, 0, 0), (1, 1, 0)), ((0, 0, 0), (2, 1, 0)), ((0, 1, 0), (1, 1, 0)), ((0, 1, 0), (2, 1, 0)), ((1, 1, 0), (2, 1, 0)), ((2, 1, 0), (2, 1, 0)), ((0, 0, 1), (0, 0, 1)), ((0, 1, 1), (1, 1, 0)), ((0, 1, 1), (2, 1, 0)), ((0, 1, 1), (0, 0, 1)), ((1, 1, 1), (2, 1, 0)), ((1, 1, 1), (0, 0, 1)), ((2, 1, 1), (2, 1, 0)), ((2, 1, 1), (0, 0, 1)), ((1, 1, 2), (1, 1, 0)), ((1, 1, 2), (2, 1, 0)), ((1, 1, 2), (0, 0, 1)), ((1, 1, 2), (0, 1, 1)), ((1, 1, 2), (0, 1, 2)), ((2, 1, 2), (1, 1, 0)), ((2, 1, 2), (2, 1, 0)), ((2, 1, 2), (0, 0, 1)), ((2, 1, 2), (0, 1, 1)), ((2, 1, 2), (1, 1, 1)), ((2, 1, 2), (2, 1, 1)), ((2, 1, 2), (0, 1, 2)), ((2, 1, 2), (1, 1, 2)), ((2, 1, 2), (2, 1, 2))]}
+   property Termination
+has value Just
+  True
+for SRS
+  [b] ->= [b, b] {- Input  1 -}
+reason
+  no strict rules
+
+**************************************************
+skeleton: (1/1,2)\RelRFCmb{2}[]
+**************************************************
+let {slowdown = 1.0}
+in let {done = Worker No_Strict_Rules; barr = \ h -> Worker (Matchbound {method = ROC, implementation = Approximate {at_bound = Merge}, max_height = Just h})}
+  in First_Of ([0.. 6] >>= (\ h -> [ Apply (barr h) done]))
+

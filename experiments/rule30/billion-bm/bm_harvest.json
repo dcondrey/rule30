@@ -1,0 +1,142 @@
+{
+  "schema": "rule30.billion-bm-harvest.v1",
+  "preregistration": "PREREGISTRATION-billion-scale-battery.md (\u00a73 Test B; D1, D2)",
+  "harvest_depth_n": 33554432,
+  "a18_baseline_depth": 262144,
+  "extension_factor": 128,
+  "registered_terminal_depth": 67108864,
+  "reached_registered_depth": false,
+  "null_seeds": 5,
+  "controls": {
+    "lfsr32": {
+      "depth": 4194304,
+      "L": 32,
+      "requirement": "L == 32",
+      "fires": true
+    },
+    "boundary": {
+      "stream": "bm_boundary_2p25",
+      "L": 16777211,
+      "period_k": 16777211,
+      "gcd_correction": 0,
+      "null_min_L": 16777216,
+      "deficit_below_null_min": 5,
+      "requirement": "L at least 3 below min null L",
+      "fires": true
+    }
+  },
+  "ledger_3_hypotheses_at_terminal_depth": {
+    "L": {
+      "value": 16777216,
+      "null_min": 16777216,
+      "null_max": 16777217,
+      "inside_null_band": true,
+      "nonparametric_p_below_min": 0.16666666666666666,
+      "nonparametric_p_outside_band": 0.3333333333333333,
+      "z_vs_5_seed": -0.4472135938339575
+    },
+    "J": {
+      "value": 8386513,
+      "null_min": 8385376,
+      "null_max": 8390190,
+      "inside_null_band": true,
+      "nonparametric_p_below_min": 0.16666666666666666,
+      "nonparametric_p_outside_band": 0.3333333333333333,
+      "z_vs_5_seed": -0.5590969628368226
+    },
+    "Hbar": {
+      "value": 2.000499612,
+      "null_min": 1.999623012,
+      "null_max": 2.000770866,
+      "inside_null_band": true,
+      "nonparametric_p_below_min": 0.16666666666666666,
+      "nonparametric_p_outside_band": 0.3333333333333333,
+      "z_vs_5_seed": 0.559004752371795
+    }
+  },
+  "reported_not_tested": {
+    "Sdef": {
+      "rule30": 0,
+      "nulls": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "note": "D(n) = 1/4 - Sdef(n)/n identically for even n"
+    }
+  },
+  "rows_at_depth": {
+    "rule30": {
+      "n": 33554432,
+      "L": 16777216,
+      "L_over_half_n": 1.0,
+      "J": 8386513,
+      "Hbar": 2.000499612,
+      "Sdef": 0,
+      "D": 0.25,
+      "elapsed_s": 15035.5
+    },
+    "bm_iid_00": {
+      "n": 33554432,
+      "L": 16777217,
+      "L_over_half_n": 1.00000006,
+      "J": 8390190,
+      "Hbar": 1.999623012,
+      "Sdef": 0,
+      "D": 0.25,
+      "elapsed_s": 15060.1
+    },
+    "bm_iid_01": {
+      "n": 33554432,
+      "L": 16777216,
+      "L_over_half_n": 1.0,
+      "J": 8386540,
+      "Hbar": 2.000493171,
+      "Sdef": 0,
+      "D": 0.25,
+      "elapsed_s": 15040.7
+    },
+    "bm_iid_02": {
+      "n": 33554432,
+      "L": 16777216,
+      "L_over_half_n": 1.0,
+      "J": 8389317,
+      "Hbar": 1.999830976,
+      "Sdef": 0,
+      "D": 0.25,
+      "elapsed_s": 15042.9
+    },
+    "bm_iid_03": {
+      "n": 33554432,
+      "L": 16777216,
+      "L_over_half_n": 1.0,
+      "J": 8385376,
+      "Hbar": 2.000770866,
+      "Sdef": 0,
+      "D": 0.25,
+      "elapsed_s": 15062.9
+    },
+    "bm_iid_04": {
+      "n": 33554432,
+      "L": 16777216,
+      "L_over_half_n": 1.0,
+      "J": 8386796,
+      "Hbar": 2.000432108,
+      "Sdef": 0,
+      "D": 0.25,
+      "elapsed_s": 15039.9
+    },
+    "bm_boundary_2p25": {
+      "n": 33554432,
+      "L": 16777211,
+      "L_over_half_n": 0.999999702,
+      "J": 8385761,
+      "Hbar": 2.000678412,
+      "Sdef": 30,
+      "D": 0.24999910593,
+      "elapsed_s": 11708.3
+    }
+  }
+}

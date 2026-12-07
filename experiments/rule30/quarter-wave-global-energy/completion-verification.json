@@ -1,0 +1,207 @@
+{
+  "status": "verified",
+  "periodic_word": "110011011000",
+  "periodic_history": [
+    "110011011000",
+    "101110100110",
+    "010001011101",
+    "101101100010",
+    "010010011011",
+    "101111110100",
+    "110000001011",
+    "001100001100",
+    "001011001011",
+    "111100111100",
+    "100011100011",
+    "011010011010",
+    "110101110101",
+    "001010001010",
+    "101101101101",
+    "010010010010",
+    "111111111111",
+    "000000000000",
+    "000000000000",
+    "000000000000"
+  ],
+  "finite_seed_depths": [
+    0,
+    2,
+    3,
+    5,
+    6,
+    8,
+    11,
+    14,
+    16,
+    19,
+    20
+  ],
+  "finite_seed_mass": 11,
+  "backward_time": -19,
+  "ring_census": [
+    {
+      "period": 4,
+      "coherent_words": 4,
+      "hits": []
+    },
+    {
+      "period": 8,
+      "coherent_words": 16,
+      "hits": []
+    },
+    {
+      "period": 12,
+      "coherent_words": 64,
+      "hits": [
+        {
+          "word": "110011011000",
+          "zero_time": 17
+        },
+        {
+          "word": "110110001100",
+          "zero_time": 17
+        },
+        {
+          "word": "100011001101",
+          "zero_time": 17
+        }
+      ]
+    },
+    {
+      "period": 16,
+      "coherent_words": 256,
+      "hits": []
+    }
+  ],
+  "ordinary_time_prefix_controls": [
+    {
+      "time": 13,
+      "guaranteed_prefix_length": 6,
+      "prefix": "110011",
+      "first_differing_depth": 10
+    },
+    {
+      "time": 45,
+      "guaranteed_prefix_length": 7,
+      "prefix": "1100110",
+      "first_differing_depth": 13
+    },
+    {
+      "time": 109,
+      "guaranteed_prefix_length": 8,
+      "prefix": "11001101",
+      "first_differing_depth": 14
+    },
+    {
+      "time": 237,
+      "guaranteed_prefix_length": 9,
+      "prefix": "110011011",
+      "first_differing_depth": 18
+    },
+    {
+      "time": 493,
+      "guaranteed_prefix_length": 10,
+      "prefix": "1100110110",
+      "first_differing_depth": 20
+    },
+    {
+      "time": 1005,
+      "guaranteed_prefix_length": 11,
+      "prefix": "11001101100",
+      "first_differing_depth": 21
+    },
+    {
+      "time": 2029,
+      "guaranteed_prefix_length": 12,
+      "prefix": "110011011000",
+      "first_differing_depth": 25
+    },
+    {
+      "time": 4077,
+      "guaranteed_prefix_length": 13,
+      "prefix": "1100110110001",
+      "first_differing_depth": 26
+    }
+  ],
+  "singleton_backward_image": {
+    "backward_time": -15,
+    "prefix": "111",
+    "period": "000010101011",
+    "periodic_tail_history": [
+      "000010101011",
+      "110011010100",
+      "101110101011",
+      "010001010100",
+      "011101101011",
+      "100010010100",
+      "111011111011",
+      "000100000100",
+      "000111000111",
+      "110100110100",
+      "101011101011",
+      "010100010100",
+      "011011011011",
+      "100100100100",
+      "111111111111",
+      "000000000000"
+    ],
+    "quarter_charge_at_length_3_plus_12m": "-m",
+    "ordinary_time_control": {
+      "time": 16369,
+      "prefix_length": 15
+    }
+  },
+  "scope": "Exact finite controls for the written all-length proof; no P2 or global mass-energy bound.",
+  "singleton_zero_rectangles": {
+    "status": "verified",
+    "proof_scope": "All m>=1 follows from prefix-period and radius-one proofs in RESULTS section 7; this checks only m=1 and the finite summation convention.",
+    "m": 1,
+    "return_depth": 5,
+    "time": 32,
+    "center": 29,
+    "initial_zero_interval": [
+      27,
+      31
+    ],
+    "rectangle_columns": [
+      28,
+      30
+    ],
+    "rectangle_times": [
+      32,
+      33
+    ],
+    "rectangle_rows": [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "wrong_onset_rejected": {
+      "time": 31,
+      "row": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    "face_identity": {
+      "bulk": 6657,
+      "temporal_faces": 330,
+      "spatial_faces": 6327,
+      "wrong_spatial_sign_rejected": true
+    },
+    "source_sha256": {
+      "RESULTS.md": "f33ad70aac8014742c1a826a1d932dcb71180b3f0d6fd2fe152001121f9b292b",
+      "verify_completion.py": "5ad62d3b2e1d451822cf05cfa73f8a52be966b41f78056047315b9d695543151"
+    }
+  }
+}

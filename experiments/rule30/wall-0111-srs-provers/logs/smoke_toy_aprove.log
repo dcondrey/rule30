@@ -1,0 +1,68 @@
+# tool=aprove image=jckassing/aprove_solver:aprove_termcomp26_v3 digest=jckassing/aprove_solver@sha256:cfd8993faa67c305b8fb36e9086238103b664bedd72d20163af64426951705ae
+# problem=experiments/rule30/wall-0111-srs-provers/srs/toy_relative_yes.ari sha256=732c22be701b07f88f2d4d59ff207e5147b873c2ae31d6542d1b01b3819d2969 timeout=60 cert=no
+# start=2026-10-07T07:14:18Z
+YES
+proof of experiments/rule30/wall-0111-srs-provers/srs/toy_relative_yes.ari
+# AProVE Commit ID: 23a904c96b029b0a549cde0d0d17dbccf967db59 jckassing 20260626 unpublished dirty
+
+
+Termination of the given RelTRS could be proven:
+
+(0) RelTRS
+(1) RelTRStoRelADPProof [EQUIVALENT, 281 ms]
+(2) RelADPP
+(3) RelADPDepGraphProof [EQUIVALENT, 0 ms]
+(4) TRUE
+
+
+----------------------------------------
+
+(0)
+Obligation:
+Relative term rewrite system:
+The relative TRS consists of the following R rules:
+
+   a(b(x)) -> b(x)
+
+The relative TRS consists of the following S rules:
+
+   b(x) -> b(b(x))
+
+
+----------------------------------------
+
+(1) RelTRStoRelADPProof (EQUIVALENT)
+
+
+We upgrade the RelTRS problem to an equivalent Relative ADP Problem [IJCAR24].
+
+----------------------------------------
+
+(2)
+Obligation:
+Relative ADP Problem with
+absolute ADPs:
+
+   a(b(x)) -> B(x)
+
+and relative ADPs:
+
+   b(x) -> B(B(x))
+
+
+----------------------------------------
+
+(3) RelADPDepGraphProof (EQUIVALENT)
+
+
+We use the relative dependency graph processor [IJCAR24].
+The approximation of the Relative Dependency Graph contains:
+  0 SCCs with nodes from P_abs,
+  0 Lassos,
+Result: This relative DT problem is equivalent to 0 subproblems.
+
+----------------------------------------
+
+(4)
+TRUE
+# exit=0 wall_seconds=22 end=2026-10-07T07:14:41Z

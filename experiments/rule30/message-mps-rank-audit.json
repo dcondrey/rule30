@@ -1,0 +1,3796 @@
+{
+  "schema": "rule30.message-MPS-rank-audit.v1",
+  "complete": true,
+  "scope": {
+    "bounded_rational_cut_ranks_certified": true,
+    "generic_inverse_front_MPS_upper_bound_proved": true,
+    "MPS_exponential_lower_bound_proved": false,
+    "uniform_MPS_rank_bound_in_original_length_proved": false,
+    "uniform_repeat_rate_proved": false,
+    "period_two_excluded": false
+  },
+  "object": {
+    "tensor": "h_b(q)=T_n^b g_alpha(q)",
+    "physical_order": "A0, (A1,B1), ..., (An,Bn)",
+    "physical_dimensions": "2,4,...,4",
+    "raw_mass": "SUM_q h_b(q)=2*4^b",
+    "normalized_backward_message": "P_n^b g_alpha=4^-b h_b; its total mass is two, not one.",
+    "inverse_path_probability_distribution": "h_b/(2*4^b)",
+    "prescribed_original_tape_probability": "SUM_beta h_(r-1)(origin_beta)/(2*4^(r-1))",
+    "square_root_amplitude_is_different_object": true
+  },
+  "generic_all_length_upper_bound": {
+    "assumption": "n>=b+1; b=r-1",
+    "support_fact": "A_(b+1) and every pair above b+1 are pinned by the inverse-front theorem.",
+    "cut_after_pair_j_for_0_le_j_le_b": "min(2*4^j,2*4^(b-j))",
+    "maximum_bond": "2*4^floor(b/2), with b=0 sharpened to one",
+    "higher_tail_bonds": 1,
+    "fixed_A0_sector_maximum_bond": "2^b, with b=0 equal to one",
+    "nonnegative_construction": "Use identity routing tensors to store complete assignments on either side of a central tensor. Put the original nonnegative coefficient array at the center. The left bonds carry full prefix assignments, the right bonds full suffix assignments, giving the displayed dimension bounds without negative entries.",
+    "limitation": "These are generic upper bounds independent of larger temporal depth at fixed original length. They do not prove that the required bond grows exponentially in either parameter."
+  },
+  "rank_certificate_method": "Integer row operations give the rational rank. A same-size minor with determinant nonzero modulo a verified prime supplies an independent lower certificate. Finite cut ranks characterize the minimal ordinary exact open-boundary MPS ranks, not necessarily minimal nonnegative ranks.",
+  "selected_message_records": [
+    {
+      "tape": "0000000",
+      "depth": 7,
+      "spatial_steps": 0,
+      "original_length_if_evaluated_at_origin": 1,
+      "exact_message_cut_ranks": [
+        {
+          "cut_after_temporal_pair": 0,
+          "left_dimension": 2,
+          "right_dimension": 16384,
+          "exact_rational_rank": 1,
+          "modular_nonzero_minor": {
+            "rank_lower_bound": 1,
+            "prime": 65521,
+            "minor_rows": [
+              0
+            ],
+            "minor_columns": [
+              3276
+            ],
+            "minor_determinant_mod_prime": 1
+          }
+        },
+        {
+          "cut_after_temporal_pair": 1,
+          "left_dimension": 8,
+          "right_dimension": 4096,
+          "exact_rational_rank": 1,
+          "modular_nonzero_minor": {
+            "rank_lower_bound": 1,
+            "prime": 65521,
+            "minor_rows": [
+              0
+            ],
+            "minor_columns": [
+              819
+            ],
+            "minor_determinant_mod_prime": 1
+          }
+        },
+        {
+          "cut_after_temporal_pair": 2,
+          "left_dimension": 32,
+          "right_dimension": 1024,
+          "exact_rational_rank": 1,
+          "modular_nonzero_minor": {
+            "rank_lower_bound": 1,
+            "prime": 65521,
+            "minor_rows": [
+              24
+            ],
+            "minor_columns": [
+              204
+            ],
+            "minor_determinant_mod_prime": 1
+          }
+        },
+        {
+          "cut_after_temporal_pair": 3,
+          "left_dimension": 128,
+          "right_dimension": 256,
+          "exact_rational_rank": 1,
+          "modular_nonzero_minor": {
+            "rank_lower_bound": 1,
+            "prime": 65521,
+            "minor_rows": [
+              24
+            ],
+            "minor_columns": [
+              51
+            ],
+            "minor_determinant_mod_prime": 1
+          }
+        },
+        {
+          "cut_after_temporal_pair": 4,
+          "left_dimension": 512,
+          "right_dimension": 64,
+          "exact_rational_rank": 1,
+          "modular_nonzero_minor": {
+            "rank_lower_bound": 1,
+            "prime": 65521,
+            "minor_rows": [
+              408
+            ],
+            "minor_columns": [
+              12
+            ],
+            "minor_determinant_mod_prime": 1
+          }
+        },
+        {
+          "cut_after_temporal_pair": 5,
+          "left_dimension": 2048,
+          "right_dimension": 16,
+          "exact_rational_rank": 1,
+          "modular_nonzero_minor": {
+            "rank_lower_bound": 1,
+            "prime": 65521,
+            "minor_rows": [
+              408
+            ],
+            "minor_columns": [
+              3
+            ],
+            "minor_determinant_mod_prime": 1
+          }
+        },
+        {
+          "cut_after_temporal_pair": 6,
+          "left_dimension": 8192,
+          "right_dimension": 4,
+          "exact_rational_rank": 1,
+          "modular_nonzero_minor": {
+            "rank_lower_bound": 1,
+            "prime": 65521,
+            "minor_rows": [
+              6552
+            ],
+            "minor_columns": [
+              0
+            ],
+            "minor_determinant_mod_prime": 1
+          }
+        }
+      ],
+      "ordinary_exact_MPS_minimum_max_bond": 1,
+      "window_three_message_cut_ranks": null,
+      "exact_original_count_at_origin": 0,
+      "window_three_upper_count_at_origin": 0,
+      "exact_message_sha256": "32c8e94a41a7a3f4799d053a8d6c46ff8262a30ead077992f8fa30502c11957b"
+    },
+    {
+      "tape": "0000000",
+      "depth": 7,
+      "spatial_steps": 1,
+      "original_length_if_evaluated_at_origin": 2,
+      "exact_message_cut_ranks": [
+        {
+          "cut_after_temporal_pair": 0,
+          "left_dimension": 2,
+          "right_dimension": 16384,
+          "exact_rational_rank": 2,
+          "modular_nonzero_minor": {
+            "rank_lower_bound": 2,
+            "prime": 65521,
+            "minor_rows": [
+              0,
+              1
+            ],
+            "minor_columns": [
+              13106,
+              13107
+            ],
+            "minor_determinant_mod_prime": 2
+          }
+        },
+        {
+          "cut_after_temporal_pair": 1,
+          "left_dimension": 8,
+          "right_dimension": 4096,
+          "exact_rational_rank": 2,
+          "modular_nonzero_minor": {
+            "rank_lower_bound": 2,
+            "prime": 65521,
+            "minor_rows": [
+              4,
+              2
+            ],
+            "minor_columns": [
+              3276,
+              3277
+            ],
+            "minor_determinant_mod_prime": 1
+          }
+        },
+        {
+          "cut_after_temporal_pair": 2,
+          "left_dimension": 32,
+          "right_dimension": 1024,
+          "exact_rational_rank": 1,
+          "modular_nonzero_minor": {
+            "rank_lower_bound": 1,
+            "prime": 65521,
+            "minor_rows": [
+              4
+            ],
+            "minor_columns": [
+              819
+            ],
+            "minor_determinant_mod_prime": 1
+          }
+        },
+        {
+          "cut_after_temporal_pair": 3,
+          "left_dimension": 128,
+          "right_dimension": 256,
+          "exact_rational_rank": 1,
+          "modular_nonzero_minor": {
+            "rank_lower_bound": 1,
+            "prime": 65521,
+            "minor_rows": [
+              100
+            ],
+            "minor_columns": [
+              204
+            ],
+            "minor_determinant_mod_prime": 1
+          }
+        },
+        {
+          "cut_after_temporal_pair": 4,
+          "left_dimension": 512,
+          "right_dimension": 64,
+          "exact_rational_rank": 1,
+          "modular_nonzero_minor": {
+            "rank_lower_bound": 1,
+            "prime": 65521,
+            "minor_rows": [
+              100
+            ],
+            "minor_columns": [
+              51
+            ],
+            "minor_determinant_mod_prime": 1
+          }
+        },
+        {
+          "cut_after_temporal_pair": 5,
+          "left_dimension": 2048,
+          "right_dimension": 16,
+          "exact_rational_rank": 1,
+          "modular_nonzero_minor": {
+            "rank_lower_bound": 1,
+            "prime": 65521,
+            "minor_rows": [
+              1636
+            ],
+            "minor_columns": [
+              12
+            ],
+            "minor_determinant_mod_prime": 1
+          }
+        },
+        {
+          "cut_after_temporal_pair": 6,
+          "left_dimension": 8192,
+          "right_dimension": 4,
+          "exact_rational_rank": 1,
+          "modular_nonzero_minor": {
+            "rank_lower_bound": 1,
+            "prime": 65521,
+            "minor_rows": [
+              1636
+            ],
+            "minor_columns": [
+              3
+            ],
+            "minor_determinant_mod_prime": 1
+          }
+        }
+      ],
+      "ordinary_exact_MPS_minimum_max_bond": 2,
+      "window_three_message_cut_ranks": null,
+      "exact_original_count_at_origin": 0,
+      "window_three_upper_count_at_origin": 0,
+      "exact_message_sha256": "35e7c4c90875654e92b63fa5b289e97a59c6e41e355944658b146c813cc9967d"
+    },
+    {
+      "tape": "0000000",
+      "depth": 7,
+      "spatial_steps": 2,
+      "original_length_if_evaluated_at_origin": 3,
+      "exact_message_cut_ranks": [
+        {
+          "cut_after_temporal_pair": 0,
+          "left_dimension": 2,
+          "right_dimension": 16384,
+          "exact_rational_rank": 2,
+          "modular_nonzero_minor": {
+            "rank_lower_bound": 2,
+            "prime": 65521,
+            "minor_rows": [
+              0,
+              1
+            ],
+            "minor_columns": [
+              3274,
+              3275
+            ],
+            "minor_determinant_mod_prime": 65503
+          }
+        },
+        {
+          "cut_after_temporal_pair": 1,
+          "left_dimension": 8,
+          "right_dimension": 4096,
+          "exact_rational_rank": 2,
+          "modular_nonzero_minor": {
+            "rank_lower_bound": 2,
+            "prime": 65521,
+            "minor_rows": [
+              4,
+              1
+            ],
+            "minor_columns": [
+              818,
+              819
+            ],
+            "minor_determinant_mod_prime": 18
+          }
+        },
+        {
+          "cut_after_temporal_pair": 2,
+          "left_dimension": 32,
+          "right_dimension": 1024,
+          "exact_rational_rank": 1,
+          "modular_nonzero_minor": {
+            "rank_lower_bound": 1,
+            "prime": 65521,
+            "minor_rows": [
+              20
+            ],
+            "minor_columns": [
+              204
+            ],
+            "minor_determinant_mod_prime": 3
+          }
+        },
+        {
+          "cut_after_temporal_pair": 3,
+          "left_dimension": 128,
+          "right_dimension": 256,
+          "exact_rational_rank": 1,
+          "modular_nonzero_minor": {
+            "rank_lower_bound": 1,
+            "prime": 65521,
+            "minor_rows": [
+              20
+            ],
+            "minor_columns": [
+              51
+            ],
+            "minor_determinant_mod_prime": 3
+          }
+        },
+        {
+          "cut_after_temporal_pair": 4,
+          "left_dimension": 512,
+          "right_dimension": 64,
+          "exact_rational_rank": 1,
+          "modular_nonzero_minor": {
+            "rank_lower_bound": 1,
+            "prime": 65521,
+            "minor_rows": [
+              404
+            ],
+            "minor_columns": [
+              12
+            ],
+            "minor_determinant_mod_prime": 3
+          }
+        },
+        {
+          "cut_after_temporal_pair": 5,
+          "left_dimension": 2048,
+          "right_dimension": 16,
+          "exact_rational_rank": 1,
+          "modular_nonzero_minor": {
+            "rank_lower_bound": 1,
+            "prime": 65521,
+            "minor_rows": [
+              404
+            ],
+            "minor_columns": [
+              3
+            ],
+            "minor_determinant_mod_prime": 3
+          }
+        },
+        {
+          "cut_after_temporal_pair": 6,
+          "left_dimension": 8192,
+          "right_dimension": 4,
+          "exact_rational_rank": 1,
+          "modular_nonzero_minor": {
+            "rank_lower_bound": 1,
+            "prime": 65521,
+            "minor_rows": [
+              6548
+            ],
+            "minor_columns": [
+              0
+            ],
+            "minor_determinant_mod_prime": 3
+          }
+        }
+      ],
+      "ordinary_exact_MPS_minimum_max_bond": 2,
+      "window_three_message_cut_ranks": null,
+      "exact_original_count_at_origin": 0,
+      "window_three_upper_count_at_origin": 0,
+      "exact_message_sha256": "d1970886cd5031df2d81e6ae8d548b05d1166cfc2e8577e0ec23a5b0b988ccbf"
+    },
+    {
+      "tape": "0000000",
+      "depth": 7,
+      "spatial_steps": 3,
+      "original_length_if_evaluated_at_origin": 4,
+      "exact_message_cut_ranks": [
+        {
+          "cut_after_temporal_pair": 0,
+          "left_dimension": 2,
+          "right_dimension": 16384,
+          "exact_rational_rank": 2,
+          "modular_nonzero_minor": {
+            "rank_lower_bound": 2,
+            "prime": 65521,
+            "minor_rows": [
+              0,
+              1
+            ],
+            "minor_columns": [
+              13088,
+              13089
+            ],
+            "minor_determinant_mod_prime": 72
+          }
+        },
+        {
+          "cut_after_temporal_pair": 1,
+          "left_dimension": 8,
+          "right_dimension": 4096,
+          "exact_rational_rank": 3,
+          "modular_nonzero_minor": {
+            "rank_lower_bound": 3,
+            "prime": 65521,
+            "minor_rows": [
+              0,
+              1,
+              4
+            ],
+            "minor_columns": [
+              3272,
+              3273,
+              3276
+            ],
+            "minor_determinant_mod_prime": 360
+          }
+        },
+        {
+          "cut_after_temporal_pair": 2,
+          "left_dimension": 32,
+          "right_dimension": 1024,
+          "exact_rational_rank": 2,
+          "modular_nonzero_minor": {
+            "rank_lower_bound": 2,
+            "prime": 65521,
+            "minor_rows": [
+              0,
+              1
+            ],
+            "minor_columns": [
+              818,
+              819
+            ],
+            "minor_determinant_mod_prime": 36
+          }
+        },
+        {
+          "cut_after_temporal_pair": 3,
+          "left_dimension": 128,
+          "right_dimension": 256,
+          "exact_rational_rank": 1,
+          "modular_nonzero_minor": {
+            "rank_lower_bound": 1,
+            "prime": 65521,
+            "minor_rows": [
+              64
+            ],
+            "minor_columns": [
+              204
+            ],
+            "minor_determinant_mod_prime": 6
+          }
+        },
+        {
+          "cut_after_temporal_pair": 4,
+          "left_dimension": 512,
+          "right_dimension": 64,
+          "exact_rational_rank": 1,
+          "modular_nonzero_minor": {
+            "rank_lower_bound": 1,
+            "prime": 65521,
+            "minor_rows": [
+              64
+            ],
+            "minor_columns": [
+              51
+            ],
+            "minor_determinant_mod_prime": 6
+          }
+        },
+        {
+          "cut_after_temporal_pair": 5,
+          "left_dimension": 2048,
+          "right_dimension": 16,
+          "exact_rational_rank": 1,
+          "modular_nonzero_minor": {
+            "rank_lower_bound": 1,
+            "prime": 65521,
+            "minor_rows": [
+              1600
+            ],
+            "minor_columns": [
+              12
+            ],
+            "minor_determinant_mod_prime": 6
+          }
+        },
+        {
+          "cut_after_temporal_pair": 6,
+          "left_dimension": 8192,
+          "right_dimension": 4,
+          "exact_rational_rank": 1,
+          "modular_nonzero_minor": {
+            "rank_lower_bound": 1,
+            "prime": 65521,
+            "minor_rows": [
+              1600
+            ],
+            "minor_columns": [
+              3
+            ],
+            "minor_determinant_mod_prime": 6
+          }
+        }
+      ],
+      "ordinary_exact_MPS_minimum_max_bond": 3,
+      "window_three_message_cut_ranks": null,
+      "exact_original_count_at_origin": 0,
+      "window_three_upper_count_at_origin": 0,
+      "exact_message_sha256": "9a8192e291bb0955e1a1246a1330571fade2f224050cbbd160eda8fc2e81cf71"
+    },
+    {
+      "tape": "0000000",
+      "depth": 7,
+      "spatial_steps": 4,
+      "original_length_if_evaluated_at_origin": 5,
+      "exact_message_cut_ranks": [
+        {
+          "cut_after_temporal_pair": 0,
+          "left_dimension": 2,
+          "right_dimension": 16384,
+          "exact_rational_rank": 2,
+          "modular_nonzero_minor": {
+            "rank_lower_bound": 2,
+            "prime": 65521,
+            "minor_rows": [
+              0,
+              1
+            ],
+            "minor_columns": [
+              3272,
+              3273
+            ],
+            "minor_determinant_mod_prime": 288
+          }
+        },
+        {
+          "cut_after_temporal_pair": 1,
+          "left_dimension": 8,
+          "right_dimension": 4096,
+          "exact_rational_rank": 4,
+          "modular_nonzero_minor": {
+            "rank_lower_bound": 4,
+            "prime": 65521,
+            "minor_rows": [
+              0,
+              1,
+              4,
+              5
+            ],
+            "minor_columns": [
+              818,
+              819,
+              820,
+              821
+            ],
+            "minor_determinant_mod_prime": 23328
+          }
+        },
+        {
+          "cut_after_temporal_pair": 2,
+          "left_dimension": 32,
+          "right_dimension": 1024,
+          "exact_rational_rank": 4,
+          "modular_nonzero_minor": {
+            "rank_lower_bound": 4,
+            "prime": 65521,
+            "minor_rows": [
+              16,
+              2,
+              13,
+              17
+            ],
+            "minor_columns": [
+              204,
+              205,
+              206,
+              207
+            ],
+            "minor_determinant_mod_prime": 15552
+          }
+        },
+        {
+          "cut_after_temporal_pair": 3,
+          "left_dimension": 128,
+          "right_dimension": 256,
+          "exact_rational_rank": 1,
+          "modular_nonzero_minor": {
+            "rank_lower_bound": 1,
+            "prime": 65521,
+            "minor_rows": [
+              16
+            ],
+            "minor_columns": [
+              51
+            ],
+            "minor_determinant_mod_prime": 12
+          }
+        },
+        {
+          "cut_after_temporal_pair": 4,
+          "left_dimension": 512,
+          "right_dimension": 64,
+          "exact_rational_rank": 1,
+          "modular_nonzero_minor": {
+            "rank_lower_bound": 1,
+            "prime": 65521,
+            "minor_rows": [
+              400
+            ],
+            "minor_columns": [
+              12
+            ],
+            "minor_determinant_mod_prime": 12
+          }
+        },
+        {
+          "cut_after_temporal_pair": 5,
+          "left_dimension": 2048,
+          "right_dimension": 16,
+          "exact_rational_rank": 1,
+          "modular_nonzero_minor": {
+            "rank_lower_bound": 1,
+            "prime": 65521,
+            "minor_rows": [
+              400
+            ],
+            "minor_columns": [
+              3
+            ],
+            "minor_determinant_mod_prime": 12
+          }
+        },
+        {
+          "cut_after_temporal_pair": 6,
+          "left_dimension": 8192,
+          "right_dimension": 4,
+          "exact_rational_rank": 1,
+          "modular_nonzero_minor": {
+            "rank_lower_bound": 1,
+            "prime": 65521,
+            "minor_rows": [
+              6544
+            ],
+            "minor_columns": [
+              0
+            ],
+            "minor_determinant_mod_prime": 12
+          }
+        }
+      ],
+      "ordinary_exact_MPS_minimum_max_bond": 4,
+      "window_three_message_cut_ranks": null,
+      "exact_original_count_at_origin": 0,
+      "window_three_upper_count_at_origin": 0,
+      "exact_message_sha256": "36c799becd2ada369e7b91570ee7181adb342461bf4ced3893f2c7c6133fae56"
+    },
+    {
+      "tape": "0000000",
+      "depth": 7,
+      "spatial_steps": 5,
+      "original_length_if_evaluated_at_origin": 6,
+      "exact_message_cut_ranks": [
+        {
+          "cut_after_temporal_pair": 0,
+          "left_dimension": 2,
+          "right_dimension": 16384,
+          "exact_rational_rank": 2,
+          "modular_nonzero_minor": {
+            "rank_lower_bound": 2,
+            "prime": 65521,
+            "minor_rows": [
+              0,
+              1
+            ],
+            "minor_columns": [
+              13058,
+              13059
+            ],
+            "minor_determinant_mod_prime": 65359
+          }
+        },
+        {
+          "cut_after_temporal_pair": 1,
+          "left_dimension": 8,
+          "right_dimension": 4096,
+          "exact_rational_rank": 4,
+          "modular_nonzero_minor": {
+            "rank_lower_bound": 4,
+            "prime": 65521,
+            "minor_rows": [
+              4,
+              2,
+              5,
+              3
+            ],
+            "minor_columns": [
+              3264,
+              3265,
+              3267,
+              3269
+            ],
+            "minor_determinant_mod_prime": 58320
+          }
+        },
+        {
+          "cut_after_temporal_pair": 2,
+          "left_dimension": 32,
+          "right_dimension": 1024,
+          "exact_rational_rank": 4,
+          "modular_nonzero_minor": {
+            "rank_lower_bound": 4,
+            "prime": 65521,
+            "minor_rows": [
+              4,
+              2,
+              8,
+              3
+            ],
+            "minor_columns": [
+              816,
+              817,
+              818,
+              819
+            ],
+            "minor_determinant_mod_prime": 57088
+          }
+        },
+        {
+          "cut_after_temporal_pair": 3,
+          "left_dimension": 128,
+          "right_dimension": 256,
+          "exact_rational_rank": 1,
+          "modular_nonzero_minor": {
+            "rank_lower_bound": 1,
+            "prime": 65521,
+            "minor_rows": [
+              4
+            ],
+            "minor_columns": [
+              204
+            ],
+            "minor_determinant_mod_prime": 9
+          }
+        },
+        {
+          "cut_after_temporal_pair": 4,
+          "left_dimension": 512,
+          "right_dimension": 64,
+          "exact_rational_rank": 1,
+          "modular_nonzero_minor": {
+            "rank_lower_bound": 1,
+            "prime": 65521,
+            "minor_rows": [
+              4
+            ],
+            "minor_columns": [
+              51
+            ],
+            "minor_determinant_mod_prime": 9
+          }
+        },
+        {
+          "cut_after_temporal_pair": 5,
+          "left_dimension": 2048,
+          "right_dimension": 16,
+          "exact_rational_rank": 1,
+          "modular_nonzero_minor": {
+            "rank_lower_bound": 1,
+            "prime": 65521,
+            "minor_rows": [
+              1540
+            ],
+            "minor_columns": [
+              12
+            ],
+            "minor_determinant_mod_prime": 9
+          }
+        },
+        {
+          "cut_after_temporal_pair": 6,
+          "left_dimension": 8192,
+          "right_dimension": 4,
+          "exact_rational_rank": 1,
+          "modular_nonzero_minor": {
+            "rank_lower_bound": 1,
+            "prime": 65521,
+            "minor_rows": [
+              1540
+            ],
+            "minor_columns": [
+              3
+            ],
+            "minor_determinant_mod_prime": 9
+          }
+        }
+      ],
+      "ordinary_exact_MPS_minimum_max_bond": 4,
+      "window_three_message_cut_ranks": null,
+      "exact_original_count_at_origin": 0,
+      "window_three_upper_count_at_origin": 0,
+      "exact_message_sha256": "3e428b63b1536c7a96daf89f22dd4c4f1b31ef9d8dd3fe95474980b654b2ff75"
+    },
+    {
+      "tape": "0000000",
+      "depth": 7,
+      "spatial_steps": 6,
+      "original_length_if_evaluated_at_origin": 7,
+      "exact_message_cut_ranks": [
+        {
+          "cut_after_temporal_pair": 0,
+          "left_dimension": 2,
+          "right_dimension": 16384,
+          "exact_rational_rank": 2,
+          "modular_nonzero_minor": {
+            "rank_lower_bound": 2,
+            "prime": 65521,
+            "minor_rows": [
+              0,
+              1
+            ],
+            "minor_columns": [
+              3204,
+              3205
+            ],
+            "minor_determinant_mod_prime": 64063
+          }
+        },
+        {
+          "cut_after_temporal_pair": 1,
+          "left_dimension": 8,
+          "right_dimension": 4096,
+          "exact_rational_rank": 4,
+          "modular_nonzero_minor": {
+            "rank_lower_bound": 4,
+            "prime": 65521,
+            "minor_rows": [
+              0,
+              4,
+              3,
+              5
+            ],
+            "minor_columns": [
+              801,
+              804,
+              805,
+              807
+            ],
+            "minor_determinant_mod_prime": 34280
+          }
+        },
+        {
+          "cut_after_temporal_pair": 2,
+          "left_dimension": 32,
+          "right_dimension": 1024,
+          "exact_rational_rank": 9,
+          "modular_nonzero_minor": {
+            "rank_lower_bound": 9,
+            "prime": 65521,
+            "minor_rows": [
+              8,
+              4,
+              2,
+              3,
+              13,
+              16,
+              17,
+              20,
+              9
+            ],
+            "minor_columns": [
+              200,
+              201,
+              204,
+              205,
+              206,
+              207,
+              209,
+              214,
+              215
+            ],
+            "minor_determinant_mod_prime": 46635
+          }
+        },
+        {
+          "cut_after_temporal_pair": 3,
+          "left_dimension": 128,
+          "right_dimension": 256,
+          "exact_rational_rank": 4,
+          "modular_nonzero_minor": {
+            "rank_lower_bound": 4,
+            "prime": 65521,
+            "minor_rows": [
+              8,
+              1,
+              48,
+              80
+            ],
+            "minor_columns": [
+              50,
+              51,
+              52,
+              53
+            ],
+            "minor_determinant_mod_prime": 14813
+          }
+        },
+        {
+          "cut_after_temporal_pair": 4,
+          "left_dimension": 512,
+          "right_dimension": 64,
+          "exact_rational_rank": 2,
+          "modular_nonzero_minor": {
+            "rank_lower_bound": 2,
+            "prime": 65521,
+            "minor_rows": [
+              264,
+              50
+            ],
+            "minor_columns": [
+              12,
+              13
+            ],
+            "minor_determinant_mod_prime": 486
+          }
+        },
+        {
+          "cut_after_temporal_pair": 5,
+          "left_dimension": 2048,
+          "right_dimension": 16,
+          "exact_rational_rank": 1,
+          "modular_nonzero_minor": {
+            "rank_lower_bound": 1,
+            "prime": 65521,
+            "minor_rows": [
+              264
+            ],
+            "minor_columns": [
+              3
+            ],
+            "minor_determinant_mod_prime": 27
+          }
+        },
+        {
+          "cut_after_temporal_pair": 6,
+          "left_dimension": 8192,
+          "right_dimension": 4,
+          "exact_rational_rank": 1,
+          "modular_nonzero_minor": {
+            "rank_lower_bound": 1,
+            "prime": 65521,
+            "minor_rows": [
+              6408
+            ],
+            "minor_columns": [
+              0
+            ],
+            "minor_determinant_mod_prime": 27
+          }
+        }
+      ],
+      "ordinary_exact_MPS_minimum_max_bond": 9,
+      "window_three_message_cut_ranks": [
+        {
+          "cut_after_temporal_pair": 0,
+          "left_dimension": 2,
+          "right_dimension": 16384,
+          "exact_rational_rank": 2,
+          "modular_nonzero_minor": {
+            "rank_lower_bound": 2,
+            "prime": 65521,
+            "minor_rows": [
+              0,
+              1
+            ],
+            "minor_columns": [
+              3204,
+              3206
+            ],
+            "minor_determinant_mod_prime": 65035
+          }
+        },
+        {
+          "cut_after_temporal_pair": 1,
+          "left_dimension": 8,
+          "right_dimension": 4096,
+          "exact_rational_rank": 6,
+          "modular_nonzero_minor": {
+            "rank_lower_bound": 6,
+            "prime": 65521,
+            "minor_rows": [
+              0,
+              1,
+              4,
+              5,
+              3,
+              7
+            ],
+            "minor_columns": [
+              801,
+              804,
+              805,
+              806,
+              807,
+              816
+            ],
+            "minor_determinant_mod_prime": 41256
+          }
+        },
+        {
+          "cut_after_temporal_pair": 2,
+          "left_dimension": 32,
+          "right_dimension": 1024,
+          "exact_rational_rank": 9,
+          "modular_nonzero_minor": {
+            "rank_lower_bound": 9,
+            "prime": 65521,
+            "minor_rows": [
+              8,
+              2,
+              1,
+              4,
+              11,
+              16,
+              17,
+              19,
+              9
+            ],
+            "minor_columns": [
+              200,
+              201,
+              204,
+              205,
+              206,
+              207,
+              209,
+              214,
+              215
+            ],
+            "minor_determinant_mod_prime": 12933
+          }
+        },
+        {
+          "cut_after_temporal_pair": 3,
+          "left_dimension": 128,
+          "right_dimension": 256,
+          "exact_rational_rank": 4,
+          "modular_nonzero_minor": {
+            "rank_lower_bound": 4,
+            "prime": 65521,
+            "minor_rows": [
+              8,
+              1,
+              48,
+              80
+            ],
+            "minor_columns": [
+              50,
+              51,
+              52,
+              53
+            ],
+            "minor_determinant_mod_prime": 14813
+          }
+        },
+        {
+          "cut_after_temporal_pair": 4,
+          "left_dimension": 512,
+          "right_dimension": 64,
+          "exact_rational_rank": 2,
+          "modular_nonzero_minor": {
+            "rank_lower_bound": 2,
+            "prime": 65521,
+            "minor_rows": [
+              264,
+              50
+            ],
+            "minor_columns": [
+              12,
+              13
+            ],
+            "minor_determinant_mod_prime": 486
+          }
+        },
+        {
+          "cut_after_temporal_pair": 5,
+          "left_dimension": 2048,
+          "right_dimension": 16,
+          "exact_rational_rank": 1,
+          "modular_nonzero_minor": {
+            "rank_lower_bound": 1,
+            "prime": 65521,
+            "minor_rows": [
+              264
+            ],
+            "minor_columns": [
+              3
+            ],
+            "minor_determinant_mod_prime": 27
+          }
+        },
+        {
+          "cut_after_temporal_pair": 6,
+          "left_dimension": 8192,
+          "right_dimension": 4,
+          "exact_rational_rank": 1,
+          "modular_nonzero_minor": {
+            "rank_lower_bound": 1,
+            "prime": 65521,
+            "minor_rows": [
+              6408
+            ],
+            "minor_columns": [
+              0
+            ],
+            "minor_determinant_mod_prime": 27
+          }
+        }
+      ],
+      "exact_original_count_at_origin": 0,
+      "window_three_upper_count_at_origin": 0,
+      "exact_message_sha256": "aee7ab353e93ba96aa5e4fbb1081b38b9a781da6bbbe50c8e13e05b661f93a17"
+    },
+    {
+      "tape": "0000000",
+      "depth": 7,
+      "spatial_steps": 7,
+      "original_length_if_evaluated_at_origin": 8,
+      "exact_message_cut_ranks": [
+        {
+          "cut_after_temporal_pair": 0,
+          "left_dimension": 2,
+          "right_dimension": 16384,
+          "exact_rational_rank": 2,
+          "modular_nonzero_minor": {
+            "rank_lower_bound": 2,
+            "prime": 65521,
+            "minor_rows": [
+              0,
+              1
+            ],
+            "minor_columns": [
+              12928,
+              12929
+            ],
+            "minor_determinant_mod_prime": 64063
+          }
+        },
+        {
+          "cut_after_temporal_pair": 1,
+          "left_dimension": 8,
+          "right_dimension": 4096,
+          "exact_rational_rank": 4,
+          "modular_nonzero_minor": {
+            "rank_lower_bound": 4,
+            "prime": 65521,
+            "minor_rows": [
+              0,
+              1,
+              4,
+              5
+            ],
+            "minor_columns": [
+              3232,
+              3233,
+              3234,
+              3235
+            ],
+            "minor_determinant_mod_prime": 29348
+          }
+        },
+        {
+          "cut_after_temporal_pair": 2,
+          "left_dimension": 32,
+          "right_dimension": 1024,
+          "exact_rational_rank": 13,
+          "modular_nonzero_minor": {
+            "rank_lower_bound": 13,
+            "prime": 65521,
+            "minor_rows": [
+              0,
+              1,
+              8,
+              4,
+              16,
+              12,
+              13,
+              7,
+              17,
+              20,
+              11,
+              21,
+              24
+            ],
+            "minor_columns": [
+              808,
+              809,
+              812,
+              813,
+              816,
+              817,
+              818,
+              819,
+              820,
+              821,
+              822,
+              825,
+              830
+            ],
+            "minor_determinant_mod_prime": 59480
+          }
+        },
+        {
+          "cut_after_temporal_pair": 3,
+          "left_dimension": 128,
+          "right_dimension": 256,
+          "exact_rational_rank": 6,
+          "modular_nonzero_minor": {
+            "rank_lower_bound": 6,
+            "prime": 65521,
+            "minor_rows": [
+              0,
+              1,
+              4,
+              8,
+              48,
+              64
+            ],
+            "minor_columns": [
+              202,
+              203,
+              204,
+              205,
+              206,
+              207
+            ],
+            "minor_determinant_mod_prime": 4623
+          }
+        },
+        {
+          "cut_after_temporal_pair": 4,
+          "left_dimension": 512,
+          "right_dimension": 64,
+          "exact_rational_rank": 2,
+          "modular_nonzero_minor": {
+            "rank_lower_bound": 2,
+            "prime": 65521,
+            "minor_rows": [
+              256,
+              5
+            ],
+            "minor_columns": [
+              50,
+              51
+            ],
+            "minor_determinant_mod_prime": 7776
+          }
+        },
+        {
+          "cut_after_temporal_pair": 5,
+          "left_dimension": 2048,
+          "right_dimension": 16,
+          "exact_rational_rank": 1,
+          "modular_nonzero_minor": {
+            "rank_lower_bound": 1,
+            "prime": 65521,
+            "minor_rows": [
+              1280
+            ],
+            "minor_columns": [
+              12
+            ],
+            "minor_determinant_mod_prime": 27
+          }
+        },
+        {
+          "cut_after_temporal_pair": 6,
+          "left_dimension": 8192,
+          "right_dimension": 4,
+          "exact_rational_rank": 1,
+          "modular_nonzero_minor": {
+            "rank_lower_bound": 1,
+            "prime": 65521,
+            "minor_rows": [
+              1280
+            ],
+            "minor_columns": [
+              3
+            ],
+            "minor_determinant_mod_prime": 27
+          }
+        }
+      ],
+      "ordinary_exact_MPS_minimum_max_bond": 13,
+      "window_three_message_cut_ranks": null,
+      "exact_original_count_at_origin": 0,
+      "window_three_upper_count_at_origin": 0,
+      "exact_message_sha256": "3bb0ac8bf0d2506611fe4a171f1af8e89b6684ac9ba7e65603511ed8b6e29b98"
+    },
+    {
+      "tape": "0000000",
+      "depth": 7,
+      "spatial_steps": 8,
+      "original_length_if_evaluated_at_origin": 9,
+      "exact_message_cut_ranks": [
+        {
+          "cut_after_temporal_pair": 0,
+          "left_dimension": 2,
+          "right_dimension": 16384,
+          "exact_rational_rank": 2,
+          "modular_nonzero_minor": {
+            "rank_lower_bound": 2,
+            "prime": 65521,
+            "minor_rows": [
+              0,
+              1
+            ],
+            "minor_columns": [
+              2336,
+              2337
+            ],
+            "minor_determinant_mod_prime": 4034
+          }
+        },
+        {
+          "cut_after_temporal_pair": 1,
+          "left_dimension": 8,
+          "right_dimension": 4096,
+          "exact_rational_rank": 4,
+          "modular_nonzero_minor": {
+            "rank_lower_bound": 4,
+            "prime": 65521,
+            "minor_rows": [
+              0,
+              1,
+              4,
+              5
+            ],
+            "minor_columns": [
+              584,
+              585,
+              586,
+              587
+            ],
+            "minor_determinant_mod_prime": 62554
+          }
+        },
+        {
+          "cut_after_temporal_pair": 2,
+          "left_dimension": 32,
+          "right_dimension": 1024,
+          "exact_rational_rank": 16,
+          "modular_nonzero_minor": {
+            "rank_lower_bound": 16,
+            "prime": 65521,
+            "minor_rows": [
+              0,
+              1,
+              16,
+              13,
+              20,
+              8,
+              6,
+              24,
+              12,
+              9,
+              21,
+              5,
+              17,
+              28,
+              25,
+              29
+            ],
+            "minor_columns": [
+              146,
+              148,
+              149,
+              152,
+              153,
+              158,
+              159,
+              195,
+              196,
+              197,
+              200,
+              201,
+              202,
+              203,
+              204,
+              205
+            ],
+            "minor_determinant_mod_prime": 4175
+          }
+        },
+        {
+          "cut_after_temporal_pair": 3,
+          "left_dimension": 128,
+          "right_dimension": 256,
+          "exact_rational_rank": 10,
+          "modular_nonzero_minor": {
+            "rank_lower_bound": 10,
+            "prime": 65521,
+            "minor_rows": [
+              64,
+              2,
+              13,
+              65,
+              72,
+              8,
+              12,
+              7,
+              48,
+              80
+            ],
+            "minor_columns": [
+              36,
+              37,
+              38,
+              39,
+              48,
+              49,
+              50,
+              51,
+              52,
+              53
+            ],
+            "minor_determinant_mod_prime": 21787
+          }
+        },
+        {
+          "cut_after_temporal_pair": 4,
+          "left_dimension": 512,
+          "right_dimension": 64,
+          "exact_rational_rank": 3,
+          "modular_nonzero_minor": {
+            "rank_lower_bound": 3,
+            "prime": 65521,
+            "minor_rows": [
+              64,
+              65,
+              51
+            ],
+            "minor_columns": [
+              9,
+              12,
+              13
+            ],
+            "minor_determinant_mod_prime": 45004
+          }
+        },
+        {
+          "cut_after_temporal_pair": 5,
+          "left_dimension": 2048,
+          "right_dimension": 16,
+          "exact_rational_rank": 2,
+          "modular_nonzero_minor": {
+            "rank_lower_bound": 2,
+            "prime": 65521,
+            "minor_rows": [
+              576,
+              66
+            ],
+            "minor_columns": [
+              2,
+              3
+            ],
+            "minor_determinant_mod_prime": 37044
+          }
+        },
+        {
+          "cut_after_temporal_pair": 6,
+          "left_dimension": 8192,
+          "right_dimension": 4,
+          "exact_rational_rank": 1,
+          "modular_nonzero_minor": {
+            "rank_lower_bound": 1,
+            "prime": 65521,
+            "minor_rows": [
+              4672
+            ],
+            "minor_columns": [
+              0
+            ],
+            "minor_determinant_mod_prime": 252
+          }
+        }
+      ],
+      "ordinary_exact_MPS_minimum_max_bond": 16,
+      "window_three_message_cut_ranks": [
+        {
+          "cut_after_temporal_pair": 0,
+          "left_dimension": 2,
+          "right_dimension": 16384,
+          "exact_rational_rank": 2,
+          "modular_nonzero_minor": {
+            "rank_lower_bound": 2,
+            "prime": 65521,
+            "minor_rows": [
+              0,
+              1
+            ],
+            "minor_columns": [
+              2304,
+              2308
+            ],
+            "minor_determinant_mod_prime": 59041
+          }
+        },
+        {
+          "cut_after_temporal_pair": 1,
+          "left_dimension": 8,
+          "right_dimension": 4096,
+          "exact_rational_rank": 6,
+          "modular_nonzero_minor": {
+            "rank_lower_bound": 6,
+            "prime": 65521,
+            "minor_rows": [
+              0,
+              1,
+              3,
+              4,
+              5,
+              7
+            ],
+            "minor_columns": [
+              576,
+              577,
+              578,
+              584,
+              585,
+              587
+            ],
+            "minor_determinant_mod_prime": 64621
+          }
+        },
+        {
+          "cut_after_temporal_pair": 2,
+          "left_dimension": 32,
+          "right_dimension": 1024,
+          "exact_rational_rank": 24,
+          "modular_nonzero_minor": {
+            "rank_lower_bound": 24,
+            "prime": 65521,
+            "minor_rows": [
+              0,
+              8,
+              3,
+              9,
+              16,
+              5,
+              17,
+              7,
+              19,
+              11,
+              12,
+              13,
+              21,
+              23,
+              15,
+              24,
+              4,
+              20,
+              1,
+              25,
+              27,
+              28,
+              29,
+              31
+            ],
+            "minor_columns": [
+              144,
+              145,
+              146,
+              147,
+              148,
+              149,
+              150,
+              151,
+              152,
+              153,
+              158,
+              159,
+              192,
+              193,
+              194,
+              195,
+              196,
+              197,
+              200,
+              201,
+              202,
+              203,
+              204,
+              205
+            ],
+            "minor_determinant_mod_prime": 48579
+          }
+        },
+        {
+          "cut_after_temporal_pair": 3,
+          "left_dimension": 128,
+          "right_dimension": 256,
+          "exact_rational_rank": 10,
+          "modular_nonzero_minor": {
+            "rank_lower_bound": 10,
+            "prime": 65521,
+            "minor_rows": [
+              0,
+              8,
+              16,
+              64,
+              9,
+              13,
+              12,
+              7,
+              48,
+              52
+            ],
+            "minor_columns": [
+              36,
+              37,
+              38,
+              39,
+              48,
+              49,
+              50,
+              51,
+              52,
+              53
+            ],
+            "minor_determinant_mod_prime": 4924
+          }
+        },
+        {
+          "cut_after_temporal_pair": 4,
+          "left_dimension": 512,
+          "right_dimension": 64,
+          "exact_rational_rank": 3,
+          "modular_nonzero_minor": {
+            "rank_lower_bound": 3,
+            "prime": 65521,
+            "minor_rows": [
+              0,
+              9,
+              48
+            ],
+            "minor_columns": [
+              9,
+              12,
+              13
+            ],
+            "minor_determinant_mod_prime": 33842
+          }
+        },
+        {
+          "cut_after_temporal_pair": 5,
+          "left_dimension": 2048,
+          "right_dimension": 16,
+          "exact_rational_rank": 2,
+          "modular_nonzero_minor": {
+            "rank_lower_bound": 2,
+            "prime": 65521,
+            "minor_rows": [
+              512,
+              1
+            ],
+            "minor_columns": [
+              2,
+              3
+            ],
+            "minor_determinant_mod_prime": 7200
+          }
+        },
+        {
+          "cut_after_temporal_pair": 6,
+          "left_dimension": 8192,
+          "right_dimension": 4,
+          "exact_rational_rank": 1,
+          "modular_nonzero_minor": {
+            "rank_lower_bound": 1,
+            "prime": 65521,
+            "minor_rows": [
+              4608
+            ],
+            "minor_columns": [
+              0
+            ],
+            "minor_determinant_mod_prime": 60
+          }
+        }
+      ],
+      "exact_original_count_at_origin": 0,
+      "window_three_upper_count_at_origin": 0,
+      "exact_message_sha256": "6bb498acff5afbdab514cb784591418f2f36c4b201c054f107533d92d56b8329"
+    },
+    {
+      "tape": "0010011",
+      "depth": 7,
+      "spatial_steps": 0,
+      "original_length_if_evaluated_at_origin": 1,
+      "exact_message_cut_ranks": [
+        {
+          "cut_after_temporal_pair": 0,
+          "left_dimension": 2,
+          "right_dimension": 16384,
+          "exact_rational_rank": 1,
+          "modular_nonzero_minor": {
+            "rank_lower_bound": 1,
+            "prime": 65521,
+            "minor_rows": [
+              0
+            ],
+            "minor_columns": [
+              8476
+            ],
+            "minor_determinant_mod_prime": 1
+          }
+        },
+        {
+          "cut_after_temporal_pair": 1,
+          "left_dimension": 8,
+          "right_dimension": 4096,
+          "exact_rational_rank": 1,
+          "modular_nonzero_minor": {
+            "rank_lower_bound": 1,
+            "prime": 65521,
+            "minor_rows": [
+              0
+            ],
+            "minor_columns": [
+              2119
+            ],
+            "minor_determinant_mod_prime": 1
+          }
+        },
+        {
+          "cut_after_temporal_pair": 2,
+          "left_dimension": 32,
+          "right_dimension": 1024,
+          "exact_rational_rank": 1,
+          "modular_nonzero_minor": {
+            "rank_lower_bound": 1,
+            "prime": 65521,
+            "minor_rows": [
+              24
+            ],
+            "minor_columns": [
+              529
+            ],
+            "minor_determinant_mod_prime": 1
+          }
+        },
+        {
+          "cut_after_temporal_pair": 3,
+          "left_dimension": 128,
+          "right_dimension": 256,
+          "exact_rational_rank": 1,
+          "modular_nonzero_minor": {
+            "rank_lower_bound": 1,
+            "prime": 65521,
+            "minor_rows": [
+              56
+            ],
+            "minor_columns": [
+              132
+            ],
+            "minor_determinant_mod_prime": 1
+          }
+        },
+        {
+          "cut_after_temporal_pair": 4,
+          "left_dimension": 512,
+          "right_dimension": 64,
+          "exact_rational_rank": 1,
+          "modular_nonzero_minor": {
+            "rank_lower_bound": 1,
+            "prime": 65521,
+            "minor_rows": [
+              56
+            ],
+            "minor_columns": [
+              33
+            ],
+            "minor_determinant_mod_prime": 1
+          }
+        },
+        {
+          "cut_after_temporal_pair": 5,
+          "left_dimension": 2048,
+          "right_dimension": 16,
+          "exact_rational_rank": 1,
+          "modular_nonzero_minor": {
+            "rank_lower_bound": 1,
+            "prime": 65521,
+            "minor_rows": [
+              568
+            ],
+            "minor_columns": [
+              8
+            ],
+            "minor_determinant_mod_prime": 1
+          }
+        },
+        {
+          "cut_after_temporal_pair": 6,
+          "left_dimension": 8192,
+          "right_dimension": 4,
+          "exact_rational_rank": 1,
+          "modular_nonzero_minor": {
+            "rank_lower_bound": 1,
+            "prime": 65521,
+            "minor_rows": [
+              568
+            ],
+            "minor_columns": [
+              2
+            ],
+            "minor_determinant_mod_prime": 1
+          }
+        }
+      ],
+      "ordinary_exact_MPS_minimum_max_bond": 1,
+      "window_three_message_cut_ranks": null,
+      "exact_original_count_at_origin": 0,
+      "window_three_upper_count_at_origin": 0,
+      "exact_message_sha256": "238504ba036bd9dbaace73032e9129fec5cdc54e5e8cf36e6373e9493280a7a7"
+    },
+    {
+      "tape": "0010011",
+      "depth": 7,
+      "spatial_steps": 1,
+      "original_length_if_evaluated_at_origin": 2,
+      "exact_message_cut_ranks": [
+        {
+          "cut_after_temporal_pair": 0,
+          "left_dimension": 2,
+          "right_dimension": 16384,
+          "exact_rational_rank": 2,
+          "modular_nonzero_minor": {
+            "rank_lower_bound": 2,
+            "prime": 65521,
+            "minor_rows": [
+              0,
+              1
+            ],
+            "minor_columns": [
+              10082,
+              10083
+            ],
+            "minor_determinant_mod_prime": 2
+          }
+        },
+        {
+          "cut_after_temporal_pair": 1,
+          "left_dimension": 8,
+          "right_dimension": 4096,
+          "exact_rational_rank": 2,
+          "modular_nonzero_minor": {
+            "rank_lower_bound": 2,
+            "prime": 65521,
+            "minor_rows": [
+              4,
+              2
+            ],
+            "minor_columns": [
+              2520,
+              2521
+            ],
+            "minor_determinant_mod_prime": 1
+          }
+        },
+        {
+          "cut_after_temporal_pair": 2,
+          "left_dimension": 32,
+          "right_dimension": 1024,
+          "exact_rational_rank": 1,
+          "modular_nonzero_minor": {
+            "rank_lower_bound": 1,
+            "prime": 65521,
+            "minor_rows": [
+              4
+            ],
+            "minor_columns": [
+              630
+            ],
+            "minor_determinant_mod_prime": 1
+          }
+        },
+        {
+          "cut_after_temporal_pair": 3,
+          "left_dimension": 128,
+          "right_dimension": 256,
+          "exact_rational_rank": 1,
+          "modular_nonzero_minor": {
+            "rank_lower_bound": 1,
+            "prime": 65521,
+            "minor_rows": [
+              68
+            ],
+            "minor_columns": [
+              157
+            ],
+            "minor_determinant_mod_prime": 1
+          }
+        },
+        {
+          "cut_after_temporal_pair": 4,
+          "left_dimension": 512,
+          "right_dimension": 64,
+          "exact_rational_rank": 1,
+          "modular_nonzero_minor": {
+            "rank_lower_bound": 1,
+            "prime": 65521,
+            "minor_rows": [
+              196
+            ],
+            "minor_columns": [
+              39
+            ],
+            "minor_determinant_mod_prime": 1
+          }
+        },
+        {
+          "cut_after_temporal_pair": 5,
+          "left_dimension": 2048,
+          "right_dimension": 16,
+          "exact_rational_rank": 1,
+          "modular_nonzero_minor": {
+            "rank_lower_bound": 1,
+            "prime": 65521,
+            "minor_rows": [
+              1732
+            ],
+            "minor_columns": [
+              9
+            ],
+            "minor_determinant_mod_prime": 1
+          }
+        },
+        {
+          "cut_after_temporal_pair": 6,
+          "left_dimension": 8192,
+          "right_dimension": 4,
+          "exact_rational_rank": 1,
+          "modular_nonzero_minor": {
+            "rank_lower_bound": 1,
+            "prime": 65521,
+            "minor_rows": [
+              3780
+            ],
+            "minor_columns": [
+              2
+            ],
+            "minor_determinant_mod_prime": 1
+          }
+        }
+      ],
+      "ordinary_exact_MPS_minimum_max_bond": 2,
+      "window_three_message_cut_ranks": null,
+      "exact_original_count_at_origin": 0,
+      "window_three_upper_count_at_origin": 0,
+      "exact_message_sha256": "10b14dfa14c4ce54497aba64d148d6c793b7c11c2b2f2eaa2542f764346c3a5b"
+    },
+    {
+      "tape": "0010011",
+      "depth": 7,
+      "spatial_steps": 2,
+      "original_length_if_evaluated_at_origin": 3,
+      "exact_message_cut_ranks": [
+        {
+          "cut_after_temporal_pair": 0,
+          "left_dimension": 2,
+          "right_dimension": 16384,
+          "exact_rational_rank": 2,
+          "modular_nonzero_minor": {
+            "rank_lower_bound": 2,
+            "prime": 65521,
+            "minor_rows": [
+              0,
+              1
+            ],
+            "minor_columns": [
+              14522,
+              14523
+            ],
+            "minor_determinant_mod_prime": 65503
+          }
+        },
+        {
+          "cut_after_temporal_pair": 1,
+          "left_dimension": 8,
+          "right_dimension": 4096,
+          "exact_rational_rank": 2,
+          "modular_nonzero_minor": {
+            "rank_lower_bound": 2,
+            "prime": 65521,
+            "minor_rows": [
+              4,
+              1
+            ],
+            "minor_columns": [
+              3630,
+              3631
+            ],
+            "minor_determinant_mod_prime": 18
+          }
+        },
+        {
+          "cut_after_temporal_pair": 2,
+          "left_dimension": 32,
+          "right_dimension": 1024,
+          "exact_rational_rank": 1,
+          "modular_nonzero_minor": {
+            "rank_lower_bound": 1,
+            "prime": 65521,
+            "minor_rows": [
+              20
+            ],
+            "minor_columns": [
+              907
+            ],
+            "minor_determinant_mod_prime": 3
+          }
+        },
+        {
+          "cut_after_temporal_pair": 3,
+          "left_dimension": 128,
+          "right_dimension": 256,
+          "exact_rational_rank": 1,
+          "modular_nonzero_minor": {
+            "rank_lower_bound": 1,
+            "prime": 65521,
+            "minor_rows": [
+              116
+            ],
+            "minor_columns": [
+              226
+            ],
+            "minor_determinant_mod_prime": 3
+          }
+        },
+        {
+          "cut_after_temporal_pair": 4,
+          "left_dimension": 512,
+          "right_dimension": 64,
+          "exact_rational_rank": 1,
+          "modular_nonzero_minor": {
+            "rank_lower_bound": 1,
+            "prime": 65521,
+            "minor_rows": [
+              372
+            ],
+            "minor_columns": [
+              56
+            ],
+            "minor_determinant_mod_prime": 3
+          }
+        },
+        {
+          "cut_after_temporal_pair": 5,
+          "left_dimension": 2048,
+          "right_dimension": 16,
+          "exact_rational_rank": 1,
+          "modular_nonzero_minor": {
+            "rank_lower_bound": 1,
+            "prime": 65521,
+            "minor_rows": [
+              372
+            ],
+            "minor_columns": [
+              14
+            ],
+            "minor_determinant_mod_prime": 3
+          }
+        },
+        {
+          "cut_after_temporal_pair": 6,
+          "left_dimension": 8192,
+          "right_dimension": 4,
+          "exact_rational_rank": 1,
+          "modular_nonzero_minor": {
+            "rank_lower_bound": 1,
+            "prime": 65521,
+            "minor_rows": [
+              4468
+            ],
+            "minor_columns": [
+              3
+            ],
+            "minor_determinant_mod_prime": 3
+          }
+        }
+      ],
+      "ordinary_exact_MPS_minimum_max_bond": 2,
+      "window_three_message_cut_ranks": null,
+      "exact_original_count_at_origin": 0,
+      "window_three_upper_count_at_origin": 0,
+      "exact_message_sha256": "6adcc3722635e698ba90a4d2519b1d0325c75389bf90e7085c19517ed7bcad7c"
+    },
+    {
+      "tape": "0010011",
+      "depth": 7,
+      "spatial_steps": 3,
+      "original_length_if_evaluated_at_origin": 4,
+      "exact_message_cut_ranks": [
+        {
+          "cut_after_temporal_pair": 0,
+          "left_dimension": 2,
+          "right_dimension": 16384,
+          "exact_rational_rank": 2,
+          "modular_nonzero_minor": {
+            "rank_lower_bound": 2,
+            "prime": 65521,
+            "minor_rows": [
+              0,
+              1
+            ],
+            "minor_columns": [
+              3648,
+              3649
+            ],
+            "minor_determinant_mod_prime": 65503
+          }
+        },
+        {
+          "cut_after_temporal_pair": 1,
+          "left_dimension": 8,
+          "right_dimension": 4096,
+          "exact_rational_rank": 3,
+          "modular_nonzero_minor": {
+            "rank_lower_bound": 3,
+            "prime": 65521,
+            "minor_rows": [
+              0,
+              1,
+              4
+            ],
+            "minor_columns": [
+              912,
+              913,
+              917
+            ],
+            "minor_determinant_mod_prime": 240
+          }
+        },
+        {
+          "cut_after_temporal_pair": 2,
+          "left_dimension": 32,
+          "right_dimension": 1024,
+          "exact_rational_rank": 2,
+          "modular_nonzero_minor": {
+            "rank_lower_bound": 2,
+            "prime": 65521,
+            "minor_rows": [
+              0,
+              1
+            ],
+            "minor_columns": [
+              228,
+              229
+            ],
+            "minor_determinant_mod_prime": 65485
+          }
+        },
+        {
+          "cut_after_temporal_pair": 3,
+          "left_dimension": 128,
+          "right_dimension": 256,
+          "exact_rational_rank": 1,
+          "modular_nonzero_minor": {
+            "rank_lower_bound": 1,
+            "prime": 65521,
+            "minor_rows": [
+              0
+            ],
+            "minor_columns": [
+              57
+            ],
+            "minor_determinant_mod_prime": 3
+          }
+        },
+        {
+          "cut_after_temporal_pair": 4,
+          "left_dimension": 512,
+          "right_dimension": 64,
+          "exact_rational_rank": 1,
+          "modular_nonzero_minor": {
+            "rank_lower_bound": 1,
+            "prime": 65521,
+            "minor_rows": [
+              128
+            ],
+            "minor_columns": [
+              14
+            ],
+            "minor_determinant_mod_prime": 3
+          }
+        },
+        {
+          "cut_after_temporal_pair": 5,
+          "left_dimension": 2048,
+          "right_dimension": 16,
+          "exact_rational_rank": 1,
+          "modular_nonzero_minor": {
+            "rank_lower_bound": 1,
+            "prime": 65521,
+            "minor_rows": [
+              1152
+            ],
+            "minor_columns": [
+              3
+            ],
+            "minor_determinant_mod_prime": 3
+          }
+        },
+        {
+          "cut_after_temporal_pair": 6,
+          "left_dimension": 8192,
+          "right_dimension": 4,
+          "exact_rational_rank": 1,
+          "modular_nonzero_minor": {
+            "rank_lower_bound": 1,
+            "prime": 65521,
+            "minor_rows": [
+              7296
+            ],
+            "minor_columns": [
+              0
+            ],
+            "minor_determinant_mod_prime": 3
+          }
+        }
+      ],
+      "ordinary_exact_MPS_minimum_max_bond": 3,
+      "window_three_message_cut_ranks": null,
+      "exact_original_count_at_origin": 0,
+      "window_three_upper_count_at_origin": 0,
+      "exact_message_sha256": "936a72a8d1dd656ae7b267d7ad59e458237c1404ed1ad03d0c30db58a31f9f2e"
+    },
+    {
+      "tape": "0010011",
+      "depth": 7,
+      "spatial_steps": 4,
+      "original_length_if_evaluated_at_origin": 5,
+      "exact_message_cut_ranks": [
+        {
+          "cut_after_temporal_pair": 0,
+          "left_dimension": 2,
+          "right_dimension": 16384,
+          "exact_rational_rank": 2,
+          "modular_nonzero_minor": {
+            "rank_lower_bound": 2,
+            "prime": 65521,
+            "minor_rows": [
+              0,
+              1
+            ],
+            "minor_columns": [
+              13224,
+              13225
+            ],
+            "minor_determinant_mod_prime": 65359
+          }
+        },
+        {
+          "cut_after_temporal_pair": 1,
+          "left_dimension": 8,
+          "right_dimension": 4096,
+          "exact_rational_rank": 4,
+          "modular_nonzero_minor": {
+            "rank_lower_bound": 4,
+            "prime": 65521,
+            "minor_rows": [
+              0,
+              1,
+              4,
+              5
+            ],
+            "minor_columns": [
+              3306,
+              3307,
+              3309,
+              3313
+            ],
+            "minor_determinant_mod_prime": 11664
+          }
+        },
+        {
+          "cut_after_temporal_pair": 2,
+          "left_dimension": 32,
+          "right_dimension": 1024,
+          "exact_rational_rank": 4,
+          "modular_nonzero_minor": {
+            "rank_lower_bound": 4,
+            "prime": 65521,
+            "minor_rows": [
+              16,
+              2,
+              13,
+              17
+            ],
+            "minor_columns": [
+              826,
+              827,
+              828,
+              829
+            ],
+            "minor_determinant_mod_prime": 15552
+          }
+        },
+        {
+          "cut_after_temporal_pair": 3,
+          "left_dimension": 128,
+          "right_dimension": 256,
+          "exact_rational_rank": 2,
+          "modular_nonzero_minor": {
+            "rank_lower_bound": 2,
+            "prime": 65521,
+            "minor_rows": [
+              80,
+              2
+            ],
+            "minor_columns": [
+              206,
+              207
+            ],
+            "minor_determinant_mod_prime": 27
+          }
+        },
+        {
+          "cut_after_temporal_pair": 4,
+          "left_dimension": 512,
+          "right_dimension": 64,
+          "exact_rational_rank": 1,
+          "modular_nonzero_minor": {
+            "rank_lower_bound": 1,
+            "prime": 65521,
+            "minor_rows": [
+              336
+            ],
+            "minor_columns": [
+              51
+            ],
+            "minor_determinant_mod_prime": 9
+          }
+        },
+        {
+          "cut_after_temporal_pair": 5,
+          "left_dimension": 2048,
+          "right_dimension": 16,
+          "exact_rational_rank": 1,
+          "modular_nonzero_minor": {
+            "rank_lower_bound": 1,
+            "prime": 65521,
+            "minor_rows": [
+              1872
+            ],
+            "minor_columns": [
+              12
+            ],
+            "minor_determinant_mod_prime": 9
+          }
+        },
+        {
+          "cut_after_temporal_pair": 6,
+          "left_dimension": 8192,
+          "right_dimension": 4,
+          "exact_rational_rank": 1,
+          "modular_nonzero_minor": {
+            "rank_lower_bound": 1,
+            "prime": 65521,
+            "minor_rows": [
+              1872
+            ],
+            "minor_columns": [
+              3
+            ],
+            "minor_determinant_mod_prime": 9
+          }
+        }
+      ],
+      "ordinary_exact_MPS_minimum_max_bond": 4,
+      "window_three_message_cut_ranks": null,
+      "exact_original_count_at_origin": 0,
+      "window_three_upper_count_at_origin": 0,
+      "exact_message_sha256": "704f09f3e1e9bf1d562f49f8444c6125213d097794386713f45af1e0c1a5964b"
+    },
+    {
+      "tape": "0010011",
+      "depth": 7,
+      "spatial_steps": 5,
+      "original_length_if_evaluated_at_origin": 6,
+      "exact_message_cut_ranks": [
+        {
+          "cut_after_temporal_pair": 0,
+          "left_dimension": 2,
+          "right_dimension": 16384,
+          "exact_rational_rank": 2,
+          "modular_nonzero_minor": {
+            "rank_lower_bound": 2,
+            "prime": 65521,
+            "minor_rows": [
+              0,
+              1
+            ],
+            "minor_columns": [
+              3104,
+              3105
+            ],
+            "minor_determinant_mod_prime": 62479
+          }
+        },
+        {
+          "cut_after_temporal_pair": 1,
+          "left_dimension": 8,
+          "right_dimension": 4096,
+          "exact_rational_rank": 4,
+          "modular_nonzero_minor": {
+            "rank_lower_bound": 4,
+            "prime": 65521,
+            "minor_rows": [
+              0,
+              1,
+              4,
+              5
+            ],
+            "minor_columns": [
+              776,
+              777,
+              779,
+              781
+            ],
+            "minor_determinant_mod_prime": 7079
+          }
+        },
+        {
+          "cut_after_temporal_pair": 2,
+          "left_dimension": 32,
+          "right_dimension": 1024,
+          "exact_rational_rank": 7,
+          "modular_nonzero_minor": {
+            "rank_lower_bound": 7,
+            "prime": 65521,
+            "minor_rows": [
+              0,
+              1,
+              8,
+              16,
+              12,
+              5,
+              20
+            ],
+            "minor_columns": [
+              194,
+              195,
+              196,
+              197,
+              208,
+              209,
+              212
+            ],
+            "minor_determinant_mod_prime": 9702
+          }
+        },
+        {
+          "cut_after_temporal_pair": 3,
+          "left_dimension": 128,
+          "right_dimension": 256,
+          "exact_rational_rank": 4,
+          "modular_nonzero_minor": {
+            "rank_lower_bound": 4,
+            "prime": 65521,
+            "minor_rows": [
+              64,
+              2,
+              8,
+              16
+            ],
+            "minor_columns": [
+              48,
+              49,
+              52,
+              53
+            ],
+            "minor_determinant_mod_prime": 63180
+          }
+        },
+        {
+          "cut_after_temporal_pair": 4,
+          "left_dimension": 512,
+          "right_dimension": 64,
+          "exact_rational_rank": 2,
+          "modular_nonzero_minor": {
+            "rank_lower_bound": 2,
+            "prime": 65521,
+            "minor_rows": [
+              64,
+              2
+            ],
+            "minor_columns": [
+              12,
+              13
+            ],
+            "minor_determinant_mod_prime": 234
+          }
+        },
+        {
+          "cut_after_temporal_pair": 5,
+          "left_dimension": 2048,
+          "right_dimension": 16,
+          "exact_rational_rank": 1,
+          "modular_nonzero_minor": {
+            "rank_lower_bound": 1,
+            "prime": 65521,
+            "minor_rows": [
+              64
+            ],
+            "minor_columns": [
+              3
+            ],
+            "minor_determinant_mod_prime": 39
+          }
+        },
+        {
+          "cut_after_temporal_pair": 6,
+          "left_dimension": 8192,
+          "right_dimension": 4,
+          "exact_rational_rank": 1,
+          "modular_nonzero_minor": {
+            "rank_lower_bound": 1,
+            "prime": 65521,
+            "minor_rows": [
+              6208
+            ],
+            "minor_columns": [
+              0
+            ],
+            "minor_determinant_mod_prime": 39
+          }
+        }
+      ],
+      "ordinary_exact_MPS_minimum_max_bond": 7,
+      "window_three_message_cut_ranks": null,
+      "exact_original_count_at_origin": 0,
+      "window_three_upper_count_at_origin": 0,
+      "exact_message_sha256": "18ebf6be5ca4d711d7a5eb323e2996a4b9cfec5e3bd2e58dd9d2a102d32d69c0"
+    },
+    {
+      "tape": "0010011",
+      "depth": 7,
+      "spatial_steps": 6,
+      "original_length_if_evaluated_at_origin": 7,
+      "exact_message_cut_ranks": [
+        {
+          "cut_after_temporal_pair": 0,
+          "left_dimension": 2,
+          "right_dimension": 16384,
+          "exact_rational_rank": 2,
+          "modular_nonzero_minor": {
+            "rank_lower_bound": 2,
+            "prime": 65521,
+            "minor_rows": [
+              0,
+              1
+            ],
+            "minor_columns": [
+              12964,
+              12965
+            ],
+            "minor_determinant_mod_prime": 59689
+          }
+        },
+        {
+          "cut_after_temporal_pair": 1,
+          "left_dimension": 8,
+          "right_dimension": 4096,
+          "exact_rational_rank": 4,
+          "modular_nonzero_minor": {
+            "rank_lower_bound": 4,
+            "prime": 65521,
+            "minor_rows": [
+              0,
+              4,
+              3,
+              5
+            ],
+            "minor_columns": [
+              3241,
+              3242,
+              3243,
+              3244
+            ],
+            "minor_determinant_mod_prime": 52983
+          }
+        },
+        {
+          "cut_after_temporal_pair": 2,
+          "left_dimension": 32,
+          "right_dimension": 1024,
+          "exact_rational_rank": 11,
+          "modular_nonzero_minor": {
+            "rank_lower_bound": 11,
+            "prime": 65521,
+            "minor_rows": [
+              8,
+              2,
+              4,
+              16,
+              1,
+              5,
+              17,
+              20,
+              21,
+              13,
+              24
+            ],
+            "minor_columns": [
+              810,
+              811,
+              816,
+              817,
+              822,
+              857,
+              858,
+              859,
+              860,
+              862,
+              863
+            ],
+            "minor_determinant_mod_prime": 57247
+          }
+        },
+        {
+          "cut_after_temporal_pair": 3,
+          "left_dimension": 128,
+          "right_dimension": 256,
+          "exact_rational_rank": 5,
+          "modular_nonzero_minor": {
+            "rank_lower_bound": 5,
+            "prime": 65521,
+            "minor_rows": [
+              72,
+              2,
+              64,
+              32,
+              16
+            ],
+            "minor_columns": [
+              202,
+              204,
+              205,
+              214,
+              215
+            ],
+            "minor_determinant_mod_prime": 48989
+          }
+        },
+        {
+          "cut_after_temporal_pair": 4,
+          "left_dimension": 512,
+          "right_dimension": 64,
+          "exact_rational_rank": 3,
+          "modular_nonzero_minor": {
+            "rank_lower_bound": 3,
+            "prime": 65521,
+            "minor_rows": [
+              328,
+              2,
+              288
+            ],
+            "minor_columns": [
+              50,
+              51,
+              53
+            ],
+            "minor_determinant_mod_prime": 11664
+          }
+        },
+        {
+          "cut_after_temporal_pair": 5,
+          "left_dimension": 2048,
+          "right_dimension": 16,
+          "exact_rational_rank": 2,
+          "modular_nonzero_minor": {
+            "rank_lower_bound": 2,
+            "prime": 65521,
+            "minor_rows": [
+              1352,
+              801
+            ],
+            "minor_columns": [
+              12,
+              13
+            ],
+            "minor_determinant_mod_prime": 3888
+          }
+        },
+        {
+          "cut_after_temporal_pair": 6,
+          "left_dimension": 8192,
+          "right_dimension": 4,
+          "exact_rational_rank": 1,
+          "modular_nonzero_minor": {
+            "rank_lower_bound": 1,
+            "prime": 65521,
+            "minor_rows": [
+              1352
+            ],
+            "minor_columns": [
+              3
+            ],
+            "minor_determinant_mod_prime": 54
+          }
+        }
+      ],
+      "ordinary_exact_MPS_minimum_max_bond": 11,
+      "window_three_message_cut_ranks": [
+        {
+          "cut_after_temporal_pair": 0,
+          "left_dimension": 2,
+          "right_dimension": 16384,
+          "exact_rational_rank": 2,
+          "modular_nonzero_minor": {
+            "rank_lower_bound": 2,
+            "prime": 65521,
+            "minor_rows": [
+              0,
+              1
+            ],
+            "minor_columns": [
+              12960,
+              12965
+            ],
+            "minor_determinant_mod_prime": 64081
+          }
+        },
+        {
+          "cut_after_temporal_pair": 1,
+          "left_dimension": 8,
+          "right_dimension": 4096,
+          "exact_rational_rank": 6,
+          "modular_nonzero_minor": {
+            "rank_lower_bound": 6,
+            "prime": 65521,
+            "minor_rows": [
+              0,
+              3,
+              1,
+              4,
+              5,
+              7
+            ],
+            "minor_columns": [
+              3240,
+              3241,
+              3242,
+              3243,
+              3244,
+              3245
+            ],
+            "minor_determinant_mod_prime": 36259
+          }
+        },
+        {
+          "cut_after_temporal_pair": 2,
+          "left_dimension": 32,
+          "right_dimension": 1024,
+          "exact_rational_rank": 15,
+          "modular_nonzero_minor": {
+            "rank_lower_bound": 15,
+            "prime": 65521,
+            "minor_rows": [
+              0,
+              1,
+              4,
+              3,
+              16,
+              19,
+              7,
+              8,
+              9,
+              11,
+              12,
+              20,
+              13,
+              15,
+              17
+            ],
+            "minor_columns": [
+              810,
+              811,
+              812,
+              813,
+              816,
+              817,
+              822,
+              823,
+              857,
+              858,
+              859,
+              860,
+              861,
+              862,
+              863
+            ],
+            "minor_determinant_mod_prime": 12697
+          }
+        },
+        {
+          "cut_after_temporal_pair": 3,
+          "left_dimension": 128,
+          "right_dimension": 256,
+          "exact_rational_rank": 6,
+          "modular_nonzero_minor": {
+            "rank_lower_bound": 6,
+            "prime": 65521,
+            "minor_rows": [
+              64,
+              2,
+              16,
+              65,
+              32,
+              20
+            ],
+            "minor_columns": [
+              202,
+              203,
+              204,
+              205,
+              214,
+              215
+            ],
+            "minor_determinant_mod_prime": 54702
+          }
+        },
+        {
+          "cut_after_temporal_pair": 4,
+          "left_dimension": 512,
+          "right_dimension": 64,
+          "exact_rational_rank": 3,
+          "modular_nonzero_minor": {
+            "rank_lower_bound": 3,
+            "prime": 65521,
+            "minor_rows": [
+              320,
+              2,
+              288
+            ],
+            "minor_columns": [
+              50,
+              51,
+              53
+            ],
+            "minor_determinant_mod_prime": 5184
+          }
+        },
+        {
+          "cut_after_temporal_pair": 5,
+          "left_dimension": 2048,
+          "right_dimension": 16,
+          "exact_rational_rank": 2,
+          "modular_nonzero_minor": {
+            "rank_lower_bound": 2,
+            "prime": 65521,
+            "minor_rows": [
+              1344,
+              801
+            ],
+            "minor_columns": [
+              12,
+              13
+            ],
+            "minor_determinant_mod_prime": 1728
+          }
+        },
+        {
+          "cut_after_temporal_pair": 6,
+          "left_dimension": 8192,
+          "right_dimension": 4,
+          "exact_rational_rank": 1,
+          "modular_nonzero_minor": {
+            "rank_lower_bound": 1,
+            "prime": 65521,
+            "minor_rows": [
+              1344
+            ],
+            "minor_columns": [
+              3
+            ],
+            "minor_determinant_mod_prime": 24
+          }
+        }
+      ],
+      "exact_original_count_at_origin": 0,
+      "window_three_upper_count_at_origin": 0,
+      "exact_message_sha256": "2d02040ded2dcdca73f32c23dbb5c8d4f88cff911678bd6ba88f30b32ffc97eb"
+    },
+    {
+      "tape": "0010011",
+      "depth": 7,
+      "spatial_steps": 7,
+      "original_length_if_evaluated_at_origin": 8,
+      "exact_message_cut_ranks": [
+        {
+          "cut_after_temporal_pair": 0,
+          "left_dimension": 2,
+          "right_dimension": 16384,
+          "exact_rational_rank": 2,
+          "modular_nonzero_minor": {
+            "rank_lower_bound": 2,
+            "prime": 65521,
+            "minor_rows": [
+              0,
+              1
+            ],
+            "minor_columns": [
+              2052,
+              2053
+            ],
+            "minor_determinant_mod_prime": 59689
+          }
+        },
+        {
+          "cut_after_temporal_pair": 1,
+          "left_dimension": 8,
+          "right_dimension": 4096,
+          "exact_rational_rank": 4,
+          "modular_nonzero_minor": {
+            "rank_lower_bound": 4,
+            "prime": 65521,
+            "minor_rows": [
+              0,
+              4,
+              3,
+              5
+            ],
+            "minor_columns": [
+              513,
+              516,
+              517,
+              519
+            ],
+            "minor_determinant_mod_prime": 37614
+          }
+        },
+        {
+          "cut_after_temporal_pair": 2,
+          "left_dimension": 32,
+          "right_dimension": 1024,
+          "exact_rational_rank": 15,
+          "modular_nonzero_minor": {
+            "rank_lower_bound": 15,
+            "prime": 65521,
+            "minor_rows": [
+              8,
+              4,
+              2,
+              3,
+              16,
+              5,
+              12,
+              20,
+              17,
+              9,
+              13,
+              21,
+              24,
+              25,
+              28
+            ],
+            "minor_columns": [
+              128,
+              129,
+              132,
+              133,
+              135,
+              160,
+              161,
+              162,
+              163,
+              174,
+              175,
+              177,
+              203,
+              205,
+              214
+            ],
+            "minor_determinant_mod_prime": 6754
+          }
+        },
+        {
+          "cut_after_temporal_pair": 3,
+          "left_dimension": 128,
+          "right_dimension": 256,
+          "exact_rational_rank": 10,
+          "modular_nonzero_minor": {
+            "rank_lower_bound": 10,
+            "prime": 65521,
+            "minor_rows": [
+              8,
+              1,
+              4,
+              3,
+              64,
+              32,
+              16,
+              65,
+              12,
+              68
+            ],
+            "minor_columns": [
+              32,
+              33,
+              40,
+              41,
+              43,
+              44,
+              45,
+              50,
+              51,
+              53
+            ],
+            "minor_determinant_mod_prime": 57188
+          }
+        },
+        {
+          "cut_after_temporal_pair": 4,
+          "left_dimension": 512,
+          "right_dimension": 64,
+          "exact_rational_rank": 5,
+          "modular_nonzero_minor": {
+            "rank_lower_bound": 5,
+            "prime": 65521,
+            "minor_rows": [
+              8,
+              1,
+              32,
+              320,
+              0
+            ],
+            "minor_columns": [
+              8,
+              10,
+              11,
+              12,
+              13
+            ],
+            "minor_determinant_mod_prime": 59579
+          }
+        },
+        {
+          "cut_after_temporal_pair": 5,
+          "left_dimension": 2048,
+          "right_dimension": 16,
+          "exact_rational_rank": 2,
+          "modular_nonzero_minor": {
+            "rank_lower_bound": 2,
+            "prime": 65521,
+            "minor_rows": [
+              8,
+              320
+            ],
+            "minor_columns": [
+              2,
+              3
+            ],
+            "minor_determinant_mod_prime": 3402
+          }
+        },
+        {
+          "cut_after_temporal_pair": 6,
+          "left_dimension": 8192,
+          "right_dimension": 4,
+          "exact_rational_rank": 1,
+          "modular_nonzero_minor": {
+            "rank_lower_bound": 1,
+            "prime": 65521,
+            "minor_rows": [
+              4104
+            ],
+            "minor_columns": [
+              0
+            ],
+            "minor_determinant_mod_prime": 54
+          }
+        }
+      ],
+      "ordinary_exact_MPS_minimum_max_bond": 15,
+      "window_three_message_cut_ranks": null,
+      "exact_original_count_at_origin": 0,
+      "window_three_upper_count_at_origin": 0,
+      "exact_message_sha256": "2d7423bbd010e5883145de9b1ad67c46bce3e25e83f4cf9dd04d41662013549e"
+    },
+    {
+      "tape": "0010011",
+      "depth": 7,
+      "spatial_steps": 8,
+      "original_length_if_evaluated_at_origin": 9,
+      "exact_message_cut_ranks": [
+        {
+          "cut_after_temporal_pair": 0,
+          "left_dimension": 2,
+          "right_dimension": 16384,
+          "exact_rational_rank": 2,
+          "modular_nonzero_minor": {
+            "rank_lower_bound": 2,
+            "prime": 65521,
+            "minor_rows": [
+              0,
+              1
+            ],
+            "minor_columns": [
+              8456,
+              8457
+            ],
+            "minor_determinant_mod_prime": 4034
+          }
+        },
+        {
+          "cut_after_temporal_pair": 1,
+          "left_dimension": 8,
+          "right_dimension": 4096,
+          "exact_rational_rank": 4,
+          "modular_nonzero_minor": {
+            "rank_lower_bound": 4,
+            "prime": 65521,
+            "minor_rows": [
+              0,
+              1,
+              4,
+              5
+            ],
+            "minor_columns": [
+              2114,
+              2115,
+              2117,
+              2121
+            ],
+            "minor_determinant_mod_prime": 18603
+          }
+        },
+        {
+          "cut_after_temporal_pair": 2,
+          "left_dimension": 32,
+          "right_dimension": 1024,
+          "exact_rational_rank": 16,
+          "modular_nonzero_minor": {
+            "rank_lower_bound": 16,
+            "prime": 65521,
+            "minor_rows": [
+              16,
+              2,
+              13,
+              20,
+              8,
+              5,
+              6,
+              12,
+              9,
+              1,
+              17,
+              21,
+              24,
+              28,
+              29,
+              25
+            ],
+            "minor_columns": [
+              528,
+              529,
+              530,
+              531,
+              532,
+              533,
+              584,
+              586,
+              587,
+              598,
+              609,
+              614,
+              615,
+              633,
+              634,
+              636
+            ],
+            "minor_determinant_mod_prime": 47894
+          }
+        },
+        {
+          "cut_after_temporal_pair": 3,
+          "left_dimension": 128,
+          "right_dimension": 256,
+          "exact_rational_rank": 17,
+          "modular_nonzero_minor": {
+            "rank_lower_bound": 17,
+            "prime": 65521,
+            "minor_rows": [
+              16,
+              2,
+              1,
+              64,
+              8,
+              80,
+              12,
+              7,
+              4,
+              20,
+              32,
+              13,
+              48,
+              52,
+              68,
+              17,
+              49
+            ],
+            "minor_columns": [
+              132,
+              133,
+              146,
+              149,
+              152,
+              153,
+              158,
+              159,
+              201,
+              202,
+              203,
+              204,
+              205,
+              224,
+              225,
+              230,
+              231
+            ],
+            "minor_determinant_mod_prime": 30046
+          }
+        },
+        {
+          "cut_after_temporal_pair": 4,
+          "left_dimension": 512,
+          "right_dimension": 64,
+          "exact_rational_rank": 9,
+          "modular_nonzero_minor": {
+            "rank_lower_bound": 9,
+            "prime": 65521,
+            "minor_rows": [
+              16,
+              256,
+              192,
+              12,
+              264,
+              128,
+              15,
+              48,
+              260
+            ],
+            "minor_columns": [
+              33,
+              36,
+              37,
+              38,
+              39,
+              50,
+              51,
+              56,
+              57
+            ],
+            "minor_determinant_mod_prime": 32192
+          }
+        },
+        {
+          "cut_after_temporal_pair": 5,
+          "left_dimension": 2048,
+          "right_dimension": 16,
+          "exact_rational_rank": 4,
+          "modular_nonzero_minor": {
+            "rank_lower_bound": 4,
+            "prime": 65521,
+            "minor_rows": [
+              528,
+              256,
+              1152,
+              52
+            ],
+            "minor_columns": [
+              8,
+              9,
+              12,
+              14
+            ],
+            "minor_determinant_mod_prime": 7052
+          }
+        },
+        {
+          "cut_after_temporal_pair": 6,
+          "left_dimension": 8192,
+          "right_dimension": 4,
+          "exact_rational_rank": 2,
+          "modular_nonzero_minor": {
+            "rank_lower_bound": 2,
+            "prime": 65521,
+            "minor_rows": [
+              528,
+              1152
+            ],
+            "minor_columns": [
+              2,
+              3
+            ],
+            "minor_determinant_mod_prime": 20412
+          }
+        }
+      ],
+      "ordinary_exact_MPS_minimum_max_bond": 17,
+      "window_three_message_cut_ranks": [
+        {
+          "cut_after_temporal_pair": 0,
+          "left_dimension": 2,
+          "right_dimension": 16384,
+          "exact_rational_rank": 2,
+          "modular_nonzero_minor": {
+            "rank_lower_bound": 2,
+            "prime": 65521,
+            "minor_rows": [
+              0,
+              1
+            ],
+            "minor_columns": [
+              8448,
+              8452
+            ],
+            "minor_determinant_mod_prime": 4465
+          }
+        },
+        {
+          "cut_after_temporal_pair": 1,
+          "left_dimension": 8,
+          "right_dimension": 4096,
+          "exact_rational_rank": 6,
+          "modular_nonzero_minor": {
+            "rank_lower_bound": 6,
+            "prime": 65521,
+            "minor_rows": [
+              0,
+              1,
+              3,
+              4,
+              5,
+              7
+            ],
+            "minor_columns": [
+              2112,
+              2113,
+              2114,
+              2115,
+              2118,
+              2119
+            ],
+            "minor_determinant_mod_prime": 1488
+          }
+        },
+        {
+          "cut_after_temporal_pair": 2,
+          "left_dimension": 32,
+          "right_dimension": 1024,
+          "exact_rational_rank": 24,
+          "modular_nonzero_minor": {
+            "rank_lower_bound": 24,
+            "prime": 65521,
+            "minor_rows": [
+              0,
+              8,
+              3,
+              9,
+              7,
+              5,
+              6,
+              1,
+              11,
+              12,
+              13,
+              15,
+              16,
+              17,
+              19,
+              20,
+              21,
+              23,
+              24,
+              25,
+              27,
+              28,
+              29,
+              31
+            ],
+            "minor_columns": [
+              528,
+              529,
+              530,
+              531,
+              532,
+              533,
+              534,
+              535,
+              584,
+              585,
+              586,
+              587,
+              588,
+              589,
+              592,
+              594,
+              595,
+              597,
+              608,
+              609,
+              612,
+              613,
+              614,
+              615
+            ],
+            "minor_determinant_mod_prime": 18762
+          }
+        },
+        {
+          "cut_after_temporal_pair": 3,
+          "left_dimension": 128,
+          "right_dimension": 256,
+          "exact_rational_rank": 24,
+          "modular_nonzero_minor": {
+            "rank_lower_bound": 24,
+            "prime": 65521,
+            "minor_rows": [
+              0,
+              1,
+              3,
+              4,
+              8,
+              36,
+              9,
+              7,
+              16,
+              11,
+              107,
+              20,
+              12,
+              13,
+              32,
+              15,
+              25,
+              64,
+              23,
+              19,
+              21,
+              24,
+              65,
+              33
+            ],
+            "minor_columns": [
+              132,
+              133,
+              146,
+              147,
+              148,
+              149,
+              152,
+              153,
+              158,
+              159,
+              201,
+              202,
+              203,
+              204,
+              205,
+              207,
+              224,
+              225,
+              230,
+              231,
+              250,
+              251,
+              252,
+              253
+            ],
+            "minor_determinant_mod_prime": 30679
+          }
+        },
+        {
+          "cut_after_temporal_pair": 4,
+          "left_dimension": 512,
+          "right_dimension": 64,
+          "exact_rational_rank": 11,
+          "modular_nonzero_minor": {
+            "rank_lower_bound": 11,
+            "prime": 65521,
+            "minor_rows": [
+              0,
+              256,
+              3,
+              9,
+              257,
+              128,
+              8,
+              11,
+              279,
+              259,
+              64
+            ],
+            "minor_columns": [
+              33,
+              36,
+              37,
+              38,
+              39,
+              50,
+              51,
+              56,
+              57,
+              62,
+              63
+            ],
+            "minor_determinant_mod_prime": 26023
+          }
+        },
+        {
+          "cut_after_temporal_pair": 5,
+          "left_dimension": 2048,
+          "right_dimension": 16,
+          "exact_rational_rank": 5,
+          "modular_nonzero_minor": {
+            "rank_lower_bound": 5,
+            "prime": 65521,
+            "minor_rows": [
+              512,
+              256,
+              1152,
+              3,
+              1280
+            ],
+            "minor_columns": [
+              8,
+              9,
+              12,
+              14,
+              15
+            ],
+            "minor_determinant_mod_prime": 25254
+          }
+        },
+        {
+          "cut_after_temporal_pair": 6,
+          "left_dimension": 8192,
+          "right_dimension": 4,
+          "exact_rational_rank": 2,
+          "modular_nonzero_minor": {
+            "rank_lower_bound": 2,
+            "prime": 65521,
+            "minor_rows": [
+              512,
+              1152
+            ],
+            "minor_columns": [
+              2,
+              3
+            ],
+            "minor_determinant_mod_prime": 9196
+          }
+        }
+      ],
+      "exact_original_count_at_origin": 0,
+      "window_three_upper_count_at_origin": 0,
+      "exact_message_sha256": "358aa5f443a3b28d2aa21fae620eb46dd5d0e7d7ca1063d416ea2e4ca7ee278f"
+    }
+  ],
+  "parity_representation_control": {
+    "finite_control_depth": 5,
+    "finite_control_bag_width": 3,
+    "cut_ranks": [
+      {
+        "cut_after_temporal_pair": 0,
+        "left_dimension": 2,
+        "right_dimension": 1024,
+        "exact_rational_rank": 1,
+        "modular_nonzero_minor": {
+          "rank_lower_bound": 1,
+          "prime": 65521,
+          "minor_rows": [
+            0
+          ],
+          "minor_columns": [
+            0
+          ],
+          "minor_determinant_mod_prime": 1
+        }
+      },
+      {
+        "cut_after_temporal_pair": 1,
+        "left_dimension": 8,
+        "right_dimension": 256,
+        "exact_rational_rank": 2,
+        "modular_nonzero_minor": {
+          "rank_lower_bound": 2,
+          "prime": 65521,
+          "minor_rows": [
+            0,
+            2
+          ],
+          "minor_columns": [
+            0,
+            1
+          ],
+          "minor_determinant_mod_prime": 1
+        }
+      },
+      {
+        "cut_after_temporal_pair": 2,
+        "left_dimension": 32,
+        "right_dimension": 64,
+        "exact_rational_rank": 2,
+        "modular_nonzero_minor": {
+          "rank_lower_bound": 2,
+          "prime": 65521,
+          "minor_rows": [
+            0,
+            2
+          ],
+          "minor_columns": [
+            0,
+            1
+          ],
+          "minor_determinant_mod_prime": 1
+        }
+      },
+      {
+        "cut_after_temporal_pair": 3,
+        "left_dimension": 128,
+        "right_dimension": 16,
+        "exact_rational_rank": 2,
+        "modular_nonzero_minor": {
+          "rank_lower_bound": 2,
+          "prime": 65521,
+          "minor_rows": [
+            0,
+            2
+          ],
+          "minor_columns": [
+            0,
+            1
+          ],
+          "minor_determinant_mod_prime": 1
+        }
+      },
+      {
+        "cut_after_temporal_pair": 4,
+        "left_dimension": 512,
+        "right_dimension": 4,
+        "exact_rational_rank": 2,
+        "modular_nonzero_minor": {
+          "rank_lower_bound": 2,
+          "prime": 65521,
+          "minor_rows": [
+            0,
+            2
+          ],
+          "minor_columns": [
+            0,
+            1
+          ],
+          "minor_determinant_mod_prime": 1
+        }
+      }
+    ],
+    "nonnegative_MPS_bond": 2,
+    "all_length_formula": "f(q)=1[SUM_(j=1..n) B_j is even]",
+    "all_length_MPS": "At each pair use I if its low bit is zero, X=[[0,1],[1,0]] otherwise; boundaries both select even parity. A0 and high bits do not affect the value.",
+    "all_length_projection_fact": "Every bag missing at least one low bit has fiber maximum one, since that missing low bit can complete either parity. Thus every proper contiguous-window maximum/minimum envelope is the constant one.",
+    "is_asserted_to_be_a_Rule30_message": false
+  },
+  "square_root_control": {
+    "matrix_A": [
+      [
+        1,
+        2,
+        3
+      ],
+      [
+        2,
+        3,
+        4
+      ],
+      [
+        3,
+        4,
+        5
+      ]
+    ],
+    "matrix_H": [
+      [
+        1,
+        4,
+        9
+      ],
+      [
+        4,
+        9,
+        16
+      ],
+      [
+        9,
+        16,
+        25
+      ]
+    ],
+    "rank_H": 3,
+    "rank_entrywise_sqrt_H": 2,
+    "global_scalar_rescaling_preserves_rank": true
+  },
+  "caps": {
+    "temporal_depth": 7,
+    "largest_spatial_steps": 8,
+    "selected_tapes": 2,
+    "wall_seconds": 15,
+    "original_frontier_census_performed": false
+  },
+  "source_sha256": {
+    "message_mps_rank_audit.py": "ddc6dc6b04c11514a6bd581277125553aea31fa816a291786e8e94254fe732cb",
+    "cumulative_history_transfer.py": "63fbc2090b863a47feca1f8e995ea2d2e88ebfd0b4029434f8b8cf1199edb1c2",
+    "docs/rule30/RESULTS-inverse-message-front.md": "1230c8d0b4a62f315115aec1830880846723df1ca3472ef9d3d236be4504a933"
+  }
+}

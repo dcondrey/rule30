@@ -1,0 +1,674 @@
+{
+  "scope": "P2 unresolved. No seed-specific asymptotic bound or ladder rung proved.",
+  "frozen_ladder_sha256": "589ab8443e8e61a604561823335d1066eeac5d6b093800a70e8d4a1f943ff96e",
+  "decoder": {
+    "binary_windows": 32,
+    "admissible_mean_triples": 16,
+    "decoder": [
+      {
+        "mean": [
+          -1,
+          0,
+          0
+        ],
+        "bit": 1
+      },
+      {
+        "mean": [
+          -1,
+          0,
+          1
+        ],
+        "bit": 1
+      },
+      {
+        "mean": [
+          -1,
+          1,
+          -1
+        ],
+        "bit": 1
+      },
+      {
+        "mean": [
+          0,
+          -1,
+          0
+        ],
+        "bit": 0
+      },
+      {
+        "mean": [
+          0,
+          -1,
+          1
+        ],
+        "bit": 0
+      },
+      {
+        "mean": [
+          0,
+          0,
+          -1
+        ],
+        "bit": 0
+      },
+      {
+        "mean": [
+          0,
+          0,
+          0
+        ],
+        "bit": 1
+      },
+      {
+        "mean": [
+          0,
+          0,
+          1
+        ],
+        "bit": 1
+      },
+      {
+        "mean": [
+          0,
+          1,
+          -1
+        ],
+        "bit": 1
+      },
+      {
+        "mean": [
+          0,
+          1,
+          0
+        ],
+        "bit": 0
+      },
+      {
+        "mean": [
+          0,
+          1,
+          1
+        ],
+        "bit": 0
+      },
+      {
+        "mean": [
+          1,
+          -1,
+          0
+        ],
+        "bit": 0
+      },
+      {
+        "mean": [
+          1,
+          -1,
+          1
+        ],
+        "bit": 0
+      },
+      {
+        "mean": [
+          1,
+          0,
+          -1
+        ],
+        "bit": 0
+      },
+      {
+        "mean": [
+          1,
+          1,
+          0
+        ],
+        "bit": 0
+      },
+      {
+        "mean": [
+          1,
+          1,
+          1
+        ],
+        "bit": 0
+      }
+    ],
+    "two_entry_collision": [
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        0,
+        1
+      ]
+    ]
+  },
+  "first_scale_evolution": [
+    {
+      "radius": 2,
+      "complete_binary_windows": 128,
+      "distinct_mean_windows": 64,
+      "collision": {
+        "mean": [
+          1,
+          0,
+          -1,
+          0,
+          1
+        ],
+        "rows": [
+          [
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            1,
+            0,
+            1
+          ]
+        ],
+        "next_values": [
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "radius": 3,
+      "complete_binary_windows": 512,
+      "distinct_mean_windows": 256,
+      "collision": {
+        "mean": [
+          1,
+          1,
+          0,
+          -1,
+          0,
+          0,
+          0
+        ],
+        "rows": [
+          [
+            0,
+            0,
+            0,
+            0,
+            1,
+            1,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            1,
+            1,
+            1,
+            0,
+            0
+          ]
+        ],
+        "next_values": [
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "radius": 4,
+      "complete_binary_windows": 2048,
+      "distinct_mean_windows": 1024,
+      "collision": null
+    }
+  ],
+  "witness": {
+    "evidence": "U+C",
+    "domain": "explicit spatially periodic Rule30 diagrams, NOT lone seed",
+    "period": 14,
+    "row_integers": [
+      1614,
+      2067
+    ],
+    "rows": [
+      [
+        "01110010011000",
+        "11001111110100",
+        "10111000000111",
+        "00100100001100",
+        "01111110011010",
+        "11000001110011",
+        "00100011001110",
+        "01110110111001",
+        "01000100100111"
+      ],
+      [
+        "11001000000100",
+        "10111100001111",
+        "00100010011000",
+        "01110111110100",
+        "11000100000110",
+        "10101110001100",
+        "10101001011011",
+        "00101111010010",
+        "01101000011111"
+      ]
+    ],
+    "first_four_counts": [
+      2,
+      2,
+      3,
+      2,
+      2,
+      2,
+      2,
+      1,
+      1,
+      2,
+      2,
+      3,
+      1,
+      1
+    ],
+    "next_four_counts": [
+      [
+        1,
+        3,
+        3,
+        2,
+        1,
+        2,
+        3,
+        2,
+        2,
+        3,
+        3,
+        1,
+        3,
+        2
+      ],
+      [
+        3,
+        1,
+        3,
+        0,
+        3,
+        3,
+        2,
+        2,
+        0,
+        2,
+        2,
+        2,
+        3,
+        1
+      ]
+    ],
+    "eight_counts_at_zero": [
+      3,
+      5
+    ],
+    "frozen_gate_checks": 224
+  },
+  "periodic_scan": {
+    "evidence": "C",
+    "domain": "complete finite periodic scan; minimality only among periodic widths",
+    "total_rows": 32766,
+    "records": [
+      {
+        "spatial_period": 1,
+        "rows": 2,
+        "mean_classes": 2,
+        "repeated_class_rows": 0,
+        "conflicting_rows": 0,
+        "first_witness": null
+      },
+      {
+        "spatial_period": 2,
+        "rows": 4,
+        "mean_classes": 4,
+        "repeated_class_rows": 0,
+        "conflicting_rows": 0,
+        "first_witness": null
+      },
+      {
+        "spatial_period": 3,
+        "rows": 8,
+        "mean_classes": 8,
+        "repeated_class_rows": 0,
+        "conflicting_rows": 0,
+        "first_witness": null
+      },
+      {
+        "spatial_period": 4,
+        "rows": 16,
+        "mean_classes": 16,
+        "repeated_class_rows": 0,
+        "conflicting_rows": 0,
+        "first_witness": null
+      },
+      {
+        "spatial_period": 5,
+        "rows": 32,
+        "mean_classes": 32,
+        "repeated_class_rows": 0,
+        "conflicting_rows": 0,
+        "first_witness": null
+      },
+      {
+        "spatial_period": 6,
+        "rows": 64,
+        "mean_classes": 64,
+        "repeated_class_rows": 0,
+        "conflicting_rows": 0,
+        "first_witness": null
+      },
+      {
+        "spatial_period": 7,
+        "rows": 128,
+        "mean_classes": 107,
+        "repeated_class_rows": 21,
+        "conflicting_rows": 0,
+        "first_witness": null
+      },
+      {
+        "spatial_period": 8,
+        "rows": 256,
+        "mean_classes": 256,
+        "repeated_class_rows": 0,
+        "conflicting_rows": 0,
+        "first_witness": null
+      },
+      {
+        "spatial_period": 9,
+        "rows": 512,
+        "mean_classes": 512,
+        "repeated_class_rows": 0,
+        "conflicting_rows": 0,
+        "first_witness": null
+      },
+      {
+        "spatial_period": 10,
+        "rows": 1024,
+        "mean_classes": 1024,
+        "repeated_class_rows": 0,
+        "conflicting_rows": 0,
+        "first_witness": null
+      },
+      {
+        "spatial_period": 11,
+        "rows": 2048,
+        "mean_classes": 2048,
+        "repeated_class_rows": 0,
+        "conflicting_rows": 0,
+        "first_witness": null
+      },
+      {
+        "spatial_period": 12,
+        "rows": 4096,
+        "mean_classes": 4096,
+        "repeated_class_rows": 0,
+        "conflicting_rows": 0,
+        "first_witness": null
+      },
+      {
+        "spatial_period": 13,
+        "rows": 8192,
+        "mean_classes": 8192,
+        "repeated_class_rows": 0,
+        "conflicting_rows": 0,
+        "first_witness": null
+      },
+      {
+        "spatial_period": 14,
+        "rows": 16384,
+        "mean_classes": 16335,
+        "repeated_class_rows": 49,
+        "conflicting_rows": 28,
+        "first_witness": [
+          1614,
+          2067
+        ]
+      }
+    ]
+  },
+  "finite_support": {
+    "evidence": "C",
+    "domain": "explicit finite-support configurations, NOT lone seed",
+    "records": [
+      {
+        "radius": 0,
+        "initial_extent": 7,
+        "compared_mean_coordinates": 1,
+        "next_four_counts": [
+          1,
+          3
+        ],
+        "rightmost_initial_difference": 6,
+        "distinguished_full_mean_coordinate": 9,
+        "full_mean_counts": [
+          1,
+          0
+        ]
+      },
+      {
+        "radius": 1,
+        "initial_extent": 7,
+        "compared_mean_coordinates": 3,
+        "next_four_counts": [
+          1,
+          3
+        ],
+        "rightmost_initial_difference": 6,
+        "distinguished_full_mean_coordinate": 9,
+        "full_mean_counts": [
+          1,
+          0
+        ]
+      },
+      {
+        "radius": 2,
+        "initial_extent": 7,
+        "compared_mean_coordinates": 5,
+        "next_four_counts": [
+          1,
+          3
+        ],
+        "rightmost_initial_difference": 6,
+        "distinguished_full_mean_coordinate": 9,
+        "full_mean_counts": [
+          1,
+          0
+        ]
+      },
+      {
+        "radius": 3,
+        "initial_extent": 7,
+        "compared_mean_coordinates": 7,
+        "next_four_counts": [
+          1,
+          3
+        ],
+        "rightmost_initial_difference": 6,
+        "distinguished_full_mean_coordinate": 9,
+        "full_mean_counts": [
+          1,
+          0
+        ]
+      },
+      {
+        "radius": 4,
+        "initial_extent": 7,
+        "compared_mean_coordinates": 9,
+        "next_four_counts": [
+          1,
+          3
+        ],
+        "rightmost_initial_difference": 6,
+        "distinguished_full_mean_coordinate": 9,
+        "full_mean_counts": [
+          1,
+          0
+        ]
+      },
+      {
+        "radius": 7,
+        "initial_extent": 10,
+        "compared_mean_coordinates": 15,
+        "next_four_counts": [
+          1,
+          3
+        ],
+        "rightmost_initial_difference": 10,
+        "distinguished_full_mean_coordinate": 13,
+        "full_mean_counts": [
+          1,
+          0
+        ]
+      },
+      {
+        "radius": 14,
+        "initial_extent": 17,
+        "compared_mean_coordinates": 29,
+        "next_four_counts": [
+          1,
+          3
+        ],
+        "rightmost_initial_difference": 17,
+        "distinguished_full_mean_coordinate": 20,
+        "full_mean_counts": [
+          1,
+          0
+        ]
+      },
+      {
+        "radius": 31,
+        "initial_extent": 34,
+        "compared_mean_coordinates": 63,
+        "next_four_counts": [
+          1,
+          3
+        ],
+        "rightmost_initial_difference": 34,
+        "distinguished_full_mean_coordinate": 37,
+        "full_mean_counts": [
+          1,
+          0
+        ]
+      },
+      {
+        "radius": 64,
+        "initial_extent": 67,
+        "compared_mean_coordinates": 129,
+        "next_four_counts": [
+          1,
+          3
+        ],
+        "rightmost_initial_difference": 67,
+        "distinguished_full_mean_coordinate": 70,
+        "full_mean_counts": [
+          0,
+          1
+        ]
+      }
+    ]
+  },
+  "rule90": {
+    "evidence": "U+C",
+    "initial_words": [
+      "111",
+      "001"
+    ],
+    "first_pair_counts": [
+      1,
+      1,
+      1
+    ],
+    "next_pair_counts": [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        2,
+        2,
+        0
+      ]
+    ],
+    "statement": "Rule30 pair-mean injectivity fails for Rule90; no density inference is made."
+  },
+  "unchanged_rule90_controls": {
+    "controls_sha256": "3e5da3ab9db71aaccc44cefda80cb5f08f780b3ae3fb11bff78f98d5efd3301a",
+    "function": "controls.rule90_control unchanged",
+    "records": [
+      {
+        "T": 2,
+        "L90_bijective": true,
+        "max_col_m1_period": 2,
+        "V": "00",
+        "spatial_period": 6,
+        "torus_ok": true,
+        "msg": "ok",
+        "col_m1": "10"
+      },
+      {
+        "T": 4,
+        "L90_bijective": true,
+        "max_col_m1_period": 4,
+        "V": "1000",
+        "spatial_period": 12,
+        "torus_ok": true,
+        "msg": "ok",
+        "col_m1": "0010"
+      },
+      {
+        "T": 6,
+        "L90_bijective": true,
+        "max_col_m1_period": 6,
+        "V": "100000",
+        "spatial_period": 30,
+        "torus_ok": true,
+        "msg": "ok",
+        "col_m1": "001010"
+      },
+      {
+        "T": 8,
+        "L90_bijective": true,
+        "max_col_m1_period": 8,
+        "V": "10000000",
+        "spatial_period": 24,
+        "torus_ok": true,
+        "msg": "ok",
+        "col_m1": "00101010"
+      },
+      {
+        "T": 10,
+        "L90_bijective": true,
+        "max_col_m1_period": 10,
+        "V": "1000000000",
+        "spatial_period": 102,
+        "torus_ok": true,
+        "msg": "ok",
+        "col_m1": "0010101010"
+      }
+    ]
+  }
+}

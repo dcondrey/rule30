@@ -1,0 +1,173 @@
+{
+  "schema": "rule30.two-block-family-certificate.v1",
+  "family": {
+    "prefix": "30322",
+    "body1": "2",
+    "seam": "100",
+    "body2": "0",
+    "suffix": "32",
+    "initial_tape": "01",
+    "quantifiers": "Every independent pair of integers a,b>=0"
+  },
+  "uniform_family_mortality_proved": false,
+  "trials": [
+    {
+      "depth": 4,
+      "primary": "capacity18-joint-34.data/depth-04.json",
+      "primary_sha256": "ba50f4f1386c41a3fe6486ec290b99bd56391a6a45a2455a40a58aa0354af84a",
+      "complete": true,
+      "stop_reason": "exact_joint_closure",
+      "first_orbit": {
+        "closed": true,
+        "states": 32,
+        "preperiod": 0,
+        "period": 32,
+        "initial_state": "387",
+        "repeat_state": "387"
+      },
+      "joint": {
+        "all_seeds_included": true,
+        "closed": true,
+        "states": 161,
+        "seeds": 32,
+        "successors_checked": 161
+      },
+      "evaluation": {
+        "complete": true,
+        "states_checked": 161,
+        "survivors": 14,
+        "distinct_tapes": 28,
+        "max_further_successes": 4,
+        "max_total_repeats": 3,
+        "max_success_witness": {
+          "state": "80",
+          "a": 4,
+          "b": 0,
+          "final_state": "97",
+          "further_tape": "0111",
+          "total_tape": "010111",
+          "further_successes": 4,
+          "total_successes": 6,
+          "total_repeats": 2,
+          "survives_depth": true
+        },
+        "max_repeat_witness": {
+          "state": "408",
+          "a": 10,
+          "b": 0,
+          "final_state": "409",
+          "further_tape": "0000",
+          "total_tape": "010000",
+          "further_successes": 4,
+          "total_successes": 6,
+          "total_repeats": 3,
+          "survives_depth": true
+        }
+      },
+      "uniform_family_mortality_proved": false
+    },
+    {
+      "depth": 8,
+      "primary": "capacity18-joint-34.data/depth-08.json",
+      "primary_sha256": "b5e8ff6ae504b512d02b9c9618ed66106acbf81df065ae5d451a44f564cc2b21",
+      "complete": true,
+      "stop_reason": "exact_joint_closure",
+      "first_orbit": {
+        "closed": true,
+        "states": 512,
+        "preperiod": 0,
+        "period": 512,
+        "initial_state": "120707",
+        "repeat_state": "120707"
+      },
+      "joint": {
+        "all_seeds_included": true,
+        "closed": true,
+        "states": 30016,
+        "seeds": 512,
+        "successors_checked": 30016
+      },
+      "evaluation": {
+        "complete": true,
+        "states_checked": 30016,
+        "survivors": 161,
+        "distinct_tapes": 347,
+        "max_further_successes": 8,
+        "max_total_repeats": 7,
+        "max_success_witness": {
+          "state": "4912",
+          "a": 20,
+          "b": 1,
+          "final_state": "72449",
+          "further_tape": "01010001",
+          "total_tape": "0101010001",
+          "further_successes": 8,
+          "total_successes": 10,
+          "total_repeats": 2,
+          "survives_depth": true
+        },
+        "max_repeat_witness": {
+          "state": "104878",
+          "a": 7,
+          "b": 25,
+          "final_state": "104863",
+          "further_tape": "10000000",
+          "total_tape": "0110000000",
+          "further_successes": 8,
+          "total_successes": 10,
+          "total_repeats": 7,
+          "survives_depth": true
+        }
+      },
+      "uniform_family_mortality_proved": false
+    },
+    {
+      "depth": 12,
+      "primary": "capacity18-joint-34.data/depth-12.json",
+      "primary_sha256": "d9bb59f224b65c8c645b6275ca51d34b575222bd891cc32236392d685bd000b5",
+      "complete": false,
+      "stop_reason": "joint_state_cap",
+      "first_orbit": {
+        "closed": true,
+        "states": 8192,
+        "preperiod": 0,
+        "period": 8192,
+        "initial_state": "30922627",
+        "repeat_state": "30922627"
+      },
+      "joint": {
+        "all_seeds_included": true,
+        "closed": false,
+        "states": 2000000,
+        "seeds": 8192,
+        "successors_checked": 1995977
+      },
+      "evaluation": {
+        "complete": false,
+        "states_checked": 0,
+        "survivors": 0,
+        "distinct_tapes": 0,
+        "max_further_successes": 0,
+        "max_total_repeats": 0,
+        "max_success_witness": null,
+        "max_repeat_witness": null
+      },
+      "uniform_family_mortality_proved": false
+    }
+  ],
+  "independent": null,
+  "final_primary": null,
+  "limits": {
+    "depth": 31,
+    "max_states": 2000000,
+    "seconds": 120
+  },
+  "source_sha256": {
+    "two_block_family_certificate.py": "08a321c55b9a32ac58cb348061afe1f643ad490f544c4e77df49ffefd43f2fa2",
+    "two_block_column_orbit.cpp": "a198df6f2c14cef3d6fb13238c96a445eea014fc6977cd68ac8b7a6b44d55bdd",
+    "verify_two_block_family.py": "dcd31bb8c76d82dc11ea33c7a08a05ca51f5464037d941cf60cd0b32c600ee87",
+    "panel/cert33.py": "fc723bdceb17641934264d158c49952d89400e207312a11d9ab4007e63e4637f"
+  },
+  "seconds": 1.3675511250039563,
+  "scope": "This exact endpoint family with its supplied initial tape. General auxiliary mortality and period-two exclusion remain open."
+}

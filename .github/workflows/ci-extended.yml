@@ -1,0 +1,24 @@
+name: Extended
+
+# On demand: download every release artifact and check its sha256 against artifacts/MANIFEST.tsv,
+# then rebuild the atlas with the artifacts present. Certificate replay is not part of this tier.
+# Add a weekly schedule once the artifacts-v1 release exists.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  artifacts:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - run: make fetch-artifacts
+      - run: make verify

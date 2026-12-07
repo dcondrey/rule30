@@ -1,0 +1,306 @@
+{
+  "status": "PASS",
+  "source_sha256": {
+    "docs/rule30/RESULTS-p3/RESULTS-p3-newton-strip-floquet.md": "a22e1f5ef4ee2d13b466b63a841948eec8361629fa3e44ed3fc43486af996bcf",
+    "experiments/rule30/newton-round2-halving/verify.py": "3d8753e2f9b9396958ff1b074edf4c5c98a7c7d9e92a1448386b8af2e3003844"
+  },
+  "original_sections": {
+    "sections": "1-5",
+    "prefix_bytes": 7234,
+    "prefix_sha256": "61db65f5bcf5389e22a60a8905c247d86635c8c0a51f38939c62e2319105e633",
+    "older_controls_replayed": false
+  },
+  "local_derivative_cases": 64,
+  "two_step_local_cases": 512,
+  "negative_controls": {
+    "reflected_orientation_rejections": 24,
+    "omitted_cO1_term_rejections": 128
+  },
+  "projection_choices": 9,
+  "projection_witnesses": [
+    {
+      "r0": [
+        1,
+        0
+      ],
+      "r1": [
+        1,
+        0
+      ],
+      "witnesses": [
+        {
+          "input_site": 1,
+          "output_site": 2,
+          "channel_xor": [
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "r0": [
+        1,
+        0
+      ],
+      "r1": [
+        0,
+        1
+      ],
+      "witnesses": [
+        {
+          "input_site": 1,
+          "output_site": 1,
+          "channel_xor": [
+            0,
+            1
+          ]
+        },
+        {
+          "input_site": 2,
+          "output_site": 2,
+          "channel_xor": [
+            0,
+            1
+          ]
+        },
+        {
+          "input_site": 1,
+          "output_site": 2,
+          "channel_xor": [
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "r0": [
+        1,
+        0
+      ],
+      "r1": [
+        1,
+        1
+      ],
+      "witnesses": [
+        {
+          "input_site": 1,
+          "output_site": 1,
+          "channel_xor": [
+            0,
+            1
+          ]
+        },
+        {
+          "input_site": 2,
+          "output_site": 2,
+          "channel_xor": [
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "r0": [
+        0,
+        1
+      ],
+      "r1": [
+        1,
+        0
+      ],
+      "witnesses": [
+        {
+          "input_site": 1,
+          "output_site": 1,
+          "channel_xor": [
+            1,
+            0
+          ]
+        },
+        {
+          "input_site": 2,
+          "output_site": 2,
+          "channel_xor": [
+            1,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "r0": [
+        0,
+        1
+      ],
+      "r1": [
+        0,
+        1
+      ],
+      "witnesses": [
+        {
+          "input_site": 1,
+          "output_site": 1,
+          "channel_xor": [
+            1,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "r0": [
+        0,
+        1
+      ],
+      "r1": [
+        1,
+        1
+      ],
+      "witnesses": [
+        {
+          "input_site": 2,
+          "output_site": 2,
+          "channel_xor": [
+            1,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "r0": [
+        1,
+        1
+      ],
+      "r1": [
+        1,
+        0
+      ],
+      "witnesses": [
+        {
+          "input_site": 1,
+          "output_site": 1,
+          "channel_xor": [
+            1,
+            1
+          ]
+        },
+        {
+          "input_site": 2,
+          "output_site": 2,
+          "channel_xor": [
+            1,
+            1
+          ]
+        },
+        {
+          "input_site": 1,
+          "output_site": 2,
+          "channel_xor": [
+            1,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "r0": [
+        1,
+        1
+      ],
+      "r1": [
+        0,
+        1
+      ],
+      "witnesses": [
+        {
+          "input_site": 2,
+          "output_site": 2,
+          "channel_xor": [
+            1,
+            1
+          ]
+        },
+        {
+          "input_site": 1,
+          "output_site": 2,
+          "channel_xor": [
+            1,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "r0": [
+        1,
+        1
+      ],
+      "r1": [
+        1,
+        1
+      ],
+      "witnesses": [
+        {
+          "input_site": 1,
+          "output_site": 1,
+          "channel_xor": [
+            1,
+            1
+          ]
+        }
+      ]
+    }
+  ],
+  "fine_rows": [
+    1,
+    7,
+    25,
+    127,
+    385
+  ],
+  "coarse_rows": [
+    {
+      "n": 0,
+      "driver": 1,
+      "even": 1,
+      "odd": 0
+    },
+    {
+      "n": 1,
+      "driver": 7,
+      "even": 5,
+      "odd": 2
+    },
+    {
+      "n": 2,
+      "driver": 21,
+      "even": 17,
+      "odd": 8
+    }
+  ],
+  "actual_collision": [
+    {
+      "n": 1,
+      "j": 1,
+      "value": [
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "n": 2,
+      "j": 2,
+      "value": [
+        1,
+        0,
+        0
+      ]
+    }
+  ],
+  "scope": "Exact local identities and finite initialized witnesses. Universal projection witnesses use arbitrary channels, not reachable initialized states. No automaticity, general summary exclusion, or P3 work bound follows."
+}

@@ -1,0 +1,42 @@
+name: Smoke
+
+# Every push and pull request: data parses, the committed atlas equals a clean rebuild, artifact manifest is
+# well formed. A green run checks reproducibility of the published files, not the mathematics they record.
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  smoke:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - name: Data files parse
+        run: |
+          python3 - <<'PY'
+          import json, pathlib
+          n = 0
+          for p in ["findings/rule30-findings.jsonl", "data/research-metadata/rule30_research_db.jsonl"]:
+              for i, line in enumerate(pathlib.Path(p).read_text().splitlines(), 1):
+                  if line.strip():
+                      json.loads(line); n += 1
+          for p in pathlib.Path("data/research-metadata").glob("*.json"):
+              json.loads(p.read_text())
+          rows = pathlib.Path("artifacts/MANIFEST.tsv").read_text().splitlines()
+          assert rows[0] == "path\tbytes\tsha256\tshard", rows[0]
+          for r in rows[1:]:
+              path, size, digest, shard = r.split("\t")
+              assert int(size) > 0 and len(digest) == 64 and not path.startswith("/") and ".." not in path.split("/"), r
+          print(f"{n} JSONL rows parse; {len(rows) - 1} artifacts listed")
+          PY
+      - name: Atlas rebuilds to the committed file
+        run: make verify

@@ -1,0 +1,1334 @@
+{
+  "scope": "finite checks of sections 14--17; compatible partial matching, no RP or prize solution",
+  "checker_sha256": "29a02989ac1c61ff9072e5478186cdea7ca7aaaa328c215a1e95c0b4c1141515",
+  "source_packet_checker_sha256": "2af887b040added1f0dac202dd10be9b46a39fcb3b156f7d225920228338243f",
+  "gap_law": {
+    "causally_complete_endpoint_truth_cases": 8,
+    "physical_gap_lifetime_cases": 768,
+    "tested_initial_gap_distances": [
+      2,
+      33
+    ]
+  },
+  "path_matching": {
+    "integer_partial_first_down_identities": 11664,
+    "explicit_bijection_paths": 6160
+  },
+  "packet_normalization": {
+    "finite_visible_packet_identities": 2160,
+    "seed16383_packets": [
+      {
+        "birth": [
+          0,
+          1
+        ],
+        "death": [
+          7,
+          8
+        ],
+        "drive": [
+          1,
+          3,
+          7
+        ]
+      },
+      {
+        "birth": [
+          6,
+          1
+        ],
+        "death": [
+          7,
+          2
+        ],
+        "drive": [
+          7
+        ]
+      }
+    ],
+    "combined_drive_by_parity": [
+      1,
+      3
+    ],
+    "seed8_visible_three_source_lifetime_packets": [
+      {
+        "birth": [
+          4,
+          1
+        ],
+        "death": [
+          5,
+          2
+        ],
+        "drive": [
+          5
+        ]
+      },
+      {
+        "birth": [
+          4,
+          3
+        ],
+        "death": [
+          5,
+          4
+        ],
+        "drive": [
+          5
+        ]
+      }
+    ],
+    "seed8_combined_drive_by_parity": []
+  },
+  "sparse_front_algebra": {
+    "exact_stern_polynomial_support_cases": 4097,
+    "independent_series_power_cases": 65,
+    "dyadic_support_maxima": [
+      0,
+      1,
+      2,
+      3,
+      5,
+      8,
+      13,
+      21,
+      34,
+      55,
+      89,
+      144,
+      233
+    ]
+  },
+  "physical_front_partition": {
+    "physical_periodic_tail_normalizations": 20,
+    "nonzero_tail_cases": 16,
+    "crossing_token_cases": 4,
+    "scope": "arbitrary post-onset cutoffs, degree 192; validates C37 and the one-crossing partition, not asymptotic C38"
+  },
+  "selector_dilation_cases": 1024,
+  "special_families": {
+    "single_death_drive_repair": {
+      "seed": 63,
+      "birth": [
+        0,
+        1
+      ],
+      "death": [
+        3,
+        4
+      ],
+      "single_drive_visible_times": [
+        4,
+        8,
+        16,
+        32,
+        64,
+        128
+      ],
+      "correct_drive_packet": [
+        1,
+        3
+      ]
+    },
+    "full_orbit_cap_entry": {
+      "seed": 63,
+      "time": 24,
+      "row": 1070962852,
+      "prefix": 6308
+    },
+    "actual_shared_drive_pairs_seed16383": [
+      {
+        "birth": [
+          0,
+          1
+        ],
+        "death": [
+          7,
+          8
+        ],
+        "birth_row": 16383,
+        "death_row": 1184621,
+        "gap": 14,
+        "drive_packet": [
+          1,
+          3,
+          7
+        ]
+      },
+      {
+        "birth": [
+          6,
+          1
+        ],
+        "death": [
+          7,
+          2
+        ],
+        "birth_row": 980520,
+        "death_row": 1184621,
+        "gap": 2,
+        "drive_packet": [
+          7
+        ]
+      }
+    ],
+    "extended_drive_zero_safety_counterexample": {
+      "seed": 0,
+      "periodic_block_bits": [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "single_update_rows": [
+        0,
+        0,
+        1,
+        2,
+        6,
+        11,
+        24,
+        45,
+        100,
+        191,
+        384,
+        705,
+        1634,
+        2999,
+        6288,
+        11769,
+        25614,
+        48659,
+        99132,
+        181703,
+        420968,
+        763564,
+        1620647,
+        2984632,
+        6609549,
+        12536533,
+        25262676,
+        46336983,
+        107321424
+      ],
+      "first_visible_one_time": 24
+    },
+    "extended_drive_cap_failure": {
+      "seed": 106,
+      "block": "1111",
+      "next_prefix": 1706
+    },
+    "repeated_old_drive_claims_seed5": [
+      {
+        "birth": [
+          0,
+          1
+        ],
+        "claimed_drive_time": 1
+      },
+      {
+        "birth": [
+          2,
+          3
+        ],
+        "claimed_drive_time": 1
+      },
+      {
+        "birth": [
+          4,
+          5
+        ],
+        "claimed_drive_time": 1
+      },
+      {
+        "birth": [
+          6,
+          7
+        ],
+        "claimed_drive_time": 1
+      },
+      {
+        "birth": [
+          8,
+          9
+        ],
+        "claimed_drive_time": 1
+      },
+      {
+        "birth": [
+          10,
+          11
+        ],
+        "claimed_drive_time": 1
+      },
+      {
+        "birth": [
+          12,
+          13
+        ],
+        "claimed_drive_time": 1
+      },
+      {
+        "birth": [
+          14,
+          15
+        ],
+        "claimed_drive_time": 1
+      },
+      {
+        "birth": [
+          16,
+          17
+        ],
+        "claimed_drive_time": 1
+      },
+      {
+        "birth": [
+          18,
+          19
+        ],
+        "claimed_drive_time": 1
+      },
+      {
+        "birth": [
+          20,
+          21
+        ],
+        "claimed_drive_time": 1
+      },
+      {
+        "birth": [
+          22,
+          23
+        ],
+        "claimed_drive_time": 1
+      },
+      {
+        "birth": [
+          24,
+          25
+        ],
+        "claimed_drive_time": 1
+      },
+      {
+        "birth": [
+          26,
+          27
+        ],
+        "claimed_drive_time": 1
+      },
+      {
+        "birth": [
+          28,
+          29
+        ],
+        "claimed_drive_time": 1
+      },
+      {
+        "birth": [
+          30,
+          31
+        ],
+        "claimed_drive_time": 1
+      }
+    ],
+    "seed5_grouped_actual_ray_cancels_initial_site": 3
+  },
+  "physical_histories": [
+    {
+      "seed": 0,
+      "horizon": 96,
+      "actual_events": 1710,
+      "births": 866,
+      "deaths": 844,
+      "pending_tokens": 22,
+      "total_regenerated_credit": 1117,
+      "regenerated_credit_lower_bound_from_cap": 42
+    },
+    {
+      "seed": 0,
+      "horizon": 96,
+      "actual_events": 1626,
+      "births": 827,
+      "deaths": 799,
+      "pending_tokens": 28,
+      "total_regenerated_credit": 1095
+    },
+    {
+      "seed": 0,
+      "horizon": 96,
+      "actual_events": 0,
+      "births": 0,
+      "deaths": 0,
+      "pending_tokens": 0,
+      "total_regenerated_credit": 0
+    },
+    {
+      "seed": 0,
+      "horizon": 96,
+      "actual_events": 1492,
+      "births": 760,
+      "deaths": 732,
+      "pending_tokens": 28,
+      "total_regenerated_credit": 1035
+    },
+    {
+      "seed": 1,
+      "horizon": 96,
+      "actual_events": 1702,
+      "births": 864,
+      "deaths": 838,
+      "pending_tokens": 27,
+      "total_regenerated_credit": 1146
+    },
+    {
+      "seed": 1,
+      "horizon": 96,
+      "actual_events": 1812,
+      "births": 917,
+      "deaths": 895,
+      "pending_tokens": 23,
+      "total_regenerated_credit": 1188
+    },
+    {
+      "seed": 1,
+      "horizon": 96,
+      "actual_events": 4560,
+      "births": 2304,
+      "deaths": 2256,
+      "pending_tokens": 49,
+      "total_regenerated_credit": 2304
+    },
+    {
+      "seed": 1,
+      "horizon": 96,
+      "actual_events": 1628,
+      "births": 826,
+      "deaths": 802,
+      "pending_tokens": 25,
+      "total_regenerated_credit": 1111
+    },
+    {
+      "seed": 5,
+      "horizon": 96,
+      "actual_events": 1894,
+      "births": 960,
+      "deaths": 934,
+      "pending_tokens": 28,
+      "total_regenerated_credit": 1242
+    },
+    {
+      "seed": 5,
+      "horizon": 96,
+      "actual_events": 2004,
+      "births": 1013,
+      "deaths": 991,
+      "pending_tokens": 24,
+      "total_regenerated_credit": 1284
+    },
+    {
+      "seed": 5,
+      "horizon": 96,
+      "actual_events": 4752,
+      "births": 2400,
+      "deaths": 2352,
+      "pending_tokens": 50,
+      "total_regenerated_credit": 2400
+    },
+    {
+      "seed": 5,
+      "horizon": 96,
+      "actual_events": 1820,
+      "births": 922,
+      "deaths": 898,
+      "pending_tokens": 26,
+      "total_regenerated_credit": 1207
+    },
+    {
+      "seed": 6,
+      "horizon": 96,
+      "actual_events": 1839,
+      "births": 932,
+      "deaths": 907,
+      "pending_tokens": 26,
+      "total_regenerated_credit": 1205
+    },
+    {
+      "seed": 6,
+      "horizon": 96,
+      "actual_events": 1870,
+      "births": 945,
+      "deaths": 925,
+      "pending_tokens": 21,
+      "total_regenerated_credit": 1236
+    },
+    {
+      "seed": 6,
+      "horizon": 96,
+      "actual_events": 2661,
+      "births": 1346,
+      "deaths": 1315,
+      "pending_tokens": 32,
+      "total_regenerated_credit": 1555
+    },
+    {
+      "seed": 6,
+      "horizon": 96,
+      "actual_events": 1822,
+      "births": 921,
+      "deaths": 901,
+      "pending_tokens": 21,
+      "total_regenerated_credit": 1208
+    },
+    {
+      "seed": 8,
+      "horizon": 96,
+      "actual_events": 1915,
+      "births": 970,
+      "deaths": 945,
+      "pending_tokens": 26,
+      "total_regenerated_credit": 1254,
+      "scope_duration": 8,
+      "rows": [
+        8,
+        28,
+        39,
+        120,
+        141,
+        469,
+        596,
+        2007,
+        2128
+      ],
+      "episodes_born_within_scope": [
+        {
+          "kind": "birth",
+          "birth": [
+            1,
+            3
+          ],
+          "birth_physical_time": 2,
+          "initial_gap": 3,
+          "lifetime": 1,
+          "death": [
+            2,
+            4
+          ],
+          "death_row": 39
+        },
+        {
+          "kind": "birth",
+          "birth": [
+            3,
+            1
+          ],
+          "birth_physical_time": 4,
+          "initial_gap": 2,
+          "lifetime": 1,
+          "death": [
+            4,
+            2
+          ],
+          "death_row": 141
+        },
+        {
+          "kind": "birth",
+          "birth": [
+            3,
+            4
+          ],
+          "birth_physical_time": 4,
+          "initial_gap": 4,
+          "lifetime": 2,
+          "death": [
+            5,
+            6
+          ],
+          "death_row": 469
+        },
+        {
+          "kind": "birth",
+          "birth": [
+            4,
+            1
+          ],
+          "birth_physical_time": 5,
+          "initial_gap": 2,
+          "lifetime": 1,
+          "death": [
+            5,
+            2
+          ],
+          "death_row": 469
+        },
+        {
+          "kind": "birth",
+          "birth": [
+            4,
+            3
+          ],
+          "birth_physical_time": 5,
+          "initial_gap": 2,
+          "lifetime": 1,
+          "death": [
+            5,
+            4
+          ],
+          "death_row": 469
+        },
+        {
+          "kind": "birth",
+          "birth": [
+            5,
+            3
+          ],
+          "birth_physical_time": 6,
+          "initial_gap": 2,
+          "lifetime": 1,
+          "death": [
+            6,
+            4
+          ],
+          "death_row": 596
+        },
+        {
+          "kind": "birth",
+          "birth": [
+            5,
+            5
+          ],
+          "birth_physical_time": 6,
+          "initial_gap": 2,
+          "lifetime": 1,
+          "death": [
+            6,
+            6
+          ],
+          "death_row": 596
+        },
+        {
+          "kind": "birth",
+          "birth": [
+            5,
+            7
+          ],
+          "birth_physical_time": 6,
+          "initial_gap": 3,
+          "lifetime": 1,
+          "death": [
+            6,
+            8
+          ],
+          "death_row": 596
+        },
+        {
+          "kind": "birth",
+          "birth": [
+            6,
+            3
+          ],
+          "birth_physical_time": 7,
+          "initial_gap": 2,
+          "lifetime": 1,
+          "death": [
+            7,
+            4
+          ],
+          "death_row": 2007
+        },
+        {
+          "kind": "birth",
+          "birth": [
+            6,
+            5
+          ],
+          "birth_physical_time": 7,
+          "initial_gap": 2,
+          "lifetime": 1,
+          "death": [
+            7,
+            6
+          ],
+          "death_row": 2007
+        },
+        {
+          "kind": "birth",
+          "birth": [
+            7,
+            5
+          ],
+          "birth_physical_time": 8,
+          "initial_gap": 2,
+          "lifetime": 1,
+          "death": [
+            8,
+            6
+          ],
+          "death_row": 2128
+        },
+        {
+          "kind": "birth",
+          "birth": [
+            7,
+            7
+          ],
+          "birth_physical_time": 8,
+          "initial_gap": 5,
+          "lifetime": 2,
+          "death": [
+            9,
+            9
+          ],
+          "death_row": 7384
+        }
+      ],
+      "initial_token_deaths_within_scope": []
+    },
+    {
+      "seed": 8,
+      "horizon": 96,
+      "actual_events": 1774,
+      "births": 898,
+      "deaths": 876,
+      "pending_tokens": 23,
+      "total_regenerated_credit": 1212
+    },
+    {
+      "seed": 8,
+      "horizon": 96,
+      "actual_events": 3028,
+      "births": 1531,
+      "deaths": 1497,
+      "pending_tokens": 35,
+      "total_regenerated_credit": 1725
+    },
+    {
+      "seed": 8,
+      "horizon": 96,
+      "actual_events": 1844,
+      "births": 934,
+      "deaths": 910,
+      "pending_tokens": 25,
+      "total_regenerated_credit": 1228
+    },
+    {
+      "seed": 12,
+      "horizon": 96,
+      "actual_events": 1921,
+      "births": 974,
+      "deaths": 947,
+      "pending_tokens": 28,
+      "total_regenerated_credit": 1259
+    },
+    {
+      "seed": 12,
+      "horizon": 96,
+      "actual_events": 1743,
+      "births": 884,
+      "deaths": 859,
+      "pending_tokens": 26,
+      "total_regenerated_credit": 1191
+    },
+    {
+      "seed": 12,
+      "horizon": 96,
+      "actual_events": 2883,
+      "births": 1458,
+      "deaths": 1425,
+      "pending_tokens": 34,
+      "total_regenerated_credit": 1657
+    },
+    {
+      "seed": 12,
+      "horizon": 96,
+      "actual_events": 1834,
+      "births": 928,
+      "deaths": 906,
+      "pending_tokens": 23,
+      "total_regenerated_credit": 1230
+    },
+    {
+      "seed": 21,
+      "horizon": 96,
+      "actual_events": 2086,
+      "births": 1056,
+      "deaths": 1030,
+      "pending_tokens": 29,
+      "total_regenerated_credit": 1338
+    },
+    {
+      "seed": 21,
+      "horizon": 96,
+      "actual_events": 2196,
+      "births": 1109,
+      "deaths": 1087,
+      "pending_tokens": 25,
+      "total_regenerated_credit": 1380
+    },
+    {
+      "seed": 21,
+      "horizon": 96,
+      "actual_events": 4944,
+      "births": 2496,
+      "deaths": 2448,
+      "pending_tokens": 51,
+      "total_regenerated_credit": 2496
+    },
+    {
+      "seed": 21,
+      "horizon": 96,
+      "actual_events": 2012,
+      "births": 1018,
+      "deaths": 994,
+      "pending_tokens": 27,
+      "total_regenerated_credit": 1303
+    },
+    {
+      "seed": 56,
+      "horizon": 96,
+      "actual_events": 1902,
+      "births": 961,
+      "deaths": 941,
+      "pending_tokens": 21,
+      "total_regenerated_credit": 1267,
+      "scope_duration": 12,
+      "rows": [
+        56,
+        76,
+        247,
+        272,
+        953,
+        1167,
+        4048,
+        4185,
+        14542,
+        19827,
+        62748,
+        71079,
+        242872
+      ],
+      "episodes_born_within_scope": [
+        {
+          "kind": "birth",
+          "birth": [
+            0,
+            4
+          ],
+          "birth_physical_time": 1,
+          "initial_gap": 3,
+          "lifetime": 1,
+          "death": [
+            1,
+            5
+          ],
+          "death_row": 76
+        },
+        {
+          "kind": "birth",
+          "birth": [
+            1,
+            3
+          ],
+          "birth_physical_time": 2,
+          "initial_gap": 2,
+          "lifetime": 1,
+          "death": [
+            2,
+            4
+          ],
+          "death_row": 247
+        },
+        {
+          "kind": "birth",
+          "birth": [
+            2,
+            5
+          ],
+          "birth_physical_time": 3,
+          "initial_gap": 4,
+          "lifetime": 2,
+          "death": [
+            4,
+            7
+          ],
+          "death_row": 953
+        },
+        {
+          "kind": "birth",
+          "birth": [
+            3,
+            1
+          ],
+          "birth_physical_time": 4,
+          "initial_gap": 3,
+          "lifetime": 1,
+          "death": [
+            4,
+            2
+          ],
+          "death_row": 953
+        },
+        {
+          "kind": "birth",
+          "birth": [
+            4,
+            8
+          ],
+          "birth_physical_time": 5,
+          "initial_gap": 3,
+          "lifetime": 1,
+          "death": [
+            5,
+            9
+          ],
+          "death_row": 1167
+        },
+        {
+          "kind": "birth",
+          "birth": [
+            4,
+            4
+          ],
+          "birth_physical_time": 5,
+          "initial_gap": 4,
+          "lifetime": 2,
+          "death": [
+            6,
+            6
+          ],
+          "death_row": 4048
+        },
+        {
+          "kind": "birth",
+          "birth": [
+            6,
+            1
+          ],
+          "birth_physical_time": 7,
+          "initial_gap": 3,
+          "lifetime": 1,
+          "death": [
+            7,
+            2
+          ],
+          "death_row": 4185
+        },
+        {
+          "kind": "birth",
+          "birth": [
+            6,
+            5
+          ],
+          "birth_physical_time": 7,
+          "initial_gap": 2,
+          "lifetime": 1,
+          "death": [
+            7,
+            6
+          ],
+          "death_row": 4185
+        },
+        {
+          "kind": "birth",
+          "birth": [
+            7,
+            4
+          ],
+          "birth_physical_time": 8,
+          "initial_gap": 3,
+          "lifetime": 1,
+          "death": [
+            8,
+            5
+          ],
+          "death_row": 14542
+        },
+        {
+          "kind": "birth",
+          "birth": [
+            6,
+            7
+          ],
+          "birth_physical_time": 7,
+          "initial_gap": 6,
+          "lifetime": 3,
+          "death": [
+            9,
+            10
+          ],
+          "death_row": 19827
+        },
+        {
+          "kind": "birth",
+          "birth": [
+            8,
+            2
+          ],
+          "birth_physical_time": 9,
+          "initial_gap": 3,
+          "lifetime": 1,
+          "death": [
+            9,
+            3
+          ],
+          "death_row": 19827
+        },
+        {
+          "kind": "birth",
+          "birth": [
+            8,
+            7
+          ],
+          "birth_physical_time": 9,
+          "initial_gap": 2,
+          "lifetime": 1,
+          "death": [
+            9,
+            8
+          ],
+          "death_row": 19827
+        },
+        {
+          "kind": "birth",
+          "birth": [
+            8,
+            12
+          ],
+          "birth_physical_time": 9,
+          "initial_gap": 3,
+          "lifetime": 1,
+          "death": [
+            9,
+            13
+          ],
+          "death_row": 19827
+        },
+        {
+          "kind": "birth",
+          "birth": [
+            9,
+            9
+          ],
+          "birth_physical_time": 10,
+          "initial_gap": 2,
+          "lifetime": 1,
+          "death": [
+            10,
+            10
+          ],
+          "death_row": 62748
+        },
+        {
+          "kind": "birth",
+          "birth": [
+            9,
+            11
+          ],
+          "birth_physical_time": 10,
+          "initial_gap": 2,
+          "lifetime": 1,
+          "death": [
+            10,
+            12
+          ],
+          "death_row": 62748
+        },
+        {
+          "kind": "birth",
+          "birth": [
+            9,
+            5
+          ],
+          "birth_physical_time": 10,
+          "initial_gap": 4,
+          "lifetime": 2,
+          "death": [
+            11,
+            7
+          ],
+          "death_row": 71079
+        },
+        {
+          "kind": "birth",
+          "birth": [
+            10,
+            3
+          ],
+          "birth_physical_time": 11,
+          "initial_gap": 3,
+          "lifetime": 1,
+          "death": [
+            11,
+            4
+          ],
+          "death_row": 71079
+        },
+        {
+          "kind": "birth",
+          "birth": [
+            10,
+            9
+          ],
+          "birth_physical_time": 11,
+          "initial_gap": 2,
+          "lifetime": 1,
+          "death": [
+            11,
+            10
+          ],
+          "death_row": 71079
+        },
+        {
+          "kind": "birth",
+          "birth": [
+            10,
+            11
+          ],
+          "birth_physical_time": 11,
+          "initial_gap": 2,
+          "lifetime": 1,
+          "death": [
+            11,
+            12
+          ],
+          "death_row": 71079
+        },
+        {
+          "kind": "birth",
+          "birth": [
+            10,
+            13
+          ],
+          "birth_physical_time": 11,
+          "initial_gap": 4,
+          "lifetime": 2,
+          "death": [
+            12,
+            15
+          ],
+          "death_row": 242872
+        },
+        {
+          "kind": "birth",
+          "birth": [
+            11,
+            6
+          ],
+          "birth_physical_time": 12,
+          "initial_gap": 2,
+          "lifetime": 1,
+          "death": [
+            12,
+            7
+          ],
+          "death_row": 242872
+        },
+        {
+          "kind": "birth",
+          "birth": [
+            11,
+            8
+          ],
+          "birth_physical_time": 12,
+          "initial_gap": 3,
+          "lifetime": 1,
+          "death": [
+            12,
+            9
+          ],
+          "death_row": 242872
+        },
+        {
+          "kind": "birth",
+          "birth": [
+            11,
+            11
+          ],
+          "birth_physical_time": 12,
+          "initial_gap": 2,
+          "lifetime": 1,
+          "death": [
+            12,
+            12
+          ],
+          "death_row": 242872
+        }
+      ],
+      "initial_token_deaths_within_scope": []
+    },
+    {
+      "seed": 56,
+      "horizon": 96,
+      "actual_events": 1927,
+      "births": 975,
+      "deaths": 952,
+      "pending_tokens": 24,
+      "total_regenerated_credit": 1296
+    },
+    {
+      "seed": 56,
+      "horizon": 96,
+      "actual_events": 2902,
+      "births": 1468,
+      "deaths": 1434,
+      "pending_tokens": 35,
+      "total_regenerated_credit": 1686
+    },
+    {
+      "seed": 56,
+      "horizon": 96,
+      "actual_events": 1780,
+      "births": 900,
+      "deaths": 880,
+      "pending_tokens": 21,
+      "total_regenerated_credit": 1215
+    },
+    {
+      "seed": 63,
+      "horizon": 96,
+      "actual_events": 1944,
+      "births": 983,
+      "deaths": 961,
+      "pending_tokens": 23,
+      "total_regenerated_credit": 1289
+    },
+    {
+      "seed": 63,
+      "horizon": 96,
+      "actual_events": 1820,
+      "births": 921,
+      "deaths": 899,
+      "pending_tokens": 23,
+      "total_regenerated_credit": 1242
+    },
+    {
+      "seed": 63,
+      "horizon": 96,
+      "actual_events": 3106,
+      "births": 1570,
+      "deaths": 1536,
+      "pending_tokens": 35,
+      "total_regenerated_credit": 1767
+    },
+    {
+      "seed": 63,
+      "horizon": 96,
+      "actual_events": 1874,
+      "births": 951,
+      "deaths": 923,
+      "pending_tokens": 29,
+      "total_regenerated_credit": 1269
+    },
+    {
+      "seed": 255,
+      "horizon": 96,
+      "actual_events": 2036,
+      "births": 1030,
+      "deaths": 1006,
+      "pending_tokens": 25,
+      "total_regenerated_credit": 1348
+    },
+    {
+      "seed": 255,
+      "horizon": 96,
+      "actual_events": 2085,
+      "births": 1054,
+      "deaths": 1031,
+      "pending_tokens": 24,
+      "total_regenerated_credit": 1379
+    },
+    {
+      "seed": 255,
+      "horizon": 96,
+      "actual_events": 3037,
+      "births": 1536,
+      "deaths": 1501,
+      "pending_tokens": 36,
+      "total_regenerated_credit": 1754
+    },
+    {
+      "seed": 255,
+      "horizon": 96,
+      "actual_events": 1854,
+      "births": 938,
+      "deaths": 916,
+      "pending_tokens": 23,
+      "total_regenerated_credit": 1268
+    },
+    {
+      "seed": 1023,
+      "horizon": 96,
+      "actual_events": 1889,
+      "births": 956,
+      "deaths": 933,
+      "pending_tokens": 24,
+      "total_regenerated_credit": 1302
+    },
+    {
+      "seed": 1023,
+      "horizon": 96,
+      "actual_events": 2015,
+      "births": 1020,
+      "deaths": 995,
+      "pending_tokens": 26,
+      "total_regenerated_credit": 1361
+    },
+    {
+      "seed": 1023,
+      "horizon": 96,
+      "actual_events": 3347,
+      "births": 1690,
+      "deaths": 1657,
+      "pending_tokens": 34,
+      "total_regenerated_credit": 1898
+    },
+    {
+      "seed": 1023,
+      "horizon": 96,
+      "actual_events": 1929,
+      "births": 977,
+      "deaths": 952,
+      "pending_tokens": 26,
+      "total_regenerated_credit": 1323
+    },
+    {
+      "seed": 16383,
+      "horizon": 96,
+      "actual_events": 2068,
+      "births": 1048,
+      "deaths": 1020,
+      "pending_tokens": 29,
+      "total_regenerated_credit": 1416
+    },
+    {
+      "seed": 16383,
+      "horizon": 96,
+      "actual_events": 2229,
+      "births": 1127,
+      "deaths": 1102,
+      "pending_tokens": 26,
+      "total_regenerated_credit": 1486
+    },
+    {
+      "seed": 16383,
+      "horizon": 96,
+      "actual_events": 3570,
+      "births": 1803,
+      "deaths": 1767,
+      "pending_tokens": 37,
+      "total_regenerated_credit": 2031
+    },
+    {
+      "seed": 16383,
+      "horizon": 96,
+      "actual_events": 2088,
+      "births": 1058,
+      "deaths": 1030,
+      "pending_tokens": 29,
+      "total_regenerated_credit": 1419
+    }
+  ]
+}

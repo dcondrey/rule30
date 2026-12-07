@@ -1,0 +1,114 @@
+{
+  "verified": true,
+  "method": "Independent original truth table, unique inverse cells and full finite-row replay",
+  "pulse_constraint": {
+    "complete_nine_cell_A0_cones": 384,
+    "birth_cones": 48,
+    "forbidden_head_word": "010"
+  },
+  "origin_defect_controls": [
+    {
+      "singleton_origin": true,
+      "first_defect": 0,
+      "later_vector_disagreements": [
+        3,
+        4,
+        6,
+        7,
+        8,
+        12,
+        15
+      ],
+      "right_rows_replayed": 17
+    },
+    {
+      "singleton_origin": true,
+      "first_defect": 6,
+      "later_vector_disagreements": [
+        7,
+        8,
+        9,
+        13,
+        14,
+        15
+      ],
+      "right_rows_replayed": 17
+    },
+    {
+      "singleton_origin": true,
+      "first_defect": 4,
+      "later_vector_disagreements": [
+        5,
+        6,
+        7,
+        11,
+        13
+      ],
+      "right_rows_replayed": 17
+    }
+  ],
+  "legal_zero_rectangle": {
+    "singleton_origin": false,
+    "first_defect": 101,
+    "later_vector_disagreements": [
+      102
+    ],
+    "right_rows_replayed": 105
+  },
+  "legal_event_counterexamples": [
+    {
+      "seed": 48118,
+      "birth_gap": null,
+      "head_prefix": "011101111111"
+    },
+    {
+      "seed": 1019926,
+      "birth_gap": 4,
+      "head_prefix": "011101111111"
+    },
+    {
+      "seed": 516771702,
+      "birth_gap": 6,
+      "head_prefix": "011111011111"
+    },
+    {
+      "seed": 7621288510,
+      "birth_gap": 7,
+      "head_prefix": "011000001100"
+    }
+  ],
+  "zero_rectangle_validation": {
+    "finite_rectangle_cones": 2352,
+    "width_one_extension_rejected": true
+  },
+  "negative_controls_rejected": 10,
+  "negative_controls": [
+    "altered legal pulse output",
+    "illegal evolving right tail",
+    "altered complete singleton history",
+    "delayed first origin defect",
+    "complete error vectors falsely identified",
+    "unverified rectangle substituted",
+    "finite sustain witness promoted to singleton",
+    "transient three-one run promoted to latch",
+    "four-block birth spacing replaced by seven",
+    "finite legal control promoted to infinite compatibility"
+  ],
+  "exploratory_unsat_used_as_proof": false,
+  "all_onset_exclusion_proved": false,
+  "representatives_closed": [],
+  "scope": "Exact legal pulse restriction and finite counterexamples; no universal rank/coverage",
+  "source_sha256": {
+    "experiments/rule30/proof-sprint-20261009/workarounds/origin_coverage/origin_defects.py": "9c16e2d3edbe29555ea950d961b33b023319ebd39eb12b0ca9cc29ebc687a0ac",
+    "experiments/rule30/proof-sprint-20261009/workarounds/origin_coverage/verify_origin_defects.py": "3db125a3bf024a368b81cf746559586cb7561ab66f4d4926bcb1cceb98f7ba45",
+    "experiments/rule30/proof-sprint-20261009/workarounds/origin_coverage/verify_coverage.py": "6fb4889892f3867c25a92ea2fb64da60b2b8d3c1ba9a11378571f1c926fec599",
+    "experiments/rule30/proof-sprint-20261009/workarounds/origin_coverage/finite_bridge.py": "422ac5b0ac3f56993c4cb73c4d13f3ae662a6667055fb54a727b3882d9397b34",
+    "experiments/rule30/proof-sprint-20261009/workarounds/origin_coverage/PREREGISTRATION.md": "d55e80c7a5ea291df9961a79874ffc9931d96c4a94d643f441b8861a85a2f659",
+    "experiments/rule30/proof-sprint-20261009/workarounds/origin_coverage/RESULTS.md": "b7a18119f9ab229c879fe9d73f1e4848c7946d22dc5f25f2124a008f0880492b",
+    "experiments/rule30/finite-row-sustain/generated/sustain_state.json": "f7e188ed1674a27884c1963ae7514d06c5b260b00736503eb08a182a7412a247",
+    "experiments/rule30/finite-row-sustain/sustain_sat.py": "b85f5aefff1b64bb4e5f10a38000c414626d061dc756d0c77c9d59eb4c4d6e22"
+  },
+  "artifact_sha256": {
+    "origin_defects.json": "42a30005b79afffa19b5ec36580547112b69e0be1ffebcd0caf09e6a409d9f54"
+  }
+}

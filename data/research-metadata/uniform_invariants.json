@@ -1,0 +1,1574 @@
+{
+  "schema": "rule30.uniform-invariants.v1",
+  "review_date": "2026-09-28",
+  "title": "Uniform to infinity",
+  "question": "Which patterns, measures, averages and signals about Rule 30 hold for ALL n, and which only over the range someone measured?",
+  "why": "Uniform quantifiers, finite ranges and exact identities are separated here. Evidence kind and the scope of each record remain visible; counts of recorded results do not measure distance to a prize proof.",
+  "gate": "A record enters band A only with a positive unbounded universal quantifier in its statement AND no integer cap on that variable in either statement or scope. Bands are NOT a partition: an exact identity keyed off Thue-Morse is legitimately in B and C at once. Membership is a claim about the quantifier in a record's statement, not about how much the result matters: A3 is a band of guardrails nothing builds on, and a band-E measurement can be the more useful result.",
+  "curated_by": "The earlier catalog curation extended on 2026-09-24 with the 54 wave, geometry and finite-origin records; membership follows each stated quantifier and scope.",
+  "bands": [
+    {
+      "id": "A",
+      "title": "Proved uniform to infinity",
+      "blurb": "Holds for all n, all T, all rows, or all seeds, with a proof or a uniform computational proof. An exhaustive check over a finite range is NOT here no matter how large the range. These are the facts a prize argument may build on.",
+      "groups": [
+        {
+          "id": "A1",
+          "title": "Rule 30 dynamical facts",
+          "blurb": "Build on these.",
+          "entries": [
+            {
+              "id": "d4eb3c50a1952a8a",
+              "quantifier": "every nonempty finite initial row, all times t, not only dyadic times",
+              "note": "Support size diverges. Qualitative only: no formula for the row weight, and none exists in this catalog for Rule 30 or Rule 90."
+            },
+            {
+              "id": "62cbdaac53d214f5",
+              "quantifier": "every t >= 1",
+              "note": "The nonlinear source never switches off on the lone seed."
+            },
+            {
+              "id": "bd8b31a1839fdca8",
+              "quantifier": "every t >= 0",
+              "note": "Right-cone diagonals are pinned; data dependence starts only at the 4th diagonal."
+            },
+            {
+              "id": "r30-anf-c1-parity-theorem",
+              "quantifier": "every t >= 1",
+              "note": "Wedge-restricted centre weight M(t) is odd. Parity only; no closed form for M(t)."
+            },
+            {
+              "id": "41a4b895ecf4f8da",
+              "quantifier": "every positive even k",
+              "note": "Period 1 excluded: the lone-seed centre cannot be eventually constant."
+            },
+            {
+              "id": "r30-prs-left-finite-adjacent-period-obstruction",
+              "quantifier": "uniform in seed width and period",
+              "note": "Two adjacent eventually-periodic columns propagate the period leftward forever, against the one-site-per-step left edge."
+            },
+            {
+              "id": "c6667219e870b37c"
+            },
+            {
+              "id": "r30-rsm-eventually-periodic-traces-safe"
+            },
+            {
+              "id": "145a24a8a002b285"
+            },
+            {
+              "id": "7cfea8f821997169",
+              "quantifier": "every n >= 1",
+              "note": "Scope is explicit: holds for arbitrary n with no finite-depth extrapolation."
+            },
+            {
+              "id": "13035420a93d59f9",
+              "quantifier": "limit over r, uniform over tapes at that depth",
+              "note": "Quote the limit only; the companion finite-r bound uses a deliberately crude cutoff."
+            },
+            {
+              "id": "808f17c24b24253e",
+              "quantifier": "every tape of length n and every original length r >= 1+(k+1)L_n"
+            },
+            {
+              "id": "0f9555081d8b2241",
+              "quantifier": "every n and every pair state; limit independent of the cutoff"
+            },
+            {
+              "id": "fd1afc7c97082d28"
+            },
+            {
+              "id": "c8ac2a59411b15be"
+            },
+            {
+              "id": "e963ca25c1053ec4",
+              "quantifier": "every t >= 1, every left-permutive rule",
+              "note": "Exactly 2 preimages. Uniform but non-separating: see band D."
+            },
+            {
+              "id": "b8566cdc63fec980",
+              "quantifier": "every T >= 1"
+            },
+            {
+              "id": "6308ffe0e949bbe4",
+              "quantifier": "every q >= 1",
+              "note": "Image count from the exact 11-state DFA; with 498f90ae8a2f2305 it satisfies a linear recurrence."
+            },
+            {
+              "id": "r30-source-band-adjacent-aperiodicity",
+              "note": "At least one of three traces is aperiodic; this does not identify the center source or the ordinary center."
+            },
+            {
+              "id": "r30-quiet-source-sharp-count-bound",
+              "note": "The local inequality is Lean-checked; sharpness transfers by truncating finite cones. No source-density estimate on the singleton is proved."
+            },
+            {
+              "id": "r30-rational-moving-adjacent-obstruction",
+              "note": "Written uniform proof for every rational speed strictly between -1 and +1, every initial offset and every eventual-period onset; not a Lean certificate. The speed -1 boundary pair is eventually 11 and the finite-row right-edge speed +1 pair is 10, so both endpoints are excluded. The same argument applies to Rule 90, whose singleton center is zero for every t>=1; thus this pair theorem does not prove any individual trace nonperiodic, the R1 zero-set condition, P1, or BWH+ / PSI. Fixed-depth right-edge rays have speed +1 and are outside the theorem."
+            },
+            {
+              "id": "r30-qw-singleton-biased-completed-time-tail",
+              "note": "Actual singleton and infinitely many explicitly specified ordinary times. The observed width is 12m+3, logarithmic in T_m. This refutes zero quarter-wave mean for every completed-time right-front orbit limit. It does not refute the full growing-row spatial-empirical criterion, control the full half-row potential P_t, or imply P1, P2 or P3."
+            },
+            {
+              "id": "r30-tp3-normalized-internal-run-refill",
+              "note": "Uniform in every positive odd parameter of this explicit residual-word family: arbitrary-size scalar refill coexists with sharp lifetime six. Complete finite loop-state cycles and an all-exponent section identity prove the lifetime classification; it is not a parameter census. Does not bound lifetimes of all residual words, rule out coupled or ancestry-dependent ranks, exclude 011 or 001, or establish P1."
+            },
+            {
+              "id": "r30-tp3-residual-all-branch-histories",
+              "note": "For every finite prescribed history there exists a finite initial word, which may depend on that entire history. The raw branch and exact-failure constructions stay residual through their final states, and normalized successors of residual-prefix inputs do as well. Normalizing the initial vacuous H=0 word 200 gives 2, a separate initial-word qualification. This proves unbounded finite lifetimes, not a fixed immortal finite word or an infinite-trace realization. Wordwise mortality, singleton ancestry, both period-three exclusions and P1 remain open."
+            },
+            {
+              "id": "r30-tp3-unconditional-residual-absorption",
+              "note": "An all-word, all-branch absorption and normalization theorem, stronger than the older eventual residual-language reduction from factor-count stabilization. Acceptance itself remains a separate zero-digit guard. This closes the reduction to the residual domain, not wordwise mortality or either period-three necklace. No singleton or P3 conclusion follows."
+            },
+            {
+              "id": "r30-tp3-finite-core-dual-reversal-conjugacy",
+              "note": "An all-word exact conjugacy of the 011 auxiliary models, including guard, normalization and phase conventions. Mortality for the other two starting phases reduces to phase zero after at most two successful core steps. Arbitrary finite quotient cores are still a relaxation of knee-reachable cores from a compatible finite-left Rule 30 diagram. Thus mortality remains sufficient for 011 exclusion; an immortal arbitrary core would require a separate knee-reachability argument. The 001 necklace, unknown onset and full P1 remain open."
+            },
+            {
+              "id": "r30-controlled-signature-finite-image-entry",
+              "note": "Uniform over every finite initial integer, every boundary history and every time at least its initial bit length. For the periodic mortality equivalence, wait p*ceil(bit_length(x_0)/p) steps to preserve phase. The signature image is still a proper, noninjectively represented initial domain; integer 2 remains outside it at time zero. This theorem proves finite entry, not mortality, a uniform survival bound, actual knee reachability, compatible right-side realization, or P1. It yields no P3 work bound."
+            },
+            {
+              "id": "r30-constant-wall-uniform-checkerboard-invasion",
+              "quantifier": "every initial infinite right row, every k>=0, every t>=9k",
+              "note": "Written all-time and all-width theorem for arbitrary infinite right rows, not a finite-support measurement or a Lean proof. A noncapturing constant-one pair cycle would force five zero samples under an alternating drive on the next subsystem, contradicting the retained actual-right theorem. A switch to boundary zero immediately changes the captured pair 01 to 11, so this theorem cannot be concatenated across arbitrary wall phases. Rule 90 has the fixed right row (101)^infinity under wall one and fails capture. General nonconstant periodic-wall settling and P1 remain open."
+            },
+            {
+              "id": "r30-markov-gibbs-all-order-rigidity",
+              "note": "All finite spatial memory orders and all positive iterate times on the binary full shift. The argument joins the retained real interaction-width growth law to finite-range Gibbs/Markov correspondence and Kari–Taati Gibbs pullback. It closes the old memory-three and arbitrary-finite-memory classification obstacle. It does not classify arbitrary infinite-memory invariant measures or identify singleton empirical limits, and supplies no P1 or P2 conclusion."
+            },
+            {
+              "id": "r30-markov-gibbs-sharp-preimage",
+              "note": "Written all-cylinder proof for all p in the stated interval, with exact rational controls on 2040 cylinders through length eight including the fair parameter. This establishes the direction and sharpness of Markov order loss, not a singleton distribution or a temporal Markov model for the center trace."
+            },
+            {
+              "id": "r30-exponential-gibbs-rigidity",
+              "note": "Complete written infinite-memory theorem with sufficient nonoptimal rates. Applies to invariance under F, with the stated potential-tail criteria; no theorem for arbitrary exponential rate, every continuous kernel, or all invariant measures is asserted. Kari–Taati Corollary10 supplies Hamiltonian conservation; the quantitative peeling and tail estimates are the new interface. If every actual singleton temporal empirical limit is Gibbs for some potential in this class, every limit would be fair, yielding P2 and, by the retained fresh-left triangular ensemble theorem, frequency 2^-k for every temporal center word of length k and hence P1. This actual-limit regularity premise remains unproved and is stronger than P2; the classification alone proves neither prize."
+            },
+            {
+              "id": "r30-characteristic-entropy-rigidity",
+              "note": "The measure classification is the verified Rule30 specialization of the Parry/Pivato conditional-probability method, not a newly claimed general rigidity principle. Characteristic G-ergodicity is an additional assumption: ordinary F-ergodicity, spatial-shift ergodicity or joint ergodicity are not substituted for it. The continuous kernel is conditioned on the right future, not the past. No singleton empirical-limit identification, genericity, positive entropy or required directional ergodicity is proved. The open odd-parity-point density statement is not inferred from fixed-strip period growth or the no-cylinder theorem."
+            },
+            {
+              "id": "r30-nonstationary-reverse-kernel-rigidity",
+              "note": "Written all-site and infinite-memory theorem. Common kernel variation is uniform over every spatial site and every right-tail context. In the nonstationary case, full support of mu alone has not replaced the required full-support left-spatial accumulation measure; uniform nonnullness is one sufficient way to obtain that accumulation condition. The sufficient nonoptimal rate concerns reverse conditional kernels, not Gibbs potentials; no quantitative inclusion between the regularity classes is claimed. If every actual singleton initial-prefix temporal empirical accumulation measure satisfies this theorem, every such limit is fair and the retained triangular ensemble theorem yields P2 and temporal word frequencies 2^-k, hence P1. That actual-limit premise remains unproved. Rates, constants and qualifying spatial subsequences may differ between temporal accumulation measures. This exact finite-empirical control does not strengthen the rigidity theorem's actual-limit premise. Even arbitrary spatial translates of the finite empirical laws retain vanishing full-future conditional entropy at every selected site. A fixed-window measure limit must precede increasing conditioning width; no conclusion about P2 or limiting entropy follows from the finite-law profile alone. Graded automaton-group bridge: Reversing the memory word and appending its sign bit identifies the finite signed-cocycle graph exactly with the level-(m+1) Schreier graph of automaton 2369. For a site-dependent kernel family, only degree-zero paths between opposite-sign copies of the same word are needed; an ungraded diameter bound alone does not supply those paths. If signed-generator balls in the orbit of 0^infinity satisfy |B(0^infinity,r)|>=exp(c r^alpha) for some c,alpha>0 and every sufficiently large r, a degree-preserving Malyshev-Pak argument gives degree-zero diameter O(m^(1+1/alpha)). The kernel criterion can then be weakened to liminf m^(1+1/alpha)v_m=0. This orbital-growth lower bound is UNPROVED, and abstract group growth cannot replace it. The actual singleton limiting-kernel and support hypotheses remain open."
+            },
+            {
+              "id": "r30-reset-return-composition-word-language",
+              "note": "Written all-width, all-input and arbitrary-onset theorem, composed with an existing complete all-tail return certificate. The reset changes the prescribed wall word: it does not prove entry into a shield under an arbitrary fixed periodic drive. Every return keeps its input-cylinder premise and the actual exterior tail; no independent tail refresh is assumed. Only the gated mask, not the unmasked neighbor during a reset, is asserted independent of the input. Universal reset coverage itself fails for the alternating wall: seven finite phase rows derived from the retained shield have both possible first bits after every number of (01) blocks. This is not a counterexample to eventual periodic response, nor to entry into one of several phase-dependent cylinders. Arbitrary periodic words and P1 remain open."
+            },
+            {
+              "id": "r30-invariant-sft-finite-seed-rigidity",
+              "quantifier": "every p>=1 and every binary SFT containing a nonzero finite-support row",
+              "note": "Written uniform Rule30 theorem for every positive iterate p and every binary shift of finite type, including reducible supports, when a nonzero finite-support row is present. It excludes every proper spatial finite-memory forward barrier containing the actual singleton seed. The spatial subshift generated by all singleton time rows is therefore full or not of finite type; this does not prove that the singleton realizes every finite word. A proper infinite-type orbit closure remains possible, and an SFT defined by an absent word need not be forward invariant. Proper irreducible positive-entropy invariant SFTs, if any, must bound both zero and one runs, with bounds depending on the support; that bounded-run class remains open. The Markov corollary still requires actual limiting-law spatial stationarity, irreducibility, finite memory, nontriviality and zero-row support membership. None is supplied for singleton empirical limits. No actual entropy lower bound, P1/P2 conclusion or P3 work bound follows."
+            },
+            {
+              "id": "r30-invariant-sofic-zero-loop-rigidity",
+              "quantifier": "Every iterate with one zero self-loop; additionally every odd iterate with an odd-length zero cycle of odd multiplicity in the incoming-language quotient. Every iterate when one T-orbit covers a zero cycle.",
+              "note": "Written uniform support theorem: every F^p-forward-invariant strongly connected left-resolving binary presentation with at least one zero self-loop is zero singleton or full shift, for every p>=1; other zero cycles are unrestricted. Nonzero supports have h_top>=1/ell bits at every zero cycle of length ell. For odd p, an odd zero-cycle length of odd multiplicity in the incoming-language quotient also suffices. These parity assumptions concern that quotient. The new finite-run criterion and four group certificates improve the supporting return-growth mechanism without proving the general even-power or arbitrary-sofic claim. Reducible supports, generic hidden Markov fairness, same-vertex growth in every constrained support, and actual singleton support or entropy premises remain open. The marked actual observer is transient, so periodic-center ancestry does not supply an irreducible support. No P1/P2 solution or P3 cost bound follows. For any p>=1 in the invariant irreducible sofic setup, if one T-orbit contains every vertex of an R_0 zero cycle, nonzero support is full binary shift: the fair reverse-zero probability from Section6 propagates around that cycle and lambda^(-ell)=2^(-ell). This does not guarantee that T connects the required phases or establish an actual-singleton support premise."
+            },
+            {
+              "id": "r30-fixed-time-zero-wall-fiber-saturation",
+              "note": "Written all-T theorem with T fixed before width tends to infinity. No rate uniform in T is asserted. For every fixed T>=1 and epsilon>0, E_(m,T)<=(1-epsilon)2^(m+T) fails for all sufficiently large m. This excludes a uniform fractional saving over a fixed initial time block, not the diagonal T=m estimate, a growing-time estimate, or estimates for nonuniform evolved distributions. Rule90 preserves fair product measure but is finite-row injective and has normalized energy 2^-T, so Haar preservation alone does not prove saturation. No mortality, actual-singleton entropy premise, P1/P2 conclusion or operational P3 work bound follows.",
+              "quantifier": "Every fixed elapsed time; width tends to infinity. No rate uniform in time."
+            },
+            {
+              "id": "r30-sofic-common-vertex-return-groups",
+              "quantifier": "Every positive iterate, every common-vertex law and zero-cycle length; finite zero-law transport has 2-power order; full-rate orbit criterion and finite-index sufficient criteria. Every subgroup containing A^s: D consecutive orbit doublings give all-depth saturation; otherwise entropy <=1-1/D. Every iterate when one T-orbit covers a zero cycle.",
+              "note": "Common-vertex transport and zero-orbit entropy criteria hold for every iterate, block depth and zero-cycle length, with no group-word cost bound. Finite-index, normal-subgroup and verbal-power criteria require the stated complete subgroups; selected generator powers do not define the verbal subgroup. Zero-boundary transport alone is a total permutation of quotient zero laws; other boundary transports remain partial. One zero self-loop and the recorded odd-iterate quotient-parity classes give support rigidity. Arbitrary-island all-residue return transitivity does not establish a compatible group inside every support. Natural phase corrections have unbounded return-dependent depth even at spacing one; alternative corrections remain possible. The finite-run bootstrap holds for every subgroup containing A^s, with no finite-generation assumption. A successful finite run is a complete all-depth certificate; no bound on the first successful M or proof that all even-power kicks succeed is supplied. Full growth is equivalent to a clopen zero-orbit closure, not to finite group index. The four specific certificates do not establish arbitrary compatible-return growth, actual singleton support or entropy hypotheses, P1/P2, or a P3 word-cost bound. No arbitrary invariant hidden Markov fairness follows from full support. For any p>=1 in the invariant irreducible sofic setup, if one T-orbit contains every vertex of an R_0 zero cycle, nonzero support is full binary shift: the fair reverse-zero probability from Section6 propagates around that cycle and lambda^(-ell)=2^(-ell). This does not guarantee that T connects the required phases or establish an actual-singleton support premise."
+            },
+            {
+              "id": "r30-all-iterate-nonzero-tail-return-transitivity",
+              "quantifier": "Every nonzero island, iterate and cutoff; every odd A power and every tree automorphism moving zero; exact even subgroup A squared and C. Every subgroup containing A^s: D consecutive orbit doublings give all-depth saturation; otherwise entropy <=1-1/D. Every iterate when one T-orbit covers a zero cycle. Every infinite-order binary tree automorphism; every G-periodic right exterior, iterate, nonzero island and padding cutoff, at every finite target level.",
+              "note": "Written all-iterate, all-level return theorem for every nonzero finite island and padding cutoff. Arbitrary islands pool all padding residues, with a finite selection allowed to depend on the target depth; only the explicit singleton family is uniformly finite. The entropy corollary applies to every zero cycle of an F^p-forward-invariant strongly connected left-resolving support. The natural padding correction has unbounded finitary depth even at spacing one, which rules out only that localization shortcut. Odd A powers with any automorphism moving zero have exact full-rate orbits. The finite-run bootstrap holds for every subgroup containing A^s, with no finite-generation assumption. A successful finite run is a complete all-depth certificate; no bound on the first successful M or proof that all even-power kicks succeed is supplied. Full growth is equivalent to a clopen zero-orbit closure, not to finite group index. The four specific certificates do not establish arbitrary compatible-return growth, actual singleton support or entropy hypotheses, P1/P2, or a P3 word-cost bound. Unconditional pooling of padding phases remains unjustified; full growth in one prescribed padding residue or hidden vertex is not proved. For any p>=1 in the invariant irreducible sofic setup, if one T-orbit contains every vertex of an R_0 zero cycle, nonzero support is full binary shift: the fair reverse-zero probability from Section6 propagates around that cycle and lambda^(-ell)=2^(-ell). This does not guarantee that T connects the required phases or establish an actual-singleton support premise. The periodic-exterior extension removes the zero-exterior restriction from unrestricted return construction. The generic automorphism lemma has no finite-state assumption. Its Rule30 application uses genuine G-periodic tails and their chronological least-return actions; arbitrary spatially periodic rows may need passage to a temporal cycle phase. The chosen finite extensions need not be admissible in a specified invariant support or preserve one common conditional past law. No uniform finite family over all levels, arbitrary prescribed padding residue, same-vertex orbit growth, or polynomial connecting-word bound is proved. Actual singleton applicability and P1/P2/P3 remain open."
+            },
+            {
+              "id": "r30-continuous-characteristic-invariant-rigidity",
+              "quantifier": "Every positive temporal iterate and finite spatial period; every continuous full-shift invariant observable; every stationary law with a relatively continuous kernel and supported nonzero finite island.",
+              "note": "Written all-iterate and all-spatial-phase classification, with independent finite controls of actual return permutations and odd signs. The finite-island support corollary requires full spatial stationarity, relative continuity, and a nonzero finite-support row in the support, not merely the zero configuration or an assumed positive-mass atom. The universal continuous-invariant and continuous signed-cocycle obstacles are closed. Backward-zero-basin density, density of odd-sign periodic points, topological transitivity, and classification with discontinuous kernels are not proved. The theorem establishes none of the required actual singleton limiting-measure hypotheses. The retained full-support stationary finite-origin criterion was already rate-free; the relative-support finite-island criterion is a separate sufficient alternative. P1, P2, and P3 remain open. One actual empirical limit with finite spatial period and a nonzero left-finite support witness suffices for P1 without continuity; this actual premise remains unproved."
+            },
+            {
+              "id": "r30-short-return-entropy-gradient",
+              "quantifier": "Every time-invariant Rule30 probability law; every spatial site and every positive temporal lag.",
+              "note": "Written arbitrary-law theorem joined to complete finite graph certificates, not extrapolated entropy or eigenvalue measurements. All temporal lags and eventual onsets are covered by the conditional P1 consequence. The actual singleton lower bound on e_+ is UNPROVED. No profile-flatness theorem, exclusion of every positive periodic-center interface, P2 balance result, or P3 work bound follows. The older affine profile bound remains valid and stronger at maximal right entropy; its P2 premise still quantifies over EVERY actual empirical limit. The entropy-1/3 second-return control is compatible with this cap and is not a time-invariant law. The Rule90 mirror control fails the Rule30-specific return-language cap. Full right-word language does not imply this empirical entropy premise. There is one exact Rule30 orbit with constant-one center and all finite right words in every row, yet its empirical laws converge to the point mass on the fixed alternating row and have limiting e_+=0. Its rows have infinite alternating left tails and infinite right tails; this does not refute a probability or recurrence argument retaining the singleton origin. The spatial shift orbit closure of every row is the full shift, whereas the temporal empirical support is a singleton. The Section 7 control is a written proof using reconstruction and uniform capture, not a consequence of the return-graph checker. Section 8 gives a derived periodic-drive cap: for any finite or infinite initial right row and any eventually periodic prescribed wall, EVERY ordinary-time initial-prefix empirical limit has nondecreasing right reverse entropies e_i<=e_+<=h_cert<log_2(7/5). The same bounds hold for the right marginal of every invariant law of the phase-extended driven map. Thus a settling-or-e_+>=log_2(7/5) alternative has no entropy branch and is equivalent to its settling assertion, which remains unproved. No fixed-phase p-step law is assigned these sitewise bounds merely from p-step invariance. Finite-time reverse block-entropy rates are preserved, yet need not survive weak Cesaro limits. These are written gluing, finite-interface and entropy deductions; the graph checker verifies their finite certificate input, not Section 8. No actual-singleton entropy lower bound, P1 closure or P2 balance follows. Section 9 refutes a fixed-three-visit zero-language-entropy premise: every bi-infinite concatenation of 101110110111011 and 101101110111011 lies in E intersect F^(-2)E intersect F^(-4)E. The fair independent code with uniform spatial phase has ordinary spatial entropy exactly 1/15 bits per site. It is not time invariant: its one-site density changes from 11/15 to 12/15 under F^2. Every coded row lies outside E at time six, since recurring time-four seams 0011101 evolve through 11000 to 010. This excludes that fourth observation, not all later returns. The control does not refute a larger fixed number of visits, establish invariant positive folding entropy, disprove entropy-profile flatness, or settle P1/P2. The new independent return-code checker verifies finite transitions and seams; arbitrary concatenation and entropy are written deductions. The original short-return graph theorem and its certificate are unchanged."
+            }
+          ]
+        },
+        {
+          "id": "A2",
+          "title": "Uniform in one variable, capped in another",
+          "blurb": "The catalog's strongest uniform_computational_proof results. Each is genuinely all-length in one index and class-bounded in the other. Keeping that distinction visible is the point of this band.",
+          "entries": [
+            {
+              "id": "r30-cap17-mortality",
+              "quantifier": "every original length r; capacity <= 17",
+              "note": "Scope: no conclusion for capacity >= 18."
+            },
+            {
+              "id": "r30-cap17-language",
+              "quantifier": "every original length; capacity <= 17"
+            },
+            {
+              "id": "r30-six-family-mortality",
+              "quantifier": "every k >= 0; one family"
+            },
+            {
+              "id": "r30-cap18-seam-intertwining",
+              "quantifier": "every input column in the required high-bit slice"
+            },
+            {
+              "id": "sess-rw-homogeneous",
+              "quantifier": "every n >= 1; homogeneous sources only"
+            },
+            {
+              "id": "sess-rewrite-122",
+              "quantifier": "every suffix v"
+            },
+            {
+              "id": "sess-rewrite-2122",
+              "quantifier": "every suffix v"
+            },
+            {
+              "id": "sess-mixed-families"
+            },
+            {
+              "id": "r30-rw-defect-exact-correction",
+              "quantifier": "every finite suffix v"
+            },
+            {
+              "id": "r30-rw-run-erasure-padding",
+              "quantifier": "every k >= 0 and every finite suffix v"
+            },
+            {
+              "id": "r30-bc-0001-three-state-invariant",
+              "quantifier": "every infinite continuation, under the (0001)^inf drive"
+            },
+            {
+              "id": "r30-rw-interrupted-defect-absorption",
+              "quantifier": "every k >= 2 and every finite four-state suffix",
+              "note": "The catalog's only proof_plus_finite_boundary_check, yet its evidence kind reads reported_finite_check. See overclaims."
+            },
+            {
+              "id": "r30-lean-p2-bridge-equivalences",
+              "quantifier": "every c : Nat -> Bool, kernel-checked, sorry-free",
+              "note": "An implication whose hypothesis is an open node: proves no bound."
+            },
+            {
+              "id": "r30-lean-survival-inequality-budget-capacity-mortality",
+              "quantifier": "at each r and for all r, no finite computation assumed"
+            },
+            {
+              "id": "r30-lean-alternating-trace-mortality-implies-pt2"
+            },
+            {
+              "id": "r30-finite-origin-period-mismatch-lean",
+              "note": "A necessary lower bound under a hypothetical periodic center, not a contradiction. An incompatible upper bound is missing. This does not complete any of the six previously named formal-reduction bridges."
+            },
+            {
+              "id": "r30-source-three-layer-local-closure",
+              "note": "Minimal layer count for this all-finite-input source representation. It supplies neither a small center predictor nor a P1-P3 proof."
+            },
+            {
+              "id": "r30-source-three-site-band-decoder",
+              "note": "An exact finite local decoder with a Lean certificate. Width minimality is over all finite inputs, not only the singleton orbit."
+            },
+            {
+              "id": "r30-finite-ancestry-suffix-fibers",
+              "note": "The exact finite-seed suffix theorem does not bound the history needed by the center. Rule 90 has the same ancestry threshold and is a control against inferring P1."
+            },
+            {
+              "id": "r30-isolated-pulse-all-period-bound",
+              "note": "Closes the previously conjectured isolated-one family formula uniformly in p. It bounds zero runs, not the temporal period of the residual samples; no center period is excluded."
+            },
+            {
+              "id": "r30-isolated-pulse-all-rotation-formula",
+              "note": "Uniform theorem replacing the earlier measured rotations at periods five through ten; no general-necklace extension."
+            },
+            {
+              "id": "r30-isolated-pulse-four-columns-minimal",
+              "note": "The controlled three-column cycle need not extend to a full right half-plane; this is minimality of the stated local certificate."
+            },
+            {
+              "id": "r30-alternating-sample-anticipation-three",
+              "note": "Exact observation decoder, not a four-coordinate autonomous evolution or a settling theorem."
+            },
+            {
+              "id": "r30-odd-sample-finite-multiplicity",
+              "note": "Uniform finite-graph argument about driven traces, not a proof that any arbitrary finite driven seed settles."
+            },
+            {
+              "id": "r30-odd-sample-exact-period-preservation",
+              "note": "The independent checker validates the saved rank. This does not prove eventual periodicity of the samples or exclude a period-two actual center."
+            },
+            {
+              "id": "r30-rw-periodic-source-return-certificates",
+              "note": "Restricted periodic-source family and fixed-depth certificate, not the entire hard-core source language."
+            },
+            {
+              "id": "r30-rw-small-period-source-filtered-exclusion",
+              "note": "Uses the right constraint beyond rank descent's artificial prefix. Arbitrary source words and unbounded primitive periods remain outside the result."
+            },
+            {
+              "id": "r30-rw-221-exceptional-inverse-orbit-class",
+              "note": "Exact bounded-depth progressions. Neither all-depth unfiltered survival nor extinction is claimed; the actual-right filter removes the sixteen-symbol prefix."
+            },
+            {
+              "id": "r30-trace-tail-normal-form-reversibility",
+              "note": "Rules out additional finite-time merging with matching outputs. Distinct nonmerging quotient orbits could still have the same infinite trace."
+            }
+          ]
+        },
+        {
+          "id": "A3",
+          "title": "Proved-uniform NO-GOs",
+          "blurb": "Guardrails against argument shapes, not facts to build on. Listing them beside A1 without this label would invite exactly the misreading this tab exists to prevent.",
+          "entries": [
+            {
+              "id": "a61b9c6df7819df3",
+              "quantifier": "any finite-prefix computation, at any prefix length N",
+              "note": "No finite computation can certify p(n) > n for all n."
+            },
+            {
+              "id": "r30-aut-theorem-o-finite-prefix-obstruction",
+              "quantifier": "every N",
+              "note": "No finite prefix can ever imply non-automaticity."
+            },
+            {
+              "id": "ff9ecf59314402d3",
+              "quantifier": "every q, once m >= 3 and ell >= 2(4^k-1)",
+              "note": "Uniform saturation floor; kills terminal-window message certificates. Taxonomy: sharp-constant-floor."
+            },
+            {
+              "id": "0795486201788ec4",
+              "quantifier": "liminf over r, any bounded-arity additive upper-count certificate"
+            },
+            {
+              "id": "27a38bd38fe9321e",
+              "quantifier": "every left-permutive rule",
+              "note": "The gauge-holonomy plaquette defect is identically zero; a nonzero value only arises by injecting an assumed periodic continuation."
+            },
+            {
+              "id": "31efc53c3c3878d9",
+              "note": "Morse-Hedlund."
+            },
+            {
+              "id": "ceb0bf38188a55ec",
+              "note": "Rationality over F_2 iff eventual periodicity."
+            },
+            {
+              "id": "r30-tfs-rational-frequency-dichotomy",
+              "note": "No intermediate growth rate occurs."
+            },
+            {
+              "id": "r30-ana-bounded-index-encoding-iff-p1-false",
+              "note": "A bounded-index 1-Lipschitz encoding exists exactly when P1 is false: closes every reformulation of the 2-adic route in one step."
+            },
+            {
+              "id": "r30-additive-interaction-width-all-lengths",
+              "note": "Written all-width normal-form proof; the boundary retraction is separately Lean-checked. Does not exclude nonlinear, nonlocal, growing-window, or singleton-only coordinates."
+            },
+            {
+              "id": "r30-finite-window-autonomous-factor-no-go",
+              "note": "Rules out universal local nonlinear autonomous factors as well as four-coordinate examples. Does not rule out seed-specific or nonlocal encodings."
+            },
+            {
+              "id": "r30-cantor-coordinate-differentiability-obstruction",
+              "note": "Encoding-specific regularity obstruction; not a ban on all manifold models or a proof of Rule 30 aperiodicity."
+            },
+            {
+              "id": "r30-vanishing-linear-encoding-smooth-no-go",
+              "note": "Written all-weight theorem with exact symbolic verification. Requires linear spatial encoding and differentiability; does not exclude general nonlinear nonlocal coordinates."
+            },
+            {
+              "id": "r30-paired-trace-translation-invariant-rank-no-go",
+              "note": "All-word domain obstruction; does not exclude marked ranks or ranks assuming infinite trace agreement."
+            },
+            {
+              "id": "r30-tp3-running-action-rank-infeasible",
+              "note": "Closes this all-word rank class only. No immortal word is exhibited and the 011 period-three exclusion remains open. The graph-to-rank interpretation is written, not Lean-formalized."
+            },
+            {
+              "id": "r30-domain-wall-no-local-evolution",
+              "note": "Written all-radius construction, distinct from the scalar finite-window autonomous-coordinate theorem. Does not exclude the nonlocal inverse using the zero left boundary, augmentation by phase, or a singleton-only representation. Supplies no computational lower bound for P3."
+            },
+            {
+              "id": "r30-row-parity-delayed-collision",
+              "note": "All n, all-time written first-contact proof. The later parity tail is unspecified; this is total row parity, not the center column."
+            },
+            {
+              "id": "r30-row-parity-finite-word-universality",
+              "note": "Uniform finite-seed construction and model-specific state lower bound. Does not assert realizability of every infinite word, singleton parity nonperiodicity, center randomness, or a P3 complexity bound. Fresh-input transducers and infinite-valued nonlinear states are not excluded."
+            },
+            {
+              "id": "r30-additive-summary-nonlinear-collision",
+              "note": "All widths, all finite spatial periods, all abelian groups. The encoding E is additive; only the update is arbitrary. Arbitrary nonperiodic weights, nonlinear postprocessing of counts, and singleton-only domains are not excluded. No P3 work lower bound follows."
+            },
+            {
+              "id": "r30-additive-summary-history-ancestry-collision",
+              "note": "Uniform over each fixed warm-up, memory length, and minimum finite ancestry. Does not impose singleton ancestral-core deficit zero, the complete actual right half, or an ancestry fraction of a prescribed width. No singleton finite-memory theorem follows."
+            },
+            {
+              "id": "r30-additive-summary-temporal-distinguishability",
+              "note": "A universal-over-finite-seeds output-word and state-count theorem. Does not assert all group-valued words are realizable, singleton complexity, or a lower bound in the operational P3 Turing-machine model. The prior parity theorem retains its sharper seed-size bound."
+            },
+            {
+              "id": "r30-qw-fixed-seed-coherent-prefix-unbounded",
+              "note": "A fixed finite mass-eleven seed, distinct from the singleton, with unbounded ordinary times and prefix lengths. Perfect coherence is certified only on logarithmic-width right-edge strips. No conclusion follows about the minimum mass for coherence across the entire positive half-row, global initial-mass energy bounds, or a prize problem."
+            },
+            {
+              "id": "r30-cap18-idx34-correction-depth",
+              "note": "A uniform theorem for this explicit family of complete column automorphisms. It does not exclude finite summaries with index-dependent decoding or quotients restricted to actual-prefix histories. E_6 has global support depth eight but last changed pair three on P(0), an exact control against promoting global support growth to actual-ray distinguishability. No general complexity lower bound follows."
+            },
+            {
+              "id": "r30-tp3-no-finite-exact-residual-quotient",
+              "note": "An exact finite autonomous temporal-state obstruction on the full residual dual domain. It does not exclude an unbounded constructible summary, a word-dependent well-founded rank, a finite cover by parameterized families carrying unbounded integers or words, a smaller domain with proved ancestry restrictions, or finite spatial-scan certificates and abstractions that do not claim exact autonomous temporal domain/update behavior. It is not a P3 work lower bound or a singleton-center theorem."
+            },
+            {
+              "id": "r30-tp3-image-running-action-rank-infeasible",
+              "note": "All finite raw words in exact X1 with both zero-output guards and mandatory-prefix cases retained. The theorem allows arbitrary rational coefficients and any uniform lower bound on live words, not merely coefficientwise nonnegativity. It does not exclude nonadditive ranks, richer history or ancestry arguments, a different normalized-word formula, or all deeper X_k. The separate temporal-quotient theorem has every-fixed-depth scope; this rank obstruction is only on X1. No mortality, immortal word, period-three exclusion or P3 work conclusion follows."
+            },
+            {
+              "id": "r30-qw-singleton-moving-block-compensated-drift",
+              "note": "The actual singleton, ordinary time, fixed right-front depths and physical phase are retained. The second block lies wholly on the positive physical side at the stated onsets. This does not refute cancellation between blocks, a drift-accounting argument, or P2. No bounded correction to the two endpoints can remove this linear block drift."
+            },
+            {
+              "id": "r30-driven-zero-origin-prefix-control-nonsynchronization",
+              "note": "An arbitrary prescribed finite initial prefix may be retained, even one from the singleton center, but the intervening controller is not asserted to be the actual singleton prefix. Both demonstrated responses and gated masks are periodic. The result refutes synchronization in this enlarged driven domain, not eventual periodic response, R1, left-edge recovery or P1 on the actual singleton. It supplies no full left-side compatibility."
+            },
+            {
+              "id": "r30-travelling-wave-finiteness-subsystem-audit",
+              "note": "Written uniform theorem for every binary radius-one left-permutive cellular automaton, every p>=1 and every s!=-p, with sigma(x)_i=x_(i+1). The excluded characteristic slope is essential: Rule240 has the full shift as its solution set there. Rule30 characteristic controls cover only p=1,2,4,5, and the p=2,4 sets include heteroclinic bridges; no all-period characteristic bound is asserted. The primary-source correction concerns only the displayed Rule30 graph in Guan-Wang 2011 section3.2, not its other rules. The Markov-support equivalence is a written reduction whose proper positive-entropy support premise is neither constructed nor excluded. An eventually periodic center does not imply a full-row travelling-wave law. No P1, P2 or P3 closure or actual-singleton entropy lower bound follows. The blanket exclusion of finite-difference pairs in every Fix(G^p) is false already for p=2: an alternating-to-zero heteroclinic row and its two-site translate differ only at site 1. This preserves the zero entropy of Fix(G^2) and establishes no branching inside a recurrent component. The rows have infinite left support and are not singleton descendants."
+            },
+            {
+              "id": "r30-carry-signature-exact-signed-distance",
+              "note": "All finite signed words; the entire 2-adic orbit is allowed for intermediate vertices. Distance counts expanded generator letters. This excludes ordinary signed-geodesic contraction as a mortality resource, even after quotienting by the zero stabilizer. It does not exclude nongeodesic or history-dependent ranks, compressed expressions, power nodes, query-specific algorithms, or sublinear work in the operational P3 model. The zero-signature macro accepts once and then rejects. TP3-011 mortality, 001, eventual onset and P1 remain open."
+            },
+            {
+              "id": "r30-left-permutive-marked-recurrence-obstruction",
+              "note": "Uniform in clock period, phase word and finite graph; multiple observers are allowed, and zero quiescence is unnecessary. This is a general left-permutivity obstruction, not a new Rule30-specific principle. The Rule240 transient support is an exact reducible non-SFT control; the Rule30 marked checkerboard control shows the blank-background hypothesis matters. It rules out the proposed recurrent marked-support bridge while preserving the unmarked sofic rigidity theorem. It neither establishes nor refutes an eventual singleton center period, unmarked finite-state support, P2 or a P3 work bound."
+            },
+            {
+              "id": "r30-root-orbit-growth-branching-controls",
+              "note": "Exact finite controls with a written localization/reconstruction reduction covering the claimed full-stream and complete-preimage scope. The inverse example has initial width seven and elapsed time two, so it does not refute a diagonal width-equals-time fiber or collision-energy bound. Neither control excludes multistep rooted orbit growth, polynomial degree-zero paths, or the conditional kernel improvement; neither proves a mortality bound."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "B",
+      "title": "The invariant algebra",
+      "blurb": "Where one quantity is an EXACT function of another, so a bound on one transfers to the other for free. The transfer DIRECTION is the load-bearing field: a two-sided identity moves a bound both ways, a one-sided inequality does not, and an equivalence moves the difficulty along with the bound.",
+      "groups": [
+        {
+          "id": "B1",
+          "title": "The P2 equivalence chain",
+          "blurb": "All two-sided. Bound any one and you have them all. This is the single most useful structure on the tab.",
+          "entries": [
+            {
+              "id": "15f8e38dbf62486b",
+              "relation": "P2 <=> M_k/2^k -> 0",
+              "transfer": "two-sided"
+            },
+            {
+              "id": "40d5a45b3eab8d81",
+              "transfer": "two-sided"
+            },
+            {
+              "id": "509466321cbcac2b",
+              "relation": "P2 <=> I_k/2^(3k) -> 0, via I_k <= 2^k M_k^2 and I_k >= M_k^3/8",
+              "transfer": "two-sided"
+            },
+            {
+              "id": "432b2ee52d79fc76",
+              "transfer": "two-sided"
+            },
+            {
+              "id": "f0855dca62da0be9",
+              "relation": "P2 iff H_k/2^(2k) -> 0 iff max_j E_(k,j)/2^(2k) -> 0",
+              "transfer": "two-sided"
+            },
+            {
+              "id": "63cdb3829037abc9",
+              "transfer": "two-sided"
+            },
+            {
+              "id": "d75b85cf5d71f356",
+              "relation": "F_k = min_j (V_(k,j) + 4^(j-k)); (1/2)(M_k/N_k)^2 <= F_k <= 5(M_k/N_k)",
+              "transfer": "two-sided, so F -> M and M -> F both"
+            },
+            {
+              "id": "af36d3f7fa742024",
+              "transfer": "two-sided"
+            },
+            {
+              "id": "3385efb542eea7af"
+            },
+            {
+              "id": "169a4749a1bd3155",
+              "relation": "P2 iff there are cutoffs j_k with 2^(j_k-k) -> 0 and V_(k,j_k) -> 0",
+              "transfer": "necessity and sufficiency both proved"
+            },
+            {
+              "id": "671ab0e5601e16f3",
+              "relation": "P2 iff there is R_k = o(N_k) with U_(R_k) = o(N_k)",
+              "transfer": "two-sided"
+            },
+            {
+              "id": "r30-lean-p2-bridge-equivalences",
+              "transfer": "the whole chain, kernel-checked for every Boolean sequence",
+              "note": "Its control is load-bearing: +-1 on dyadic half-shells has S(2^k)=2 and E_(k,k)=0 yet fails density 1/2, so the 4^(j-k) penalty cannot be dropped."
+            }
+          ]
+        },
+        {
+          "id": "B2",
+          "title": "Energy and loss recursions",
+          "entries": [
+            {
+              "id": "b9cafb0e27086145",
+              "relation": "E_(j+1) = 2E_j - D_j, 0 <= D_j <= 2E_j, V_(j+1) = V_j(1 - delta_j), delta_j = D_j/(2E_j)",
+              "transfer": "universal deterministic identity; no independence assumption or CA property used"
+            },
+            {
+              "id": "afe3494040ef6308",
+              "relation": "V_j = product_(i<j) (1 - delta_i)",
+              "transfer": "ONE WAY: lower bounds on the delta_i give upper bounds on V_j; a bound on V_j constrains only the product, never an individual delta_i"
+            },
+            {
+              "id": "0d50e62539d02ff2",
+              "relation": "||(I-P)u||^2 = E_(k,j) - 2^(-l) E_(k,j+l) = sum_(s<l) 2^(-s-1) D_(k,j+s)",
+              "transfer": "universal exact identity"
+            },
+            {
+              "id": "7472e686b8a2a3c0",
+              "relation": "E_(2L) = 4E_L - 2Q_L - D_L",
+              "transfer": "strict normalized energy loss at every doubling on a nonzero finite positive row"
+            },
+            {
+              "id": "f33842e6187a4d76",
+              "relation": "H(z) = N + 4H(A)",
+              "transfer": "ONE WAY: A -> z, the A-block being the coarse variable"
+            },
+            {
+              "id": "00e1f6dc27202b3a",
+              "relation": "M^3 <= 16 N E*, E* <= 2NM, E* <= H <= 8NM",
+              "transfer": "two-sided M <-> E*, with cubes"
+            },
+            {
+              "id": "09fcac13887a92aa",
+              "relation": "V = Var(block mean) + (shell signed mean)^2"
+            },
+            {
+              "id": "0949665f0ff8cb31",
+              "relation": "H_k = (k+1)N + sum_(h>=1) (k - floor(log2 h)) C_k(h)",
+              "transfer": "the bridge from correlations to tree energy"
+            }
+          ]
+        },
+        {
+          "id": "B3",
+          "title": "Correlations and counting",
+          "entries": [
+            {
+              "id": "r30-sdc-dyadic-hypothesis-suffices",
+              "relation": "C_N(h) = (N-h) - 2 D_N(h)",
+              "transfer": "two-sided and EXACT; a bound on the disagreement count IS a bound on the correlation",
+              "note": "The identity is unconditional. The record's conditional status attaches to the hypothesis limsup C_N(h)/N <= 0, NOT to the identity."
+            },
+            {
+              "id": "a830bbd7bf20deb4",
+              "relation": "if C_N(h)/N -> 0 for every fixed h >= 1, then P2 (van der Corput)",
+              "transfer": "ONE WAY: correlations -> density. Not claimed necessary."
+            },
+            {
+              "id": "024b1c16efc5ba22",
+              "transfer": "one way"
+            },
+            {
+              "id": "1f6ea76d4874ebd0",
+              "relation": "H^2 |sum_(t<N) z_t|^2 <= (N+H-1)[HN + 2 sum_(h<H) (H-h) C_N(h)]",
+              "transfer": "ONE WAY: correlations -> discrepancy"
+            },
+            {
+              "id": "r30-sdc-dyadic-translation-inequality",
+              "relation": "m^2 S_N^2 <= (N+H_m)[mN + 2 sum_(i<j<m) C_N(2^j - 2^i)]",
+              "transfer": "ONE WAY: the O((log X)^2) dyadic lags -> the full sum"
+            },
+            {
+              "id": "r30-tfs-unsigned-variation-bound",
+              "relation": "|D_j| <= 2 V_j",
+              "transfer": "ONE WAY ONLY: scope says it discards the signs, so V_j -> D_j and never the reverse"
+            },
+            {
+              "id": "5d8a45f7e79711ec",
+              "relation": "5D + 4H = 2U - 3(n' - n)",
+              "transfer": "universal finite binary-row identity"
+            },
+            {
+              "id": "47a954cf7d1eaa1c",
+              "relation": "3(y-q) + 5D_i + 4H_i = 2U_i + J(p,q) - J(q,r), J(p,q) = p - q - 4pq",
+              "transfer": "the local form of the above"
+            },
+            {
+              "id": "9c901a3a2f49cf8b",
+              "relation": "p_i = 2i - S(p_i), m_i = 2i + S(m_i), m_i - p_i = S(p_i) + S(m_i)"
+            }
+          ]
+        },
+        {
+          "id": "B4",
+          "title": "Potential and current telescoping",
+          "entries": [
+            {
+              "id": "0e974aca4fb8f4f5",
+              "relation": "A(T) - T/2 = P_T + sum_(t<T) (K_t - 1/2), P_T = sum_(m>=0) (x_(4m+1)^T - x_(4m+3)^T)",
+              "transfer": "P_T = o(T) PLUS a sublinear current bound suffices for P2; neither alone does, and cancellation between the two terms is permitted, so the converse fails",
+              "note": "Recorded twice with two different wrong methods. See overclaims."
+            },
+            {
+              "id": "8c2055c9eb76884e",
+              "note": "Duplicate of the above."
+            },
+            {
+              "id": "r30-bfc-fourier-centre-current-equivalence",
+              "relation": "sum_(t<N) lambda^(-t)(c_t - K_t) = lambda^(1-N) P_N - lambda P_0, for every N >= 1",
+              "transfer": "two-way at the level of limits, off the two real unit frequencies; the averages differ by O(1/N)"
+            },
+            {
+              "id": "fa4359229c947f8c",
+              "relation": "the same-orbit defect recurrence, exact and quadratic in D_t"
+            },
+            {
+              "id": "6f69b41b265c856e",
+              "relation": "rho_N = rho_1 - D - E + sum(J_switch)",
+              "transfer": "exact phase-rank accounting"
+            },
+            {
+              "id": "r30-directed-wave-two-boundary-transfer",
+              "note": "An exact boundary transfer formula; evaluating the changing histories is not a cost-free shortcut."
+            }
+          ]
+        },
+        {
+          "id": "B5",
+          "title": "Local and structural identities",
+          "entries": [
+            {
+              "id": "c717dffce84a2c53",
+              "relation": "f30 = f150 XOR E, E(x,t) = s_t(x) AND s_t(x+1)",
+              "transfer": "the definitional split every Duhamel route uses",
+              "note": "This is the affine decomposition: Rule 30 is linear in the left neighbour and nonlinear only through a two-input OR."
+            },
+            {
+              "id": "50f8c22c3654956a",
+              "relation": "U^(t+2) = L^2 U^t XOR L Q^t XOR Q^(t+1)"
+            },
+            {
+              "id": "1d80049f11f37bce",
+              "relation": "F30^2(x)_i = a + (1+b+c)(d + e + de)"
+            },
+            {
+              "id": "e5c3a4eba6a2355d",
+              "relation": "a_(t+1) XOR a_t = u_(t,-1) XOR u_(t,1) XOR (a_t AND u_(t,1))",
+              "transfer": "NONE",
+              "note": "Scope calls it a tautological restatement of the local update rule, offering no new constraint. Listed so nobody rediscovers it."
+            },
+            {
+              "id": "1cc0cd051df08065",
+              "relation": "M_k T_n = T_k M_k on the exact spatial transfer matrix T_n = 4P_n"
+            },
+            {
+              "id": "b64c663036887bd3",
+              "relation": "P(I(sigma e)) = sigma^2 I(e)"
+            },
+            {
+              "id": "f5c73fef14e052be",
+              "relation": "P^j(I(sigma^j e)) = sigma^(2j) I(e) for every j >= 0",
+              "transfer": "linear drift of positive finite Peel rank"
+            },
+            {
+              "id": "r30-css-scale-shift-identity",
+              "relation": "Q_c(S_c(W)) = Q_c(W)[2:] for every nonempty four-state source W"
+            },
+            {
+              "id": "r30-tfs-four-adic-recurrence-identity",
+              "relation": "F_(k+1) = 3 F_k + D_k, hence 3^(-k) F_k = b_0 + sum_(j<k) D_j/3^(j+1)",
+              "transfer": "exact for an arbitrary binary sequence; supplies NO Rule 30 estimate"
+            },
+            {
+              "id": "r30-tfm-exact-energy-recurrence",
+              "relation": "E_(k+1) = 9 E_k + 6 Re(F_k conj(D_k)) + |D_k|^2",
+              "transfer": "cross term an exact integer in Eisenstein coordinates"
+            },
+            {
+              "id": "r30-tfp-residue-spread-reformulation",
+              "relation": "|S(3m)|^2 = 2 sum_(r<s) (A_r - A_s)^2, sqrt(3) Delta_m <= |S(3m)| <= 2 Delta_m",
+              "transfer": "two-sided: the analytic target is exactly Delta_m unbounded and Delta_m = o(m)"
+            },
+            {
+              "id": "ce762dff77f0a16f",
+              "relation": "0 <= d_fin(y) <= n, and d_fin(y) = n iff y = x^n",
+              "transfer": "exact characterization of the singleton origin"
+            },
+            {
+              "id": "4cdee047bcdb8c0d"
+            },
+            {
+              "id": "498f90ae8a2f2305",
+              "relation": "a(q+3) = a(q+2) + 3a(q+1) + a(q) for all q >= 1"
+            },
+            {
+              "id": "21b454f545d4e6c3"
+            },
+            {
+              "id": "0081391386ad06b3",
+              "relation": "c_t = theta(t) XOR R_t for t >= 1",
+              "transfer": "exact for the lone seed; R_t's asymptotics are the open part",
+              "note": "The single most important identity on this tab: it isolates the whole difficulty into R_t."
+            },
+            {
+              "id": "r30-activation-delay-event-metric",
+              "note": "Conditional identities on a genuine diagram with periodic center; no upper bound on E."
+            },
+            {
+              "id": "r30-activation-delay-gluing-budget",
+              "note": "Necessary compatibility inequality, not a proof of gluing or a mismatch upper bound."
+            },
+            {
+              "id": "r30-source-two-layer-spatial-scan",
+              "note": "The scan needs a left boundary; information rate concerns all-input spatial data, not entropy of the singleton center."
+            },
+            {
+              "id": "r30-single-source-center-pin",
+              "note": "A conditional reduction retaining the center equation; no eventual periodicity of b or e is proved."
+            },
+            {
+              "id": "r30-single-source-finite-origin-mismatch",
+              "note": "Necessary lower bound. The missing sublogarithmic upper bound is not established; independent halves must retain gluing error G."
+            },
+            {
+              "id": "r30-forced-fourier-wave-cancellation",
+              "note": "An identity for the nonlinear forced evolution, not an independent damping estimate, equidistribution theorem, or center-bias bound."
+            },
+            {
+              "id": "r30-nonlocal-cantor-plane-model",
+              "note": "Finite ambient dimension does not imply finite information or cheap digit operations. The construction gives no faster uniform center algorithm."
+            },
+            {
+              "id": "r30-directed-rise-ray-transfer",
+              "note": "Formal power-series identity over GF(2), retaining all other source rays."
+            },
+            {
+              "id": "r30-paired-front-exact-renewal-law",
+              "note": "The renewal term g*l_next is essential. The identity does not bound it or force discrimination."
+            },
+            {
+              "id": "r30-paired-trace-marked-mismatch-budget",
+              "note": "A necessary condition that is compatible with infinite survival; no mismatch upper bound is supplied."
+            },
+            {
+              "id": "r30-trace-tail-quotient-singleton-scope",
+              "note": "A scope audit preventing a false P1 implication from quotient reversibility."
+            },
+            {
+              "id": "r30-carry-signature-driven-rule30-identity",
+              "note": "Kernel-checked identity and height formulas. This coordinate reproduces the growing problem, not a descending rank or a smaller autonomous state."
+            },
+            {
+              "id": "r30-integer-vieta-parity-lift",
+              "note": "The scalar invariant has not been assembled into an invariant of the simultaneous lattice update."
+            },
+            {
+              "id": "r30-bwh-uniform-exact-exit-shift",
+              "note": "Uniform in depth and source. BinaryRun, exact_exit_shift and horizon_drop_floor use finite witnesses; full continuation notation uses the previously proved right-permutivity. Infinite horizons, if any, remain infinite. The consequence M_c(n+1)>=M_c(n)-2 is a lower bound and does not prove BWH+."
+            },
+            {
+              "id": "r30-bwh-maximal-drop-inheritance",
+              "note": "Every parent maximizer supplies a child maximizer; this does not say every child maximizer is inherited. The recorded extra child maxima remain compatible. This closes this auxiliary conjecture, not BWH+ / PSI."
+            },
+            {
+              "id": "r30-lean-bwh-implies-rw",
+              "note": "A conditional implication between concrete predicates; BWH+ remains an unproved hypothesis. SmallRW is the explicit hypothesis supplied by the retained finite certificate, not a new axiom or a kernel replay of that census. Four of the six named reduction bridges now have proofs; RW/DLP->SEP and SEP->period two remain unchecked. No open dynamical node closes."
+            },
+            {
+              "id": "r30-spatial-mask-exact-left-reconstruction",
+              "note": "A precise formulation of classical left-permutive reconstruction, not a new trace injectivity theorem. The sharp time dependence is for arbitrary boundary data, not a singleton complexity lower bound. LE still requires equal left edges across all finite-origin admissible masks for a fixed center. No independence from Z, settling, or P1 is proved."
+            },
+            {
+              "id": "r30-spacetime-same-time-hadamard-source",
+              "note": "Exact algebraic correction and explicit three-row control, not a new trajectory census. Algebraic series in positive characteristic are closed under Hadamard products; neither algebraicity nor transcendence of this fixed point follows from the operator form. P1 requires the center series to be irrational; automaticity alone does not decide it."
+            },
+            {
+              "id": "r30-mask-initial-left-triangular-bijection",
+              "note": "An explicit mask version of standard left-permutive coding, consistent with the retained inverse-trace and alternating-boundary halving theorems. The count is prefix compatibility, not finite full-row realizability. It supplies no tail-termination bound, right-seed compatibility, LE, or BWH+ / PSI proof."
+            },
+            {
+              "id": "r30-mask-two-sided-finite-origin-gluing",
+              "note": "Written gluing proof and a conditional edge-equality corollary already implicit in the marked-pair mismatch budget. The displayed intersection is an exact reformulation, not a regular-language certificate or a smaller LE obligation. With C=0, left singletons at -1 and -2 force mask prefixes 110 and 010; both violate right-neighbor monotonicity, showing that finite left reconstruction and C Z=0 alone omit essential right-side conditions. For an initial row entirely right of zero, the edge is the first center-one time, rather than the maximum of an empty initial-left support. No open ladder node closes."
+            },
+            {
+              "id": "r30-mask-four-column-affine-reconstruction",
+              "note": "Extends the retained second-left difference identity. Zero-run monotonicity and activation coordinates are already known; the new statement concerns the third and fourth reconstructed columns. Applies on actual right-compatible masks, not arbitrary C,Z assignments. No all-depth linearity, finite-origin intersection classification, LE or R1 proof follows."
+            },
+            {
+              "id": "r30-mask-depth-six-seven-symbolic-expansion",
+              "note": "Exact bounded symbolic expansions, with no seed or center enumeration. The literal intervening-factor pattern fails for the specified two-law reduction at seven; this is not a dynamical counterexample because additional zero-run identities remove within-run products. Cubics are excluded through seven by spacing alone, not evidence for an all-depth quadratic bound. That calculation stopped at seven; the later depth-eight cubic audit is recorded separately."
+            },
+            {
+              "id": "r30-mask-reduced-degree-packing-bound",
+              "note": "Written all-depth packing proof for this polynomial representation, not a minimal-degree or complexity lower bound. The all-gap identity follows from retained zero-run monotonicity; it does not restrict a monomial to only two distinct runs. Degree two is first permitted at depth five, where the existing four-corner witness is sharp. Cubics are first permitted at eight by this reduction; the later compatibility identity removes that cubic on actual masks. A later exact depth-nine cube refutes unrestricted all-depth quadratic reconstruction. LE and R1 remain open."
+            },
+            {
+              "id": "r30-mask-depth-eight-cubic-removable",
+              "note": "Uniform finite-cone identity, not an all-depth quadratic theorem or an LE proof. The selected cube at C=011011000 has seven realizable corners; a=1,b=0,c=0 is impossible, as proved directly. Two symbolic-cone SMT checks support the written proof; no exported solver certificate is claimed. Any essential cubic must first occur at depth at least nine; the later depth-nine certificate attains this bound."
+            },
+            {
+              "id": "r30-mask-depth-eleven-quartic-removable",
+              "note": "Written uniform argument in time and center, combining exact coefficient extraction with retained compatibility and zero-run identities. One new symbolic cone SMT query cross-checks the replacement. No full depth-ten/eleven expansion, 16-corner search, census, or old identity query was repeated. Existence of a quartic at a later depth, unbounded degree, finite-origin classification, LE and R1 remain open. This spatial mask degree is not the PSI/BWH+ seed degree."
+            },
+            {
+              "id": "r30-mask-depth-twelve-uniform-cubic-span",
+              "note": "Complete finite exhaustive certificate for spatial mask degree at the fixed depth twelve, independently checked in a second implementation. No proof-assistant kernel verification claimed. The negative control rejects a changed formula. This excludes non-cube parity obstructions as well as affine cubes at twelve, but establishes neither quartic existence at thirteen nor an all-depth degree bound or unbounded degree. LE, R1, P1, finite-origin classification and PSI/BWH+ are not solved. No retained census or cube search rerun."
+            },
+            {
+              "id": "r30-mask-degree-envelope-through-thirteen",
+              "note": "Exact bounded-depth envelope, not a proof that D_k itself is monotone or that the pointwise quarter law holds at every intervening depth. The upper bounds at eight, eleven and twelve are not new pointwise lower-bound witnesses. No all-depth growth claim or LE implication."
+            },
+            {
+              "id": "r30-mask-edge-threshold-and-singleton-fiber",
+              "note": "Written clarification of the retained finite-origin gluing criterion. No actual same-trace different-left-row pair is asserted. At a common left-support bound N, H_m=1+product_(k=m..N)(1+B_k); without a common bound no finite polynomial representation of the tail indicator is assumed. LE, singleton-fiber uniqueness, and R1 remain open."
+            },
+            {
+              "id": "r30-mask-singleton-fiber-orbit-tail-scope",
+              "note": "Logical specialization of the retained LE-to-P1 reduction. No new nonperiodicity theorem or search. A separate elementary AND example in the source shows that unbounded algebraic degree would not exclude two-state sequential computation or uniform induction; only the stated bounded-degree polynomial class is refuted by the witnesses."
+            },
+            {
+              "id": "r30-paired-front-reset-family-exact-ancestry",
+              "note": "Written all-length proof with an independently checked two-state inverse-block certificate using numeric Rule 30. Only the predecessor chains of five already saved initial rows were newly inspected; their old trajectories, shields, and reset census were not rerun. The existing unbounded-reset obstruction remains valid for arbitrary finite same-orbit pairs but is outside the singleton-origin class. No ancestry-dependent rank, singleton reset bound, LE theorem, or P1 proof is obtained; general LE includes positive-deficit rows."
+            },
+            {
+              "id": "r30-paired-front-primitive-lag-two-reset-bound",
+              "note": "Uniform conditional bound specific to the primitive lag two and alternating center. It does not apply to the retained unbounded lag-four reset family or prove PT2. The finite graph checker verifies the new run-gap composition; the prior five-zero theorem, front-return identities and torus are imported, not regenerated. No finite row with an infinite alternating trace is constructed."
+            },
+            {
+              "id": "r30-paired-front-primitive-lag-two-linear-budget",
+              "note": "Written uniform conditional inequalities, with a complete exact run-graph potential certificate and a rejected corrupted potential. Bounded individual resets do not give a bounded cumulative resource: refill and delay both have unit asymptotic rate. This strengthens the logarithmic mismatch requirement only at alternating center and lag two. Neither finite-state closure, a decreasing rank, PT2, LE, R1, P1, nor a transfer from mask degree follows."
+            },
+            {
+              "id": "r30-paired-front-period-multiple-cancellation",
+              "note": "Elementary all-lag identity and exact evaluation of a retained infinite-background trace, not a new forward simulation. Finite truncations inherit the trace only before cutoff influence. The identity explains why primitive-lag bounded resets coexist with the lag-four counterfamily; dense or bounded-gap events do not prove aperiodicity or provide the missing finite-origin constraint."
+            },
+            {
+              "id": "r30-lean-rw-implies-sep",
+              "note": "Uniform conditional implication RW -> SEP, including every binary, junction and terminal guard. The full finite label word is retained. The no-pull step fails without the no-11 condition, witnessed by 1^infinity. Does not prove RW or SEP and does not newly formalize RW/DLP coordinate equivalence."
+            },
+            {
+              "id": "r30-lean-separator-equivalence",
+              "note": "Uniform equivalence on the exact four-state recurrence; retains the complete label word. Uses hard-core endpoints and explicit normalized lift maps, not a bounded-state surrogate. SEP itself remains an open hypothesis. The equivalent formulations do not assert a converse from actual finite-row period-two exclusion."
+            },
+            {
+              "id": "r30-lean-sep-implies-pt2",
+              "note": "Every nonzero finite row, and in fact every left-finite row, with a nonconstant period-two center from time zero. No diagram-to-endpoint hypothesis is left unproved. The seven-periodic infinite row controls finite-origin necessity; a one-step chart-time mutation is rejected by Lean. SEP, BWH+, period-two exclusion and the prize problems remain open."
+            },
+            {
+              "id": "r30-cap18-idx34-ordered-defect-dictionary",
+              "note": "Complete temporal-column operator equality on the original-high-bit-one slice, with the fixed actual prefix ray specified. The constant-target obstruction extends beyond physical frontiers to every finite signed column word, but leaves nonconstant guarded tapes and noninteger 2-adic parameters open. The existing chronological birth-suffix and terminal guards remain necessary. No mortality, repeat bound, efficient interval construction or P3 algorithm is established."
+            },
+            {
+              "id": "e5eef1914f504e71",
+              "quantifier": "Every compatible left-finite row; every finite row's ordered event process; every singleton tag and each continuous lifetime.",
+              "note": "Written arbitrary-height identities, an exact ordered event process for every finite row, and an all-label singleton lifetime theorem. The lifetime proof uses retained pure periodicity of right-front prefixes and the tag-presence formula; it is not a finite-horizon extrapolation. A numerical label may be born again after extinction. The unique immortal lineage escapes along the right edge and supplies an actual counterexample to inferring unbounded height from infinite consumption. Tag4 dies before reaching the center; tag6 crosses with height3. Unbounded heights at singleton center-one crossings would imply all-period P1, but no such crossing estimate is proved. Finite lifetimes and global motif production do not supply it. No prize or proof-ladder node is closed."
+            }
+          ]
+        },
+        {
+          "id": "B6",
+          "title": "Equivalences that are restatements, not reductions",
+          "blurb": "A bound transfers, but the difficulty transfers with it. Taxonomy: circular-equivalence and lossless-recoding. Flagged so nobody mistakes one for progress.",
+          "entries": [
+            {
+              "id": "eee31f363c16716b"
+            },
+            {
+              "id": "239a0ddb71f79ffb"
+            },
+            {
+              "id": "1fecf7984de69160"
+            },
+            {
+              "id": "9bb6a6f5d0677a92"
+            },
+            {
+              "id": "3a85ee4946ae112a"
+            },
+            {
+              "id": "73a5bb062873a7de",
+              "note": "S1 is logically equivalent to P1, not a subgoal."
+            },
+            {
+              "id": "3ad1535539e7cb73"
+            },
+            {
+              "id": "r30-aut-ore-ladder-equivalences",
+              "note": "S(0) is EXACTLY equivalent to Wolfram P1."
+            },
+            {
+              "id": "r30-left-edge-trace-target",
+              "note": "The implication is proved; LE itself remains open. No finite census is an LE proof."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "C",
+      "title": "Keyed off a periodic or self-similar signal",
+      "blurb": "Quantities modulated by the binary or 2-adic expansion of the time index, by Thue-Morse, or by an exactly periodic structure. This is where a signal is a computation of another signal.",
+      "groups": [
+        {
+          "id": "C1",
+          "title": "Thue-Morse, the exact carrier",
+          "entries": [
+            {
+              "id": "0081391386ad06b3",
+              "relation": "c_t = theta(t) XOR R_t, theta = popcount mod 2",
+              "note": "The centre column IS Thue-Morse XOR a Rule-150 projection of the nonlinear defects. Exact for the lone seed."
+            },
+            {
+              "id": "a0743027d858f914",
+              "relation": "h_0 = 0, h_(2n) = h_n, h_(2n+1) = h_n + 1, hence h_t = theta(t) for all t"
+            },
+            {
+              "id": "c6583c6467d9b336",
+              "relation": "E_t = sum_(s=1)^(t-1) G(t-1-s, s) = 1 + theta(t), for t >= 1"
+            },
+            {
+              "id": "6328a1655dc935a1",
+              "relation": "G(t,0) = 1 for every t >= 0"
+            },
+            {
+              "id": "4cdee047bcdb8c0d",
+              "relation": "b_k(j) = -a_k(j)(-1)^popcount(j); Walsh(b_k)(u) = -Walsh(a_k)(u XOR m), m = 2^k - 1"
+            },
+            {
+              "id": "r30-ffs-thue-morse-third-normalized-vanishing",
+              "relation": "sum_(t<2^m) a_t z^t = product_(j<m) (1 - z^(2^j)); at z = e^(-2 pi i/3) every factor has modulus sqrt(3), so the normalized sum decays like (sqrt(3)/2)^m"
+            },
+            {
+              "id": "b3d66b7c77788bcf",
+              "relation": "eta(0) = 1, eta(2m) = eta(m), eta(2m+1) = -(eta(m) + eta(m+1))/2"
+            },
+            {
+              "id": "45cb3a54cb7f64ec",
+              "note": "Thue-Morse 2-kernel rank 2."
+            },
+            {
+              "id": "29535676a9f5149a",
+              "note": "Thue-Morse factor complexity p(n) = 3*2^r + 4s - 2."
+            }
+          ]
+        },
+        {
+          "id": "C2",
+          "title": "2-adic and automatic structure",
+          "entries": [
+            {
+              "id": "r30-ana-comoving-lipschitz-frame",
+              "relation": "in the right light-cone frame, y = x XOR ((x<<1) OR (x<<2)), 1-Lipschitz on Z_2, a 4-state Mealy automaton"
+            },
+            {
+              "id": "r30-ana-odometer-diagonal-counterexample",
+              "note": "Why 2-adic equidistribution does NOT reach the column: the centre column is the DIAGONAL digit s(t,0) = bit_t(x_t), not a fixed coordinate, and a maximally ergodic odometer still permits a density-zero diagonal digit."
+            },
+            {
+              "id": "r30-ana-bounded-index-encoding-iff-p1-false"
+            },
+            {
+              "id": "6cdca41320d7d11d",
+              "relation": "eventual periodicity iff u(n+P) = u(n) for every n >= H, with H = b^N and P = b^N lcm(1..N)"
+            },
+            {
+              "id": "052dfd73ddfc6a2f"
+            },
+            {
+              "id": "1b53bd2baa1611ab"
+            },
+            {
+              "id": "r30-ars-nonautomaticity-strictly-stronger",
+              "note": "Thue-Morse is automatic and not eventually periodic, so nonautomaticity is STRICTLY stronger than P1."
+            },
+            {
+              "id": "r30-aut-ladder-strictness-witness"
+            },
+            {
+              "id": "a6f77523975f5a1a",
+              "relation": "z_(3m) = C(3m,m) mod 2 = 1 exactly when m AND 2m = 0",
+              "note": "An aperiodic tip sitting over purely periodic prefixes."
+            },
+            {
+              "id": "b512e4e464d50df1",
+              "note": "Decimation and dilation of the centre column are DIFFERENT sequences, verified bit-exact against A051023. The Topal transcendence step confuses them."
+            },
+            {
+              "id": "r30-p3-actual-orbit-decoder-causality-criterion"
+            },
+            {
+              "id": "r30-diagonal-fiber-energy-conditional-orbit-growth",
+              "note": "A proved conditional implication, uniform once the explicit eventual all-m diagonal collision-energy premise holds. That premise, the stronger worst-fiber estimate, and the required actual-singleton limiting-kernel and support hypotheses are all unproved. Short paths are existential; enumerating representatives is not a polynomial-work construction. Complete group growth does not replace rooted orbital growth. The two exact local controls do not refute the diagonal premise. No P1, P2 or operational P3 result follows without the missing premises."
+            },
+            {
+              "id": "r30-periodic-ray-growth-conditional-degree-zero-diameter",
+              "note": "Proved conditional all-level transfer; the positive fixed-ray growth premise and actual-singleton limiting-kernel/support hypotheses remain unproved. The phase maps need not have degree zero because conjugation cancels their degrees. The first image disagreement may occur arbitrarily far out; the finite phase set bounds conjugation cost. This proves existence of short comparison words, not polynomial-time construction or a P3 query bound. It provides an alternative to zero-ray diagonal fiber growth but does not establish growth or close P1/P2/P3."
+            },
+            {
+              "id": "r30-reduced-section-lifts-degree-zero-diameter",
+              "note": "Written unconditional all-depth comparison-path theorem and conditional measure consequence. Every expanded signed generator is charged; no polynomial diameter, fixed-ray growth, actual-singleton kernel/support premise, or P3 algorithm is proved. The lift is a substitution on a specified syntax, not a group endomorphism: the boundary relator (tau sigma)^2 lifts to (id,sigma^2). The older finite-origin theorem already removes rates under different reset/nonnullness or stationarity hypotheses; the new quantitative result retains the arbitrary-invariant/full-support-left-limit domain. P1, P2 and P3 remain open."
+            }
+          ]
+        },
+        {
+          "id": "C3",
+          "title": "Periodic boundary structure, and how far it is actually proved",
+          "blurb": "Rule 30's left edge IS regular. But the depth table is numerical and the growth law is open, so this group straddles bands C and E. Do not read it as a periodicity law.",
+          "entries": [
+            {
+              "id": "df6106beed811854",
+              "relation": "the left-frame recurrence is exact",
+              "note": "But the periodicity depth table 3, 8, 29, 400, 87867 for periods 2,4,8,16,32 is NUMERICAL. One record carries both under method numerical; see overclaims."
+            },
+            {
+              "id": "95fde7d744b89cf4",
+              "note": "The correction: at the left boundary the depth growth is super-exponential in the period, an unbounded but extremely slowly growing function, and that growth law is OPEN."
+            },
+            {
+              "id": "0c546ee4186754be",
+              "relation": "right-cone diagonal periods j = 0..20 are exact powers of two, matching OEIS A094605",
+              "note": "Generic to any right-bijective rule, so it does not separate Rule 30."
+            },
+            {
+              "id": "cf862dc7f6175a1c",
+              "relation": "Rule 150 dyadic self-similarity z(2t,2x) = z(t,x)"
+            },
+            {
+              "id": "r30-rlq-odd-progression-aperiodicity"
+            },
+            {
+              "id": "r30-pt2p-antidiagonal-eventual-period-profile",
+              "note": "Exhaustive in seed (all 511 seeds of width <= 9), finite in depth."
+            },
+            {
+              "id": "r30-wc-boundary-layer-width-eleven",
+              "note": "Finite horizon: the absence of a period for x >= 12 is a detection ceiling at 1024."
+            },
+            {
+              "id": "2e38255c17a903d8"
+            },
+            {
+              "id": "r30-pt2p-frontier-obstruction-encoding-artifact"
+            },
+            {
+              "id": "r30-sdc-dyadic-lag-set-sparsity",
+              "relation": "|D cap [1,X]| <= L(L+1)/2, L = floor(log2 X)+1",
+              "note": "A BOUND, not an exact count. At X = 2^22 it gives 276 while the true count is 254."
+            },
+            {
+              "id": "r30-sdc-powers-of-two-insufficient",
+              "note": "Powers-of-two lags alone do NOT force density 1/2."
+            },
+            {
+              "id": "r30-descent-wave-mersenne-source",
+              "note": "One component of the forced solution; other sources can cancel it."
+            },
+            {
+              "id": "r30-quiet-source-no000-period-three",
+              "note": "Does not eliminate quiet traces with longer zero runs. The local quiet 1000 relaxation retains an arbitrary hidden bit and is not a full Rule 30 realization."
+            },
+            {
+              "id": "r30-directed-wave-fixed-strip-periodicity",
+              "note": "Each fixed depth is covered, but its period and transient are not uniform in D; an infinite limit need not inherit this periodicity."
+            },
+            {
+              "id": "r30-directed-wave-exact-poles-and-periods",
+              "note": "Uniform strip statement, not a noncancellation theorem for the infinite center series."
+            },
+            {
+              "id": "r30-backward-profile-unbounded-periods",
+              "note": "A quantitative consequence of the already known rank drift. The transient prefix is not determined by the periodic profile; no period cap or mortality follows."
+            },
+            {
+              "id": "r30-reset-mask-periodic-word-families",
+              "quantifier": "every period and onset in the four stated word families; every nonzero left-finite full row",
+              "note": "The reset and mask conclusions hold for every infinite initial right row. Left-finiteness and the full center equation enter only in the final adjacent-column contradiction. Periodicity of the entire right-neighbor trace is unnecessary. The arbitrary remainder class permits short one-runs; the all-long-one-run class permits arbitrary zero-run lengths, so neither contains the other. The third family retains an explicit nine-step startup run. Words outside these sufficient classes, including the alternating word, remain unresolved. No P1 closure. The fourth class proves full response and eventual synchronization for its fixed word and phase, uniformly over arbitrary infinite initial rows. It needs no nine-step startup run and includes isolated one pulses separated by at least 22 zeros. The finite certificates are joined to an explicit all-length reduction; they are not evidence extrapolated to untested run lengths. The middle block must be 1^L: boundary controllability gives an all-length finite-row counterexample if it is replaced by arbitrary nonzero v. Constants are sufficient, not asserted sharp. Other periodic words and P1 remain open."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "D",
+      "title": "Controls: exact laws Rule 30 lacks",
+      "blurb": "Rule 90 is F_2-linear, so it has closed forms. Every gap below reduces to that one missing property, which is why enumerating them yields one lead and not six. The genuine refinement is that Rule 30 is affine in its LEFT argument and nonlinear only through a two-input OR (record c717dffce84a2c53), which is the one place a Rule-90-style argument could transfer.",
+      "comparison": [
+        {
+          "law": "Centre column identically 0 for t >= 1 (Kummer)",
+          "rule90": "4f5660f6cde08538",
+          "rule30": "NO ANALOGUE. That the Rule 30 centre is aperiodic is exactly P1, open. The only all-time Rule 30 centre result is 41a4b895ecf4f8da, excluding period 1.",
+          "verified_here": "recomputed 2026-09-21: Rule 90 centre is 1 at t=0 and 0 for every t in [1,512)"
+        },
+        {
+          "law": "State = C(t,k) mod 2 by Lucas",
+          "rule90": "1fc8d8bf03a76d4e",
+          "rule30": "NO CLOSED FORM. c717dffce84a2c53 gives only f30 = f150 XOR E, leaving the E-sum."
+        },
+        {
+          "law": "Row weight = 2^(s_2(t)), s_2 the binary digit sum",
+          "rule90": null,
+          "rule30": "NO ANALOGUE IN THE CATALOG, and no row-weight law recorded for Rule 90 either. The nearest Rule 30 fact is d4eb3c50a1952a8a: support size diverges, qualitative, no formula.",
+          "verified_here": "recomputed 2026-09-21: Rule 90 row weight equals 2^(s_2(t)) with 0 violations over 512 rows, swinging 2 to 512; Rule 30's row weight is smooth with a FITTED linear slope 1.0027 over t in [64,512], which is a measurement and not a law"
+        },
+        {
+          "law": "Every fixed nonzero column aperiodic, explicitly",
+          "rule90": "daf2fb302518532b",
+          "rule30": "NO. Rule 30's isolated-column results are obstructions, not constructions."
+        },
+        {
+          "law": "Exact shift-mismatch count",
+          "rule90": "r30-ms-rule90-exact-mismatch-count",
+          "rule30": "NO. The control settles the ORDER of the R1 lower bound and refutes any universal omega(log N) bound."
+        },
+        {
+          "law": "GMUS = odd-binomial Sierpinski set, size ~ n^1.585",
+          "rule90": "1610a92e42facdab",
+          "rule30": "NO. Rule 30's cell-level GMUS is a near-constant 76-82 percent of the backward diamond, fitted exponent 1.932."
+        },
+        {
+          "law": "Self-similar ROBDD, max width 2",
+          "rule90": "befe873d0cb90068",
+          "rule30": "NO. Rule 30 needs the full window: D(f) = 2n+1 exactly at n = 1..4 against Rule 90's 2,2,4,2."
+        },
+        {
+          "law": "Dyadic self-similarity z(2t,2x) = z(t,x)",
+          "rule90": "cf862dc7f6175a1c",
+          "rule30": "NO. And the Rule 150 source cannot kill R1, its centre being constantly 1 with empty zero set."
+        }
+      ],
+      "groups": [
+        {
+          "id": "D1",
+          "title": "Controls that kill argument shapes",
+          "entries": [
+            {
+              "id": "r30-frng-rule90-filter-kills-complexity-growth",
+              "note": "For ANY complexity measure B(t) on the space-time pattern, B(t) -> infinity cannot imply centre aperiodicity, Rule 90 being nested at every scale with an eventually-periodic centre."
+            },
+            {
+              "id": "5d391de76d189660",
+              "note": "Rule 90 is a VACUOUS control for Frobenius/dilation transcendence: its centre is the constant series, the degenerate case such arguments excuse themselves on. The filter must be chosen per object."
+            },
+            {
+              "id": "r30-ana-anashin-object-nonseparating",
+              "note": "Rule 90 has the identical comoving structure y = x XOR (x<<2): also 1-Lipschitz, also 4-state, also measure-preserving."
+            },
+            {
+              "id": "58d73a0e97423859",
+              "note": "Rule 90's rho_k -> -infinity WHILE periodic, refuting 'periodicity implies bounded rho_k'."
+            },
+            {
+              "id": "e963ca25c1053ec4",
+              "note": "Exactly 2 preimages for every left-permutive rule: uniform, and therefore non-separating."
+            },
+            {
+              "id": "31752b9f73918f2c"
+            },
+            {
+              "id": "62d5381eda61f16a",
+              "note": "Fibonacci substitution and zero-interleaved Thue-Morse are both right-unrealizable as rho prescriptions."
+            },
+            {
+              "id": "r30-a18-cryptanalytic-battery-no-distinguisher-at-2e21",
+              "note": "The control-design lesson, and it is the same defect twice from different directions. This arm registered lag1000 = r_t XOR r_(t-1000) as its non-degenerate autocorrelation control and it is provably null at its own lag, since s_t XOR s_(t+1000) = r_(t-1000) XOR r_(t+1000) is balanced, and at any other lag it is an XOR of four distinct fair bits; measured z(1000) = +0.150462 on the arm's own sequence. Its other two in-ledger controls are degenerate for the correlation test, rule90 giving eps = 0.5 at every cell and bern51 giving |2p-1|/2 independent of the lag. A control whose answer does not move with the parameter being swept cannot detect a wrong parameter set."
+            },
+            {
+              "id": "r30-rule22-dependent-xor-correction",
+              "note": "An ensemble theorem and a proof correction; neither proves the fixed singleton density."
+            },
+            {
+              "id": "r30-rule22-sparse-rule90-sector",
+              "note": "Exact Rule 22 control and Rule 30 transfer obstruction; no Rule 30 center conclusion."
+            },
+            {
+              "id": "r30-rule210-width-growth-control",
+              "note": "A control on the proposed implication, not a counterexample to the Rule 30 width theorem."
+            },
+            {
+              "id": "r30-descent-wave-relaxed-source-control",
+              "note": "Counterexample in the explicitly relaxed system; not an arbitrary-tail construction for actual Rule 30."
+            },
+            {
+              "id": "r30-four-coordinate-graph-flatness",
+              "note": "Local graph geometry and arbitrary interpolant damping or Lyapunov data do not by themselves imply a property of the singleton trace."
+            },
+            {
+              "id": "r30-smooth-temporal-factor-initial-data-gap",
+              "note": "Existence of smooth low-dimensional dynamics alone gives no P1-P3 solution because specifying J already requires the unknown entire trace."
+            },
+            {
+              "id": "r30-directed-wave-dyadic-rational-limit-control",
+              "note": "Refutes the inference from growing finite-strip poles to center nonperiodicity, not the pole theorem itself."
+            },
+            {
+              "id": "r30-paired-front-unbounded-same-orbit-resets",
+              "note": "Rules out reset bounds from the stated marked local data even at fixed lag four. Does not rule out primitive-lag-only or full-left-row ranks, or infinite-survival hypotheses."
+            },
+            {
+              "id": "r30-rw-periodic-source-unfiltered-control",
+              "note": "Exact witnesses against the stated broader fixed-depth conjecture; not counterexamples to actual RW exclusion."
+            },
+            {
+              "id": "r30-vieta-invariant-assembly-obstructions",
+              "note": "Exact controls on these assembly and height arguments. They do not exclude all geometric lifts or all compatible lattice invariants."
+            },
+            {
+              "id": "r30-bwh-saturator-has-no-binary-parent",
+              "note": "A deduction from retained exact values, not a new search or a refutation of BWH+. The final defect-bit exclusion for arbitrary sources remains unproved."
+            },
+            {
+              "id": "r30-backward-gauge-absorption-refuted",
+              "note": "Refutes the proposed independent binary gauge and local absorption mechanism, not LE. For equal center traces the difference law reduces to delta_-1=(1+C)delta_1. Finite-speed exclusion of differences from a shared moving left edge assumes a shared edge and cannot establish LE. Existing trace-quotient reversibility remains proved. The retained exact trace collision {0} versus {0,1} supplies persistent rightward discrepancies without a new search. Section 7 identifies an exact one-step distinction: among quiescent left-permutive radius-one binary rules expanding both finite-support edges, Rule30 alone has common monotone degree-one cyclic inverse order. That property fails for its squared zero inverse-state map. The cooperative integer lift also does not make the stated componentwise envelope effective: under C=(01)^infinity it contains a multiple of four at every site and every depth j>=4. This is failure of this envelope to exclude the physical pair 00, not a claim that enclosed integers are attainable, endpoint histories are right-realizable, or separate zero pairs form one compatible history. The checkerboard control has exponentially growing lifts and a fixed physical row. The finite checks are separate from the written fixed-point-cut and all-depth inductions. No inverse-tree growth rate, singleton mortality bound, LE/P1 closure or P3 lower bound follows."
+            },
+            {
+              "id": "r30-mask-depth-five-affinity-obstruction",
+              "note": "The four rows share only a six-bit center prefix, not an asserted infinite trace. This is not an LE counterexample. C_0=0; no failure restricted to C_0=1 is claimed. The registered scan stopped at this witness (128,512,224 center/seed pairs at depths 3,4,5; depth 6 not run). No unbounded-degree or finite-state lower bound follows, and additional infinite-trace hypotheses are not refuted."
+            },
+            {
+              "id": "r30-mask-no11-affinity-refuted",
+              "note": "Refutes the unrestricted no-11 affine reconstruction mechanism on beta_C(Fin). The finite full-row witnesses share only a center prefix. Infinite left reconstruction extends each right-driven mask to a diagram with the same full C, but does not establish finite initial left support. This is not an LE counterexample and does not settle a conjecture restricted to alpha_C(Fin) intersect beta_C(Fin). One targeted four-row SAT query; all rows replayed with numerical Rule 30."
+            },
+            {
+              "id": "r30-mask-depth-nine-essential-cubic",
+              "note": "Exact realizable degree obstruction with eight finite right seeds and a written parity proof. The solver only finds witnesses; independent Rule 30 replay and all 46 quadratic feature parities certify the obstruction. Finite full rows share ten center bits only. Common infinite driven-center completions may have infinite initial left support. This does not settle alpha_C(Fin) intersect beta_C(Fin), LE, R1, unbounded mask degree, or any prize problem. No old census or depth-eight search rerun."
+            },
+            {
+              "id": "r30-mask-depth-eight-coefficient-equality-refuted",
+              "note": "A statement about the specified deterministic reduced representation; individual coefficients can change under stronger compatibility identities. Its failure alone does not establish essential degree. The separate depth-nine realizable cube does. Saved depth-six/seven inputs were read, not recomputed; no seed/center enumeration."
+            },
+            {
+              "id": "r30-mask-depth-twelve-selected-cube-removable",
+              "note": "A written restricted-family compatibility identity and exact finite witnesses, not a uniform cubic bound at depth twelve. General affine four-cube queries timed out at 60 and 600 seconds. An equivalent canonical-label encoding reported UNSAT, with two positive labeling controls; no exported solver certificate is claimed. Excluding affine cubes is weaker than constructing a cubic formula on the restricted mask set. This does not determine the first quartic depth or any all-degree delay law. LE, R1, P1, PSI/BWH+ and the finite-origin intersection are unaffected. No retained established test or census was rerun."
+            },
+            {
+              "id": "r30-mask-depth-thirteen-essential-quartic",
+              "note": "Exact finite-row witness and written parity proof, checked independently with a literal numerical Rule 30 table, all 378 feature parities, and 32 full-row replays including the newest-center toggle. The search stopped at its first obstruction after 631 centers; no claim of complete depth-thirteen coverage. The finite rows share fourteen center bits only. Infinite prescribed-center completions may have infinite left support. No LE counterexample, quintic-existence theorem, delay law, unbounded degree, or transfer to PSI/BWH+ follows. LE, R1 and P1 remain open."
+            },
+            {
+              "id": "r30-mask-singleton-prefix-causal-obstruction",
+              "note": "Uniform application of the retained rightmost-discrepancy identity, not a new census or an LE counterexample. The retained radius-eight census already excludes unequal-edge matches in the first 25 center bits for all seeds in [-8,8], including this singleton search at that support bound. No distinguishing-time bound uniform in support is proved."
+            },
+            {
+              "id": "r30-cap18-idx34-actual-prefix-transfer-refuted",
+              "note": "An exact finite original-domain counterexample to this parameter transfer. Does not exclude other substitutions, defect-carrying relations, identities restricted to longer survivors, uniform family mortality or P1."
+            },
+            {
+              "id": "r30-full-support-biased-invariant-mixture",
+              "note": "Exact counterexample to removing the finite-memory premise from the invariant Markov classification or inferring balance from full support and joint invariance. The measure is not spatially ergodic and is not asserted to occur as a singleton empirical limit. It does not refute P2."
+            },
+            {
+              "id": "r30-reset-coupled-current-biased-control",
+              "note": "All J>=22 and all right continuations, with a finite zero-right-origin control. Only the right half-line is evolved; the wall has no Rule 30 update equation. Compatible finite-left ancestry is absent and in this periodic case is excluded by the retained long-zero P1 theorem. Thus this refutes reset-alone cancellation on the driven domain, not P2 or singleton-specific combined cancellation."
+            },
+            {
+              "id": "r30-singleton-splice-ancestry-rank-obstruction",
+              "note": "The source identity and ancestry inequalities are written all-t, all-p statements with their center-agreement and reverse-splice hypotheses retained. The rank controls are exact finite-prefix singleton events, with full ancestry of the original rows and maximum finite ancestry of each splice verified. They refute the stated universal event-wise decrease, not LE, P1, an infinite periodic singleton tail, a bound on cumulative refill, or a rank requiring additional sustained-tail or longer-history hypotheses."
+            },
+            {
+              "id": "r30-newton-arbitrary-diagonal-extension",
+              "note": "Uniform counterconstruction to a structural support/strip-period inference, not a Rule 30 trajectory or a counterexample to P1/P2. Every local equation at physical site i<=-2 is preserved, but the equation at -1 need not be. The retained cone and left data do not restore the missing nonlinear seam and right-side dynamics. This differs from the earlier left-edge rational dyadic transfer control; arguments using the full nonlinear Newton recurrence remain open. Mathematical existence uses the actual c_j and is not an algorithmic shortcut."
+            },
+            {
+              "id": "r30-p2-orbit-closure-coboundary-scope",
+              "note": "The compact-dynamical equivalence is standard; its application identifies an invalid weakening of the singleton bridge. Ordinary P2 concerns only initial-prefix accumulation measures V(delta_0), not every invariant measure supported on the row orbit closure. No spatial translates are included in K_a. An explicit center sequence1(01)(0011)(000111)... has O(sqrt(T)) prefix discrepancy and arbitrarily long all-zero and all-one late windows; the retained triangular inverse realizes it as an actual Rule30 trace with x_0(0)=1 and initially zero right half, but x_-1(0)=1, so it is not the singleton and no finite-left-support assertion is made. Its closure supports invariant measures with origin marginals 0 and 1. No claim that 0^Z lies in the singleton closure, that its empirical limits have full support, or that its P2 fails follows. Actual-prefix or occupation-weighted current estimates remain available."
+            },
+            {
+              "id": "r30-singleton-secant-observation-controls",
+              "note": "Exact Rule30 identities and five finite counterexamples using actual singleton same-orbit coefficients; these refute the specified signed variation, positive-gauge, earliest-arrival, initial-idempotence and adjacent-minor arguments. They do not establish an infinite invisible mode or refute extreme-coordinate recovery. An arbitrary linear test vector need not be a difference of binary Rule30 trajectories. The sufficient all-period statement remains unproved: for every p>=1 and every H>=0, the covector extracting the initial site -p lies in span_F2{O_t:t>=H} on initial support [-p,p]. Equivalently it lies in the span of observation covectors recurring infinitely often. Its proof would exclude every eventual period, because the actual initial lag difference has extreme bit one. Finite rank tables, dimension stabilization and detection from time zero do not establish the arbitrary-tail quantifier. P1 remains open. The common-conjugacy classification leaves only the actual discrepancy and zero, and every simultaneous-conjugacy invariant takes the same value on these two lifts. It supplies no additional observability resource. The lag-three control refutes preservation of initial idempotence, not the recurrent-covector criterion or eventual singleton nonperiodicity. The lag-eight adjacent-minor obstruction retains pointwise idempotence at both endpoints. It excludes adjacent-only commutativity closure, not the full exterior array, wider observations, retained history, or an argument using infinite center silence. No eventual nullspace bound follows. The nonlinear lag-coordinate theorem is a separate all-radius finite-input obstruction, not an actual-singleton collision. Its two underlying center values differ. When z=Phi_p(x) has z_0=0 and C=x_0 is supplied, K_p(z)_0=z_-1+(1+C)z_1 remains exactly local. The theorem excludes importing the ordinary Rule30 constant-tail proof through a finite-radius conjugacy; it does not exclude phase-aware evolution or prove any eventual singleton period. Controlled-polarization and next-lag amendment: the finite-cone dual-span recurrence is a written proof for every N>=H>=0; local truth tables only check its algebraic ingredients. Control-generated observation differences annihilate D(0), and both common-conjugate lifts retain the same actual fixed-lag chronology. This does not exclude a stronger controlled observability proof. The prescribed third orbit supplies an exact forced equation and an unavoidable exterior source for all p>=2, not a protected center contribution. The exterior propagator is Rule150 only where the original pair is zero; no global Rule150 replacement, cancellation bound, or P1 conclusion follows. The p=1 exception concerns only the displayed left-front source, not all sources. The all-p, all-onset observation criterion remains open."
+            },
+            {
+              "id": "r30-singleton-tail-newton-defect-refill",
+              "note": "Exact finite counterexample at n=20,21 only, certified by all 256 states of each least cycle and the complete-period Newton transform. Binomial index is not algebraic degree in binary time digits or computational work. This defeats that scalar nonrefill argument for arbitrarily late adjacent period doublings; it does not refute the adjacent-doubling target, exclude coupled potentials, settle longer-cycle sofic rigidity, or prove P1/P2/P3."
+            },
+            {
+              "id": "r30-alternating-ray-pair-code-collision",
+              "note": "Exact infinite-ray equality through a finite eventual-cycle certificate, with independent packed-generator checks and finite-prefix inequalities proving the shorter-code distinctions. This refutes injectivity of this specific pair code, not stretched-exponential orbital growth, the periodic-ray transfer, or a different coding family. A free semigroup of transformations does not by itself distinguish their values at this fixed ray. No prize conclusion follows."
+            },
+            {
+              "id": "r30-fixed-origin-history-wqo-controls",
+              "note": "Exact finite controls in the legal auxiliary Z-frontier domain, not asserted actual-singleton reachability. Both the ancestor-restriction and equality-domain orders are genuine WQOs at every fixed original length, by finite domains and Higman's finite-alphabet lemma. Their every-finite-successful-history repeat-state badness assertions are refuted. The length-seven comparison retains exactly equal actual ancestor classes and all current-cell function values; requiring class equality does not repair this mechanism. Neither order retains full chronological causal information, original-cell identities or birth tags. The examples are mortal: they reject at updates eight and eleven. The same-class earlier comparison time five is below original length seven; no claim imposing comparison times at least the original length is made. An immortal-run-only argument, full chronological orders and ordinal ranks remain unexcluded. Two successful strip deletions do not imply an all-time neutral strip. Any finite B(r) remains sufficient for mortality; no repeat budget, mortality theorem, period-two exclusion or P1 closure is established or refuted."
+            },
+            {
+              "id": "r30-rule210-characteristic-positive-entropy-control",
+              "note": "Written all-configuration fixed-set theorem and all-length entropy/front proof, with complete numbered-rule local identity and finite Mealy controls. This refutes inferring zero characteristic entropy or absence of returning finite defects over periodic backgrounds from reset structure, positive-word degree and two-bit front growth alone. Rule210 differs from Rule30 by the missing root swap in C. The zero-separated subshift need not be H-invariant; only inclusion in Fix(H^2) is asserted. No Rule30 all-period characteristic classification, actual-singleton entropy premise, P1/P2 solution or P3 work bound follows."
+            },
+            {
+              "id": "r30-black-path-flow-singleton-bias-control",
+              "note": "Written all-row local argument and all-time singleton induction from complete bulk/boundary templates; the separate finite checker verifies the local reductions. This excludes a P2 cancellation argument using only the stated black-path account, even with finite singleton origin and the expanding support. The origin is under the explicitly changed radius-two rule, not Rule30. It does not preserve Rule30's local left-permutive inverse gate or retained quarter-wave potential/current identity; an exact countercheck distinguishes both. Actual Rule30 event locations after divergence, signed gate-specific refinements, and singleton cancellation remain outside this control. No Rule30 P1/P2/P3 closure follows."
+            }
+          ]
+        },
+        {
+          "id": "D2",
+          "title": "Controls Rule 30 passes, and one that was lost",
+          "entries": [
+            {
+              "id": "r30-p1a2-pin-destroys-rule90-control",
+              "note": "The pin identity is violated at all 7,227 Rule 90 ones, so the pin is rule-specific and the ladder consequently has NO Rule 90 soundness control left to run."
+            },
+            {
+              "id": "r30-io3-rule90-five-zero-control",
+              "note": "Rule 30 has zero five-zero witnesses in the nine-cell right cone against Rule 90's 16: the exclusion is OR-dependent."
+            },
+            {
+              "id": "r30-dac-rule90-positive-control",
+              "note": "Rule 90's five-state renormalization IS admitted by the gate-closure checker, proving the framework does not vacuously reject everything."
+            },
+            {
+              "id": "r30-r90c-outcome-b-ruled-out"
+            },
+            {
+              "id": "r30-ocd-slopes-inside-iid-range",
+              "note": "20 numpy null seeds."
+            },
+            {
+              "id": "84c9bdffb43ce810",
+              "note": "The 4/3 stopping map as an outside arithmetic control."
+            },
+            {
+              "id": "07dfeeaa5f2bca39"
+            },
+            {
+              "id": "34f4033bcee3d5a6"
+            },
+            {
+              "id": "1610a92e42facdab"
+            },
+            {
+              "id": "befe873d0cb90068"
+            },
+            {
+              "id": "daf2fb302518532b"
+            },
+            {
+              "id": "4f5660f6cde08538"
+            },
+            {
+              "id": "384de53cf82ab104"
+            },
+            {
+              "id": "7727f1ab0a7fe1d2"
+            },
+            {
+              "id": "r30-ms-rule90-exact-mismatch-count"
+            },
+            {
+              "id": "1fc8d8bf03a76d4e"
+            }
+          ]
+        },
+        {
+          "id": "D3",
+          "title": "Sturmian: the control this repo did not have",
+          "blurb": "Added 2026-09-21. No Sturmian control was recorded anywhere in the catalog. It is the only sequence that is APERIODIC while having exact uniform averages to infinity, which is precisely the regime P2 occupies; the periodic and Rule 90 controls are both degenerate in the lag.",
+          "entries": [
+            {
+              "id": "r30-sdc-dyadic-lag-seed-estimate-extends-a18-sweep",
+              "relation": "Fibonacci word: density of ones = 1/phi^2 = 0.381966 exactly; D(1)/(N-1) = 2/phi^2 = 0.763932 exactly, the word having no 11 factor",
+              "note": "Introduced as the repair for a real defect: Rule 90's centre column gives D_n(h) = 1 at EVERY lag, one distinct value over 154 lags, so it cannot detect a wrong lag set, which is how h = 2^22 went missing. The Sturmian ratios run 0.004133 to 0.763932 over 191 lags and collapse at Fibonacci lags."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "E",
+      "title": "Looks uniform, is not",
+      "blurb": "Finite measurements and exhaustive checks over a bounded range that read like uniform statements. The range each is actually valid over is the field that matters. 122 records carry a scope warning of this kind; 752 have a finite verification method at all.",
+      "groups": [
+        {
+          "id": "E1",
+          "title": "Law-shaped title, finite range",
+          "entries": [
+            {
+              "id": "r30-p2-shell-maximum-integers-k10-28",
+              "range": "k = 10..28 plus a lower bound at k=29",
+              "note": "Scope: no finite list of M_k is evidence for or against M_k/2^k -> 0."
+            },
+            {
+              "id": "r30-seed-dyadic-energy-k28",
+              "range": "every shell through k = 28",
+              "note": "k=29 needs 2^30 centre bits and the only cache holds 1e9."
+            },
+            {
+              "id": "r30-p2-aligned-block-profile-random-walk-law",
+              "range": "shells k = 10..28",
+              "note": "Follows the exact simple-random-walk law to 2.25 percent. Scope: a finite profile satisfying o(2^K) at each measured K is not the uniform statement the branch needs."
+            },
+            {
+              "id": "r30-dld-no-drift-to-2-29",
+              "range": "N = 2^22..2^29, log-log slope -0.0084",
+              "note": "The scope line is exactly right and worth copying: a finite measurement that can refute the hypothesis it tests and cannot confirm it. The eight rungs are nested and so are not independent trials."
+            },
+            {
+              "id": "8febe26ee9d47505",
+              "range": "depth 256, periods 2-6, all 114 nonconstant words, widths W = 1..16",
+              "note": "Bounded UNSAT only, not a nonperiodicity proof."
+            },
+            {
+              "id": "r30-rxg-language-not-of-finite-type",
+              "range": "lengths 9 to 49",
+              "note": "Not of finite type on any range seen is a statement about the measured range."
+            },
+            {
+              "id": "r30-onr-dfa-lower-bound-two-to-the-eighteen",
+              "range": "anti-periodic suffixes to level 17",
+              "note": "A finite theorem: says nothing about a pair that is congruent, so it does not prove non-regularity."
+            },
+            {
+              "id": "r30-alt-one-defect-cut-run-no-residue-structure",
+              "range": "a,b <= 24 and a <= 45, b <= 70",
+              "note": "Boundedness of k_E on this family is measured, not proved."
+            },
+            {
+              "id": "r30-srs-reg-kill-and-dfa-lower-bound",
+              "range": "p <= 13, horizons 9 at p <= 11 and 7 at p = 12,13",
+              "note": "The p = 12,13 extension is post hoc and not in the pre-registration."
+            },
+            {
+              "id": "a09844403c7a21f5",
+              "range": "p = 2 and p = 5..10, widths 12-24",
+              "note": "Historical finite check. The p>=5 bound is now proved uniformly by r30-isolated-pulse-all-period-bound; this entry preserves the earlier measured evidence and the unresolved p=3,4 scope."
+            },
+            {
+              "id": "34f4033bcee3d5a6",
+              "range": "n = 1..4 only",
+              "note": "Consistent with but not a proof of full-window necessity at larger n."
+            },
+            {
+              "id": "r30-rlz-extremal-sources-mostly-unrealizable",
+              "range": "856 words, capped lists holding 856 of 980 maxima"
+            },
+            {
+              "id": "07dfeeaa5f2bca39",
+              "range": "all n <= 512 and 37 banded targets to n = 10,000",
+              "note": "The identity is algebraic; the record's evidence is a check."
+            },
+            {
+              "id": "0e9e08d1da4aae86",
+              "range": "all-length in k and t, but periodic input rows, not the lone seed",
+              "note": "A title that overstates a correctly-scoped result."
+            },
+            {
+              "id": "r30-p2-shell-maximum-sqrt-scale-screens-refuted",
+              "note": "The REVERSE warning: refuting a uniform screen says nothing against P2, because the iid control with P(+1) = 1/2 + 1/k has M_k = o(N) and kills the same screens."
+            },
+            {
+              "id": "r30-a18-cryptanalytic-battery-no-distinguisher-at-2e21",
+              "range": "T <= 2^21; 100,000 of 1,048,576 lags; NIST block protocol over c[0:10^6]",
+              "note": "The archetype for this band: 100,838 pre-registered hypotheses, Bonferroni-corrected, NO BIAS FOUND, and it bounds nothing. The arm says so itself and repeats it next to every headline number by design."
+            },
+            {
+              "id": "r30-a18-bm-profile-extends-ceiling-to-2e18",
+              "range": "profile-vs-null to n = 2^18; G to 2^20 with no null at 2^19 or 2^20",
+              "note": "Linear complexity on the n/2 line at every measured prefix forces p+q >= 131,072 if the column is eventually periodic at all, since L(n) <= p+q for every n. That is real but weaker than the catalogued subword exclusion r+q >= 199,966, and far weaker than the same arm's own autocorrelation band. A profile on the n/2 line does NOT exclude eventual periodicity."
+            },
+            {
+              "id": "r30-full-lag-autocorrelation-null-2e23",
+              "range": "every lag to T/2 at T = 2^23; 4,194,304 lags",
+              "note": "A null over 4.19M hypotheses whose maximum sits 0.0009 below the value the sample size predicts. Its period corollary looks like a uniform gain and is strictly dominated by an existing subword-complexity record at the same N, which is exactly the band-E failure: a finite result that reads as progress."
+            },
+            {
+              "id": "r30-max-abs-z-blind-to-balanced-masks",
+              "range": "exact for the constant and alternating masks at every lag; empirical over 53 masks for the rest, signed gap within [-0.655, +0.443]",
+              "note": "The archetype of an underpowered null. A registered kill at 1.0 against a statistic whose sd is 0.219 and whose observed movement over 53 balanced masks never exceeded 0.655 had a fitted 2.3e-4 chance of firing. The band is about the quantifier: the bar is unreachable for THIS mask family, not unreachable, and a structured mask (Rule 90's residual, max |z| 485.72) fires it by 480. Band E is where a result determined by its own design belongs."
+            },
+            {
+              "id": "r30-quiet-0001-left-completion-bounded-audit",
+              "note": "Only the reported finite symbolic range. Neither a left completion nor its impossibility follows; the experiment is frozen."
+            },
+            {
+              "id": "r30-trace-left-edge-frozen-census",
+              "note": "Frozen finite range; no all-support distinguishability bound or infinite-trace classification follows."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "overclaims": [
+    {
+      "id": "ef6f682251f2bf62",
+      "kind": "genuine",
+      "tension": "Statement says 'at every scale' and 'there is no level at which grouping buys a reduction'. Scope says block sizes 1 through 256 at n=8113, confirmed at n=4045, with sizes above 512 having too few samples to read. Status proved, method numerical, evidence reported_measurement. 'Every scale' is 1-256 at two values of n."
+    },
+    {
+      "id": "ef8f2c726b05939c",
+      "kind": "genuine",
+      "tension": "Certified 'at all original lengths' and 'for every r', on tapes through ten symbols. The all-lengths half rests on a depth-ten computation; scope concedes no greater temporal depth or uniform cumulative repeat bound is established."
+    },
+    {
+      "id": "1ec5c15e703e6e54",
+      "kind": "genuine",
+      "tension": "Universal in n ('at every n >= B+1') on two parameter pairs, evidenced by measurement. proved + numerical + reported_measurement."
+    },
+    {
+      "id": "8c2055c9eb76884e",
+      "kind": "duplicate-pair",
+      "tension": "THE SYSTEMIC ONE. This and 0e974aca4fb8f4f5 are the SAME algebraic identity A(T) - T/2 = P_T + sum(K_t - 1/2), recorded twice with two different wrong methods: numerical/reported_measurement here, exhaustive/reported_finite_check there. Neither is analytical. An exact telescoping identity cannot be evidenced by measurement, and a reader deduplicating by method keeps the wrong copy."
+    },
+    {
+      "id": "e9a7445e62c99b6b",
+      "kind": "metadata",
+      "tension": "Statement names its own analytic derivation ('derived by telescoping') and is correctly uniform for every T >= 1, but verified_by is numerical and evidence is reported_measurement. Underclaimed method over a uniform result."
+    },
+    {
+      "id": "df6106beed811854",
+      "kind": "metadata",
+      "tension": "Carries an exact analytic recurrence AND a measured depth table (3, 8, 29, 400, 87867) in one record under method numerical. Split it, or the exact recurrence inherits the table's finiteness."
+    },
+    {
+      "id": "d2c0be80d25daa2f",
+      "kind": "metadata",
+      "tension": "A proof (support expands by one at each extreme every step; Rule 30 injective on finite rows) recorded as verified_by numerical."
+    },
+    {
+      "id": "r30-rw-interrupted-defect-absorption",
+      "kind": "metadata",
+      "tension": "The catalog's sole proof_plus_finite_boundary_check, with evidence.kind reported_finite_check. The statement is explicit that the all-k part is proved and only k = 0,1 are finite certificates; the evidence kind should distinguish them."
+    },
+    {
+      "id": "f7938e2dfc455228",
+      "kind": "metadata",
+      "tension": "Statement and scope agree (the cap is in the statement), but proved + numerical still misrepresents the evidential basis."
+    },
+    {
+      "id": "a17a3cff8c403d0e",
+      "kind": "metadata",
+      "tension": "As above."
+    },
+    {
+      "id": "e5c3a4eba6a2355d",
+      "kind": "watch",
+      "tension": "Listed in the invariant algebra, but its own scope calls it a tautological restatement of the local update rule offering no new constraint. Kept visible so it is not rediscovered as a lead."
+    }
+  ],
+  "ratio": {
+    "records": 2766,
+    "uniform_computational_proof_or_kernel_checked": 42,
+    "of_those_refuted": 4,
+    "exhaustive": 703,
+    "numerical": 179,
+    "sat": 0,
+    "note": "Current catalog evidence labels; written uniform arguments can be valid without having a kernel certificate. These counts are not proof validation or prize progress."
+  }
+}

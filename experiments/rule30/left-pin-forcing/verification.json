@@ -1,0 +1,51 @@
+{
+ "date": "2026-10-01",
+ "status": "pass",
+ "ok": true,
+ "results_sha256": "d0f638df334cd955aa80a952b2451495b276341c23ab06f13a912c596983e401",
+ "inputs": {
+  "left_only_sustain.json": "3374cf5d3e3a182580a1ea857fcf47098bcddbaa4b80005d12d9f16736dad272",
+  "left_only_small_0011_0001.json": "a26570cc22512a75b769cf0d548f611e4679cf8c63a806a9c375092f0eadc134",
+  "extend_0111.json": "3c7aa38b100901de2839c158afb4f36b0728bf2d437f80ec866f7ef801a04615",
+  "extend_0011.json": "c4b9c2332640597ca7144f336dc3ad04038afec084fc92007a8c8f6bff084c2c",
+  "extend_0001.json": "5c0b8c1b658814caa8e60db2e62cfd3ba24c6b8bf8f206768f16c40487284810",
+  "late_trace_counts_0111.json": "43c555551b916653f2ecbd5ebdbd772dfa05399d07c99c84f96b8bef855bfca3",
+  "late_trace_counts_0011.json": "cde2df366c1cc360cb43aed8bc99213328ab2b5dc4825464bf751f757f29fc8b",
+  "late_trace_counts_0001.json": "45c3c43ff2fbfea278d47e5582086266bfad90c13e23f9964f3597a7b5b35394"
+ },
+ "checks": [
+  {
+   "check": "left-only sustain by forward simulation",
+   "ok": true,
+   "detail": "91 (word, phase, W) maxima re-derived by forward simulation, failures []"
+  },
+  {
+   "check": "forced cells at 0111",
+   "ok": true,
+   "detail": "columns -1..-16 by explicit enumeration of 128 u assignments, failures []"
+  },
+  {
+   "check": "late column-1 trace counts",
+   "ok": true,
+   "detail": "distinct late traces at W = 12, J = 160 re-derived for ['0001', '0011', '0111'], failures []"
+  }
+ ],
+ "controls": [
+  {
+   "control": "a left-only maximum raised by one",
+   "rejected": true,
+   "detail": "44 (word, phase, W) maxima re-derived by forward simulation, failures [('0111', 0, 10, 15, 14)]"
+  },
+  {
+   "control": "a forced cell at column -10 erased",
+   "rejected": true,
+   "detail": "columns -1..-16 by explicit enumeration of 128 u assignments, failures [(10, '....', '..0.')]"
+  },
+  {
+   "control": "a late-trace count lowered",
+   "rejected": true,
+   "detail": "distinct late traces at W = 12, J = 160 re-derived for ['0111'], failures [('0111', 575, 576)]"
+  }
+ ],
+ "failures": []
+}

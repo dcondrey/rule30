@@ -1,0 +1,104 @@
+{
+  "status": "PASS",
+  "rule_number": 536609788,
+  "increasing_index_table": "00111111110000000011111111111000",
+  "rule_definition_cases": 32,
+  "support_edge_and_quiescence_cases": 9,
+  "rule30": {
+    "birth_merger_and_vertical_legality_cases": 16,
+    "full_continuity_cases": 32,
+    "reversed_horizontal_sign_control": {
+      "input": "00010",
+      "wrong_lhs": 2,
+      "right_rhs": 0
+    }
+  },
+  "control": {
+    "birth_merger_and_vertical_legality_cases": 64,
+    "full_continuity_cases": 128,
+    "reversed_horizontal_sign_control": {
+      "input": "0000100",
+      "wrong_lhs": 2,
+      "right_rhs": 0
+    }
+  },
+  "bulk_templates": [
+    [
+      "10110",
+      1
+    ],
+    [
+      "01101",
+      0
+    ],
+    [
+      "11011",
+      1
+    ]
+  ],
+  "left_boundary_templates": [
+    [
+      "00011",
+      1
+    ],
+    [
+      "00110",
+      1
+    ],
+    [
+      "01101",
+      0
+    ]
+  ],
+  "right_boundary_templates": [
+    [
+      "01101000",
+      "0111"
+    ],
+    [
+      "10111000",
+      "1011"
+    ],
+    [
+      "11011000",
+      "1101"
+    ]
+  ],
+  "singleton_bases": [
+    "1",
+    "111",
+    "11011",
+    "1101101"
+  ],
+  "rule30_cutoff_checks": 30,
+  "control_cutoff_checks": 30,
+  "quarter_wave_rhs": {
+    "original": 1,
+    "control": 2,
+    "center_bit": 1
+  },
+  "local_left_inverse_control": {
+    "inputs": [
+      "10010",
+      "11010"
+    ],
+    "original": [
+      1,
+      0
+    ],
+    "control": [
+      1,
+      1
+    ]
+  },
+  "scope": {
+    "all_time_orbit": "written induction from complete finite templates",
+    "original_rule30_prize_conclusion": false,
+    "preserves_original_quarter_wave_identity": false,
+    "lean_formalized": false
+  },
+  "sha256": {
+    "RESULTS.md": "55a7966dd207b076e7262167ad77d1d204dac4c7f477aef6a4d8670e79244f7d",
+    "verify.py": "ecf058e14363bed5e2a54e1c89f7b0a778d90f9752450e264bbc66f164c1c400"
+  }
+}

@@ -1,0 +1,112 @@
+{
+  "evidence": "U symbolic bound, C finite products, M scalar regressions",
+  "exhaustive_regressions": [
+    {
+      "states": 1,
+      "labelled_reachable_machines": 2,
+      "eventually_periodic": 2,
+      "aperiodic": 0,
+      "direct_product_states": 36,
+      "largest_direct_witness": 0,
+      "independent_lsd_classifications_agree": true,
+      "scalar_checks": 128
+    },
+    {
+      "states": 2,
+      "labelled_reachable_machines": 16,
+      "eventually_periodic": 12,
+      "aperiodic": 4,
+      "direct_product_states": 984,
+      "largest_direct_witness": 7,
+      "independent_lsd_classifications_agree": true,
+      "scalar_checks": 772
+    },
+    {
+      "states": 3,
+      "labelled_reachable_machines": 720,
+      "eventually_periodic": 292,
+      "aperiodic": 428,
+      "direct_product_states": 126840,
+      "largest_direct_witness": 53,
+      "independent_lsd_classifications_agree": true,
+      "scalar_checks": 19116
+    }
+  ],
+  "named_examples": [
+    {
+      "name": "thue_morse",
+      "formula_checks": 4096,
+      "eventually_periodic": false,
+      "H": 4,
+      "P": 8,
+      "witness": 4,
+      "shifted_witness": 12,
+      "product_states": 78,
+      "witness_digits": 4
+    },
+    {
+      "name": "rule90_lone_seed_neighbour",
+      "formula_checks": 4096,
+      "eventually_periodic": false,
+      "H": 8,
+      "P": 48,
+      "witness": 31,
+      "shifted_witness": 79,
+      "product_states": 131,
+      "witness_digits": 7
+    },
+    {
+      "name": "one_exception",
+      "formula_checks": 4096,
+      "eventually_periodic": true,
+      "H": 4,
+      "P": 8,
+      "witness": null,
+      "product_states": 40
+    },
+    {
+      "name": "trailing_two_zero_period4",
+      "formula_checks": 4096,
+      "eventually_periodic": true,
+      "H": 8,
+      "P": 48,
+      "witness": null,
+      "product_states": 154
+    }
+  ],
+  "rule90_forward_samples": 256,
+  "rule90_forward_cells": 66048,
+  "unchanged_rule90_control": [
+    {
+      "T": 2,
+      "L90_bijective": true,
+      "max_col_m1_period": 2,
+      "V": "00",
+      "spatial_period": 6,
+      "torus_ok": true,
+      "msg": "ok",
+      "col_m1": "10"
+    },
+    {
+      "T": 4,
+      "L90_bijective": true,
+      "max_col_m1_period": 4,
+      "V": "1000",
+      "spatial_period": 12,
+      "torus_ok": true,
+      "msg": "ok",
+      "col_m1": "0010"
+    },
+    {
+      "T": 6,
+      "L90_bijective": true,
+      "max_col_m1_period": 6,
+      "V": "100000",
+      "spatial_period": 30,
+      "torus_ok": true,
+      "msg": "ok",
+      "col_m1": "001010"
+    }
+  ],
+  "scope": "Aperiodicity checker for an independently certified DFAO; no Rule 30 realization claim."
+}

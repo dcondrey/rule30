@@ -1,0 +1,5201 @@
+{
+  "width": 24,
+  "per_query_timeout_seconds": 1.0,
+  "max_samples": 128,
+  "catalogue_is_not_all_cycles": true,
+  "cycles": [
+    {
+      "gaps": [
+        1
+      ],
+      "rho_period": 2,
+      "queries": [],
+      "status": "known_full_torus",
+      "torus": {
+        "N": 7,
+        "T": 4,
+        "col1": "1100",
+        "forward_rule_verified": true
+      }
+    },
+    {
+      "gaps": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        3,
+        4
+      ],
+      "rho_period": 63,
+      "queries": [
+        {
+          "samples": 32,
+          "word": "01010101010101010101010101010101",
+          "status": "finite_sat",
+          "initial_row": "000001000100011111111100110111010001111101011101111111001000110",
+          "numeric_replay": true
+        },
+        {
+          "samples": 64,
+          "word": "0101010101010101010101010101010101010101010101010101010001000010",
+          "status": "finite_sat",
+          "initial_row": "0000010100011110111100000110111010101111100100101000100010001011111001111110011011101000100010010001100010000000000010010000110",
+          "numeric_replay": true
+        },
+        {
+          "samples": 128,
+          "word": "01010101010101010101010101010101010101010101010101010100010000101010101010101010101010101010101010101010101010101010100010000101",
+          "status": "unknown"
+        }
+      ],
+      "status": "unresolved"
+    },
+    {
+      "gaps": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        3,
+        4,
+        1,
+        4,
+        2,
+        4,
+        4,
+        1,
+        4,
+        1,
+        1,
+        1,
+        3,
+        4
+      ],
+      "rho_period": 81,
+      "queries": [
+        {
+          "samples": 32,
+          "word": "01010101010101010101010101010100",
+          "status": "finite_sat",
+          "initial_row": "000001010010000100101000011010011001111100100111000001101000110",
+          "numeric_replay": true
+        },
+        {
+          "samples": 64,
+          "word": "0101010101010101010101010101010001000010100001001000010000101000",
+          "status": "certified_unsat",
+          "proof_checked": true,
+          "files": {
+            "certificates/w24-cycle2-n64.cnf.gz": "30c3f3599d6cbaf9ae4545090e8cbeaefa050f3aba8f6785ceb6d32a9bca27d1",
+            "certificates/w24-cycle2-n64.drup.gz": "900367d71f393804a3f5f4400ff3dbe90af4bf22ab467666837e768da30f95a7"
+          },
+          "independent_z3": "unsat",
+          "uncompressed_sha256": {
+            "certificates/w24-cycle2-n64.cnf.gz": "58d273305cd6959ac864702f85586dfe127075821fc54418a9cc0a1ac28cbe30",
+            "certificates/w24-cycle2-n64.drup.gz": "f2d0bd147a600d78ec7cb6792a436a83d93b005b6fb5cee62a4723f54f3d6d3d"
+          }
+        }
+      ],
+      "status": "excluded"
+    },
+    {
+      "gaps": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        3,
+        4,
+        1,
+        1,
+        1,
+        3,
+        4,
+        1,
+        4,
+        2,
+        4,
+        4,
+        1,
+        4,
+        1,
+        1,
+        1,
+        3,
+        4,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        3,
+        4
+      ],
+      "rho_period": 115,
+      "queries": [
+        {
+          "samples": 32,
+          "word": "01010101010101010101010101010001",
+          "status": "finite_sat",
+          "initial_row": "000001100110111010000001110010011111101110000011010000010010011",
+          "numeric_replay": true
+        },
+        {
+          "samples": 64,
+          "word": "0101010101010101010101010101000100001010101000100001010000100100",
+          "status": "finite_sat",
+          "initial_row": "0000010010011111011001011011000000010111010100001000100001001101001001100000010100000011010101110101110011010000001110001001000",
+          "numeric_replay": true
+        },
+        {
+          "samples": 128,
+          "word": "01010101010101010101010101010001000010101010001000010100001001000010000101000010101010001000010101010101010001000010101010101010",
+          "status": "certified_unsat",
+          "proof_checked": true,
+          "files": {
+            "certificates/w24-cycle3-n128.cnf.gz": "75461022bfcd515826d03ee04ac27547b5068b050a5baf1deb86b6c3d4eb0a44",
+            "certificates/w24-cycle3-n128.drup.gz": "8f45ee9950c6d1248ac621a128180fa0b243507315d116df5843b3de35254eb7"
+          },
+          "independent_z3": "unknown",
+          "uncompressed_sha256": {
+            "certificates/w24-cycle3-n128.cnf.gz": "b8fa24326585981106ec82b44a1223475115127c12ff8064782dda24c2b99f67",
+            "certificates/w24-cycle3-n128.drup.gz": "3a5c0e89e0fbdcca748b75fe5988fe23f09d1dc5cf58f70a602f9923b683cb49"
+          }
+        }
+      ],
+      "status": "excluded"
+    },
+    {
+      "gaps": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        3,
+        4,
+        1,
+        1,
+        3,
+        4,
+        2,
+        4,
+        4,
+        1,
+        4,
+        1,
+        1,
+        1,
+        3,
+        4
+      ],
+      "rho_period": 85,
+      "queries": [
+        {
+          "samples": 32,
+          "word": "01010101010101010101010101010001",
+          "status": "finite_sat",
+          "initial_row": "000001100110111010000001110010011111101110000011010000010010011",
+          "numeric_replay": true
+        },
+        {
+          "samples": 64,
+          "word": "0101010101010101010101010101000100001010100010000100100001000010",
+          "status": "certified_unsat",
+          "proof_checked": true,
+          "files": {
+            "certificates/w24-cycle4-n64.cnf.gz": "3d33e8e430db10a7cbb7a2e0acad9b1de883bf8032e5f5162300e23f0f74d5cb",
+            "certificates/w24-cycle4-n64.drup.gz": "3c208c503c555bb53db61aec82626c647af49b4df510fbc9322f50b5b677c9fa"
+          },
+          "independent_z3": "unsat",
+          "uncompressed_sha256": {
+            "certificates/w24-cycle4-n64.cnf.gz": "35dab2cdf116398e79e2ee40f11a25c436cec72b175fd634effe107bc278d891",
+            "certificates/w24-cycle4-n64.drup.gz": "aa8b47d2422eb5b446aedba80eaa9d1b339ce1dcf2a55a7ddb3b860d9720f31b"
+          }
+        }
+      ],
+      "status": "excluded"
+    },
+    {
+      "gaps": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        3,
+        4,
+        1,
+        4,
+        1,
+        1,
+        1,
+        3,
+        4
+      ],
+      "rho_period": 59,
+      "queries": [
+        {
+          "samples": 32,
+          "word": "01010101010101010101010101010001",
+          "status": "finite_sat",
+          "initial_row": "000001100110111010000001110010011111101110000011010000010010011",
+          "numeric_replay": true
+        },
+        {
+          "samples": 64,
+          "word": "0101010101010101010101010101000100001010000101010100010000101010",
+          "status": "finite_sat",
+          "initial_row": "0000010010011010111110001001001110100011111001001110001010001000111011011100001010100001110100110001100000111110011011010011101",
+          "numeric_replay": true
+        },
+        {
+          "samples": 128,
+          "word": "01010101010101010101010101010001000010100001010101000100001010101010101010101010101010100010000101000010101010001000010101010101",
+          "status": "certified_unsat",
+          "proof_checked": true,
+          "files": {
+            "certificates/w24-cycle5-n128.cnf.gz": "3f8bed23ee6a3eb841239937690a2430ba4ae4ff2a4c33dfd531170e235128ae",
+            "certificates/w24-cycle5-n128.drup.gz": "ad2460560512a2283ee48d70ed1ddb97401807cae4cc1d1e4cee663ee3363faf"
+          },
+          "independent_z3": "unknown",
+          "uncompressed_sha256": {
+            "certificates/w24-cycle5-n128.cnf.gz": "24239f30c49b53b7a2a785862b9d24ed57a7dbd3e7c2128299e9c5f733add160",
+            "certificates/w24-cycle5-n128.drup.gz": "9153f4366dd3482f879278d89e2d60cda1a108619c6ffad217fecaa08c21e4ad"
+          }
+        }
+      ],
+      "status": "excluded"
+    },
+    {
+      "gaps": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        3,
+        4,
+        2,
+        4,
+        4,
+        1,
+        4,
+        1,
+        1,
+        1,
+        3,
+        4
+      ],
+      "rho_period": 72,
+      "queries": [
+        {
+          "samples": 32,
+          "word": "01010101010101010101010101010001",
+          "status": "finite_sat",
+          "initial_row": "000001100110111010000001110010011111101110000011010000010010011",
+          "numeric_replay": true
+        },
+        {
+          "samples": 64,
+          "word": "0101010101010101010101010101000100001001000010000101000010101010",
+          "status": "finite_sat",
+          "initial_row": "0000010010011111110011100001001001000001110111011100100010110100001001100111000100101011111011011011011011100110111111110001110",
+          "numeric_replay": true
+        },
+        {
+          "samples": 128,
+          "word": "01010101010101010101010101010001000010010000100001010000101010100010000101010101010101010101010101010001000010010000100001010000",
+          "status": "unknown"
+        }
+      ],
+      "status": "unresolved"
+    },
+    {
+      "gaps": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        3,
+        4,
+        2,
+        4,
+        4,
+        1,
+        4,
+        1,
+        1,
+        1,
+        3,
+        4,
+        1,
+        4,
+        1,
+        1,
+        1,
+        3,
+        4
+      ],
+      "rho_period": 92,
+      "queries": [
+        {
+          "samples": 32,
+          "word": "01010101010101010101010101000100",
+          "status": "finite_sat",
+          "initial_row": "000001010000011110100010001000010100101110110010001000110100100",
+          "numeric_replay": true
+        },
+        {
+          "samples": 64,
+          "word": "0101010101010101010101010100010000100100001000010100001010101000",
+          "status": "finite_sat",
+          "initial_row": "0000010101000111010111010001010101111011111001011111111111111001111100100000100101000111111101101111000100000110111100000000000",
+          "numeric_replay": true
+        },
+        {
+          "samples": 128,
+          "word": "01010101010101010101010101000100001001000010000101000010101010001000010100001010101000100001010101010101010101010101010001000010",
+          "status": "unknown"
+        }
+      ],
+      "status": "unresolved"
+    },
+    {
+      "gaps": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        3,
+        4
+      ],
+      "rho_period": 33,
+      "queries": [
+        {
+          "samples": 32,
+          "word": "01010101010101010101010100010000",
+          "status": "finite_sat",
+          "initial_row": "000001001001101001100000100101110010010001100100000000100011111",
+          "numeric_replay": true
+        },
+        {
+          "samples": 64,
+          "word": "0101010101010101010101010001000010101010101010101010101010001000",
+          "status": "finite_sat",
+          "initial_row": "0000010010011111101000111110100100001000000000010001010010000000000000001111010001001001001111100101000010011101000000000001101",
+          "numeric_replay": true
+        },
+        {
+          "samples": 128,
+          "word": "01010101010101010101010100010000101010101010101010101010100010000101010101010101010101010100010000101010101010101010101010100010",
+          "status": "unknown"
+        }
+      ],
+      "status": "unresolved"
+    },
+    {
+      "gaps": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        3,
+        4,
+        1,
+        1,
+        1,
+        3,
+        4,
+        1,
+        4,
+        1,
+        1,
+        1,
+        3,
+        4
+      ],
+      "rho_period": 70,
+      "queries": [
+        {
+          "samples": 32,
+          "word": "01010101010101010101010100010000",
+          "status": "finite_sat",
+          "initial_row": "000001001001101001100000100101110010010001100100000000100011111",
+          "numeric_replay": true
+        },
+        {
+          "samples": 64,
+          "word": "0101010101010101010101010001000010101010001000010100001010101000",
+          "status": "finite_sat",
+          "initial_row": "0000010100010000100000011111100110100101110000010110001110011100011100010010011101111001100100010111001000100100011111111110000",
+          "numeric_replay": true
+        },
+        {
+          "samples": 128,
+          "word": "01010101010101010101010100010000101010100010000101000010101010001000010101010101010101010101010001000010101010001000010100001010",
+          "status": "unknown"
+        }
+      ],
+      "status": "unresolved"
+    },
+    {
+      "gaps": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        3,
+        4,
+        1,
+        1,
+        1,
+        3,
+        4,
+        1,
+        4,
+        1,
+        3,
+        4,
+        1,
+        1,
+        1,
+        3,
+        4,
+        1,
+        4,
+        1,
+        1,
+        1,
+        3,
+        4
+      ],
+      "rho_period": 103,
+      "queries": [
+        {
+          "samples": 32,
+          "word": "01010101010101010101010100010000",
+          "status": "finite_sat",
+          "initial_row": "000001001001101001100000100101110010010001100100000000100011111",
+          "numeric_replay": true
+        },
+        {
+          "samples": 64,
+          "word": "0101010101010101010101010001000010101010001000010100001010001000",
+          "status": "certified_unsat",
+          "proof_checked": true,
+          "files": {
+            "certificates/w24-cycle10-n64.cnf.gz": "a64a0b2358e0ba30c2ca75a39827f7ff3d70093a10b745a534d5d5c92924f32c",
+            "certificates/w24-cycle10-n64.drup.gz": "651ff2b8479fb6913f3467625ee3195ff836f7531d6402cf9f9481abdd0b2211"
+          },
+          "independent_z3": "unsat",
+          "uncompressed_sha256": {
+            "certificates/w24-cycle10-n64.cnf.gz": "804e962e5f1fcfcb3dd646e3d7100ba1d8d425ea5cbd9f80f509e4516adfe2bc",
+            "certificates/w24-cycle10-n64.drup.gz": "d53485473eb7fac0c17cab3baeff8d4092110ebabf12582578c22111d3a03b73"
+          }
+        }
+      ],
+      "status": "excluded"
+    },
+    {
+      "gaps": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        3,
+        4,
+        1,
+        1,
+        1,
+        3,
+        4,
+        1,
+        4,
+        2,
+        4,
+        4,
+        1,
+        4,
+        1,
+        1,
+        1,
+        3,
+        4
+      ],
+      "rho_period": 90,
+      "queries": [
+        {
+          "samples": 32,
+          "word": "01010101010101010101010100010000",
+          "status": "finite_sat",
+          "initial_row": "000001001001101001100000100101110010010001100100000000100011111",
+          "numeric_replay": true
+        },
+        {
+          "samples": 64,
+          "word": "0101010101010101010101010001000010101010001000010100001001000010",
+          "status": "finite_sat",
+          "initial_row": "0000011000011100111111000101101111110101011011111000011010001100001111011101111110100011001001101000011100000010110101000000001",
+          "numeric_replay": true
+        },
+        {
+          "samples": 128,
+          "word": "01010101010101010101010100010000101010100010000101000010010000100001010000101010100010000101010101010101010101010100010000101010",
+          "status": "unknown"
+        }
+      ],
+      "status": "unresolved"
+    },
+    {
+      "gaps": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        3,
+        4,
+        1,
+        1,
+        1,
+        3,
+        4,
+        2,
+        4,
+        4,
+        1,
+        4,
+        1,
+        1,
+        1,
+        3,
+        4
+      ],
+      "rho_period": 83,
+      "queries": [
+        {
+          "samples": 32,
+          "word": "01010101010101010101010100010000",
+          "status": "finite_sat",
+          "initial_row": "000001001001101001100000100101110010010001100100000000100011111",
+          "numeric_replay": true
+        },
+        {
+          "samples": 64,
+          "word": "0101010101010101010101010001000010101010001000010010000100001010",
+          "status": "certified_unsat",
+          "proof_checked": true,
+          "files": {
+            "certificates/w24-cycle12-n64.cnf.gz": "0355af60697f3a6eff5ec8fe25ca5b1a24cad57621853da8502e8b6de93a72a7",
+            "certificates/w24-cycle12-n64.drup.gz": "2d52077554da2185aee488ed3489e4bf4a28966b4154f9ebcf2962f9794e2d05"
+          },
+          "independent_z3": "unsat",
+          "uncompressed_sha256": {
+            "certificates/w24-cycle12-n64.cnf.gz": "98b5eb779ad86f4da22a21a38bc4371be1a62206906dac1d30c494c8aecab76e",
+            "certificates/w24-cycle12-n64.drup.gz": "c7bd74ca395ae5db8be36704cc317f68c45caf2bcfe9b0030b9ae7cdec81a787"
+          }
+        }
+      ],
+      "status": "excluded"
+    },
+    {
+      "gaps": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        3,
+        4,
+        2,
+        4,
+        4,
+        1,
+        4,
+        1,
+        1,
+        1,
+        3,
+        4
+      ],
+      "rho_period": 68,
+      "queries": [
+        {
+          "samples": 32,
+          "word": "01010101010101010101010100010000",
+          "status": "finite_sat",
+          "initial_row": "000001001001101001100000100101110010010001100100000000100011111",
+          "numeric_replay": true
+        },
+        {
+          "samples": 64,
+          "word": "0101010101010101010101010001000010010000100001010000101010100010",
+          "status": "finite_sat",
+          "initial_row": "0000010110011011100001000111101000101001010100110010110111111011111011111011110011111001010000111111010100001011110111000001110",
+          "numeric_replay": true
+        },
+        {
+          "samples": 128,
+          "word": "01010101010101010101010100010000100100001000010100001010101000100001010101010101010101010101000100001001000010000101000010101010",
+          "status": "unknown"
+        }
+      ],
+      "status": "unresolved"
+    },
+    {
+      "gaps": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        3,
+        4
+      ],
+      "rho_period": 31,
+      "queries": [
+        {
+          "samples": 32,
+          "word": "01010101010101010101010001000010",
+          "status": "finite_sat",
+          "initial_row": "000001000111110110101001011010101101110001011111101010111101101",
+          "numeric_replay": true
+        },
+        {
+          "samples": 64,
+          "word": "0101010101010101010101000100001010101010101010101010100010000101",
+          "status": "certified_unsat",
+          "proof_checked": true,
+          "files": {
+            "certificates/w24-cycle14-n64.cnf.gz": "3e0258895347962535e697b50de38d42ff4e02c71decd517169f01445b58b9a1",
+            "certificates/w24-cycle14-n64.drup.gz": "9d95f009ca9a45b3182a1ed3e29feae8be44a4cf9b56e659efef886a8f7bb76f"
+          },
+          "independent_z3": "unsat",
+          "uncompressed_sha256": {
+            "certificates/w24-cycle14-n64.cnf.gz": "70c3658735fd26594371cb505702390d780438d3450ad4bb4f49200dedbcb74a",
+            "certificates/w24-cycle14-n64.drup.gz": "c746219f8858f9975e63f90a3cf31b9fd23bef77d178c7e1bb3ca915fd479417"
+          }
+        }
+      ],
+      "status": "excluded"
+    },
+    {
+      "gaps": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        3,
+        4
+      ],
+      "rho_period": 29,
+      "queries": [
+        {
+          "samples": 32,
+          "word": "01010101010101010101000100001010",
+          "status": "finite_sat",
+          "initial_row": "000001001001111101001011011110001101010111000111111100011100111",
+          "numeric_replay": true
+        },
+        {
+          "samples": 64,
+          "word": "0101010101010101010100010000101010101010101010101000100001010101",
+          "status": "finite_sat",
+          "initial_row": "0000011000000110011001101000011111011101101110101011001110010001001001101001010001011001111100001100000110111111111110000010010",
+          "numeric_replay": true
+        },
+        {
+          "samples": 128,
+          "word": "01010101010101010101000100001010101010101010101010001000010101010101010101010100010000101010101010101010101000100001010101010101",
+          "status": "unknown"
+        }
+      ],
+      "status": "unresolved"
+    },
+    {
+      "gaps": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        3,
+        4,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        3,
+        4
+      ],
+      "rho_period": 54,
+      "queries": [
+        {
+          "samples": 32,
+          "word": "01010101010101010101000100001010",
+          "status": "finite_sat",
+          "initial_row": "000001001001111101001011011110001101010111000111111100011100111",
+          "numeric_replay": true
+        },
+        {
+          "samples": 64,
+          "word": "0101010101010101010100010000101010101010101010001000010101010101",
+          "status": "finite_sat",
+          "initial_row": "0000011000101101101000111001111101001001100011101100001101111101000011010110110111001100100011111010001011111011000100111100000",
+          "numeric_replay": true
+        },
+        {
+          "samples": 128,
+          "word": "01010101010101010101000100001010101010101010100010000101010101010101010101000100001010101010101010100010000101010101010101010101",
+          "status": "unknown"
+        }
+      ],
+      "status": "unresolved"
+    },
+    {
+      "gaps": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        3,
+        4,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        3,
+        4
+      ],
+      "rho_period": 50,
+      "queries": [
+        {
+          "samples": 32,
+          "word": "01010101010101010101000100001010",
+          "status": "finite_sat",
+          "initial_row": "000001001001111101001011011110001101010111000111111100011100111",
+          "numeric_replay": true
+        },
+        {
+          "samples": 64,
+          "word": "0101010101010101010100010000101010101010100010000101010101010101",
+          "status": "certified_unsat",
+          "proof_checked": true,
+          "files": {
+            "certificates/w24-cycle17-n64.cnf.gz": "c3bc336f5f11cc19de0483be1257d6cba8f4d068472ac4e6d2a9fbf40b7c2ccd",
+            "certificates/w24-cycle17-n64.drup.gz": "e8f1ec60190a9461ae1053d5be878e7e2878f1a01cb501f1abe43b3906be530e"
+          },
+          "independent_z3": "unsat",
+          "uncompressed_sha256": {
+            "certificates/w24-cycle17-n64.cnf.gz": "fa47bc9c4267569157700480c00e3f52cddd6b429ae77bfa601187786b49335e",
+            "certificates/w24-cycle17-n64.drup.gz": "26dec6f91ca678b775220d2c1d89c70a519843024d444b920c6046b3f4b0b6bc"
+          }
+        }
+      ],
+      "status": "excluded"
+    },
+    {
+      "gaps": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        3,
+        4,
+        1,
+        1,
+        1,
+        1,
+        3,
+        4
+      ],
+      "rho_period": 46,
+      "queries": [
+        {
+          "samples": 32,
+          "word": "01010101010101010101000100001010",
+          "status": "finite_sat",
+          "initial_row": "000001001001111101001011011110001101010111000111111100011100111",
+          "numeric_replay": true
+        },
+        {
+          "samples": 64,
+          "word": "0101010101010101010100010000101010101000100001010101010101010101",
+          "status": "certified_unsat",
+          "proof_checked": true,
+          "files": {
+            "certificates/w24-cycle18-n64.cnf.gz": "0db40080a25f9cfa382bf090274ba157a99f352826542fd299f044e56b33d1af",
+            "certificates/w24-cycle18-n64.drup.gz": "7780a99c08437472f4ec947a9babaf3ac1bf60b55979e4fc0d7b629bc6cc0b2d"
+          },
+          "independent_z3": "unsat",
+          "uncompressed_sha256": {
+            "certificates/w24-cycle18-n64.cnf.gz": "56f118a9e1aa6e0b8fc9c096c21743ad59e550735bbdd8c7d4e5104ce343fe6e",
+            "certificates/w24-cycle18-n64.drup.gz": "b2547af9fbcccca0ef36c85658719f57acaacf6bc9a4415d0248ba6efd869ad2"
+          }
+        }
+      ],
+      "status": "excluded"
+    },
+    {
+      "gaps": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        3,
+        4,
+        1,
+        4,
+        1,
+        1,
+        1,
+        3,
+        4
+      ],
+      "rho_period": 51,
+      "queries": [
+        {
+          "samples": 32,
+          "word": "01010101010101010101000100001010",
+          "status": "finite_sat",
+          "initial_row": "000001001001111101001011011110001101010111000111111100011100111",
+          "numeric_replay": true
+        },
+        {
+          "samples": 64,
+          "word": "0101010101010101010100010000101000010101010001000010101010101010",
+          "status": "finite_sat",
+          "initial_row": "0000010010010010001100111000001010110000011111011110100011000110101101100100001100111001111001111001110011011101110100000000001",
+          "numeric_replay": true
+        },
+        {
+          "samples": 128,
+          "word": "01010101010101010101000100001010000101010100010000101010101010101010101000100001010000101010100010000101010101010101010101000100",
+          "status": "certified_unsat",
+          "proof_checked": true,
+          "files": {
+            "certificates/w24-cycle19-n128.cnf.gz": "a2e58c61b45398cc48ee743cc922bd08be0f26ca072a249acbf5e5df1c402532",
+            "certificates/w24-cycle19-n128.drup.gz": "1c126aa8512faa24166f7eb0ac0431a75c91e9e9b908c0ae4221d71c240fd5a0"
+          },
+          "independent_z3": "unknown",
+          "uncompressed_sha256": {
+            "certificates/w24-cycle19-n128.cnf.gz": "5c69ddc01cde25514b235a6f493cedf8cba3ad02e1fd12612b40a250e45a3cb1",
+            "certificates/w24-cycle19-n128.drup.gz": "119e7c5e428d09a37bccdb6c9581b1069205ba16cf73cb3cbb6c406ad145d23e"
+          }
+        }
+      ],
+      "status": "excluded"
+    },
+    {
+      "gaps": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        3,
+        4,
+        1,
+        4,
+        1,
+        3,
+        4,
+        1,
+        1,
+        1,
+        3,
+        4,
+        1,
+        4,
+        1,
+        1,
+        1,
+        3,
+        4
+      ],
+      "rho_period": 84,
+      "queries": [
+        {
+          "samples": 32,
+          "word": "01010101010101010101000100001010",
+          "status": "finite_sat",
+          "initial_row": "000001001001111101001011011110001101010111000111111100011100111",
+          "numeric_replay": true
+        },
+        {
+          "samples": 64,
+          "word": "0101010101010101010100010000101000010100010000101010100010000101",
+          "status": "certified_unsat",
+          "proof_checked": true,
+          "files": {
+            "certificates/w24-cycle20-n64.cnf.gz": "5a493a08f394f2cef5fe6d69cf64e38f0c4f3cc53caf569a3ff39a6fbd47faef",
+            "certificates/w24-cycle20-n64.drup.gz": "c0f5103d5426c4ab120a7a04c7dc3e59b6fb469d65f026fa03b1bfa333eb895d"
+          },
+          "independent_z3": "unsat",
+          "uncompressed_sha256": {
+            "certificates/w24-cycle20-n64.cnf.gz": "30d1ac95694ce77ddce6802a726405141bf899ae21dbe02599f31f86fdc4d0d0",
+            "certificates/w24-cycle20-n64.drup.gz": "1a109ffda406fa5fb2f49d23c5c73947cedaeb06cf181e231df4c3bc7cfc2a6e"
+          }
+        }
+      ],
+      "status": "excluded"
+    },
+    {
+      "gaps": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        3,
+        4,
+        1,
+        4,
+        2,
+        4,
+        4,
+        1,
+        4,
+        1,
+        1,
+        1,
+        3,
+        4
+      ],
+      "rho_period": 71,
+      "queries": [
+        {
+          "samples": 32,
+          "word": "01010101010101010101000100001010",
+          "status": "finite_sat",
+          "initial_row": "000001001001111101001011011110001101010111000111111100011100111",
+          "numeric_replay": true
+        },
+        {
+          "samples": 64,
+          "word": "0101010101010101010100010000101000010010000100001010000101010100",
+          "status": "certified_unsat",
+          "proof_checked": true,
+          "files": {
+            "certificates/w24-cycle21-n64.cnf.gz": "ea5132322fca86a65a632d6394375e06bb6d9e1d1f1054f0ab8c7902a5caf0b4",
+            "certificates/w24-cycle21-n64.drup.gz": "1c40ceee8142686c5a21c43462559899f17d167ccdc7f7c3fc540f5f1eb0e856"
+          },
+          "independent_z3": "unsat",
+          "uncompressed_sha256": {
+            "certificates/w24-cycle21-n64.cnf.gz": "86bba784872bf02af8de36aa47b81cc0e29fcfb5457fe986279f773f2618a3fe",
+            "certificates/w24-cycle21-n64.drup.gz": "b5f3a18592bef6eff9e27a16caa6929974b1635935eaa5fe67d82304dfdd67d3"
+          }
+        }
+      ],
+      "status": "excluded"
+    },
+    {
+      "gaps": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        3,
+        4,
+        2,
+        4,
+        4,
+        1,
+        4,
+        1,
+        1,
+        1,
+        3,
+        4
+      ],
+      "rho_period": 62,
+      "queries": [
+        {
+          "samples": 32,
+          "word": "01010101010101010100010000100100",
+          "status": "finite_sat",
+          "initial_row": "000001100010111101110000010010011000001101110110111001000110000",
+          "numeric_replay": true
+        },
+        {
+          "samples": 64,
+          "word": "0101010101010101010001000010010000100001010000101010100010000101",
+          "status": "finite_sat",
+          "initial_row": "0000010100101101110110101111000000001001100100100100011001000010111010111111000000010111011110010010010000011000000001111100001",
+          "numeric_replay": true
+        },
+        {
+          "samples": 128,
+          "word": "01010101010101010100010000100100001000010100001010101000100001010101010101010101000100001001000010000101000010101010001000010101",
+          "status": "certified_unsat",
+          "proof_checked": true,
+          "files": {
+            "certificates/w24-cycle22-n128.cnf.gz": "b7400ea579b75c810723c140f4f5c41d1e2fc52d658e3a5c45064e85aae94bee",
+            "certificates/w24-cycle22-n128.drup.gz": "763b869ecf3622e3df8e06459922baaaa096fa27966af5014d2e7d4579726862"
+          },
+          "independent_z3": "unknown",
+          "uncompressed_sha256": {
+            "certificates/w24-cycle22-n128.cnf.gz": "e7b944dc4424eea815443af23348cb06cfb76b653702bc45052e1ae28416f1a3",
+            "certificates/w24-cycle22-n128.drup.gz": "c5ee05eca456dd0af095108a0cfbe8a5381605ec5f1e9f739e388300ad6ed4be"
+          }
+        }
+      ],
+      "status": "excluded"
+    },
+    {
+      "gaps": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        3,
+        4,
+        2,
+        4,
+        4,
+        1,
+        4,
+        1,
+        3,
+        4,
+        1,
+        1,
+        3,
+        4,
+        2,
+        4,
+        4,
+        1,
+        4,
+        1,
+        1,
+        1,
+        3,
+        4
+      ],
+      "rho_period": 106,
+      "queries": [
+        {
+          "samples": 32,
+          "word": "01010101010101010100010000100100",
+          "status": "finite_sat",
+          "initial_row": "000001100010111101110000010010011000001101110110111001000110000",
+          "numeric_replay": true
+        },
+        {
+          "samples": 64,
+          "word": "0101010101010101010001000010010000100001010000101000100001010100",
+          "status": "finite_sat",
+          "initial_row": "0000011001001100100010011111111111101110011101011100011010111101001011101100001000010010001110100011000010001100110011100000001",
+          "numeric_replay": true
+        },
+        {
+          "samples": 128,
+          "word": "01010101010101010100010000100100001000010100001010001000010101000100001001000010000101000010101010001000010101010101010101010001",
+          "status": "unknown"
+        }
+      ],
+      "status": "unresolved"
+    },
+    {
+      "gaps": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        3,
+        4,
+        2,
+        4,
+        4,
+        1,
+        4,
+        2,
+        4,
+        4,
+        1,
+        4,
+        1,
+        1,
+        1,
+        3,
+        4
+      ],
+      "rho_period": 82,
+      "queries": [
+        {
+          "samples": 32,
+          "word": "01010101010101010100010000100100",
+          "status": "finite_sat",
+          "initial_row": "000001100010111101110000010010011000001101110110111001000110000",
+          "numeric_replay": true
+        },
+        {
+          "samples": 64,
+          "word": "0101010101010101010001000010010000100001010000100100001000010100",
+          "status": "finite_sat",
+          "initial_row": "0000010111101110101010111000010100011100101000110000111111100101001111101010000110101011110101100001100010110010000000000111000",
+          "numeric_replay": true
+        },
+        {
+          "samples": 128,
+          "word": "01010101010101010100010000100100001000010100001001000010000101000010101010001000010101010101010101010001000010010000100001010000",
+          "status": "certified_unsat",
+          "proof_checked": true,
+          "files": {
+            "certificates/w24-cycle24-n128.cnf.gz": "aaff5ddff484511a478e6f489e68b0d5a5a2443195af91c6638a6df890ec68d9",
+            "certificates/w24-cycle24-n128.drup.gz": "f8a6ef597abcce99c8a546e062665e78e5b53a1f3883fa4c175d670a03b50849"
+          },
+          "independent_z3": "unknown",
+          "uncompressed_sha256": {
+            "certificates/w24-cycle24-n128.cnf.gz": "d13c94958a7c2558690e62b43061674a406155fbf1bfa2156cbc48fa7ab2c2a7",
+            "certificates/w24-cycle24-n128.drup.gz": "4332f2382ff188da6ad2e305e97c923dc99db3ade55430f7b15773cea646ff39"
+          }
+        }
+      ],
+      "status": "excluded"
+    },
+    {
+      "gaps": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        3,
+        4
+      ],
+      "rho_period": 21,
+      "queries": [
+        {
+          "samples": 32,
+          "word": "01010101010100010000101010101010",
+          "status": "finite_sat",
+          "initial_row": "000001010001000100111100100111110011001000000100100100100111000",
+          "numeric_replay": true
+        },
+        {
+          "samples": 64,
+          "word": "0101010101010001000010101010101010001000010101010101010001000010",
+          "status": "certified_unsat",
+          "proof_checked": true,
+          "files": {
+            "certificates/w24-cycle25-n64.cnf.gz": "189d5b583e0a15635b51113c32f1779eff05fda068b52534725bd268cbbd6312",
+            "certificates/w24-cycle25-n64.drup.gz": "6dabcaea2806790891ddb3bf60ca502990be8bb3d4af030844929c534627585e"
+          },
+          "independent_z3": "unsat",
+          "uncompressed_sha256": {
+            "certificates/w24-cycle25-n64.cnf.gz": "a72a40ca6e33654831e4bce02d5fe0b78a7e2c125394581519522d5ecd0b06f9",
+            "certificates/w24-cycle25-n64.drup.gz": "b67fbb1366ab054f7ead219b78c988334042180b4c5311a6cc683c4ffc1660ad"
+          }
+        }
+      ],
+      "status": "excluded"
+    },
+    {
+      "gaps": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        3,
+        4,
+        1,
+        1,
+        1,
+        1,
+        3,
+        4
+      ],
+      "rho_period": 38,
+      "queries": [
+        {
+          "samples": 32,
+          "word": "01010101010100010000101010101000",
+          "status": "finite_sat",
+          "initial_row": "000001000111001000101000100000010111000010011101000010111000000",
+          "numeric_replay": true
+        },
+        {
+          "samples": 64,
+          "word": "0101010101010001000010101010100010000101010101010100010000101010",
+          "status": "certified_unsat",
+          "proof_checked": true,
+          "files": {
+            "certificates/w24-cycle26-n64.cnf.gz": "c90269822fecda2caa5075d5889e08c5acee2fe3e51024c478ece46f7a75841a",
+            "certificates/w24-cycle26-n64.drup.gz": "c4099c2c3caf1b98da84042eec91661b9d6dfd7bab9909410ee96234f65440de"
+          },
+          "independent_z3": "unsat",
+          "uncompressed_sha256": {
+            "certificates/w24-cycle26-n64.cnf.gz": "ddf8ceadc28ef07472d122217da81ae3355e61cef566b17d4a1d00079dbac5f2",
+            "certificates/w24-cycle26-n64.drup.gz": "8ec35c65aeb9ee49266e8b27fda4fbce898d87d80a086e4e200b9e95b763e70e"
+          }
+        }
+      ],
+      "status": "excluded"
+    },
+    {
+      "gaps": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        3,
+        4,
+        1,
+        1,
+        1,
+        1,
+        3,
+        4,
+        1,
+        1,
+        1,
+        1,
+        3,
+        4,
+        1,
+        1,
+        3,
+        4,
+        2,
+        4,
+        4,
+        1,
+        4,
+        1,
+        1,
+        1,
+        3,
+        4
+      ],
+      "rho_period": 103,
+      "queries": [
+        {
+          "samples": 32,
+          "word": "01010101010100010000101010101000",
+          "status": "finite_sat",
+          "initial_row": "000001000111001000101000100000010111000010011101000010111000000",
+          "numeric_replay": true
+        },
+        {
+          "samples": 64,
+          "word": "0101010101010001000010101010100010000101010101000100001010100010",
+          "status": "certified_unsat",
+          "proof_checked": true,
+          "files": {
+            "certificates/w24-cycle27-n64.cnf.gz": "aa9a31c5ee467af1ff6ff30227bd02161e85b207abb5d2d2055f0d465fbcb495",
+            "certificates/w24-cycle27-n64.drup.gz": "2e6d4aa2403485139d83d49dc30d20575bbcaf39a9be0debc9a904a7e83af57f"
+          },
+          "independent_z3": "unsat",
+          "uncompressed_sha256": {
+            "certificates/w24-cycle27-n64.cnf.gz": "9dd017cecdaeac1dd4c14075ef70a054275e713f887f527500745debc68ddeb1",
+            "certificates/w24-cycle27-n64.drup.gz": "c50056f2d2e5ef0356f2c82af1940150a323870610a05417bc7f4970b6fd8564"
+          }
+        }
+      ],
+      "status": "excluded"
+    },
+    {
+      "gaps": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        3,
+        4,
+        1,
+        1,
+        1,
+        1,
+        3,
+        4,
+        1,
+        1,
+        3,
+        4,
+        1,
+        1,
+        1,
+        3,
+        4,
+        1,
+        4,
+        1,
+        1,
+        1,
+        3,
+        4
+      ],
+      "rho_period": 88,
+      "queries": [
+        {
+          "samples": 32,
+          "word": "01010101010100010000101010101000",
+          "status": "finite_sat",
+          "initial_row": "000001000111001000101000100000010111000010011101000010111000000",
+          "numeric_replay": true
+        },
+        {
+          "samples": 64,
+          "word": "0101010101010001000010101010100010000101010001000010101010001000",
+          "status": "certified_unsat",
+          "proof_checked": true,
+          "files": {
+            "certificates/w24-cycle28-n64.cnf.gz": "470102fa42de1902d7e695b63231b1158da3032f5e06fdcb3ac4472b8d4b1979",
+            "certificates/w24-cycle28-n64.drup.gz": "19e51f1f18fc318dc613fd10b9e730a2a097b5eb7e4d7dda14c7babe521c153c"
+          },
+          "independent_z3": "unsat",
+          "uncompressed_sha256": {
+            "certificates/w24-cycle28-n64.cnf.gz": "6639af2c473b3063a3548b469b9797fe4180af7d172aab7e6dc278cb49fd13e0",
+            "certificates/w24-cycle28-n64.drup.gz": "fef3232935911f152a3b141e68c43f548d498523bca32d580a1e152515f85fb8"
+          }
+        }
+      ],
+      "status": "excluded"
+    },
+    {
+      "gaps": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        3,
+        4,
+        1,
+        1,
+        1,
+        1,
+        3,
+        4,
+        1,
+        1,
+        3,
+        4,
+        2,
+        4,
+        4,
+        1,
+        4,
+        1,
+        1,
+        1,
+        3,
+        4
+      ],
+      "rho_period": 86,
+      "queries": [
+        {
+          "samples": 32,
+          "word": "01010101010100010000101010101000",
+          "status": "finite_sat",
+          "initial_row": "000001000111001000101000100000010111000010011101000010111000000",
+          "numeric_replay": true
+        },
+        {
+          "samples": 64,
+          "word": "0101010101010001000010101010100010000101010001000010010000100001",
+          "status": "certified_unsat",
+          "proof_checked": true,
+          "files": {
+            "certificates/w24-cycle29-n64.cnf.gz": "7f39548c6f489c80175312e1e8b948da4e2a8db01a36fde6c0130b425da0410b",
+            "certificates/w24-cycle29-n64.drup.gz": "e0178e10318b9e57394809ab6105706d92f9dc03ca5b9e5adf31b966065d20b3"
+          },
+          "independent_z3": "unsat",
+          "uncompressed_sha256": {
+            "certificates/w24-cycle29-n64.cnf.gz": "e8cec51ff9b0e55520997fb609cb0ce5418d399163f8f48ce281cec4d8de8afa",
+            "certificates/w24-cycle29-n64.drup.gz": "fd19e05adcbd246314664a16ef99d769ea213837af32a1b7225539ea4dd98787"
+          }
+        }
+      ],
+      "status": "excluded"
+    },
+    {
+      "gaps": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        3,
+        4,
+        1,
+        1,
+        1,
+        1,
+        3,
+        4,
+        2,
+        4,
+        4,
+        1,
+        4,
+        1,
+        1,
+        1,
+        3,
+        4
+      ],
+      "rho_period": 73,
+      "queries": [
+        {
+          "samples": 32,
+          "word": "01010101010100010000101010101000",
+          "status": "finite_sat",
+          "initial_row": "000001000111001000101000100000010111000010011101000010111000000",
+          "numeric_replay": true
+        },
+        {
+          "samples": 64,
+          "word": "0101010101010001000010101010100010000100100001000010100001010101",
+          "status": "finite_sat",
+          "initial_row": "0000010001110011101101000111000011001100100101101001111111100100100101101101100001101001100100100110000010010010010011100100101",
+          "numeric_replay": true
+        },
+        {
+          "samples": 128,
+          "word": "01010101010100010000101010101000100001001000010000101000010101010001000010101010101010001000010101010100010000100100001000010100",
+          "status": "certified_unsat",
+          "proof_checked": true,
+          "files": {
+            "certificates/w24-cycle30-n128.cnf.gz": "5eadeb5ca6f80c07348a78e6c05d9fcb5428a89635bba29c89de2923ace6afe0",
+            "certificates/w24-cycle30-n128.drup.gz": "b09d3babedfd4099330993dec57bc7fce221e285b9f0e5fbd926e84f96d2bdfb"
+          },
+          "independent_z3": "unknown",
+          "uncompressed_sha256": {
+            "certificates/w24-cycle30-n128.cnf.gz": "19fe24bfb8df66e25379c32ec0c979132507d9145005530d15069ffc9e0d0fb1",
+            "certificates/w24-cycle30-n128.drup.gz": "6b8c1ab0194b42c1966559db3471c0b340e7b5ca416a5460952fb5c3cbcea7d0"
+          }
+        }
+      ],
+      "status": "excluded"
+    },
+    {
+      "gaps": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        3,
+        4,
+        1,
+        1,
+        1,
+        1,
+        3,
+        4,
+        2,
+        4,
+        4,
+        1,
+        4,
+        2,
+        4,
+        4,
+        1,
+        4,
+        1,
+        1,
+        1,
+        3,
+        4
+      ],
+      "rho_period": 93,
+      "queries": [
+        {
+          "samples": 32,
+          "word": "01010101010100010000101010101000",
+          "status": "finite_sat",
+          "initial_row": "000001000111001000101000100000010111000010011101000010111000000",
+          "numeric_replay": true
+        },
+        {
+          "samples": 64,
+          "word": "0101010101010001000010101010100010000100100001000010100001001000",
+          "status": "finite_sat",
+          "initial_row": "0000010001110011110000100000101101010001000000001011101101110100100000100001001010011011001011001101110000000001010000000010010",
+          "numeric_replay": true
+        },
+        {
+          "samples": 128,
+          "word": "01010101010100010000101010101000100001001000010000101000010010000100001010000101010100010000101010101010100010000101010101000100",
+          "status": "certified_unsat",
+          "proof_checked": true,
+          "files": {
+            "certificates/w24-cycle31-n128.cnf.gz": "1b0e9a851502b068d56e498be0744e2769177eb7f3c4de29ed319b1e7d556a20",
+            "certificates/w24-cycle31-n128.drup.gz": "6940cbe763bb06a909ef4a94d7cdb052173739b7f1a270592e550bd69e1e2d2c"
+          },
+          "independent_z3": "unknown",
+          "uncompressed_sha256": {
+            "certificates/w24-cycle31-n128.cnf.gz": "221805bb01fde5f81012b06b4dd21ef2859edbfb6862ef5bcf80e17fb0bb9df8",
+            "certificates/w24-cycle31-n128.drup.gz": "974f20a067da26dcc1e302500e3c9721719ef93ea056623a15a376a53174da35"
+          }
+        }
+      ],
+      "status": "excluded"
+    },
+    {
+      "gaps": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        3,
+        4,
+        1,
+        1,
+        1,
+        1,
+        3,
+        4,
+        2,
+        4,
+        4,
+        1,
+        4,
+        2,
+        4,
+        4,
+        1,
+        4,
+        2,
+        4,
+        4,
+        1,
+        4,
+        1,
+        1,
+        1,
+        3,
+        4
+      ],
+      "rho_period": 113,
+      "queries": [
+        {
+          "samples": 32,
+          "word": "01010101010100010000101010101000",
+          "status": "finite_sat",
+          "initial_row": "000001000111001000101000100000010111000010011101000010111000000",
+          "numeric_replay": true
+        },
+        {
+          "samples": 64,
+          "word": "0101010101010001000010101010100010000100100001000010100001001000",
+          "status": "finite_sat",
+          "initial_row": "0000010001110011110000100000101101010001000000001011101101110100100000100001001010011011001011001101110000000001010000000010010",
+          "numeric_replay": true
+        },
+        {
+          "samples": 128,
+          "word": "01010101010100010000101010101000100001001000010000101000010010000100001010000100100001000010100001010101000100001010101010101000",
+          "status": "certified_unsat",
+          "proof_checked": true,
+          "files": {
+            "certificates/w24-cycle32-n128.cnf.gz": "22426caebdc0768ad9f2c681af71c9bde1b8c642d4edf31cc29eb37204a05f1c",
+            "certificates/w24-cycle32-n128.drup.gz": "9b38565a6eff1a1ecc855c7a4105e6733acce8b339347a31fe023ac3d9ca02ed"
+          },
+          "independent_z3": "unknown",
+          "uncompressed_sha256": {
+            "certificates/w24-cycle32-n128.cnf.gz": "c3a95761e796374343f2580c2216bd1b72cc763058fd027d15e5351bdb50059a",
+            "certificates/w24-cycle32-n128.drup.gz": "a35bc0493d38c29084ed0b14e8adbf8119803c3eeb11b5998724baaf98e90760"
+          }
+        }
+      ],
+      "status": "excluded"
+    },
+    {
+      "gaps": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        3,
+        4,
+        1,
+        1,
+        1,
+        3,
+        4,
+        2,
+        4,
+        4,
+        1,
+        4,
+        1,
+        1,
+        1,
+        3,
+        4
+      ],
+      "rho_period": 71,
+      "queries": [
+        {
+          "samples": 32,
+          "word": "01010101010100010000101010100010",
+          "status": "finite_sat",
+          "initial_row": "000001100111110101101011111100011010001101101011001110001001000",
+          "numeric_replay": true
+        },
+        {
+          "samples": 64,
+          "word": "0101010101010001000010101010001000010010000100001010000101010100",
+          "status": "certified_unsat",
+          "proof_checked": true,
+          "files": {
+            "certificates/w24-cycle33-n64.cnf.gz": "de1cd97e99328b865c6aad3891fd2fd47f0a4b29665068d29011656dcecf69fe",
+            "certificates/w24-cycle33-n64.drup.gz": "3b6b84149b7dc076ef32f7c406f950d97869dd7bc6233b8e039e90392895e843"
+          },
+          "independent_z3": "unsat",
+          "uncompressed_sha256": {
+            "certificates/w24-cycle33-n64.cnf.gz": "f54a93f0f1d340766ee809e1a438cced8c2b2f057984305facf74d096198c36f",
+            "certificates/w24-cycle33-n64.drup.gz": "a22e21c1e2d2ebf28e6f7b1b4dfdc115a1efc952e0ca2ea883ea954dd91a411b"
+          }
+        }
+      ],
+      "status": "excluded"
+    },
+    {
+      "gaps": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        3,
+        4,
+        2,
+        4,
+        4,
+        1,
+        4,
+        1,
+        1,
+        1,
+        3,
+        4
+      ],
+      "rho_period": 56,
+      "queries": [
+        {
+          "samples": 32,
+          "word": "01010101010100010000100100001000",
+          "status": "finite_sat",
+          "initial_row": "000001011011110110011111110001111010001110010011000011111111100",
+          "numeric_replay": true
+        },
+        {
+          "samples": 64,
+          "word": "0101010101010001000010010000100001010000101010100010000101010101",
+          "status": "finite_sat",
+          "initial_row": "0000010010001100100100000011010100001100000101101110110001010001000001011100010000011110111000100011100110001000000000000001000",
+          "numeric_replay": true
+        },
+        {
+          "samples": 128,
+          "word": "01010101010100010000100100001000010100001010101000100001010101010101000100001001000010000101000010101010001000010101010101010001",
+          "status": "unknown"
+        }
+      ],
+      "status": "unresolved"
+    },
+    {
+      "gaps": [
+        1,
+        1,
+        1,
+        3,
+        4,
+        1,
+        1,
+        1,
+        3,
+        4,
+        1,
+        4
+      ],
+      "rho_period": 37,
+      "queries": [
+        {
+          "samples": 32,
+          "word": "01010100010000101010100010000101",
+          "status": "finite_sat",
+          "initial_row": "000001001111110100010001011001011101111111000010010010010010111",
+          "numeric_replay": true
+        },
+        {
+          "samples": 64,
+          "word": "0101010001000010101010001000010100001010101000100001010101000100",
+          "status": "finite_sat",
+          "initial_row": "0000010011111011100100010100110100010111100111111011011110100001010100000000011100001111110111111100001000011000000110011110111",
+          "numeric_replay": true
+        },
+        {
+          "samples": 128,
+          "word": "01010100010000101010100010000101000010101010001000010101010001000010100001010101000100001010101000100001010000101010100010000101",
+          "status": "certified_unsat",
+          "proof_checked": true,
+          "files": {
+            "certificates/w24-cycle35-n128.cnf.gz": "3d1c84b66e982c12ba7eca6c83c65ca0b57632fb7eaafeeec3cad828ee32c84a",
+            "certificates/w24-cycle35-n128.drup.gz": "28f8b3b4b0ea20deb438a74542bab555f077272303ec35d3247a62738e71c10c"
+          },
+          "independent_z3": "unknown",
+          "uncompressed_sha256": {
+            "certificates/w24-cycle35-n128.cnf.gz": "7937474af7c822f18ad3b75b70243cfba28e61004c5e563de162786a6c181997",
+            "certificates/w24-cycle35-n128.drup.gz": "34e2a73283503f90a6bd0626be70f4bdf21efca890d81ea9d18f53f208f8bc90"
+          }
+        }
+      ],
+      "status": "excluded"
+    },
+    {
+      "gaps": [
+        1,
+        1,
+        1,
+        3,
+        4,
+        1,
+        1,
+        1,
+        3,
+        4,
+        1,
+        4,
+        1,
+        3,
+        4,
+        1,
+        1,
+        1,
+        3,
+        4,
+        1,
+        4
+      ],
+      "rho_period": 70,
+      "queries": [
+        {
+          "samples": 32,
+          "word": "01010100010000101010100010000101",
+          "status": "finite_sat",
+          "initial_row": "000001001111110100010001011001011101111111000010010010010010111",
+          "numeric_replay": true
+        },
+        {
+          "samples": 64,
+          "word": "0101010001000010101010001000010100001010001000010101010001000010",
+          "status": "finite_sat",
+          "initial_row": "0000010011111010010111111100001000001001111111110000100001001010001010010101010010100101000101111100010001010011000110011000010",
+          "numeric_replay": true
+        },
+        {
+          "samples": 128,
+          "word": "01010100010000101010100010000101000010100010000101010100010000101000010101010001000010101010001000010100001010001000010101010001",
+          "status": "certified_unsat",
+          "proof_checked": true,
+          "files": {
+            "certificates/w24-cycle36-n128.cnf.gz": "e9770a60aa75ec2800b23f3c6df98e8845575162a48cb6735d344e631af591ab",
+            "certificates/w24-cycle36-n128.drup.gz": "e72643191fca34f94c4b849dc57303ea4dc06ecfeb9b23ede583733d21557dbd"
+          },
+          "independent_z3": "unknown",
+          "uncompressed_sha256": {
+            "certificates/w24-cycle36-n128.cnf.gz": "20bc425c8d6809f411093edf06e8550322928f379e3b3904aa88e62902c8a301",
+            "certificates/w24-cycle36-n128.drup.gz": "3818346f02a7bafdf0664a884b00c9079b95598f842d52f14febb0bbdd3d9068"
+          }
+        }
+      ],
+      "status": "excluded"
+    },
+    {
+      "gaps": [
+        1,
+        1,
+        1,
+        3,
+        4,
+        1,
+        1,
+        1,
+        3,
+        4,
+        1,
+        4,
+        2,
+        4,
+        4,
+        1,
+        4
+      ],
+      "rho_period": 57,
+      "queries": [
+        {
+          "samples": 32,
+          "word": "01010100010000101010100010000101",
+          "status": "finite_sat",
+          "initial_row": "000001001111110100010001011001011101111111000010010010010010111",
+          "numeric_replay": true
+        },
+        {
+          "samples": 64,
+          "word": "0101010001000010101010001000010100001001000010000101000010101010",
+          "status": "certified_unsat",
+          "proof_checked": true,
+          "files": {
+            "certificates/w24-cycle37-n64.cnf.gz": "e0f29acc35909e266e8823e815befadebf0164cb6177544ce0e48d5d752b53d6",
+            "certificates/w24-cycle37-n64.drup.gz": "5bb476faf9288963d2e680f237e407d4d6ab7823410a4103ad014a6263bf0ec3"
+          },
+          "independent_z3": "unsat",
+          "uncompressed_sha256": {
+            "certificates/w24-cycle37-n64.cnf.gz": "4754909674ff3e29533d5eaa4e36704320af383aef0061b7a4857ba97f3b5973",
+            "certificates/w24-cycle37-n64.drup.gz": "6c12a73ba2215b6739c7cdbb0006c3bd6d48508abe40d9a195a2c2c874af0d51"
+          }
+        }
+      ],
+      "status": "excluded"
+    },
+    {
+      "gaps": [
+        1,
+        1,
+        1,
+        3,
+        4,
+        1,
+        1,
+        1,
+        3,
+        4,
+        2,
+        4,
+        4,
+        1,
+        4
+      ],
+      "rho_period": 50,
+      "queries": [
+        {
+          "samples": 32,
+          "word": "01010100010000101010100010000100",
+          "status": "finite_sat",
+          "initial_row": "000001001110100001000001101111000111000000101001011100001001010",
+          "numeric_replay": true
+        },
+        {
+          "samples": 64,
+          "word": "0101010001000010101010001000010010000100001010000101010100010000",
+          "status": "certified_unsat",
+          "proof_checked": true,
+          "files": {
+            "certificates/w24-cycle38-n64.cnf.gz": "deaa6d3aa7e5cd47b7bba77719535eb0a5be8de64fb70dda2c246f0801b8088e",
+            "certificates/w24-cycle38-n64.drup.gz": "721176583a262d81e6edc2c020d089af42d0712b4e6e64ccd9dd1a7e919fb559"
+          },
+          "independent_z3": "unsat",
+          "uncompressed_sha256": {
+            "certificates/w24-cycle38-n64.cnf.gz": "89fd53bf3f454d6b142ea99ef53132aba3f58af249ee56c469cfb872f78d9081",
+            "certificates/w24-cycle38-n64.drup.gz": "22a1e1731420e67dea6afdddcac31b432a619572cf8d92491bfa5611a8d3ea28"
+          }
+        }
+      ],
+      "status": "excluded"
+    },
+    {
+      "gaps": [
+        1,
+        1,
+        1,
+        3,
+        4,
+        1,
+        1,
+        3,
+        4,
+        1,
+        1,
+        1,
+        3,
+        4,
+        1,
+        4
+      ],
+      "rho_period": 50,
+      "queries": [
+        {
+          "samples": 32,
+          "word": "01010100010000101010001000010101",
+          "status": "finite_sat",
+          "initial_row": "000001001111000110001011011101110000011110000010101011100111110",
+          "numeric_replay": true
+        },
+        {
+          "samples": 64,
+          "word": "0101010001000010101000100001010101000100001010000101010100010000",
+          "status": "certified_unsat",
+          "proof_checked": true,
+          "files": {
+            "certificates/w24-cycle39-n64.cnf.gz": "abf0cb2169bd5c6cacb72cea15ddad7897552017111598870c51cc5e8535ccc7",
+            "certificates/w24-cycle39-n64.drup.gz": "a16ca6d32d7504579bd76b91ce3dda94dd0d60417171264459423beafc2873b6"
+          },
+          "independent_z3": "unsat",
+          "uncompressed_sha256": {
+            "certificates/w24-cycle39-n64.cnf.gz": "4327657768234aacbe21fbe6fe376505cbc39ab5588d0fe3f5f00814cbdd6a10",
+            "certificates/w24-cycle39-n64.drup.gz": "d48dcf856354b8e263d0268f57710d598191cfaa9e1a67165dcaa7972f9ef556"
+          }
+        }
+      ],
+      "status": "excluded"
+    },
+    {
+      "gaps": [
+        1,
+        1,
+        1,
+        3,
+        4,
+        1,
+        1,
+        3,
+        4,
+        1,
+        1,
+        3,
+        4,
+        2,
+        4,
+        4,
+        1,
+        4,
+        1,
+        1,
+        1,
+        3,
+        4,
+        1,
+        4
+      ],
+      "rho_period": 83,
+      "queries": [
+        {
+          "samples": 32,
+          "word": "01010100010000101010001000010101",
+          "status": "finite_sat",
+          "initial_row": "000001001111000110001011011101110000011110000010101011100111110",
+          "numeric_replay": true
+        },
+        {
+          "samples": 64,
+          "word": "0101010001000010101000100001010100010000100100001000010100001010",
+          "status": "certified_unsat",
+          "proof_checked": true,
+          "files": {
+            "certificates/w24-cycle40-n64.cnf.gz": "e4a24f11243f3b3c0b25be1dc9130e93bcda6fe47a75e5a60cbf5b2a417d527c",
+            "certificates/w24-cycle40-n64.drup.gz": "1de1fc2cfdb2872849cf593bb1ad328d514a0c3a2e117bbfc0c7c7adb6216184"
+          },
+          "independent_z3": "unsat",
+          "uncompressed_sha256": {
+            "certificates/w24-cycle40-n64.cnf.gz": "ff08296ab660fb2fc1ec0bdd8541117e1acb1a879aaad00044a8e60dbd57363d",
+            "certificates/w24-cycle40-n64.drup.gz": "07e15f36dd111fbfc76b6fb97baa5e808191ce385f84028222c0973383dec941"
+          }
+        }
+      ],
+      "status": "excluded"
+    },
+    {
+      "gaps": [
+        1,
+        1,
+        1,
+        3,
+        4,
+        1,
+        1,
+        3,
+        4,
+        2,
+        4,
+        4,
+        1,
+        4
+      ],
+      "rho_period": 48,
+      "queries": [
+        {
+          "samples": 32,
+          "word": "01010100010000101010001000010010",
+          "status": "finite_sat",
+          "initial_row": "000001001111011100011111011001100001111011110110011110100100000",
+          "numeric_replay": true
+        },
+        {
+          "samples": 64,
+          "word": "0101010001000010101000100001001000010000101000010101010001000010",
+          "status": "finite_sat",
+          "initial_row": "0000010010000101110111110001000110011001001010010111001111111110110110101011000000100000011000010111001100110011101100011110000",
+          "numeric_replay": true
+        },
+        {
+          "samples": 128,
+          "word": "01010100010000101010001000010010000100001010000101010100010000101010001000010010000100001010000101010100010000101010001000010010",
+          "status": "unknown"
+        }
+      ],
+      "status": "unresolved"
+    },
+    {
+      "gaps": [
+        1,
+        1,
+        1,
+        3,
+        4,
+        1,
+        1,
+        3,
+        4,
+        2,
+        4,
+        4,
+        1,
+        4,
+        1,
+        1,
+        1,
+        3,
+        4,
+        1,
+        4
+      ],
+      "rho_period": 70,
+      "queries": [
+        {
+          "samples": 32,
+          "word": "01010100010000101010001000010010",
+          "status": "finite_sat",
+          "initial_row": "000001001111011100011111011001100001111011110110011110100100000",
+          "numeric_replay": true
+        },
+        {
+          "samples": 64,
+          "word": "0101010001000010101000100001001000010000101000010101010001000010",
+          "status": "finite_sat",
+          "initial_row": "0000010010000101110111110001000110011001001010010111001111111110110110101011000000100000011000010111001100110011101100011110000",
+          "numeric_replay": true
+        },
+        {
+          "samples": 128,
+          "word": "01010100010000101010001000010010000100001010000101010100010000101000010101010001000010101000100001001000010000101000010101010001",
+          "status": "unknown"
+        }
+      ],
+      "status": "unresolved"
+    },
+    {
+      "gaps": [
+        1,
+        1,
+        1,
+        3,
+        4,
+        1,
+        1,
+        3,
+        4,
+        2,
+        4,
+        4,
+        1,
+        4,
+        2,
+        4,
+        4,
+        1,
+        4
+      ],
+      "rho_period": 68,
+      "queries": [
+        {
+          "samples": 32,
+          "word": "01010100010000101010001000010010",
+          "status": "finite_sat",
+          "initial_row": "000001001111011100011111011001100001111011110110011110100100000",
+          "numeric_replay": true
+        },
+        {
+          "samples": 64,
+          "word": "0101010001000010101000100001001000010000101000010010000100001010",
+          "status": "finite_sat",
+          "initial_row": "0000010010000101110111100100111111000111001111010110100100000000110111111101011101000111100000100000101011101001101001100001100",
+          "numeric_replay": true
+        },
+        {
+          "samples": 128,
+          "word": "01010100010000101010001000010010000100001010000100100001000010100001010101000100001010100010000100100001000010100001001000010000",
+          "status": "certified_unsat",
+          "proof_checked": true,
+          "files": {
+            "certificates/w24-cycle43-n128.cnf.gz": "a3a926acd5b6b929dae6baf34b7727ccdbcd0d1408a56d98471c61da47ebfdcd",
+            "certificates/w24-cycle43-n128.drup.gz": "877d9f6c1f9cb6a9a95f951b5a41ecbb8ce4813952b3941ed9062ed5b572a808"
+          },
+          "independent_z3": "unknown",
+          "uncompressed_sha256": {
+            "certificates/w24-cycle43-n128.cnf.gz": "1c624d4e4cd4129c674d69677dde156092912dfb35901a9f4077f63dbc09734f",
+            "certificates/w24-cycle43-n128.drup.gz": "0c367657b554ea32fd3e8c815754bad6e6f981e97de50ebc97bf1ba4ecd2a041"
+          }
+        }
+      ],
+      "status": "excluded"
+    },
+    {
+      "gaps": [
+        1,
+        1,
+        1,
+        3,
+        4,
+        1,
+        4
+      ],
+      "rho_period": 22,
+      "queries": [
+        {
+          "samples": 32,
+          "word": "01010100010000101000010101010001",
+          "status": "finite_sat",
+          "initial_row": "000001001011101001100111110011101111011100100010000011010000001",
+          "numeric_replay": true
+        },
+        {
+          "samples": 64,
+          "word": "0101010001000010100001010101000100001010000101010100010000101000",
+          "status": "finite_sat",
+          "initial_row": "0000010010111011010011111111000101101101100010110000011100010111100100100110010100100100111011000011100000010000110000111111111",
+          "numeric_replay": true
+        },
+        {
+          "samples": 128,
+          "word": "01010100010000101000010101010001000010100001010101000100001010000101010100010000101000010101010001000010100001010101000100001010",
+          "status": "certified_unsat",
+          "proof_checked": true,
+          "files": {
+            "certificates/w24-cycle44-n128.cnf.gz": "8e0545eb77413c8511b5ea663961ac9056855bef7f2626625df23bf204717b5f",
+            "certificates/w24-cycle44-n128.drup.gz": "0bd247f883e594ed5a3c7179c57a58f0555385b2910ef490513a8994545f13c0"
+          },
+          "independent_z3": "unknown",
+          "uncompressed_sha256": {
+            "certificates/w24-cycle44-n128.cnf.gz": "8c0c66a01d44b9fb4e93d82d73b7be856407cebce562a09506f1846235e0f9ec",
+            "certificates/w24-cycle44-n128.drup.gz": "d624b06343e6b0bcdca57270af6bb720794cda39fe4916c96b9d8c29d688cae5"
+          }
+        }
+      ],
+      "status": "excluded"
+    },
+    {
+      "gaps": [
+        1,
+        1,
+        1,
+        3,
+        4,
+        1,
+        4,
+        1,
+        1,
+        1,
+        3,
+        4,
+        1,
+        4,
+        2,
+        4,
+        4,
+        1,
+        4,
+        1,
+        3,
+        4
+      ],
+      "rho_period": 75,
+      "queries": [
+        {
+          "samples": 32,
+          "word": "01010100010000101000010101010001",
+          "status": "finite_sat",
+          "initial_row": "000001001011101001100111110011101111011100100010000011010000001",
+          "numeric_replay": true
+        },
+        {
+          "samples": 64,
+          "word": "0101010001000010100001010101000100001010000100100001000010100001",
+          "status": "certified_unsat",
+          "proof_checked": true,
+          "files": {
+            "certificates/w24-cycle45-n64.cnf.gz": "748e26215d2ccaf87dd97a9289c42ab8c86a8540b35d57279b23b289746d7b25",
+            "certificates/w24-cycle45-n64.drup.gz": "66ac6dccb900050da56738d1784bae967dc9cc68a30da9a67d0be23f9bc4be01"
+          },
+          "independent_z3": "unsat",
+          "uncompressed_sha256": {
+            "certificates/w24-cycle45-n64.cnf.gz": "395b4de26e8c0ee6b35076b568e5f1a3231d30fa9f807a940a47b022f4869b00",
+            "certificates/w24-cycle45-n64.drup.gz": "9e9133e87f1854f254c3a5a2d021139f0dd6bf719b4207ed0fb6d14f7bcc4b72"
+          }
+        }
+      ],
+      "status": "excluded"
+    },
+    {
+      "gaps": [
+        1,
+        1,
+        1,
+        3,
+        4,
+        1,
+        4,
+        1,
+        1,
+        1,
+        3,
+        4,
+        1,
+        4,
+        2,
+        4,
+        4,
+        1,
+        4,
+        2,
+        4,
+        4,
+        1,
+        4,
+        1,
+        3,
+        4
+      ],
+      "rho_period": 95,
+      "queries": [
+        {
+          "samples": 32,
+          "word": "01010100010000101000010101010001",
+          "status": "finite_sat",
+          "initial_row": "000001001011101001100111110011101111011100100010000011010000001",
+          "numeric_replay": true
+        },
+        {
+          "samples": 64,
+          "word": "0101010001000010100001010101000100001010000100100001000010100001",
+          "status": "certified_unsat",
+          "proof_checked": true,
+          "files": {
+            "certificates/w24-cycle46-n64.cnf.gz": "748e26215d2ccaf87dd97a9289c42ab8c86a8540b35d57279b23b289746d7b25",
+            "certificates/w24-cycle46-n64.drup.gz": "66ac6dccb900050da56738d1784bae967dc9cc68a30da9a67d0be23f9bc4be01"
+          },
+          "independent_z3": "unsat",
+          "uncompressed_sha256": {
+            "certificates/w24-cycle46-n64.cnf.gz": "395b4de26e8c0ee6b35076b568e5f1a3231d30fa9f807a940a47b022f4869b00",
+            "certificates/w24-cycle46-n64.drup.gz": "9e9133e87f1854f254c3a5a2d021139f0dd6bf719b4207ed0fb6d14f7bcc4b72"
+          }
+        }
+      ],
+      "status": "excluded"
+    },
+    {
+      "gaps": [
+        1,
+        1,
+        1,
+        3,
+        4,
+        1,
+        4,
+        1,
+        3,
+        4,
+        1,
+        1,
+        1,
+        3,
+        4,
+        2,
+        4,
+        4,
+        1,
+        4
+      ],
+      "rho_period": 68,
+      "queries": [
+        {
+          "samples": 32,
+          "word": "01010100010000101000010100010000",
+          "status": "finite_sat",
+          "initial_row": "000001001111101111111111111000010001001111111000011100001111101",
+          "numeric_replay": true
+        },
+        {
+          "samples": 64,
+          "word": "0101010001000010100001010001000010101010001000010010000100001010",
+          "status": "certified_unsat",
+          "proof_checked": true,
+          "files": {
+            "certificates/w24-cycle47-n64.cnf.gz": "90a7502e5193d3503bdd15465fd2bdee3d2ec364324735ae9eb7d65145abf484",
+            "certificates/w24-cycle47-n64.drup.gz": "f6b241866b5c05613a970c1ff4d15dde8cc2296233303a84243e75dd2899329c"
+          },
+          "independent_z3": "unsat",
+          "uncompressed_sha256": {
+            "certificates/w24-cycle47-n64.cnf.gz": "29433c5fce2c119d5656b84ec49a62863795f8aaddbda82d43f99e3a98615945",
+            "certificates/w24-cycle47-n64.drup.gz": "b0bbe9b578c07c3cc1b072c8db005266367928b1443d06d8c6800b9111813ada"
+          }
+        }
+      ],
+      "status": "excluded"
+    },
+    {
+      "gaps": [
+        1,
+        1,
+        1,
+        3,
+        4,
+        1,
+        4,
+        1,
+        3,
+        4,
+        1,
+        1,
+        3,
+        4,
+        1,
+        1,
+        3,
+        4,
+        2,
+        4,
+        4,
+        1,
+        4
+      ],
+      "rho_period": 79,
+      "queries": [
+        {
+          "samples": 32,
+          "word": "01010100010000101000010100010000",
+          "status": "finite_sat",
+          "initial_row": "000001001111101111111111111000010001001111111000011100001111101",
+          "numeric_replay": true
+        },
+        {
+          "samples": 64,
+          "word": "0101010001000010100001010001000010101000100001010100010000100100",
+          "status": "certified_unsat",
+          "proof_checked": true,
+          "files": {
+            "certificates/w24-cycle48-n64.cnf.gz": "2dc34a87022c644b544d7f28efee5a3852c573e58f3f6f46a81159d5cccdaa0c",
+            "certificates/w24-cycle48-n64.drup.gz": "a6b8621694f21475781c1f24fb809cbbdfc2b25734c944640b1f5491341be483"
+          },
+          "independent_z3": "unsat",
+          "uncompressed_sha256": {
+            "certificates/w24-cycle48-n64.cnf.gz": "7a594e7146f67ea74d66a5e91195839515fae1917bc2ceb21174e95d5a0b9600",
+            "certificates/w24-cycle48-n64.drup.gz": "51e35c61e70ff4a50a70a128403016f5c1f9ac2c599b5cabcf6027c25f61ea6a"
+          }
+        }
+      ],
+      "status": "excluded"
+    },
+    {
+      "gaps": [
+        1,
+        1,
+        1,
+        3,
+        4,
+        1,
+        4,
+        2,
+        4,
+        4,
+        1,
+        4
+      ],
+      "rho_period": 42,
+      "queries": [
+        {
+          "samples": 32,
+          "word": "01010100010000101000010010000100",
+          "status": "finite_sat",
+          "initial_row": "000001001110000100111110010111010111010101110000010111111111111",
+          "numeric_replay": true
+        },
+        {
+          "samples": 64,
+          "word": "0101010001000010100001001000010000101000010101010001000010100001",
+          "status": "finite_sat",
+          "initial_row": "0000010011011100100010101111111100100110111001010101111100011001011000111110110010001001101000101000100010000000010110111010001",
+          "numeric_replay": true
+        },
+        {
+          "samples": 128,
+          "word": "01010100010000101000010010000100001010000101010100010000101000010010000100001010000101010100010000101000010010000100001010000101",
+          "status": "certified_unsat",
+          "proof_checked": true,
+          "files": {
+            "certificates/w24-cycle49-n128.cnf.gz": "378788d5ce800ace53a58e35cd5379318d34096fe109bef0c30a9f6ef70cd739",
+            "certificates/w24-cycle49-n128.drup.gz": "8e5aba5ab0db469e3c542b289e31051082ca40007709b23b62fba791b10d0db7"
+          },
+          "independent_z3": "unknown",
+          "uncompressed_sha256": {
+            "certificates/w24-cycle49-n128.cnf.gz": "1414c601d4b3622fd882877b5972e07f08aca2b6cb5d45ea3131c3a67a9c7e6b",
+            "certificates/w24-cycle49-n128.drup.gz": "d7167053ed774951d9b8a6a3d445dc1ee77affff0f3588c8771f6c80c8890fad"
+          }
+        }
+      ],
+      "status": "excluded"
+    },
+    {
+      "gaps": [
+        1,
+        1,
+        1,
+        3,
+        4,
+        1,
+        4,
+        2,
+        4,
+        4,
+        1,
+        4,
+        1,
+        3,
+        4
+      ],
+      "rho_period": 53,
+      "queries": [
+        {
+          "samples": 32,
+          "word": "01010100010000101000010010000100",
+          "status": "finite_sat",
+          "initial_row": "000001001110000100111110010111010111010101110000010111111111111",
+          "numeric_replay": true
+        },
+        {
+          "samples": 64,
+          "word": "0101010001000010100001001000010000101000010100010000101010100010",
+          "status": "finite_sat",
+          "initial_row": "0000010011011100100010000000000001001001001111111111000001100101111110000001111000001000010111010111011111100100010100100101110",
+          "numeric_replay": true
+        },
+        {
+          "samples": 128,
+          "word": "01010100010000101000010010000100001010000101000100001010101000100001010000100100001000010100001010001000010101010001000010100001",
+          "status": "certified_unsat",
+          "proof_checked": true,
+          "files": {
+            "certificates/w24-cycle50-n128.cnf.gz": "984efcc0b55d159f60c586961b0fd584a99dcf5a8e790e17b3ddb86bacb17337",
+            "certificates/w24-cycle50-n128.drup.gz": "0815f18c7bec0097df32bb006b843bf723e662b100e81efd20a46ad9b3df8152"
+          },
+          "independent_z3": "unknown",
+          "uncompressed_sha256": {
+            "certificates/w24-cycle50-n128.cnf.gz": "e2c6846dc36809a1fa25936ea342745b160e63c5033a9b49657b7eeb0d164eee",
+            "certificates/w24-cycle50-n128.drup.gz": "2f658dd6ed4ba6ec040dd468de1283bf58755c3fdbccab598a791dcb7d12c926"
+          }
+        }
+      ],
+      "status": "excluded"
+    },
+    {
+      "gaps": [
+        1,
+        1,
+        1,
+        3,
+        4,
+        1,
+        4,
+        2,
+        4,
+        4,
+        1,
+        4,
+        1,
+        3,
+        4,
+        1,
+        1,
+        3,
+        4,
+        2,
+        4,
+        4,
+        1,
+        4
+      ],
+      "rho_period": 86,
+      "queries": [
+        {
+          "samples": 32,
+          "word": "01010100010000101000010010000100",
+          "status": "finite_sat",
+          "initial_row": "000001001110000100111110010111010111010101110000010111111111111",
+          "numeric_replay": true
+        },
+        {
+          "samples": 64,
+          "word": "0101010001000010100001001000010000101000010100010000101010001000",
+          "status": "certified_unsat",
+          "proof_checked": true,
+          "files": {
+            "certificates/w24-cycle51-n64.cnf.gz": "fae338b585ffc67b31e05d885e042bcf209920cd672bf5cd720e0d9d99a60848",
+            "certificates/w24-cycle51-n64.drup.gz": "a5a74381551da9eb3cbb6de20de54da3f15367226c6abfd9affb5860626a3ff5"
+          },
+          "independent_z3": "unsat",
+          "uncompressed_sha256": {
+            "certificates/w24-cycle51-n64.cnf.gz": "c6c0178a2b1257b877c908e695d06aea3d4825e5357dde863c71515fb558d0f3",
+            "certificates/w24-cycle51-n64.drup.gz": "1711e28f3861e17b1d2a70611b0e49003e5ca061e5ec84e1defcb2a84bf61da4"
+          }
+        }
+      ],
+      "status": "excluded"
+    },
+    {
+      "gaps": [
+        1,
+        1,
+        1,
+        3,
+        4,
+        1,
+        4,
+        2,
+        4,
+        4,
+        1,
+        4,
+        2,
+        4,
+        4,
+        1,
+        4
+      ],
+      "rho_period": 62,
+      "queries": [
+        {
+          "samples": 32,
+          "word": "01010100010000101000010010000100",
+          "status": "finite_sat",
+          "initial_row": "000001001110000100111110010111010111010101110000010111111111111",
+          "numeric_replay": true
+        },
+        {
+          "samples": 64,
+          "word": "0101010001000010100001001000010000101000010010000100001010000101",
+          "status": "certified_unsat",
+          "proof_checked": true,
+          "files": {
+            "certificates/w24-cycle52-n64.cnf.gz": "0a73d9025e8fdd32a6432b8b3b8105b3ad2a36906bca836cc439445b2c54355c",
+            "certificates/w24-cycle52-n64.drup.gz": "7eebe288b4543f09ee48fdfe2eb2a0c422a20c7f452789ba7e2d21f79fd41f0d"
+          },
+          "independent_z3": "unsat",
+          "uncompressed_sha256": {
+            "certificates/w24-cycle52-n64.cnf.gz": "fb1a91a87a28771561e46cebc0b850d93f6ab9c0d17c20dbeeb7c39318c8e898",
+            "certificates/w24-cycle52-n64.drup.gz": "28592f762a7a6fdb776ce3f7563f7ac789984f4bf9b04f1e0c9e156ec8fbe9c3"
+          }
+        }
+      ],
+      "status": "excluded"
+    },
+    {
+      "gaps": [
+        1,
+        1,
+        1,
+        3,
+        4,
+        2,
+        4,
+        4,
+        1,
+        4,
+        1,
+        3,
+        4
+      ],
+      "rho_period": 46,
+      "queries": [
+        {
+          "samples": 32,
+          "word": "01010100010000100100001000010100",
+          "status": "finite_sat",
+          "initial_row": "000001001101001111010000101111111010011100100000000000000000100",
+          "numeric_replay": true
+        },
+        {
+          "samples": 64,
+          "word": "0101010001000010010000100001010000101000100001010101000100001001",
+          "status": "finite_sat",
+          "initial_row": "0000010011100101011010101110100100111000010111001111101000000101000011111111011100111000001000001011010000000010010011001000101",
+          "numeric_replay": true
+        },
+        {
+          "samples": 128,
+          "word": "01010100010000100100001000010100001010001000010101010001000010010000100001010000101000100001010101000100001001000010000101000010",
+          "status": "unknown"
+        }
+      ],
+      "status": "unresolved"
+    },
+    {
+      "gaps": [
+        1,
+        1,
+        3,
+        4,
+        1,
+        1,
+        3,
+        4,
+        2,
+        4,
+        4,
+        1,
+        4,
+        1,
+        3,
+        4
+      ],
+      "rho_period": 57,
+      "queries": [
+        {
+          "samples": 32,
+          "word": "01010001000010101000100001001000",
+          "status": "finite_sat",
+          "initial_row": "000001111111111111000010010110111101111100111001110000100000011",
+          "numeric_replay": true
+        },
+        {
+          "samples": 64,
+          "word": "0101000100001010100010000100100001000010100001010001000010101000",
+          "status": "unknown"
+        },
+        {
+          "samples": 128,
+          "word": "01010001000010101000100001001000010000101000010100010000101010001000010101000100001001000010000101000010100010000101010001000010",
+          "status": "certified_unsat",
+          "proof_checked": true,
+          "files": {
+            "certificates/w24-cycle54-n128.cnf.gz": "5e656c533f2f782507592f26b0526246f56c6fb559263d5b2f67e8aaff2c0f9f",
+            "certificates/w24-cycle54-n128.drup.gz": "0a8328b5dde00736186aec8b39bdaa7b8245d27643bbb09f8d88e8c118081f7b"
+          },
+          "independent_z3": "unknown",
+          "uncompressed_sha256": {
+            "certificates/w24-cycle54-n128.cnf.gz": "4955b5564f29f1235f782ad92d71b4f08ba1be94662282fea824f9f24fb76bff",
+            "certificates/w24-cycle54-n128.drup.gz": "43a136a6c020f0f69ed356bc7157f409fa9197c7e3ab8ff5d5f21f9be9639689"
+          }
+        }
+      ],
+      "status": "excluded"
+    },
+    {
+      "gaps": [
+        1,
+        1,
+        3,
+        4,
+        2,
+        4,
+        4,
+        1,
+        4,
+        1,
+        3,
+        4
+      ],
+      "rho_period": 44,
+      "queries": [
+        {
+          "samples": 32,
+          "word": "01010001000010010000100001010000",
+          "status": "finite_sat",
+          "initial_row": "000001111011100001110011010101000111001000000100100011011110000",
+          "numeric_replay": true
+        },
+        {
+          "samples": 64,
+          "word": "0101000100001001000010000101000010100010000101010001000010010000",
+          "status": "certified_unsat",
+          "proof_checked": true,
+          "files": {
+            "certificates/w24-cycle55-n64.cnf.gz": "1f58f9e25906b5c384a434c33f09690226f36838927c1f276af70b92c1d7748a",
+            "certificates/w24-cycle55-n64.drup.gz": "1d60943be787ee857a1e777bc7810752026d61a34c9a27345d9ec9b84fd2ed87"
+          },
+          "independent_z3": "unsat",
+          "uncompressed_sha256": {
+            "certificates/w24-cycle55-n64.cnf.gz": "6b84760f90f666d507af6dec6ddd160a8f0738a8c3417b28687cdac9e64f9da2",
+            "certificates/w24-cycle55-n64.drup.gz": "23ddf60a6ed58ea7182da53323dc8d309a6a55118d1ede44ba3076f665e76683"
+          }
+        }
+      ],
+      "status": "excluded"
+    },
+    {
+      "gaps": [
+        1,
+        1,
+        3,
+        4,
+        2,
+        4,
+        4,
+        1,
+        4,
+        2,
+        4,
+        4,
+        1,
+        4,
+        1,
+        3,
+        4
+      ],
+      "rho_period": 64,
+      "queries": [
+        {
+          "samples": 32,
+          "word": "01010001000010010000100001010000",
+          "status": "finite_sat",
+          "initial_row": "000001111011100001110011010101000111001000000100100011011110000",
+          "numeric_replay": true
+        },
+        {
+          "samples": 64,
+          "word": "0101000100001001000010000101000010010000100001010000101000100001",
+          "status": "finite_sat",
+          "initial_row": "0000011110110111001010001000000110010100100001111011100000000101001110110110100010101000000111101101111101101001111101110011110",
+          "numeric_replay": true
+        },
+        {
+          "samples": 128,
+          "word": "01010001000010010000100001010000100100001000010100001010001000010101000100001001000010000101000010010000100001010000101000100001",
+          "status": "certified_unsat",
+          "proof_checked": true,
+          "files": {
+            "certificates/w24-cycle56-n128.cnf.gz": "03562f5f961a14cfd95aac4083e25951bb1337358b26d70b0a331a16a4924739",
+            "certificates/w24-cycle56-n128.drup.gz": "3f265284fe92a1dc94f1b076f71958d1801c4cffd45740b0be9ef3afa261664a"
+          },
+          "independent_z3": "unknown",
+          "uncompressed_sha256": {
+            "certificates/w24-cycle56-n128.cnf.gz": "1d80c66cf4148267fb6086917769f10c5b365bb5a2ae60e906e71bcc3bba753c",
+            "certificates/w24-cycle56-n128.drup.gz": "14d836c2c8790be7596c3035080c9e162e7c4d06cebab38df59cdca20a6f7241"
+          }
+        }
+      ],
+      "status": "excluded"
+    },
+    {
+      "gaps": [
+        1,
+        4
+      ],
+      "rho_period": 7,
+      "queries": [],
+      "status": "known_full_torus",
+      "torus": {
+        "N": 728,
+        "T": 14,
+        "col1": "11001101000100",
+        "forward_rule_verified": true
+      }
+    },
+    {
+      "gaps": [
+        1,
+        4,
+        1,
+        4,
+        1,
+        4,
+        1,
+        4,
+        1,
+        4,
+        1,
+        4,
+        2,
+        2,
+        4,
+        2,
+        4,
+        4,
+        4,
+        4,
+        2,
+        2,
+        2,
+        4,
+        4,
+        2,
+        2,
+        2,
+        4,
+        4,
+        4,
+        4
+      ],
+      "rho_period": 124,
+      "queries": [
+        {
+          "samples": 32,
+          "word": "01000010100001010000101000010100",
+          "status": "finite_sat",
+          "initial_row": "000100010001000100111010111110000010011001101101101110000000110",
+          "numeric_replay": true
+        },
+        {
+          "samples": 64,
+          "word": "0100001010000101000010100001010000101000010010010000100100001000",
+          "status": "unknown"
+        },
+        {
+          "samples": 128,
+          "word": "01000010100001010000101000010100001010000100100100001001000010000100001000010010010010000100001001001001000010000100001000010100",
+          "status": "certified_unsat",
+          "proof_checked": true,
+          "files": {
+            "certificates/w24-cycle58-n128.cnf.gz": "25fa649b2b6a577331abf84f7ff7ab292f6a118f30e3c1bacb8cfc2e9f6a503b",
+            "certificates/w24-cycle58-n128.drup.gz": "bfd47f35646d989d80a9977fada9725f13d18b361f9edf52eef338892fbe0ecf"
+          },
+          "independent_z3": "unknown",
+          "uncompressed_sha256": {
+            "certificates/w24-cycle58-n128.cnf.gz": "96867539ba46e854d93055c5e12851c42df8d85713a041555743f049a25105d2",
+            "certificates/w24-cycle58-n128.drup.gz": "e89128214d8a9ed73081b1069109e26ddf7f5a32d1b74f2a42e500b776d1c44a"
+          }
+        }
+      ],
+      "status": "excluded"
+    },
+    {
+      "gaps": [
+        1,
+        4,
+        1,
+        4,
+        1,
+        4,
+        1,
+        4,
+        1,
+        4,
+        2,
+        2,
+        4,
+        2,
+        4,
+        4,
+        4,
+        4
+      ],
+      "rho_period": 69,
+      "queries": [
+        {
+          "samples": 32,
+          "word": "01000010100001010000101000010100",
+          "status": "finite_sat",
+          "initial_row": "000100010001000100111010111110000010011001101101101110000000110",
+          "numeric_replay": true
+        },
+        {
+          "samples": 64,
+          "word": "0100001010000101000010100001010000100100100001001000010000100001",
+          "status": "finite_sat",
+          "initial_row": "0001001000111001111111101011011011111011111110111011110111111001110000111000110111110100000100011001101111001101011010011000001",
+          "numeric_replay": true
+        },
+        {
+          "samples": 128,
+          "word": "01000010100001010000101000010100001001001000010010000100001000010000101000010100001010000101000010100001001001000010010000100001",
+          "status": "unknown"
+        }
+      ],
+      "status": "unresolved"
+    },
+    {
+      "gaps": [
+        1,
+        4,
+        1,
+        4,
+        1,
+        4,
+        1,
+        4,
+        1,
+        4,
+        2,
+        2,
+        4,
+        2,
+        4,
+        4,
+        4,
+        4,
+        2,
+        2,
+        2,
+        4,
+        4,
+        2,
+        2,
+        2,
+        4,
+        4,
+        4,
+        4
+      ],
+      "rho_period": 117,
+      "queries": [
+        {
+          "samples": 32,
+          "word": "01000010100001010000101000010100",
+          "status": "finite_sat",
+          "initial_row": "000100010001000100111010111110000010011001101101101110000000110",
+          "numeric_replay": true
+        },
+        {
+          "samples": 64,
+          "word": "0100001010000101000010100001010000100100100001001000010000100001",
+          "status": "finite_sat",
+          "initial_row": "0001001000111001111111101011011011111011111110111011110111111001110000111000110111110100000100011001101111001101011010011000001",
+          "numeric_replay": true
+        },
+        {
+          "samples": 128,
+          "word": "01000010100001010000101000010100001001001000010010000100001000010000100100100100001000010010010010000100001000010000101000010100",
+          "status": "unknown"
+        }
+      ],
+      "status": "unresolved"
+    },
+    {
+      "gaps": [
+        1,
+        4,
+        1,
+        4,
+        1,
+        4,
+        1,
+        4,
+        2,
+        2,
+        4,
+        2,
+        4,
+        4,
+        2,
+        2,
+        2,
+        2,
+        4,
+        4,
+        4,
+        4
+      ],
+      "rho_period": 84,
+      "queries": [
+        {
+          "samples": 32,
+          "word": "01000010100001010000101000010010",
+          "status": "finite_sat",
+          "initial_row": "000100100010011110001000001101000101110100001001110110100001100",
+          "numeric_replay": true
+        },
+        {
+          "samples": 64,
+          "word": "0100001010000101000010100001001001000010010000100001001001001001",
+          "status": "finite_sat",
+          "initial_row": "0001001000100101101110111110010000101101001011011000010011100000011010101000111100010001000110111010110110000111001110000011011",
+          "numeric_replay": true
+        },
+        {
+          "samples": 128,
+          "word": "01000010100001010000101000010010010000100100001000010010010010010000100001000010000101000010100001010000101000010010010000100100",
+          "status": "certified_unsat",
+          "proof_checked": true,
+          "files": {
+            "certificates/w24-cycle61-n128.cnf.gz": "b87b9b5349d1feca34e57142822acb39f601192356e1a1f5a1e86f26189f5a70",
+            "certificates/w24-cycle61-n128.drup.gz": "a5ef871287fde8bdcbbcc1fc66fffb0718fe54d5112cde8c5706fb0a61c8b0bb"
+          },
+          "independent_z3": "unknown",
+          "uncompressed_sha256": {
+            "certificates/w24-cycle61-n128.cnf.gz": "f819e5ac0743ba9e15bd10d231aaa81bcecdef47050047e80ce4f2b74aa9587f",
+            "certificates/w24-cycle61-n128.drup.gz": "f44d8be2a0d32891a955d5a100e22a021314c69c4fafd935160fa1da33146489"
+          }
+        }
+      ],
+      "status": "excluded"
+    },
+    {
+      "gaps": [
+        1,
+        4,
+        1,
+        4,
+        1,
+        4,
+        1,
+        4,
+        2,
+        2,
+        4,
+        2,
+        4,
+        4,
+        4,
+        4
+      ],
+      "rho_period": 62,
+      "queries": [
+        {
+          "samples": 32,
+          "word": "01000010100001010000101000010010",
+          "status": "finite_sat",
+          "initial_row": "000100100010011110001000001101000101110100001001110110100001100",
+          "numeric_replay": true
+        },
+        {
+          "samples": 64,
+          "word": "0100001010000101000010100001001001000010010000100001000010000101",
+          "status": "finite_sat",
+          "initial_row": "0001000110101110011110110101000111110111000111110100100111111100111001000010011001011001001001111100110111000000000010011100100",
+          "numeric_replay": true
+        },
+        {
+          "samples": 128,
+          "word": "01000010100001010000101000010010010000100100001000010000100001010000101000010100001010000100100100001001000010000100001000010100",
+          "status": "unknown"
+        }
+      ],
+      "status": "unresolved"
+    },
+    {
+      "gaps": [
+        1,
+        4,
+        1,
+        4,
+        1,
+        4,
+        1,
+        4,
+        2,
+        2,
+        4,
+        2,
+        4,
+        4,
+        4,
+        4,
+        1,
+        4,
+        2,
+        4,
+        4
+      ],
+      "rho_period": 82,
+      "queries": [
+        {
+          "samples": 32,
+          "word": "01000010100001010000101000010010",
+          "status": "finite_sat",
+          "initial_row": "000100100010011110001000001101000101110100001001110110100001100",
+          "numeric_replay": true
+        },
+        {
+          "samples": 64,
+          "word": "0100001010000101000010100001001001000010010000100001000010000101",
+          "status": "finite_sat",
+          "initial_row": "0001000110101110011110110101000111110111000111110100100111111100111001000010011001011001001001111100110111000000000010011100100",
+          "numeric_replay": true
+        },
+        {
+          "samples": 128,
+          "word": "01000010100001010000101000010010010000100100001000010000100001010000100100001000010100001010000101000010100001001001000010010000",
+          "status": "certified_unsat",
+          "proof_checked": true,
+          "files": {
+            "certificates/w24-cycle63-n128.cnf.gz": "c1cf8cac0a52e0c37662bd024d157e78c5594e15d15c17923861bf19dfab5183",
+            "certificates/w24-cycle63-n128.drup.gz": "755ba4ad491f16908efeb11966971cd556026f9a6e0d187541b089f6e5585338"
+          },
+          "independent_z3": "unknown",
+          "uncompressed_sha256": {
+            "certificates/w24-cycle63-n128.cnf.gz": "5f746bdf9cd67a55b36a16e53d2c6a4e41155523bbc1949ca454ff4e5e3a043f",
+            "certificates/w24-cycle63-n128.drup.gz": "5dcaebc4f5bfc7a431118014d655667b80ffd7f3b665fb29dd3cafd4a100f218"
+          }
+        }
+      ],
+      "status": "excluded"
+    },
+    {
+      "gaps": [
+        1,
+        4,
+        1,
+        4,
+        1,
+        4,
+        1,
+        4,
+        2,
+        2,
+        4,
+        2,
+        4,
+        4,
+        4,
+        4,
+        2,
+        2,
+        2,
+        4,
+        4,
+        2,
+        2,
+        2,
+        4,
+        4,
+        4,
+        4
+      ],
+      "rho_period": 110,
+      "queries": [
+        {
+          "samples": 32,
+          "word": "01000010100001010000101000010010",
+          "status": "finite_sat",
+          "initial_row": "000100100010011110001000001101000101110100001001110110100001100",
+          "numeric_replay": true
+        },
+        {
+          "samples": 64,
+          "word": "0100001010000101000010100001001001000010010000100001000010000100",
+          "status": "finite_sat",
+          "initial_row": "0001000100100010110110111001001001000010110111101100011010011100000010010010000001001001011110000110011010000100100111110010101",
+          "numeric_replay": true
+        },
+        {
+          "samples": 128,
+          "word": "01000010100001010000101000010010010000100100001000010000100001001001001000010000100100100100001000010000100001010000101000010100",
+          "status": "certified_unsat",
+          "proof_checked": true,
+          "files": {
+            "certificates/w24-cycle64-n128.cnf.gz": "5f8890967df07d5f2fd2f0683de986360a5d785f460782d14d543ed9f7373e37",
+            "certificates/w24-cycle64-n128.drup.gz": "6b4e13b0ce82771d774e5504164306814f18108c711d9df66d29b2127b831e5c"
+          },
+          "independent_z3": "unknown",
+          "uncompressed_sha256": {
+            "certificates/w24-cycle64-n128.cnf.gz": "22b9a279bcd7c6b565f78dc1c761b41e432ee9df91856beefd7c53707a25309c",
+            "certificates/w24-cycle64-n128.drup.gz": "46ea1555436189c395465b0941d01aa9e4bd95387b105edb7a87e491a6ab8743"
+          }
+        }
+      ],
+      "status": "excluded"
+    },
+    {
+      "gaps": [
+        1,
+        4,
+        1,
+        4,
+        1,
+        4,
+        2,
+        2,
+        4,
+        2,
+        2,
+        2,
+        4,
+        4,
+        2,
+        2,
+        2,
+        2,
+        4,
+        4,
+        4,
+        4
+      ],
+      "rho_period": 83,
+      "queries": [
+        {
+          "samples": 32,
+          "word": "01000010100001010000100100100001",
+          "status": "finite_sat",
+          "initial_row": "000100011111100001100110000001100000000000010010100010001100000",
+          "numeric_replay": true
+        },
+        {
+          "samples": 64,
+          "word": "0100001010000101000010010010000100100100100001000010010010010010",
+          "status": "finite_sat",
+          "initial_row": "0001000100111111010001001001111000001001011111111110110011001110100001100010101111010100000010110110100101001110100100000000000",
+          "numeric_replay": true
+        },
+        {
+          "samples": 128,
+          "word": "01000010100001010000100100100001001001001000010000100100100100100001000010000100001010000101000010100001001001000010010010010000",
+          "status": "unknown"
+        }
+      ],
+      "status": "unresolved"
+    },
+    {
+      "gaps": [
+        1,
+        4,
+        1,
+        4,
+        1,
+        4,
+        2,
+        2,
+        4,
+        2,
+        2,
+        2,
+        4,
+        4,
+        2,
+        2,
+        4,
+        4,
+        2,
+        2,
+        2,
+        4,
+        4,
+        2,
+        2,
+        2,
+        2,
+        4,
+        4,
+        4,
+        4
+      ],
+      "rho_period": 118,
+      "queries": [
+        {
+          "samples": 32,
+          "word": "01000010100001010000100100100001",
+          "status": "finite_sat",
+          "initial_row": "000100011111100001100110000001100000000000010010100010001100000",
+          "numeric_replay": true
+        },
+        {
+          "samples": 64,
+          "word": "0100001010000101000010010010000100100100100001000010010010000100",
+          "status": "finite_sat",
+          "initial_row": "0001001001000010000110011010000110111101000101001010010111111110100000111011001110100011111110011011101001001001000100110100111",
+          "numeric_replay": true
+        },
+        {
+          "samples": 128,
+          "word": "01000010100001010000100100100001001001001000010000100100100001000010010010010000100001001001001001000010000100001000010100001010",
+          "status": "certified_unsat",
+          "proof_checked": true,
+          "files": {
+            "certificates/w24-cycle66-n128.cnf.gz": "da631fe84a1b52efd4d71ef753b1391ef1f2f63cb32d8736814481d4815cee46",
+            "certificates/w24-cycle66-n128.drup.gz": "22a9972e9cc584cacb9df63501fc2334bb3e21dd62e3573180522732a2c3ae6a"
+          },
+          "independent_z3": "unknown",
+          "uncompressed_sha256": {
+            "certificates/w24-cycle66-n128.cnf.gz": "480c54649aa4b056aaf97949a87e2c26f6779c5432c295f68a62e25dcfda8bd0",
+            "certificates/w24-cycle66-n128.drup.gz": "f3bbc39e3c5e52ad4b0ff5c9b48326724013002a2e0188e082655d6cf2b7afe0"
+          }
+        }
+      ],
+      "status": "excluded"
+    },
+    {
+      "gaps": [
+        1,
+        4,
+        1,
+        4,
+        1,
+        4,
+        2,
+        2,
+        4,
+        2,
+        4,
+        4,
+        2,
+        2,
+        2,
+        2,
+        2,
+        4,
+        4,
+        2,
+        2,
+        2,
+        2,
+        4,
+        4,
+        4,
+        4,
+        2,
+        2,
+        2,
+        4,
+        4,
+        2,
+        2,
+        2,
+        4,
+        4,
+        4,
+        4
+      ],
+      "rho_period": 150,
+      "queries": [
+        {
+          "samples": 32,
+          "word": "01000010100001010000100100100001",
+          "status": "finite_sat",
+          "initial_row": "000100011111100001100110000001100000000000010010100010001100000",
+          "numeric_replay": true
+        },
+        {
+          "samples": 64,
+          "word": "0100001010000101000010010010000100100001000010010010010010010000",
+          "status": "unknown"
+        },
+        {
+          "samples": 128,
+          "word": "01000010100001010000100100100001001000010000100100100100100100001000010010010010010000100001000010000100100100100001000010010010",
+          "status": "certified_unsat",
+          "proof_checked": true,
+          "files": {
+            "certificates/w24-cycle67-n128.cnf.gz": "92bc6b10c63c8d883e644902d767c4a9c28c593e764dd83109f2b3c44c9520d6",
+            "certificates/w24-cycle67-n128.drup.gz": "60944ea150e124ae61db0d4f180907b0b69af4dacd9deb326c993c8c347e4518"
+          },
+          "independent_z3": "unknown",
+          "uncompressed_sha256": {
+            "certificates/w24-cycle67-n128.cnf.gz": "e5ce8c5134e3b576046cf39f47d905fc4b1a8cdeb1c1a322ae434ca9a218484b",
+            "certificates/w24-cycle67-n128.drup.gz": "50b87dbe0a4e3a911752f3c3c9703dbe1e4cfa560590c63c324f551b40eea15c"
+          }
+        }
+      ],
+      "status": "excluded"
+    },
+    {
+      "gaps": [
+        1,
+        4,
+        1,
+        4,
+        1,
+        4,
+        2,
+        2,
+        4,
+        2,
+        4,
+        4,
+        2,
+        2,
+        2,
+        2,
+        2,
+        4,
+        4,
+        4,
+        4
+      ],
+      "rho_period": 80,
+      "queries": [
+        {
+          "samples": 32,
+          "word": "01000010100001010000100100100001",
+          "status": "finite_sat",
+          "initial_row": "000100011111100001100110000001100000000000010010100010001100000",
+          "numeric_replay": true
+        },
+        {
+          "samples": 64,
+          "word": "0100001010000101000010010010000100100001000010010010010010010000",
+          "status": "unknown"
+        },
+        {
+          "samples": 128,
+          "word": "01000010100001010000100100100001001000010000100100100100100100001000010000100001010000101000010100001001001000010010000100001001",
+          "status": "unknown"
+        }
+      ],
+      "status": "unresolved"
+    },
+    {
+      "gaps": [
+        1,
+        4,
+        1,
+        4,
+        1,
+        4,
+        2,
+        2,
+        4,
+        2,
+        4,
+        4,
+        2,
+        2,
+        2,
+        2,
+        4,
+        4,
+        2,
+        2,
+        2,
+        2,
+        2,
+        4,
+        4,
+        4,
+        4
+      ],
+      "rho_period": 102,
+      "queries": [
+        {
+          "samples": 32,
+          "word": "01000010100001010000100100100001",
+          "status": "finite_sat",
+          "initial_row": "000100011111100001100110000001100000000000010010100010001100000",
+          "numeric_replay": true
+        },
+        {
+          "samples": 64,
+          "word": "0100001010000101000010010010000100100001000010010010010010000100",
+          "status": "finite_sat",
+          "initial_row": "0001000100010001001110011001011001101110111001000001001001010010010001111011101010011101111001111110000100111101011100010000010",
+          "numeric_replay": true
+        },
+        {
+          "samples": 128,
+          "word": "01000010100001010000100100100001001000010000100100100100100001000010010010010010010000100001000010000101000010100001010000100100",
+          "status": "unknown"
+        }
+      ],
+      "status": "unresolved"
+    },
+    {
+      "gaps": [
+        1,
+        4,
+        1,
+        4,
+        1,
+        4,
+        2,
+        2,
+        4,
+        2,
+        4,
+        4,
+        2,
+        2,
+        2,
+        2,
+        4,
+        4,
+        2,
+        2,
+        2,
+        2,
+        4,
+        4,
+        4,
+        4
+      ],
+      "rho_period": 99,
+      "queries": [
+        {
+          "samples": 32,
+          "word": "01000010100001010000100100100001",
+          "status": "finite_sat",
+          "initial_row": "000100011111100001100110000001100000000000010010100010001100000",
+          "numeric_replay": true
+        },
+        {
+          "samples": 64,
+          "word": "0100001010000101000010010010000100100001000010010010010010000100",
+          "status": "finite_sat",
+          "initial_row": "0001000100010001001110011001011001101110111001000001001001010010010001111011101010011101111001111110000100111101011100010000010",
+          "numeric_replay": true
+        },
+        {
+          "samples": 128,
+          "word": "01000010100001010000100100100001001000010000100100100100100001000010010010010010000100001000010000101000010100001010000100100100",
+          "status": "unknown"
+        }
+      ],
+      "status": "unresolved"
+    },
+    {
+      "gaps": [
+        1,
+        4,
+        1,
+        4,
+        1,
+        4,
+        2,
+        2,
+        4,
+        2,
+        4,
+        4,
+        2,
+        2,
+        2,
+        2,
+        4,
+        4,
+        2,
+        2,
+        2,
+        2,
+        4,
+        4,
+        4,
+        4,
+        2,
+        2,
+        2,
+        4,
+        4,
+        2,
+        2,
+        2,
+        4,
+        4,
+        4,
+        4
+      ],
+      "rho_period": 147,
+      "queries": [
+        {
+          "samples": 32,
+          "word": "01000010100001010000100100100001",
+          "status": "finite_sat",
+          "initial_row": "000100011111100001100110000001100000000000010010100010001100000",
+          "numeric_replay": true
+        },
+        {
+          "samples": 64,
+          "word": "0100001010000101000010010010000100100001000010010010010010000100",
+          "status": "finite_sat",
+          "initial_row": "0001000100010001001110011001011001101110111001000001001001010010010001111011101010011101111001111110000100111101011100010000010",
+          "numeric_replay": true
+        },
+        {
+          "samples": 128,
+          "word": "01000010100001010000100100100001001000010000100100100100100001000010010010010010000100001000010000100100100100001000010010010010",
+          "status": "certified_unsat",
+          "proof_checked": true,
+          "files": {
+            "certificates/w24-cycle71-n128.cnf.gz": "6230e9cc3035c1ba246c243cb6e1da0031996d01cfb5b0df6a6d06bace49aad8",
+            "certificates/w24-cycle71-n128.drup.gz": "21cbb45927a7b679b5aa87c5743bd02a81e9d06e686b0b7757f03a20610b39cd"
+          },
+          "independent_z3": "unknown",
+          "uncompressed_sha256": {
+            "certificates/w24-cycle71-n128.cnf.gz": "3273b6b7d5cf04abd2633fe9144f203b99ab9a19071c4c031809cfdb2afe1fe6",
+            "certificates/w24-cycle71-n128.drup.gz": "0cb06b47ce115deb8f0d875d5d4114545f53ece0babc7d3cfc744bc80741954a"
+          }
+        }
+      ],
+      "status": "excluded"
+    },
+    {
+      "gaps": [
+        1,
+        4,
+        1,
+        4,
+        1,
+        4,
+        2,
+        2,
+        4,
+        2,
+        4,
+        4,
+        2,
+        2,
+        2,
+        2,
+        4,
+        4,
+        4,
+        4
+      ],
+      "rho_period": 77,
+      "queries": [
+        {
+          "samples": 32,
+          "word": "01000010100001010000100100100001",
+          "status": "finite_sat",
+          "initial_row": "000100011111100001100110000001100000000000010010100010001100000",
+          "numeric_replay": true
+        },
+        {
+          "samples": 64,
+          "word": "0100001010000101000010010010000100100001000010010010010010000100",
+          "status": "finite_sat",
+          "initial_row": "0001000100010001001110011001011001101110111001000001001001010010010001111011101010011101111001111110000100111101011100010000010",
+          "numeric_replay": true
+        },
+        {
+          "samples": 128,
+          "word": "01000010100001010000100100100001001000010000100100100100100001000010000100001010000101000010100001001001000010010000100001001001",
+          "status": "unknown"
+        }
+      ],
+      "status": "unresolved"
+    },
+    {
+      "gaps": [
+        1,
+        4,
+        1,
+        4,
+        1,
+        4,
+        2,
+        2,
+        4,
+        2,
+        4,
+        4,
+        2,
+        2,
+        2,
+        2,
+        4,
+        4,
+        4,
+        4,
+        2,
+        2,
+        2,
+        4,
+        4,
+        2,
+        2,
+        2,
+        4,
+        4,
+        4,
+        4
+      ],
+      "rho_period": 125,
+      "queries": [
+        {
+          "samples": 32,
+          "word": "01000010100001010000100100100001",
+          "status": "finite_sat",
+          "initial_row": "000100011111100001100110000001100000000000010010100010001100000",
+          "numeric_replay": true
+        },
+        {
+          "samples": 64,
+          "word": "0100001010000101000010010010000100100001000010010010010010000100",
+          "status": "finite_sat",
+          "initial_row": "0001000100010001001110011001011001101110111001000001001001010010010001111011101010011101111001111110000100111101011100010000010",
+          "numeric_replay": true
+        },
+        {
+          "samples": 128,
+          "word": "01000010100001010000100100100001001000010000100100100100100001000010000100001001001001000010000100100100100001000010000100001010",
+          "status": "certified_unsat",
+          "proof_checked": true,
+          "files": {
+            "certificates/w24-cycle73-n128.cnf.gz": "630c8cb9eb31c380c11849bbfd2cf25a4626ff0a4bf12da6160c2717de2483b1",
+            "certificates/w24-cycle73-n128.drup.gz": "543f0ac837e56a90d874e84645ac0319a2bc0a59c3c9bbe8194e4cdb2cd00530"
+          },
+          "independent_z3": "unknown",
+          "uncompressed_sha256": {
+            "certificates/w24-cycle73-n128.cnf.gz": "1097dc902fae78984a4d231be409663a24a4a13235528807d63528b92a8f5d25",
+            "certificates/w24-cycle73-n128.drup.gz": "b34f4b28133cbe237ce56e28914887f29ca6a27f11edd5d914e0ffb4d1802301"
+          }
+        }
+      ],
+      "status": "excluded"
+    },
+    {
+      "gaps": [
+        1,
+        4,
+        1,
+        4,
+        1,
+        4,
+        2,
+        2,
+        4,
+        2,
+        4,
+        4,
+        2,
+        2,
+        2,
+        2,
+        4,
+        4,
+        4,
+        4,
+        2,
+        2,
+        2,
+        4,
+        4,
+        4,
+        4
+      ],
+      "rho_period": 106,
+      "queries": [
+        {
+          "samples": 32,
+          "word": "01000010100001010000100100100001",
+          "status": "finite_sat",
+          "initial_row": "000100011111100001100110000001100000000000010010100010001100000",
+          "numeric_replay": true
+        },
+        {
+          "samples": 64,
+          "word": "0100001010000101000010010010000100100001000010010010010010000100",
+          "status": "finite_sat",
+          "initial_row": "0001000100010001001110011001011001101110111001000001001001010010010001111011101010011101111001111110000100111101011100010000010",
+          "numeric_replay": true
+        },
+        {
+          "samples": 128,
+          "word": "01000010100001010000100100100001001000010000100100100100100001000010000100001001001001000010000100001000010100001010000101000010",
+          "status": "certified_unsat",
+          "proof_checked": true,
+          "files": {
+            "certificates/w24-cycle74-n128.cnf.gz": "e2285bfe3806050bad911dbf9cc0c4d08e52052ce5b486a6ae61cb162a302b16",
+            "certificates/w24-cycle74-n128.drup.gz": "c98de672f31a4514cbe45eb5b0f6cc75565b0ed5fc204a4946864b10b3e01d67"
+          },
+          "independent_z3": "unknown",
+          "uncompressed_sha256": {
+            "certificates/w24-cycle74-n128.cnf.gz": "89c6459ac4dc9154a5daf348a8c5a675a4191f5470c0836bb0cb78a66091e703",
+            "certificates/w24-cycle74-n128.drup.gz": "4710c7b7cbd92acac3d7278805c90d00ede45e5097ed86f52a972db12cc9441f"
+          }
+        }
+      ],
+      "status": "excluded"
+    },
+    {
+      "gaps": [
+        1,
+        4,
+        1,
+        4,
+        1,
+        4,
+        2,
+        2,
+        4,
+        2,
+        4,
+        4,
+        2,
+        2,
+        2,
+        4,
+        4,
+        2,
+        2,
+        2,
+        2,
+        4,
+        4,
+        4,
+        4
+      ],
+      "rho_period": 96,
+      "queries": [
+        {
+          "samples": 32,
+          "word": "01000010100001010000100100100001",
+          "status": "finite_sat",
+          "initial_row": "000100011111100001100110000001100000000000010010100010001100000",
+          "numeric_replay": true
+        },
+        {
+          "samples": 64,
+          "word": "0100001010000101000010010010000100100001000010010010010000100001",
+          "status": "finite_sat",
+          "initial_row": "0001000111111001010001100111000001111111000101000001001000011101110100111110100110100110111101111111111001100011100100000010001",
+          "numeric_replay": true
+        },
+        {
+          "samples": 128,
+          "word": "01000010100001010000100100100001001000010000100100100100001000010010010010010000100001000010000101000010100001010000100100100001",
+          "status": "unknown"
+        }
+      ],
+      "status": "unresolved"
+    },
+    {
+      "gaps": [
+        1,
+        4,
+        1,
+        4,
+        1,
+        4,
+        2,
+        2,
+        4,
+        2,
+        4,
+        4,
+        2,
+        2,
+        4,
+        4,
+        2,
+        2,
+        2,
+        4,
+        4,
+        2,
+        2,
+        2,
+        2,
+        4,
+        4,
+        4,
+        4
+      ],
+      "rho_period": 112,
+      "queries": [
+        {
+          "samples": 32,
+          "word": "01000010100001010000100100100001",
+          "status": "finite_sat",
+          "initial_row": "000100011111100001100110000001100000000000010010100010001100000",
+          "numeric_replay": true
+        },
+        {
+          "samples": 64,
+          "word": "0100001010000101000010010010000100100001000010010010000100001001",
+          "status": "certified_unsat",
+          "proof_checked": true,
+          "files": {
+            "certificates/w24-cycle76-n64.cnf.gz": "acec263baec3804e4894cd61131b02104038d0f1fbb49de82a5df3ef53ddf357",
+            "certificates/w24-cycle76-n64.drup.gz": "5da33d9bff798148ae12c9ad9e105a697f7003805d4d6501beba2c6219dde534"
+          },
+          "independent_z3": "unsat",
+          "uncompressed_sha256": {
+            "certificates/w24-cycle76-n64.cnf.gz": "e8c1a5f7d1b52b59a6eb7e878014cbacbe4404f5c78bd9e3d0f67ef0487ffc99",
+            "certificates/w24-cycle76-n64.drup.gz": "cdac8ed87b0280b0e875a52345eb7073593ee9d334f070b4a7d981597d8b61de"
+          }
+        }
+      ],
+      "status": "excluded"
+    },
+    {
+      "gaps": [
+        1,
+        4,
+        1,
+        4,
+        1,
+        4,
+        2,
+        2,
+        4,
+        2,
+        4,
+        4,
+        2,
+        2,
+        4,
+        4,
+        2,
+        2,
+        2,
+        4,
+        4,
+        2,
+        2,
+        2,
+        2,
+        4,
+        4,
+        4,
+        4,
+        2,
+        2,
+        2,
+        4,
+        4,
+        2,
+        2,
+        2,
+        4,
+        4,
+        4,
+        4
+      ],
+      "rho_period": 160,
+      "queries": [
+        {
+          "samples": 32,
+          "word": "01000010100001010000100100100001",
+          "status": "finite_sat",
+          "initial_row": "000100011111100001100110000001100000000000010010100010001100000",
+          "numeric_replay": true
+        },
+        {
+          "samples": 64,
+          "word": "0100001010000101000010010010000100100001000010010010000100001001",
+          "status": "certified_unsat",
+          "proof_checked": true,
+          "files": {
+            "certificates/w24-cycle77-n64.cnf.gz": "acec263baec3804e4894cd61131b02104038d0f1fbb49de82a5df3ef53ddf357",
+            "certificates/w24-cycle77-n64.drup.gz": "5da33d9bff798148ae12c9ad9e105a697f7003805d4d6501beba2c6219dde534"
+          },
+          "independent_z3": "unsat",
+          "uncompressed_sha256": {
+            "certificates/w24-cycle77-n64.cnf.gz": "e8c1a5f7d1b52b59a6eb7e878014cbacbe4404f5c78bd9e3d0f67ef0487ffc99",
+            "certificates/w24-cycle77-n64.drup.gz": "cdac8ed87b0280b0e875a52345eb7073593ee9d334f070b4a7d981597d8b61de"
+          }
+        }
+      ],
+      "status": "excluded"
+    },
+    {
+      "gaps": [
+        1,
+        4,
+        1,
+        4,
+        1,
+        4,
+        2,
+        2,
+        4,
+        2,
+        4,
+        4,
+        4,
+        4
+      ],
+      "rho_period": 55,
+      "queries": [
+        {
+          "samples": 32,
+          "word": "01000010100001010000100100100001",
+          "status": "finite_sat",
+          "initial_row": "000100011111100001100110000001100000000000010010100010001100000",
+          "numeric_replay": true
+        },
+        {
+          "samples": 64,
+          "word": "0100001010000101000010010010000100100001000010000100001010000101",
+          "status": "unknown"
+        },
+        {
+          "samples": 128,
+          "word": "01000010100001010000100100100001001000010000100001000010100001010000101000010010010000100100001000010000100001010000101000010100",
+          "status": "unknown"
+        }
+      ],
+      "status": "unresolved"
+    },
+    {
+      "gaps": [
+        1,
+        4,
+        1,
+        4,
+        1,
+        4,
+        2,
+        2,
+        4,
+        2,
+        4,
+        4,
+        4,
+        4,
+        1,
+        4,
+        1,
+        4,
+        1,
+        4,
+        2,
+        2,
+        4,
+        2,
+        4,
+        4,
+        4,
+        4,
+        2,
+        2,
+        2,
+        4,
+        4,
+        2,
+        2,
+        2,
+        4,
+        4,
+        4,
+        4
+      ],
+      "rho_period": 158,
+      "queries": [
+        {
+          "samples": 32,
+          "word": "01000010100001010000100100100001",
+          "status": "finite_sat",
+          "initial_row": "000100011111100001100110000001100000000000010010100010001100000",
+          "numeric_replay": true
+        },
+        {
+          "samples": 64,
+          "word": "0100001010000101000010010010000100100001000010000100001010000101",
+          "status": "unknown"
+        },
+        {
+          "samples": 128,
+          "word": "01000010100001010000100100100001001000010000100001000010100001010000101000010010010000100100001000010000100001001001001000010000",
+          "status": "unknown"
+        }
+      ],
+      "status": "unresolved"
+    },
+    {
+      "gaps": [
+        1,
+        4,
+        1,
+        4,
+        1,
+        4,
+        2,
+        2,
+        4,
+        2,
+        4,
+        4,
+        4,
+        4,
+        1,
+        4,
+        2,
+        4,
+        4
+      ],
+      "rho_period": 75,
+      "queries": [
+        {
+          "samples": 32,
+          "word": "01000010100001010000100100100001",
+          "status": "finite_sat",
+          "initial_row": "000100011111100001100110000001100000000000010010100010001100000",
+          "numeric_replay": true
+        },
+        {
+          "samples": 64,
+          "word": "0100001010000101000010010010000100100001000010000100001010000100",
+          "status": "unknown"
+        },
+        {
+          "samples": 128,
+          "word": "01000010100001010000100100100001001000010000100001000010100001001000010000101000010100001010000100100100001001000010000100001000",
+          "status": "unknown"
+        }
+      ],
+      "status": "unresolved"
+    },
+    {
+      "gaps": [
+        1,
+        4,
+        1,
+        4,
+        1,
+        4,
+        2,
+        2,
+        4,
+        2,
+        4,
+        4,
+        4,
+        4,
+        2,
+        2,
+        2,
+        4,
+        4,
+        2,
+        2,
+        2,
+        4,
+        4,
+        4,
+        4
+      ],
+      "rho_period": 103,
+      "queries": [
+        {
+          "samples": 32,
+          "word": "01000010100001010000100100100001",
+          "status": "finite_sat",
+          "initial_row": "000100011111100001100110000001100000000000010010100010001100000",
+          "numeric_replay": true
+        },
+        {
+          "samples": 64,
+          "word": "0100001010000101000010010010000100100001000010000100001001001001",
+          "status": "unknown"
+        },
+        {
+          "samples": 128,
+          "word": "01000010100001010000100100100001001000010000100001000010010010010000100001001001001000010000100001000010100001010000101000010010",
+          "status": "unknown"
+        }
+      ],
+      "status": "unresolved"
+    },
+    {
+      "gaps": [
+        1,
+        4,
+        1,
+        4,
+        1,
+        4,
+        2,
+        2,
+        4,
+        2,
+        4,
+        4,
+        4,
+        4,
+        2,
+        2,
+        2,
+        4,
+        4,
+        2,
+        2,
+        2,
+        4,
+        4,
+        4,
+        4,
+        1,
+        4,
+        2,
+        4,
+        4
+      ],
+      "rho_period": 123,
+      "queries": [
+        {
+          "samples": 32,
+          "word": "01000010100001010000100100100001",
+          "status": "finite_sat",
+          "initial_row": "000100011111100001100110000001100000000000010010100010001100000",
+          "numeric_replay": true
+        },
+        {
+          "samples": 64,
+          "word": "0100001010000101000010010010000100100001000010000100001001001001",
+          "status": "unknown"
+        },
+        {
+          "samples": 128,
+          "word": "01000010100001010000100100100001001000010000100001000010010010010000100001001001001000010000100001000010100001001000010000101000",
+          "status": "certified_unsat",
+          "proof_checked": true,
+          "files": {
+            "certificates/w24-cycle82-n128.cnf.gz": "6f7c7308347a2fd51e17581491ef0e97fb70cf76e7ac74a414a0bb62594060fa",
+            "certificates/w24-cycle82-n128.drup.gz": "6f96512c54abd354503f5cab4466145b3a612a5aea2b05fbd9f9bef55e934d12"
+          },
+          "independent_z3": "unknown",
+          "uncompressed_sha256": {
+            "certificates/w24-cycle82-n128.cnf.gz": "c501cef9759f4834f55a5b8112bfdd789aa125aed09de4f1bb5417a2d1e396ac",
+            "certificates/w24-cycle82-n128.drup.gz": "9c10032d78f781149407815f7de4fe4a8c0fc0b215f34eaf97c498762457775d"
+          }
+        }
+      ],
+      "status": "excluded"
+    },
+    {
+      "gaps": [
+        1,
+        4,
+        1,
+        4,
+        1,
+        4,
+        2,
+        2,
+        4,
+        2,
+        4,
+        4,
+        4,
+        4,
+        2,
+        2,
+        2,
+        4,
+        4,
+        4,
+        4
+      ],
+      "rho_period": 84,
+      "queries": [
+        {
+          "samples": 32,
+          "word": "01000010100001010000100100100001",
+          "status": "finite_sat",
+          "initial_row": "000100011111100001100110000001100000000000010010100010001100000",
+          "numeric_replay": true
+        },
+        {
+          "samples": 64,
+          "word": "0100001010000101000010010010000100100001000010000100001001001001",
+          "status": "unknown"
+        },
+        {
+          "samples": 128,
+          "word": "01000010100001010000100100100001001000010000100001000010010010010000100001000010000101000010100001010000100100100001001000010000",
+          "status": "certified_unsat",
+          "proof_checked": true,
+          "files": {
+            "certificates/w24-cycle83-n128.cnf.gz": "f42a614565bf2bc59b40dced50467dad4185d1e2ed35098ba3daee3d0f9110d3",
+            "certificates/w24-cycle83-n128.drup.gz": "2fc18c0452b26307bc61999198a0f24821f40b7d2fe7a85d52e55d436b39bf03"
+          },
+          "independent_z3": "unknown",
+          "uncompressed_sha256": {
+            "certificates/w24-cycle83-n128.cnf.gz": "bebd4e4b1bc4464b951dc42d722476a94ac8379fbfc672f4cff87fcb803d3a47",
+            "certificates/w24-cycle83-n128.drup.gz": "60191d448185e5e704d3f845bf4e74f731ef5acb609490dba5d92bf1302628d7"
+          }
+        }
+      ],
+      "status": "excluded"
+    },
+    {
+      "gaps": [
+        1,
+        4,
+        2,
+        4,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        4,
+        4,
+        2,
+        2,
+        2,
+        2,
+        4,
+        4,
+        4,
+        4
+      ],
+      "rho_period": 75,
+      "queries": [
+        {
+          "samples": 32,
+          "word": "01000010010000100100100100100100",
+          "status": "finite_sat",
+          "initial_row": "000100100001000000001101111010110110100010100001101000100000000",
+          "numeric_replay": true
+        },
+        {
+          "samples": 64,
+          "word": "0100001001000010010010010010010010000100001001001001001000010000",
+          "status": "certified_unsat",
+          "proof_checked": true,
+          "files": {
+            "certificates/w24-cycle84-n64.cnf.gz": "11ad15f0fb5805abeb28bb6c63af054073454dc544b691eb17c797caa36006d5",
+            "certificates/w24-cycle84-n64.drup.gz": "47531f8d6468b6eabb2d73fa7b225e2df0a8ffb03ea31e32ddd32709dafefad4"
+          },
+          "independent_z3": "unsat",
+          "uncompressed_sha256": {
+            "certificates/w24-cycle84-n64.cnf.gz": "5c568287b207e73a555d0e4dda61da65e20cc4b855780629b701bd5f651de319",
+            "certificates/w24-cycle84-n64.drup.gz": "cc0040c5eff39adbbeb1b65aff7cac90212d11216009e37540b17f8f15570992"
+          }
+        }
+      ],
+      "status": "excluded"
+    },
+    {
+      "gaps": [
+        2
+      ],
+      "rho_period": 3,
+      "queries": [],
+      "status": "known_full_torus",
+      "torus": {
+        "N": 84,
+        "T": 6,
+        "col1": "110100",
+        "forward_rule_verified": true
+      }
+    },
+    {
+      "gaps": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        4,
+        4,
+        2,
+        2,
+        2,
+        2,
+        4,
+        4
+      ],
+      "rho_period": 47,
+      "queries": [
+        {
+          "samples": 32,
+          "word": "00100100100100100001000010010010",
+          "status": "finite_sat",
+          "initial_row": "010111000011001101001010010011001001111010011000000111100110100",
+          "numeric_replay": true
+        },
+        {
+          "samples": 64,
+          "word": "0010010010010010000100001001001001001000010000100100100100100100",
+          "status": "finite_sat",
+          "initial_row": "0101110101110001101000010100101110001100100010100011010011101011111110000001001010010001000101011100010100011110111111101110100",
+          "numeric_replay": true
+        },
+        {
+          "samples": 128,
+          "word": "00100100100100100001000010010010010010000100001001001001001001000010000100100100100100001000010010010010010010000100001001001001",
+          "status": "certified_unsat",
+          "proof_checked": true,
+          "files": {
+            "certificates/w24-cycle86-n128.cnf.gz": "86eae90858c8079b4864e4daa0ce8320d9066e80ec6de6cec666d1f7ef3a3d32",
+            "certificates/w24-cycle86-n128.drup.gz": "0366af31c7255b8a87c961cc797733adce993629629ddbd104fd659144dd4408"
+          },
+          "independent_z3": "unknown",
+          "uncompressed_sha256": {
+            "certificates/w24-cycle86-n128.cnf.gz": "937c2a20d856d26a25d46474446b826e8949205ddddb0bb8ac3e0a91ad1893b3",
+            "certificates/w24-cycle86-n128.drup.gz": "2de6501ee72adaeca97758f5eabb1fe8291e383dedc6ccde4834e60b223b21f3"
+          }
+        }
+      ],
+      "status": "excluded"
+    },
+    {
+      "gaps": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        4,
+        4,
+        2,
+        2,
+        2,
+        2,
+        4,
+        4,
+        2,
+        2,
+        4,
+        4,
+        2,
+        2,
+        2,
+        4,
+        4
+      ],
+      "rho_period": 82,
+      "queries": [
+        {
+          "samples": 32,
+          "word": "00100100100100100001000010010010",
+          "status": "finite_sat",
+          "initial_row": "010111000011001101001010010011001001111010011000000111100110100",
+          "numeric_replay": true
+        },
+        {
+          "samples": 64,
+          "word": "0010010010010010000100001001001001001000010000100100100001000010",
+          "status": "finite_sat",
+          "initial_row": "0101101110011111000000001011101100111101000100001111110101110000000000111110101111011101001000100000111000101001111000100110110",
+          "numeric_replay": true
+        },
+        {
+          "samples": 128,
+          "word": "00100100100100100001000010010010010010000100001001001000010000100100100100001000010010010010010010000100001001001001001000010000",
+          "status": "certified_unsat",
+          "proof_checked": true,
+          "files": {
+            "certificates/w24-cycle87-n128.cnf.gz": "9b998b720224e76c011eace3438a0e7bab660651a16f36d18e150b2228892572",
+            "certificates/w24-cycle87-n128.drup.gz": "012e3729b765c99cd56c03158065661e083aee77f2b3cc24a69acbd5f7564612"
+          },
+          "independent_z3": "unknown",
+          "uncompressed_sha256": {
+            "certificates/w24-cycle87-n128.cnf.gz": "c1ea7a474b565a0ac1ac9111196c7fa365ae2707cb7b6c2ea43aaeeb536f5234",
+            "certificates/w24-cycle87-n128.drup.gz": "89c0939b8fc283085411d9f258034245404149497a91e50f5d15ad354d54477d"
+          }
+        }
+      ],
+      "status": "excluded"
+    },
+    {
+      "gaps": [
+        2,
+        2,
+        2,
+        2,
+        4,
+        4
+      ],
+      "rho_period": 22,
+      "queries": [
+        {
+          "samples": 32,
+          "word": "00100100100100001000010010010010",
+          "status": "finite_sat",
+          "initial_row": "010111000010110111011001111011011100001010111001111110110111000",
+          "numeric_replay": true
+        },
+        {
+          "samples": 64,
+          "word": "0010010010010000100001001001001001000010000100100100100100001000",
+          "status": "finite_sat",
+          "initial_row": "0101110000101110111110001010011101000010011101111110100100011011000001100010101001000000100000101101000010011011100110111100100",
+          "numeric_replay": true
+        },
+        {
+          "samples": 128,
+          "word": "00100100100100001000010010010010010000100001001001001001000010000100100100100100001000010010010010010000100001001001001001000010",
+          "status": "unknown"
+        }
+      ],
+      "status": "unresolved"
+    },
+    {
+      "gaps": [
+        2,
+        2,
+        2,
+        2,
+        4,
+        4,
+        2,
+        2,
+        4,
+        4,
+        2,
+        2,
+        2,
+        4,
+        4
+      ],
+      "rho_period": 57,
+      "queries": [
+        {
+          "samples": 32,
+          "word": "00100100100100001000010010010000",
+          "status": "finite_sat",
+          "initial_row": "010000100011111111110100100111110000111101100001111110000010000",
+          "numeric_replay": true
+        },
+        {
+          "samples": 64,
+          "word": "0010010010010000100001001001000010000100100100100001000010010010",
+          "status": "finite_sat",
+          "initial_row": "0101110000101101111000101100000101100011110001010010011101000110010010100011010110001001001001000011010110100011001111100100000",
+          "numeric_replay": true
+        },
+        {
+          "samples": 128,
+          "word": "00100100100100001000010010010000100001001001001000010000100100100100100001000010010010000100001001001001000010000100100100100100",
+          "status": "unknown"
+        }
+      ],
+      "status": "unresolved"
+    },
+    {
+      "gaps": [
+        2,
+        2,
+        2,
+        2,
+        4,
+        4,
+        4,
+        4,
+        2,
+        2,
+        2,
+        4,
+        4
+      ],
+      "rho_period": 51,
+      "queries": [
+        {
+          "samples": 32,
+          "word": "00100100100100001000010000100001",
+          "status": "finite_sat",
+          "initial_row": "010111010100000000101011101001000010000101000010010001001111110",
+          "numeric_replay": true
+        },
+        {
+          "samples": 64,
+          "word": "0010010010010000100001000010000100100100100001000010010010010010",
+          "status": "certified_unsat",
+          "proof_checked": true,
+          "files": {
+            "certificates/w24-cycle90-n64.cnf.gz": "aebf6376f79924a23c4233337ed66e6a80fa9edbff2d7d7efcdf53fb8a4bc08c",
+            "certificates/w24-cycle90-n64.drup.gz": "2dd36836c892bfdef046c3a44c21d3c36cecb6236057aca20bd1434012a2808e"
+          },
+          "independent_z3": "unsat",
+          "uncompressed_sha256": {
+            "certificates/w24-cycle90-n64.cnf.gz": "50d97f77de2de874e61900f8804030dbdd7aa81847210c51a11dc2d8495637e5",
+            "certificates/w24-cycle90-n64.drup.gz": "044c695399575796e52cbed47dfbb44f977cfd8b2c831175852cad117d9f58e0"
+          }
+        }
+      ],
+      "status": "excluded"
+    },
+    {
+      "gaps": [
+        2,
+        2,
+        2,
+        2,
+        4,
+        4,
+        4,
+        4,
+        2,
+        2,
+        2,
+        4,
+        4,
+        2,
+        2,
+        2,
+        4,
+        4
+      ],
+      "rho_period": 70,
+      "queries": [
+        {
+          "samples": 32,
+          "word": "00100100100100001000010000100001",
+          "status": "finite_sat",
+          "initial_row": "010111010100000000101011101001000010000101000010010001001111110",
+          "numeric_replay": true
+        },
+        {
+          "samples": 64,
+          "word": "0010010010010000100001000010000100100100100001000010010010010000",
+          "status": "finite_sat",
+          "initial_row": "0110000010110110110100000001101010100011000000010111101111100000101000000110010001111110101010000110010010100010000001001110001",
+          "numeric_replay": true
+        },
+        {
+          "samples": 128,
+          "word": "00100100100100001000010000100001001001001000010000100100100100001000010010010010010000100001000010000100100100100001000010010010",
+          "status": "certified_unsat",
+          "proof_checked": true,
+          "files": {
+            "certificates/w24-cycle91-n128.cnf.gz": "53930929207ec78fc4d6f13d121b8008b514acee83a33d8111e05a54e85fa24f",
+            "certificates/w24-cycle91-n128.drup.gz": "b1e47b5cae97f62bb3112b2dcaa50d66c93bc3e017bb03a52e7304c0e618c1e0"
+          },
+          "independent_z3": "unknown",
+          "uncompressed_sha256": {
+            "certificates/w24-cycle91-n128.cnf.gz": "d16cd892251608e270e9fc3d0cab60ad3659a1507b3dea0dd8ce5d5f7ce2ccd8",
+            "certificates/w24-cycle91-n128.drup.gz": "3870c1d1c89b0ccf65fa3e78046ac1bc7aaafc64fc58df12c2a8ad6adfdfce8c"
+          }
+        }
+      ],
+      "status": "excluded"
+    },
+    {
+      "gaps": [
+        2,
+        2,
+        2,
+        2,
+        4,
+        4,
+        4,
+        4,
+        2,
+        2,
+        2,
+        4,
+        4,
+        2,
+        2,
+        2,
+        4,
+        4,
+        2,
+        2,
+        4,
+        4,
+        2,
+        2,
+        2,
+        4,
+        4
+      ],
+      "rho_period": 105,
+      "queries": [
+        {
+          "samples": 32,
+          "word": "00100100100100001000010000100001",
+          "status": "finite_sat",
+          "initial_row": "010111010100000000101011101001000010000101000010010001001111110",
+          "numeric_replay": true
+        },
+        {
+          "samples": 64,
+          "word": "0010010010010000100001000010000100100100100001000010010010010000",
+          "status": "finite_sat",
+          "initial_row": "0110000010110110110100000001101010100011000000010111101111100000101000000110010001111110101010000110010010100010000001001110001",
+          "numeric_replay": true
+        },
+        {
+          "samples": 128,
+          "word": "00100100100100001000010000100001001001001000010000100100100100001000010010010000100001001001001000010000100100100100100001000010",
+          "status": "certified_unsat",
+          "proof_checked": true,
+          "files": {
+            "certificates/w24-cycle92-n128.cnf.gz": "21827a1044279beeacb02eeaeca2b47858f511cd62486a110fee8761a2200f13",
+            "certificates/w24-cycle92-n128.drup.gz": "db45a1216d659395c1fcdf15ba0beed1845463e194f13f52ed486107ddb9a29e"
+          },
+          "independent_z3": "unknown",
+          "uncompressed_sha256": {
+            "certificates/w24-cycle92-n128.cnf.gz": "26d5f156cb2f485a1c159da51e39f62f135c13e0b2661e819578a9d2c9517440",
+            "certificates/w24-cycle92-n128.drup.gz": "ef29e71ed07f865fcc09458ddcc378dfbcee06e8b2a143960372fe54b2f11f8f"
+          }
+        }
+      ],
+      "status": "excluded"
+    },
+    {
+      "gaps": [
+        2,
+        2,
+        2,
+        2,
+        4,
+        4,
+        4,
+        4,
+        2,
+        2,
+        2,
+        4,
+        4,
+        4,
+        4,
+        2,
+        2,
+        2,
+        4,
+        4
+      ],
+      "rho_period": 80,
+      "queries": [
+        {
+          "samples": 32,
+          "word": "00100100100100001000010000100001",
+          "status": "finite_sat",
+          "initial_row": "010111010100000000101011101001000010000101000010010001001111110",
+          "numeric_replay": true
+        },
+        {
+          "samples": 64,
+          "word": "0010010010010000100001000010000100100100100001000010000100001001",
+          "status": "finite_sat",
+          "initial_row": "0100001000111111111101110110011111100111000001001111010101101001101100000000111011011110111001101111001101110010011000000111101",
+          "numeric_replay": true
+        },
+        {
+          "samples": 128,
+          "word": "00100100100100001000010000100001001001001000010000100001000010010010010000100001001001001001000010000100001000010010010010000100",
+          "status": "certified_unsat",
+          "proof_checked": true,
+          "files": {
+            "certificates/w24-cycle93-n128.cnf.gz": "b82605c3025362a57a7ef9f6ed55d178f21c02749e09f22e24ca3aaa7efd3b2b",
+            "certificates/w24-cycle93-n128.drup.gz": "c2a48207c6e0c54a72d5e85e26ef8c1d89ca1f1751edba5a146cc6668fdf72ba"
+          },
+          "independent_z3": "unknown",
+          "uncompressed_sha256": {
+            "certificates/w24-cycle93-n128.cnf.gz": "3306c9e91e5861f03eead62ce1d3bebdd96d8d1d9a06c4b4cc7ab4630d00fea2",
+            "certificates/w24-cycle93-n128.drup.gz": "89f19976ddecb6befe5a2ecb8ec8b4c54c7770532aa3af0c413752fe973097c5"
+          }
+        }
+      ],
+      "status": "excluded"
+    },
+    {
+      "gaps": [
+        2,
+        2,
+        2,
+        4,
+        4
+      ],
+      "rho_period": 19,
+      "queries": [
+        {
+          "samples": 32,
+          "word": "00100100100001000010010010010000",
+          "status": "finite_sat",
+          "initial_row": "010111001001100111110101110101010010001111100001111010000100000",
+          "numeric_replay": true
+        },
+        {
+          "samples": 64,
+          "word": "0010010010000100001001001001000010000100100100100001000010010010",
+          "status": "finite_sat",
+          "initial_row": "0101101110010010011100111110110100100111110110010010000111011000010010010011000010001111110001010001100111011111111111100001100",
+          "numeric_replay": true
+        },
+        {
+          "samples": 128,
+          "word": "00100100100001000010010010010000100001001001001000010000100100100100001000010010010010000100001001001001000010000100100100100001",
+          "status": "unknown"
+        }
+      ],
+      "status": "unresolved"
+    },
+    {
+      "gaps": [
+        2,
+        2,
+        2,
+        4,
+        4,
+        2,
+        2,
+        2,
+        4,
+        4,
+        2,
+        2,
+        2,
+        4,
+        4,
+        4,
+        4
+      ],
+      "rho_period": 67,
+      "queries": [
+        {
+          "samples": 32,
+          "word": "00100100100001000010010010010000",
+          "status": "finite_sat",
+          "initial_row": "010111001001100111110101110101010010001111100001111010000100000",
+          "numeric_replay": true
+        },
+        {
+          "samples": 64,
+          "word": "0010010010000100001001001001000010000100100100100001000010000100",
+          "status": "finite_sat",
+          "initial_row": "0110000100010011011011111110000011010111011011100101111111001101011011011101010011011111110010111111001100111110111001000100001",
+          "numeric_replay": true
+        },
+        {
+          "samples": 128,
+          "word": "00100100100001000010010010010000100001001001001000010000100001000010010010010000100001001001001000010000100100100100001000010000",
+          "status": "certified_unsat",
+          "proof_checked": true,
+          "files": {
+            "certificates/w24-cycle95-n128.cnf.gz": "e433b0974c48690940de4fd0301b9aaad9825506a2e770c24349f6f5c6711692",
+            "certificates/w24-cycle95-n128.drup.gz": "d8ecc83a9a511f0efde6de848a6ae8007ef9a85cf317c68f0220d791cfb940c4"
+          },
+          "independent_z3": "unknown",
+          "uncompressed_sha256": {
+            "certificates/w24-cycle95-n128.cnf.gz": "e28b28d48a26a8f2a89d76b6ffea89c635e318b421c2b36aaa8ec5d111ce22f4",
+            "certificates/w24-cycle95-n128.drup.gz": "220ff21efedc83d7ab91ec406f7e129924ea839420dab3b7ecc6c6ea52dcbf88"
+          }
+        }
+      ],
+      "status": "excluded"
+    },
+    {
+      "gaps": [
+        2,
+        2,
+        2,
+        4,
+        4,
+        2,
+        2,
+        2,
+        4,
+        4,
+        4,
+        4
+      ],
+      "rho_period": 48,
+      "queries": [
+        {
+          "samples": 32,
+          "word": "00100100100001000010010010010000",
+          "status": "finite_sat",
+          "initial_row": "010111001001100111110101110101010010001111100001111010000100000",
+          "numeric_replay": true
+        },
+        {
+          "samples": 64,
+          "word": "0010010010000100001001001001000010000100001000010010010010000100",
+          "status": "certified_unsat",
+          "proof_checked": true,
+          "files": {
+            "certificates/w24-cycle96-n64.cnf.gz": "4b361b10b7664254d7a0651ec223b157c11fbae3be9ab2953bf57019c13c4dee",
+            "certificates/w24-cycle96-n64.drup.gz": "ed2b94b12a120010ae18d33b3175b95642473e9b30adca69dd29265ad5ae0557"
+          },
+          "independent_z3": "unsat",
+          "uncompressed_sha256": {
+            "certificates/w24-cycle96-n64.cnf.gz": "495f97fd4f37528b3f12424700513e758d523c6dc84476467c2f24868a26cfb2",
+            "certificates/w24-cycle96-n64.drup.gz": "687ff4fad445c49228755c7a7fe386782ee44314300866b391b9ea8ce2d9a113"
+          }
+        }
+      ],
+      "status": "excluded"
+    },
+    {
+      "gaps": [
+        2,
+        2,
+        2,
+        4,
+        4,
+        2,
+        2,
+        4,
+        4
+      ],
+      "rho_period": 35,
+      "queries": [
+        {
+          "samples": 32,
+          "word": "00100100100001000010010010000100",
+          "status": "finite_sat",
+          "initial_row": "010110100111110110001000000110000100011111110101101001100001110",
+          "numeric_replay": true
+        },
+        {
+          "samples": 64,
+          "word": "0010010010000100001001001000010000100100100100001000010010010000",
+          "status": "certified_unsat",
+          "proof_checked": true,
+          "files": {
+            "certificates/w24-cycle97-n64.cnf.gz": "3d899d6b4ea95daca87dfda138842aeb39a7967158282165d2bf50bfb638cf0e",
+            "certificates/w24-cycle97-n64.drup.gz": "ef155729fbafee215c4074b815a7aa4c6de74a7f4794339786d432a2c0b9cde5"
+          },
+          "independent_z3": "unsat",
+          "uncompressed_sha256": {
+            "certificates/w24-cycle97-n64.cnf.gz": "320682e74a13a1d0459ae4fc87cbda52b79ab341f96b960f43587b1b49f2d62e",
+            "certificates/w24-cycle97-n64.drup.gz": "eecc3a0646fe7568b617768539291985ff298021e2bdd1e9bb3df948028587e5"
+          }
+        }
+      ],
+      "status": "excluded"
+    },
+    {
+      "gaps": [
+        2,
+        2,
+        2,
+        4,
+        4,
+        4,
+        4
+      ],
+      "rho_period": 29,
+      "queries": [
+        {
+          "samples": 32,
+          "word": "00100100100001000010000100001001",
+          "status": "finite_sat",
+          "initial_row": "010000100111101101001010011000101001100111000100010110011000001",
+          "numeric_replay": true
+        },
+        {
+          "samples": 64,
+          "word": "0010010010000100001000010000100100100100001000010000100001001001",
+          "status": "certified_unsat",
+          "proof_checked": true,
+          "files": {
+            "certificates/w24-cycle98-n64.cnf.gz": "a9c8cc306eecda726df9d45793484f3003cee28f364544681e08cf16badd82c5",
+            "certificates/w24-cycle98-n64.drup.gz": "58e0f5d5bd3b6db90a74e8f8ce9d7f6b1aa77cb7cf0218ca3d7606818e1fa4c5"
+          },
+          "independent_z3": "unsat",
+          "uncompressed_sha256": {
+            "certificates/w24-cycle98-n64.cnf.gz": "4fcb73c6499b23bf8495596a49ab61a1d4ee5a6cca37ebe590e634485702ab86",
+            "certificates/w24-cycle98-n64.drup.gz": "794c5641ec45b09338a0266c00c8b4de7c78a17ff7097345c4bcc8547ebe8d24"
+          }
+        }
+      ],
+      "status": "excluded"
+    },
+    {
+      "gaps": [
+        4
+      ],
+      "rho_period": 5,
+      "queries": [],
+      "status": "known_full_torus",
+      "torus": {
+        "N": 155,
+        "T": 10,
+        "col1": "1101000100",
+        "forward_rule_verified": true
+      }
+    }
+  ]
+}

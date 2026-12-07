@@ -1,0 +1,63 @@
+{
+  "status": "pass",
+  "small_fixed_input_bijections": 16,
+  "small_programmed_targets": 120,
+  "explicit_controller_width": 104,
+  "independent_packed_entry_tail_controls": 4,
+  "controller_mutation_controls": [
+    {
+      "boundary_index": 0,
+      "rightmost_difference": 104
+    },
+    {
+      "boundary_index": 52,
+      "rightmost_difference": 52
+    },
+    {
+      "boundary_index": 103,
+      "rightmost_difference": 1
+    }
+  ],
+  "finite_alternating_phase_rows": [
+    "4219438907854453844347248786737",
+    "16892549850323671976100500892744",
+    "67531998472836617515745131280903",
+    "270198224586858442517826039372190",
+    "1080087309123321820358844805280308",
+    "4324130837691354765174434864832850",
+    "17285788208254465225285287581293888"
+  ],
+  "sampled_phase_bits": [
+    1,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0
+  ],
+  "phase_residue_controls": 7,
+  "negative_controls": [
+    "zero_origin_controller_fails_on_checkerboard",
+    "initial_neighbor_is_not_fixed_during_one_reset",
+    "one_return_on_zero_does_not_establish_shield_entry"
+  ],
+  "new_family": {
+    "primitive_period": "1040+14k for k>=1",
+    "unique_longest_cyclic_one_run": 937,
+    "outside_previous_four_families": "every k>=8"
+  },
+  "scope": "Written all-N/all-input programming and all-onset composition proof. The existing all-tail 104-cell return certificate is reused; four tail controls and seven phase rows do not replace its infinite-domain reduction.",
+  "report_sha256": "77626826cbffa9b3c7069a7ec3f8bbe60416439553a4b4406952aa5318f8f24d",
+  "verifier_sha256": "03ccb2f0c80e4d47a8e26ad479d362ee4d00a4a5a6e5fcfac367f277bc719ee8",
+  "controller_sha256": "9af366c2c76a17a0aedac79ad8f37128a6819d7cacfef49ef4a0fc7164c4a283",
+  "dependencies": {
+    "experiments/rule30/one-way-rise-wave/RESULTS-PERIODIC-DRIVE-INVASION.md": "df5771d2e930568d187b1687244434d6f480a870281ae32ce637e6294e55be9e",
+    "experiments/rule30/one-way-rise-wave/RESULTS-MOVING-OBSERVERS.md": "79260a15987e1d147631164338778c9500149c7c51c645dd85f953b4423f1ffb",
+    "experiments/rule30/long-zero-basin-entry/RESULTS.md": "4d9531fb6ff84758c7f54d0c892ff79b45e69b96b5e2ca2e1a983c0f49856829",
+    "experiments/rule30/boundary-prefix-control/RESULTS.md": "31f0bb5f03d56e0787104d7193cf3e03ea30e3243ebab68c37abf35b3f236553",
+    "experiments/rule30/boundary-prefix-control/controllers.json": "59c52e9f82b7e7d2b17f2126af5a79faab31572cfdf1b67f8d0d0e1a267da2d7",
+    "experiments/rule30/boundary-prefix-control/verification.json": "63567b61c843d46d7fbbc93d4e5f30b3e97bd8885743fd0e6ecd52cf5b0c031c",
+    "docs/rule30/RESULTS-r1/RESULTS-r1-periodic-cylinders.md": "56abffb6e6b932c3967aaaa81dc27f7b088157fd95b500212a4dd96fd14ba9ce"
+  }
+}

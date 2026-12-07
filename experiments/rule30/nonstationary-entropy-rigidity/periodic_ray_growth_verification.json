@@ -1,0 +1,1773 @@
+{
+  "status": "passed",
+  "scope": "Exact phase maps, infinite-ray collision, and spacing-four guard counterexample; the orbital-growth and actual-limit premises remain unproved.",
+  "local_generator_checks": 48,
+  "phase_certificates": [
+    {
+      "word": "C",
+      "input_period": [
+        0,
+        1
+      ],
+      "preperiod": 0,
+      "period": 2,
+      "output_prefix": [],
+      "output_cycle": [
+        1,
+        0
+      ],
+      "repeated_states": "C",
+      "repeated_input_phase": 0,
+      "transition_trace": [
+        {
+          "index": 0,
+          "states": "C",
+          "input_phase": 0
+        },
+        {
+          "index": 1,
+          "states": "B",
+          "input_phase": 1
+        }
+      ]
+    },
+    {
+      "word": "B",
+      "input_period": [
+        1,
+        0
+      ],
+      "preperiod": 0,
+      "period": 2,
+      "output_prefix": [],
+      "output_cycle": [
+        0,
+        1
+      ],
+      "repeated_states": "B",
+      "repeated_input_phase": 0,
+      "transition_trace": [
+        {
+          "index": 0,
+          "states": "B",
+          "input_phase": 0
+        },
+        {
+          "index": 1,
+          "states": "C",
+          "input_phase": 1
+        }
+      ]
+    }
+  ],
+  "collision_certificates": [
+    {
+      "word": "CBCBBCBCBC",
+      "input_period": [
+        0,
+        1
+      ],
+      "preperiod": 5,
+      "period": 2,
+      "output_prefix": [
+        0,
+        0,
+        1,
+        1,
+        1
+      ],
+      "output_cycle": [
+        1,
+        0
+      ],
+      "repeated_states": "BCBCBCBCBC",
+      "repeated_input_phase": 1,
+      "transition_trace": [
+        {
+          "index": 0,
+          "states": "CBCBBCBCBC",
+          "input_phase": 0
+        },
+        {
+          "index": 1,
+          "states": "BCBCACACAC",
+          "input_phase": 1
+        },
+        {
+          "index": 2,
+          "states": "CBCBCCABCC",
+          "input_phase": 0
+        },
+        {
+          "index": 3,
+          "states": "BCBCBCAACB",
+          "input_phase": 1
+        },
+        {
+          "index": 4,
+          "states": "CBCBCBCCCA",
+          "input_phase": 0
+        },
+        {
+          "index": 5,
+          "states": "BCBCBCBCBC",
+          "input_phase": 1
+        },
+        {
+          "index": 6,
+          "states": "CBCBCBCBCB",
+          "input_phase": 0
+        }
+      ]
+    },
+    {
+      "word": "BCCBBCBCCB",
+      "input_period": [
+        0,
+        1
+      ],
+      "preperiod": 9,
+      "period": 2,
+      "output_prefix": [
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        0
+      ],
+      "output_cycle": [
+        1,
+        0
+      ],
+      "repeated_states": "BCBCBCBCBC",
+      "repeated_input_phase": 1,
+      "transition_trace": [
+        {
+          "index": 0,
+          "states": "BCCBBCBCCB",
+          "input_phase": 0
+        },
+        {
+          "index": 1,
+          "states": "ACBCACACBC",
+          "input_phase": 1
+        },
+        {
+          "index": 2,
+          "states": "CCACABCCAC",
+          "input_phase": 0
+        },
+        {
+          "index": 3,
+          "states": "BCABCCBCAB",
+          "input_phase": 1
+        },
+        {
+          "index": 4,
+          "states": "CBCCBCACAA",
+          "input_phase": 0
+        },
+        {
+          "index": 5,
+          "states": "BCBCACABCC",
+          "input_phase": 1
+        },
+        {
+          "index": 6,
+          "states": "CBCBCCAACB",
+          "input_phase": 0
+        },
+        {
+          "index": 7,
+          "states": "BCBCBCAABC",
+          "input_phase": 1
+        },
+        {
+          "index": 8,
+          "states": "CBCBCBCCCB",
+          "input_phase": 0
+        },
+        {
+          "index": 9,
+          "states": "BCBCBCBCBC",
+          "input_phase": 1
+        },
+        {
+          "index": 10,
+          "states": "CBCBCBCBCB",
+          "input_phase": 0
+        }
+      ]
+    }
+  ],
+  "collision_xor_mask": 22,
+  "complete_zero_images": {
+    "CBCBBCBCBC": 822906,
+    "BCCBBCBCCB": 456378
+  },
+  "pair_code_counts_before_collision": [
+    {
+      "pairs": 1,
+      "words": 2,
+      "distinct_images": 2
+    },
+    {
+      "pairs": 2,
+      "words": 4,
+      "distinct_images": 4
+    },
+    {
+      "pairs": 3,
+      "words": 8,
+      "distinct_images": 8
+    },
+    {
+      "pairs": 4,
+      "words": 16,
+      "distinct_images": 16
+    }
+  ],
+  "controlled_guard_certificate": {
+    "driver": "CBCACAABCCABCBCBCCAA",
+    "periodic_background_transitions": [
+      {
+        "generator": "C",
+        "input": 193,
+        "output": 70,
+        "certificate": {
+          "word": "C",
+          "input_period": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            1
+          ],
+          "preperiod": 0,
+          "period": 8,
+          "output_prefix": [],
+          "output_cycle": [
+            0,
+            1,
+            1,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          "repeated_states": "C",
+          "repeated_input_phase": 0,
+          "transition_trace": [
+            {
+              "index": 0,
+              "states": "C",
+              "input_phase": 0
+            },
+            {
+              "index": 1,
+              "states": "C",
+              "input_phase": 1
+            },
+            {
+              "index": 2,
+              "states": "B",
+              "input_phase": 2
+            },
+            {
+              "index": 3,
+              "states": "A",
+              "input_phase": 3
+            },
+            {
+              "index": 4,
+              "states": "A",
+              "input_phase": 4
+            },
+            {
+              "index": 5,
+              "states": "A",
+              "input_phase": 5
+            },
+            {
+              "index": 6,
+              "states": "A",
+              "input_phase": 6
+            },
+            {
+              "index": 7,
+              "states": "C",
+              "input_phase": 7
+            }
+          ]
+        }
+      },
+      {
+        "generator": "B",
+        "input": 70,
+        "output": 219,
+        "certificate": {
+          "word": "B",
+          "input_period": [
+            0,
+            1,
+            1,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          "preperiod": 0,
+          "period": 8,
+          "output_prefix": [],
+          "output_cycle": [
+            1,
+            1,
+            0,
+            1,
+            1,
+            0,
+            1,
+            1
+          ],
+          "repeated_states": "B",
+          "repeated_input_phase": 0,
+          "transition_trace": [
+            {
+              "index": 0,
+              "states": "B",
+              "input_phase": 0
+            },
+            {
+              "index": 1,
+              "states": "A",
+              "input_phase": 1
+            },
+            {
+              "index": 2,
+              "states": "C",
+              "input_phase": 2
+            },
+            {
+              "index": 3,
+              "states": "C",
+              "input_phase": 3
+            },
+            {
+              "index": 4,
+              "states": "B",
+              "input_phase": 4
+            },
+            {
+              "index": 5,
+              "states": "A",
+              "input_phase": 5
+            },
+            {
+              "index": 6,
+              "states": "A",
+              "input_phase": 6
+            },
+            {
+              "index": 7,
+              "states": "C",
+              "input_phase": 7
+            }
+          ]
+        }
+      },
+      {
+        "generator": "C",
+        "input": 219,
+        "output": 36,
+        "certificate": {
+          "word": "C",
+          "input_period": [
+            1,
+            1,
+            0,
+            1,
+            1,
+            0,
+            1,
+            1
+          ],
+          "preperiod": 0,
+          "period": 8,
+          "output_prefix": [],
+          "output_cycle": [
+            0,
+            0,
+            1,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          "repeated_states": "C",
+          "repeated_input_phase": 0,
+          "transition_trace": [
+            {
+              "index": 0,
+              "states": "C",
+              "input_phase": 0
+            },
+            {
+              "index": 1,
+              "states": "C",
+              "input_phase": 1
+            },
+            {
+              "index": 2,
+              "states": "C",
+              "input_phase": 2
+            },
+            {
+              "index": 3,
+              "states": "B",
+              "input_phase": 3
+            },
+            {
+              "index": 4,
+              "states": "C",
+              "input_phase": 4
+            },
+            {
+              "index": 5,
+              "states": "C",
+              "input_phase": 5
+            },
+            {
+              "index": 6,
+              "states": "B",
+              "input_phase": 6
+            },
+            {
+              "index": 7,
+              "states": "C",
+              "input_phase": 7
+            }
+          ]
+        }
+      },
+      {
+        "generator": "A",
+        "input": 36,
+        "output": 252,
+        "certificate": {
+          "word": "A",
+          "input_period": [
+            0,
+            0,
+            1,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          "preperiod": 0,
+          "period": 8,
+          "output_prefix": [],
+          "output_cycle": [
+            0,
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "repeated_states": "A",
+          "repeated_input_phase": 0,
+          "transition_trace": [
+            {
+              "index": 0,
+              "states": "A",
+              "input_phase": 0
+            },
+            {
+              "index": 1,
+              "states": "A",
+              "input_phase": 1
+            },
+            {
+              "index": 2,
+              "states": "A",
+              "input_phase": 2
+            },
+            {
+              "index": 3,
+              "states": "C",
+              "input_phase": 3
+            },
+            {
+              "index": 4,
+              "states": "B",
+              "input_phase": 4
+            },
+            {
+              "index": 5,
+              "states": "A",
+              "input_phase": 5
+            },
+            {
+              "index": 6,
+              "states": "C",
+              "input_phase": 6
+            },
+            {
+              "index": 7,
+              "states": "B",
+              "input_phase": 7
+            }
+          ]
+        }
+      },
+      {
+        "generator": "C",
+        "input": 252,
+        "output": 7,
+        "certificate": {
+          "word": "C",
+          "input_period": [
+            0,
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "preperiod": 0,
+          "period": 8,
+          "output_prefix": [],
+          "output_cycle": [
+            1,
+            1,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "repeated_states": "C",
+          "repeated_input_phase": 0,
+          "transition_trace": [
+            {
+              "index": 0,
+              "states": "C",
+              "input_phase": 0
+            },
+            {
+              "index": 1,
+              "states": "B",
+              "input_phase": 1
+            },
+            {
+              "index": 2,
+              "states": "A",
+              "input_phase": 2
+            },
+            {
+              "index": 3,
+              "states": "C",
+              "input_phase": 3
+            },
+            {
+              "index": 4,
+              "states": "C",
+              "input_phase": 4
+            },
+            {
+              "index": 5,
+              "states": "C",
+              "input_phase": 5
+            },
+            {
+              "index": 6,
+              "states": "C",
+              "input_phase": 6
+            },
+            {
+              "index": 7,
+              "states": "C",
+              "input_phase": 7
+            }
+          ]
+        }
+      },
+      {
+        "generator": "A",
+        "input": 7,
+        "output": 25,
+        "certificate": {
+          "word": "A",
+          "input_period": [
+            1,
+            1,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "preperiod": 0,
+          "period": 8,
+          "output_prefix": [],
+          "output_cycle": [
+            1,
+            0,
+            0,
+            1,
+            1,
+            0,
+            0,
+            0
+          ],
+          "repeated_states": "A",
+          "repeated_input_phase": 0,
+          "transition_trace": [
+            {
+              "index": 0,
+              "states": "A",
+              "input_phase": 0
+            },
+            {
+              "index": 1,
+              "states": "C",
+              "input_phase": 1
+            },
+            {
+              "index": 2,
+              "states": "C",
+              "input_phase": 2
+            },
+            {
+              "index": 3,
+              "states": "C",
+              "input_phase": 3
+            },
+            {
+              "index": 4,
+              "states": "B",
+              "input_phase": 4
+            },
+            {
+              "index": 5,
+              "states": "A",
+              "input_phase": 5
+            },
+            {
+              "index": 6,
+              "states": "A",
+              "input_phase": 6
+            },
+            {
+              "index": 7,
+              "states": "A",
+              "input_phase": 7
+            }
+          ]
+        }
+      },
+      {
+        "generator": "A",
+        "input": 25,
+        "output": 111,
+        "certificate": {
+          "word": "A",
+          "input_period": [
+            1,
+            0,
+            0,
+            1,
+            1,
+            0,
+            0,
+            0
+          ],
+          "preperiod": 0,
+          "period": 8,
+          "output_prefix": [],
+          "output_cycle": [
+            1,
+            1,
+            1,
+            1,
+            0,
+            1,
+            1,
+            0
+          ],
+          "repeated_states": "A",
+          "repeated_input_phase": 0,
+          "transition_trace": [
+            {
+              "index": 0,
+              "states": "A",
+              "input_phase": 0
+            },
+            {
+              "index": 1,
+              "states": "C",
+              "input_phase": 1
+            },
+            {
+              "index": 2,
+              "states": "B",
+              "input_phase": 2
+            },
+            {
+              "index": 3,
+              "states": "A",
+              "input_phase": 3
+            },
+            {
+              "index": 4,
+              "states": "C",
+              "input_phase": 4
+            },
+            {
+              "index": 5,
+              "states": "C",
+              "input_phase": 5
+            },
+            {
+              "index": 6,
+              "states": "B",
+              "input_phase": 6
+            },
+            {
+              "index": 7,
+              "states": "A",
+              "input_phase": 7
+            }
+          ]
+        }
+      },
+      {
+        "generator": "B",
+        "input": 111,
+        "output": 144,
+        "certificate": {
+          "word": "B",
+          "input_period": [
+            1,
+            1,
+            1,
+            1,
+            0,
+            1,
+            1,
+            0
+          ],
+          "preperiod": 0,
+          "period": 8,
+          "output_prefix": [],
+          "output_cycle": [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            1
+          ],
+          "repeated_states": "B",
+          "repeated_input_phase": 0,
+          "transition_trace": [
+            {
+              "index": 0,
+              "states": "B",
+              "input_phase": 0
+            },
+            {
+              "index": 1,
+              "states": "C",
+              "input_phase": 1
+            },
+            {
+              "index": 2,
+              "states": "C",
+              "input_phase": 2
+            },
+            {
+              "index": 3,
+              "states": "C",
+              "input_phase": 3
+            },
+            {
+              "index": 4,
+              "states": "C",
+              "input_phase": 4
+            },
+            {
+              "index": 5,
+              "states": "B",
+              "input_phase": 5
+            },
+            {
+              "index": 6,
+              "states": "C",
+              "input_phase": 6
+            },
+            {
+              "index": 7,
+              "states": "C",
+              "input_phase": 7
+            }
+          ]
+        }
+      },
+      {
+        "generator": "C",
+        "input": 144,
+        "output": 243,
+        "certificate": {
+          "word": "C",
+          "input_period": [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            1
+          ],
+          "preperiod": 0,
+          "period": 8,
+          "output_prefix": [],
+          "output_cycle": [
+            1,
+            1,
+            0,
+            0,
+            1,
+            1,
+            1,
+            1
+          ],
+          "repeated_states": "C",
+          "repeated_input_phase": 0,
+          "transition_trace": [
+            {
+              "index": 0,
+              "states": "C",
+              "input_phase": 0
+            },
+            {
+              "index": 1,
+              "states": "B",
+              "input_phase": 1
+            },
+            {
+              "index": 2,
+              "states": "A",
+              "input_phase": 2
+            },
+            {
+              "index": 3,
+              "states": "A",
+              "input_phase": 3
+            },
+            {
+              "index": 4,
+              "states": "A",
+              "input_phase": 4
+            },
+            {
+              "index": 5,
+              "states": "C",
+              "input_phase": 5
+            },
+            {
+              "index": 6,
+              "states": "B",
+              "input_phase": 6
+            },
+            {
+              "index": 7,
+              "states": "A",
+              "input_phase": 7
+            }
+          ]
+        }
+      },
+      {
+        "generator": "C",
+        "input": 243,
+        "output": 28,
+        "certificate": {
+          "word": "C",
+          "input_period": [
+            1,
+            1,
+            0,
+            0,
+            1,
+            1,
+            1,
+            1
+          ],
+          "preperiod": 0,
+          "period": 8,
+          "output_prefix": [],
+          "output_cycle": [
+            0,
+            0,
+            1,
+            1,
+            1,
+            0,
+            0,
+            0
+          ],
+          "repeated_states": "C",
+          "repeated_input_phase": 0,
+          "transition_trace": [
+            {
+              "index": 0,
+              "states": "C",
+              "input_phase": 0
+            },
+            {
+              "index": 1,
+              "states": "C",
+              "input_phase": 1
+            },
+            {
+              "index": 2,
+              "states": "C",
+              "input_phase": 2
+            },
+            {
+              "index": 3,
+              "states": "B",
+              "input_phase": 3
+            },
+            {
+              "index": 4,
+              "states": "A",
+              "input_phase": 4
+            },
+            {
+              "index": 5,
+              "states": "C",
+              "input_phase": 5
+            },
+            {
+              "index": 6,
+              "states": "C",
+              "input_phase": 6
+            },
+            {
+              "index": 7,
+              "states": "C",
+              "input_phase": 7
+            }
+          ]
+        }
+      },
+      {
+        "generator": "A",
+        "input": 28,
+        "output": 100,
+        "certificate": {
+          "word": "A",
+          "input_period": [
+            0,
+            0,
+            1,
+            1,
+            1,
+            0,
+            0,
+            0
+          ],
+          "preperiod": 0,
+          "period": 8,
+          "output_prefix": [],
+          "output_cycle": [
+            0,
+            0,
+            1,
+            0,
+            0,
+            1,
+            1,
+            0
+          ],
+          "repeated_states": "A",
+          "repeated_input_phase": 0,
+          "transition_trace": [
+            {
+              "index": 0,
+              "states": "A",
+              "input_phase": 0
+            },
+            {
+              "index": 1,
+              "states": "A",
+              "input_phase": 1
+            },
+            {
+              "index": 2,
+              "states": "A",
+              "input_phase": 2
+            },
+            {
+              "index": 3,
+              "states": "C",
+              "input_phase": 3
+            },
+            {
+              "index": 4,
+              "states": "C",
+              "input_phase": 4
+            },
+            {
+              "index": 5,
+              "states": "C",
+              "input_phase": 5
+            },
+            {
+              "index": 6,
+              "states": "B",
+              "input_phase": 6
+            },
+            {
+              "index": 7,
+              "states": "A",
+              "input_phase": 7
+            }
+          ]
+        }
+      },
+      {
+        "generator": "B",
+        "input": 100,
+        "output": 189,
+        "certificate": {
+          "word": "B",
+          "input_period": [
+            0,
+            0,
+            1,
+            0,
+            0,
+            1,
+            1,
+            0
+          ],
+          "preperiod": 0,
+          "period": 8,
+          "output_prefix": [],
+          "output_cycle": [
+            1,
+            0,
+            1,
+            1,
+            1,
+            1,
+            0,
+            1
+          ],
+          "repeated_states": "B",
+          "repeated_input_phase": 0,
+          "transition_trace": [
+            {
+              "index": 0,
+              "states": "B",
+              "input_phase": 0
+            },
+            {
+              "index": 1,
+              "states": "A",
+              "input_phase": 1
+            },
+            {
+              "index": 2,
+              "states": "A",
+              "input_phase": 2
+            },
+            {
+              "index": 3,
+              "states": "C",
+              "input_phase": 3
+            },
+            {
+              "index": 4,
+              "states": "B",
+              "input_phase": 4
+            },
+            {
+              "index": 5,
+              "states": "A",
+              "input_phase": 5
+            },
+            {
+              "index": 6,
+              "states": "C",
+              "input_phase": 6
+            },
+            {
+              "index": 7,
+              "states": "C",
+              "input_phase": 7
+            }
+          ]
+        }
+      },
+      {
+        "generator": "C",
+        "input": 189,
+        "output": 66,
+        "certificate": {
+          "word": "C",
+          "input_period": [
+            1,
+            0,
+            1,
+            1,
+            1,
+            1,
+            0,
+            1
+          ],
+          "preperiod": 0,
+          "period": 8,
+          "output_prefix": [],
+          "output_cycle": [
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          "repeated_states": "C",
+          "repeated_input_phase": 0,
+          "transition_trace": [
+            {
+              "index": 0,
+              "states": "C",
+              "input_phase": 0
+            },
+            {
+              "index": 1,
+              "states": "C",
+              "input_phase": 1
+            },
+            {
+              "index": 2,
+              "states": "B",
+              "input_phase": 2
+            },
+            {
+              "index": 3,
+              "states": "C",
+              "input_phase": 3
+            },
+            {
+              "index": 4,
+              "states": "C",
+              "input_phase": 4
+            },
+            {
+              "index": 5,
+              "states": "C",
+              "input_phase": 5
+            },
+            {
+              "index": 6,
+              "states": "C",
+              "input_phase": 6
+            },
+            {
+              "index": 7,
+              "states": "B",
+              "input_phase": 7
+            }
+          ]
+        }
+      },
+      {
+        "generator": "B",
+        "input": 66,
+        "output": 207,
+        "certificate": {
+          "word": "B",
+          "input_period": [
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          "preperiod": 0,
+          "period": 8,
+          "output_prefix": [],
+          "output_cycle": [
+            1,
+            1,
+            1,
+            1,
+            0,
+            0,
+            1,
+            1
+          ],
+          "repeated_states": "B",
+          "repeated_input_phase": 0,
+          "transition_trace": [
+            {
+              "index": 0,
+              "states": "B",
+              "input_phase": 0
+            },
+            {
+              "index": 1,
+              "states": "A",
+              "input_phase": 1
+            },
+            {
+              "index": 2,
+              "states": "C",
+              "input_phase": 2
+            },
+            {
+              "index": 3,
+              "states": "B",
+              "input_phase": 3
+            },
+            {
+              "index": 4,
+              "states": "A",
+              "input_phase": 4
+            },
+            {
+              "index": 5,
+              "states": "A",
+              "input_phase": 5
+            },
+            {
+              "index": 6,
+              "states": "A",
+              "input_phase": 6
+            },
+            {
+              "index": 7,
+              "states": "C",
+              "input_phase": 7
+            }
+          ]
+        }
+      },
+      {
+        "generator": "C",
+        "input": 207,
+        "output": 112,
+        "certificate": {
+          "word": "C",
+          "input_period": [
+            1,
+            1,
+            1,
+            1,
+            0,
+            0,
+            1,
+            1
+          ],
+          "preperiod": 0,
+          "period": 8,
+          "output_prefix": [],
+          "output_cycle": [
+            0,
+            0,
+            0,
+            0,
+            1,
+            1,
+            1,
+            0
+          ],
+          "repeated_states": "C",
+          "repeated_input_phase": 0,
+          "transition_trace": [
+            {
+              "index": 0,
+              "states": "C",
+              "input_phase": 0
+            },
+            {
+              "index": 1,
+              "states": "C",
+              "input_phase": 1
+            },
+            {
+              "index": 2,
+              "states": "C",
+              "input_phase": 2
+            },
+            {
+              "index": 3,
+              "states": "C",
+              "input_phase": 3
+            },
+            {
+              "index": 4,
+              "states": "C",
+              "input_phase": 4
+            },
+            {
+              "index": 5,
+              "states": "B",
+              "input_phase": 5
+            },
+            {
+              "index": 6,
+              "states": "A",
+              "input_phase": 6
+            },
+            {
+              "index": 7,
+              "states": "C",
+              "input_phase": 7
+            }
+          ]
+        }
+      },
+      {
+        "generator": "B",
+        "input": 112,
+        "output": 145,
+        "certificate": {
+          "word": "B",
+          "input_period": [
+            0,
+            0,
+            0,
+            0,
+            1,
+            1,
+            1,
+            0
+          ],
+          "preperiod": 0,
+          "period": 8,
+          "output_prefix": [],
+          "output_cycle": [
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            1
+          ],
+          "repeated_states": "B",
+          "repeated_input_phase": 0,
+          "transition_trace": [
+            {
+              "index": 0,
+              "states": "B",
+              "input_phase": 0
+            },
+            {
+              "index": 1,
+              "states": "A",
+              "input_phase": 1
+            },
+            {
+              "index": 2,
+              "states": "A",
+              "input_phase": 2
+            },
+            {
+              "index": 3,
+              "states": "A",
+              "input_phase": 3
+            },
+            {
+              "index": 4,
+              "states": "A",
+              "input_phase": 4
+            },
+            {
+              "index": 5,
+              "states": "C",
+              "input_phase": 5
+            },
+            {
+              "index": 6,
+              "states": "C",
+              "input_phase": 6
+            },
+            {
+              "index": 7,
+              "states": "C",
+              "input_phase": 7
+            }
+          ]
+        }
+      },
+      {
+        "generator": "C",
+        "input": 145,
+        "output": 246,
+        "certificate": {
+          "word": "C",
+          "input_period": [
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            1
+          ],
+          "preperiod": 0,
+          "period": 8,
+          "output_prefix": [],
+          "output_cycle": [
+            0,
+            1,
+            1,
+            0,
+            1,
+            1,
+            1,
+            1
+          ],
+          "repeated_states": "C",
+          "repeated_input_phase": 0,
+          "transition_trace": [
+            {
+              "index": 0,
+              "states": "C",
+              "input_phase": 0
+            },
+            {
+              "index": 1,
+              "states": "C",
+              "input_phase": 1
+            },
+            {
+              "index": 2,
+              "states": "B",
+              "input_phase": 2
+            },
+            {
+              "index": 3,
+              "states": "A",
+              "input_phase": 3
+            },
+            {
+              "index": 4,
+              "states": "A",
+              "input_phase": 4
+            },
+            {
+              "index": 5,
+              "states": "C",
+              "input_phase": 5
+            },
+            {
+              "index": 6,
+              "states": "B",
+              "input_phase": 6
+            },
+            {
+              "index": 7,
+              "states": "A",
+              "input_phase": 7
+            }
+          ]
+        }
+      },
+      {
+        "generator": "C",
+        "input": 246,
+        "output": 9,
+        "certificate": {
+          "word": "C",
+          "input_period": [
+            0,
+            1,
+            1,
+            0,
+            1,
+            1,
+            1,
+            1
+          ],
+          "preperiod": 0,
+          "period": 8,
+          "output_prefix": [],
+          "output_cycle": [
+            1,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          "repeated_states": "C",
+          "repeated_input_phase": 0,
+          "transition_trace": [
+            {
+              "index": 0,
+              "states": "C",
+              "input_phase": 0
+            },
+            {
+              "index": 1,
+              "states": "B",
+              "input_phase": 1
+            },
+            {
+              "index": 2,
+              "states": "C",
+              "input_phase": 2
+            },
+            {
+              "index": 3,
+              "states": "C",
+              "input_phase": 3
+            },
+            {
+              "index": 4,
+              "states": "B",
+              "input_phase": 4
+            },
+            {
+              "index": 5,
+              "states": "C",
+              "input_phase": 5
+            },
+            {
+              "index": 6,
+              "states": "C",
+              "input_phase": 6
+            },
+            {
+              "index": 7,
+              "states": "C",
+              "input_phase": 7
+            }
+          ]
+        }
+      },
+      {
+        "generator": "A",
+        "input": 9,
+        "output": 63,
+        "certificate": {
+          "word": "A",
+          "input_period": [
+            1,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          "preperiod": 0,
+          "period": 8,
+          "output_prefix": [],
+          "output_cycle": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            0,
+            0
+          ],
+          "repeated_states": "A",
+          "repeated_input_phase": 0,
+          "transition_trace": [
+            {
+              "index": 0,
+              "states": "A",
+              "input_phase": 0
+            },
+            {
+              "index": 1,
+              "states": "C",
+              "input_phase": 1
+            },
+            {
+              "index": 2,
+              "states": "B",
+              "input_phase": 2
+            },
+            {
+              "index": 3,
+              "states": "A",
+              "input_phase": 3
+            },
+            {
+              "index": 4,
+              "states": "C",
+              "input_phase": 4
+            },
+            {
+              "index": 5,
+              "states": "B",
+              "input_phase": 5
+            },
+            {
+              "index": 6,
+              "states": "A",
+              "input_phase": 6
+            },
+            {
+              "index": 7,
+              "states": "A",
+              "input_phase": 7
+            }
+          ]
+        }
+      },
+      {
+        "generator": "A",
+        "input": 63,
+        "output": 193,
+        "certificate": {
+          "word": "A",
+          "input_period": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            0,
+            0
+          ],
+          "preperiod": 0,
+          "period": 8,
+          "output_prefix": [],
+          "output_cycle": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            1
+          ],
+          "repeated_states": "A",
+          "repeated_input_phase": 0,
+          "transition_trace": [
+            {
+              "index": 0,
+              "states": "A",
+              "input_phase": 0
+            },
+            {
+              "index": 1,
+              "states": "C",
+              "input_phase": 1
+            },
+            {
+              "index": 2,
+              "states": "C",
+              "input_phase": 2
+            },
+            {
+              "index": 3,
+              "states": "C",
+              "input_phase": 3
+            },
+            {
+              "index": 4,
+              "states": "C",
+              "input_phase": 4
+            },
+            {
+              "index": 5,
+              "states": "C",
+              "input_phase": 5
+            },
+            {
+              "index": 6,
+              "states": "C",
+              "input_phase": 6
+            },
+            {
+              "index": 7,
+              "states": "B",
+              "input_phase": 7
+            }
+          ]
+        }
+      }
+    ],
+    "pulse_rows": [
+      {
+        "time": 4,
+        "background": 252,
+        "common": 137,
+        "second_pulse_disagreement": 1
+      },
+      {
+        "time": 5,
+        "background": 7,
+        "common": 190,
+        "second_pulse_disagreement": 5
+      },
+      {
+        "time": 6,
+        "background": 25,
+        "common": 66,
+        "second_pulse_disagreement": 7
+      }
+    ],
+    "scope": "Spacing-four uniform-guard argument refuted; no code collision asserted."
+  },
+  "negative_controls": {
+    "pair_code_injectivity_refuted_at_five_pairs": true,
+    "equality_of_transformations_rejected": true,
+    "output_equals_original_ray_rejected": true
+  },
+  "source_hashes": {
+    "experiments/rule30/nonstationary-entropy-rigidity/RESULTS-PERIODIC-RAY-GROWTH.md": "8d7443d11c2f54a2ad43a8265073629a81703739dd73304aae4331ec86dc31d1",
+    "experiments/rule30/nonstationary-entropy-rigidity/RESULTS-ORBIT-GROWTH-CONTROLS.md": "06e65c49c3e21567b3fdb4fbf911466c9c1917234247bf8bff0891a5b9689a37",
+    "experiments/rule30/nonstationary-entropy-rigidity/RESULTS.md": "0d90d10c9e6c4a949d9b31807255892f652753de879af7d064ee66bdf1926245",
+    "docs/rule30/RESULTS-r1/RESULTS-r1-ether-separators.md": "2875a8005e89db2b51e902ac672cb015fe5db343d24e283464238ff1bf4fb8c4",
+    "docs/rule30/RESULTS-p3/RESULTS-p3-automaton-group-identification.md": "f8a59ba7ea64cdf59484b583c0433bcc83a49dc59765d4e9bcd58faa6c798248"
+  },
+  "checker_sha256": "c5a262ac30e6eede93a4c33ad81342a1963d2dac776f6ef2da9c4610712ce475"
+}

@@ -1,0 +1,34 @@
+{
+  "substance": "Requested finite probes executed; neither establishes a global invariant",
+  "global_certificate": false,
+  "surplus_survival": {
+    "command": "PYTHONDONTWRITEBYTECODE=1 uv run --offline --no-project python experiments/rule30/finite-seed-newton/test_surplus_survival.py",
+    "exit_code": 0,
+    "witnesses": [9626, 163362, 2434186, 9585922, 262118],
+    "horizon_blocks": 100,
+    "unit_sources_by_witness": [[], [], [], [], []],
+    "pairs_tested": 0,
+    "limitations": [
+      "Retains the proposed core-only single deletions instead of all proper raw submasks",
+      "Filters normalized heads instead of testing raw prefix admissibility",
+      "Original units are collected from virtual histories without an admissibility restriction"
+    ]
+  },
+  "degree_collapse": {
+    "command": "PYTHONDONTWRITEBYTECODE=1 uv run --offline --no-project python experiments/rule30/finite-seed-newton/degree_collapse_certificate.py",
+    "exit_code": 0,
+    "variables": 5,
+    "microsteps": 4,
+    "observed_cell": 1,
+    "history_degrees": [0, 1, 2, 3],
+    "target_debt_word_imposed": false,
+    "proper_control_extinction_imposed": false,
+    "limitations": [
+      "Fresh degree-one variables replace the unknown post-extinction spacetime polynomials",
+      "Four debt transitions require sixteen microsteps",
+      "The observed four-step lightcone reaches initial index five and excludes variables at six and seven",
+      "The finite array forces both boundary cells to zero at every microstep"
+    ]
+  },
+  "conclusion": "Claims (219) and (60) remain unproved; the observed degree bound does not imply a surviving proper submask"
+}

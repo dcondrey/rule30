@@ -1,0 +1,108 @@
+{
+  "calibration": {
+    "exact_image_prefix_membership_checks": 9072,
+    "graphs": 6,
+    "rules": [
+      30,
+      90
+    ],
+    "max_output_prefix": 6,
+    "productive_intersection_empty_prefix_trap_rejected": true
+  },
+  "rule90_control": {
+    "evidence": "C exact automata; U conditional cover/fixed-point implication",
+    "drive": "01",
+    "rule": 90,
+    "observation": "initial neighbour once per entire drive",
+    "status": "nonempty fixed point",
+    "failure": null,
+    "interrupted_stage": null,
+    "caps": {
+      "iterations": 1,
+      "states": 100000,
+      "seconds": 60.0
+    },
+    "seconds": 8.087500464171171e-05,
+    "largest_subset_graph": 4,
+    "records": [
+      {
+        "iteration": 1,
+        "source": [
+          [
+            0,
+            0
+          ]
+        ],
+        "source_sha256": "b0d317a3ada5818326ed8cf9a2c369a0833045f2d94f5144cd19ddd7bf978738",
+        "branch_images": [
+          [
+            [
+              0,
+              0
+            ]
+          ],
+          [
+            [
+              0,
+              0
+            ]
+          ]
+        ],
+        "branch_microstate_counts": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "target": [
+          [
+            0,
+            0
+          ]
+        ],
+        "target_sha256": "b0d317a3ada5818326ed8cf9a2c369a0833045f2d94f5144cd19ddd7bf978738",
+        "source_states": 1,
+        "branch_states": [
+          1,
+          1
+        ],
+        "target_states": 1,
+        "seconds": 6.737501826137304e-05
+      }
+    ],
+    "scope": "A nonempty fixed point gives a full temporal binary factor; empty excludes this cover mechanism. A cap does not decide it."
+  },
+  "records": [
+    {
+      "evidence": "C exact automata; U conditional cover/fixed-point implication",
+      "drive": "0101",
+      "rule": 30,
+      "observation": "initial neighbour once per entire drive",
+      "status": "resource cap",
+      "failure": "deterministic state cap 100000",
+      "interrupted_stage": {
+        "iteration": 1,
+        "branch": 1,
+        "completed_microstate_counts": [
+          7,
+          47,
+          955,
+          23995
+        ]
+      },
+      "caps": {
+        "iterations": 1,
+        "states": 100000,
+        "seconds": 60.0
+      },
+      "seconds": 0.46420083299744874,
+      "largest_subset_graph": 100001,
+      "records": [],
+      "scope": "A nonempty fixed point gives a full temporal binary factor; empty excludes this cover mechanism. A cap does not decide it."
+    }
+  ]
+}

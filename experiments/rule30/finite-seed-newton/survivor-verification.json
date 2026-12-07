@@ -1,0 +1,54 @@
+{
+  "status": "passed",
+  "scope": "Each completed horizon is exact over all finite seed widths; no unbounded-h divergence theorem.",
+  "capture_dfa_states": 28,
+  "horizons": [
+    {
+      "h": 0,
+      "raw_states": 30,
+      "minimal_states": 30,
+      "minimum_seed_width": 2,
+      "witness_seed": 2,
+      "dfa": "survivor-dfa-h00.json",
+      "dfa_sha256": "25a8b8045ba85e50ff85dbbd2b298bae04bf1977a9b10741fb100596f1dad110"
+    },
+    {
+      "h": 1,
+      "raw_states": 2324,
+      "minimal_states": 203,
+      "minimum_seed_width": 2,
+      "witness_seed": 2,
+      "dfa": "survivor-dfa-h01.json",
+      "dfa_sha256": "cd63488b681fe92a9ac81676ff4c33ac77af97b69c9d9bd74385b7fd44f7f609"
+    },
+    {
+      "h": 2,
+      "raw_states": 14994,
+      "minimal_states": 1318,
+      "minimum_seed_width": 6,
+      "witness_seed": 58,
+      "dfa": "survivor-dfa-h02.json",
+      "dfa_sha256": "970fbcf7ec82f20243ff49d5244668469a601e7f3e9c88a15e04cabbdd0ce02c"
+    },
+    {
+      "h": 3,
+      "raw_states": 77942,
+      "minimal_states": 7042,
+      "minimum_seed_width": 6,
+      "witness_seed": 58,
+      "dfa": "survivor-dfa-h03.json",
+      "dfa_sha256": "1cbfa486506130d2772dbf7dfb5016fe9f7cbb7ff33dda29e17f938d0906679a"
+    }
+  ],
+  "stopped": {
+    "h": 4,
+    "reason": "predecessor exceeded 200000 states"
+  },
+  "scanner_states": 271,
+  "sha256": {
+    "RESULTS.md": "070d7c754ca60e138008a29e1c1e1ac97927c1fa69bf999098e75c06ebfa1795",
+    "survivors.py": "3a79e7f04f7f69a88b061d85187a227c6cc67a93b87c23f82c6f204561e9a075",
+    "test_quiet.py": "b90542706e48f64d6c271e49c27aaa52f57f1f6bf709b5b82ae5bf28e6e5c07b"
+  },
+  "cap_sha256": "90313885ec5ddcf4513dce996fce93c655e06b7343e62cdb348c6ace1a30d38b"
+}

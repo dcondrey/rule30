@@ -1,0 +1,45 @@
+{
+  "evidence": "U/C",
+  "drive": "011",
+  "forbidden_word": "101111111111111111111111111111111111111111111111111111111111",
+  "factor_samples": 60,
+  "following_ones": 58,
+  "maximum_subsequent_ones_run_after_a_10": 57,
+  "certificate": {
+    "sat": false,
+    "samples": 60,
+    "initial_cells": 178,
+    "variables": 15931,
+    "clauses": 125376,
+    "seconds": 0.3539695419603959
+  },
+  "predecessor": {
+    "sat": true,
+    "samples": 59,
+    "initial_cells": 175,
+    "variables": 15400,
+    "clauses": 121163,
+    "seconds": 0.3785392079735175,
+    "initial_right_row": "1101111110010010111011011001111100000010111000001001001100111111100100010000111000001000010011110110101000011100001101000110010001000000110000010110101100000111000001110100001",
+    "forward_verified": true
+  },
+  "proof_verified_by_drat_trim": true,
+  "independent_z3_unsat": true,
+  "independent_z3_predecessor_sat": true,
+  "rule90_control": {
+    "sat": true,
+    "samples": 60,
+    "initial_cells": 178,
+    "variables": 15931,
+    "clauses": 125376,
+    "seconds": 0.5531898749759421,
+    "initial_right_row": "1101001001011101101001111101111111110101101111011000010101010000010000010111000011011011110101010011110101010000010111111110111010100100001110100000010001100110110011110101111010",
+    "forward_verified": true
+  },
+  "files": {
+    "zero-recurrence-011-certificates/10-ones58.cnf": "a65305e7238e5a8e1c0b6bd1d3992fd23faae3d0a1ec3bb9bea5c32bab2ba9f7",
+    "zero-recurrence-011-certificates/10-ones58.drup": "d64fb5a73a73af15124c27c42b4ca21eb378eb307125bbb1a5aa4bd0112dbad1",
+    "zero-recurrence-011-certificates/10-ones58.drat-trim.log": "ed885e789026a0c08f2c8438feedc83c6125c054dc3b5ca422adda0fcf0c1cb3"
+  },
+  "scope": "Uniform exclusion of this finite factor and its shift consequences only; no claim of R1 or P1."
+}

@@ -1,0 +1,69 @@
+{
+  "status": "passed",
+  "finite_histories": 42158,
+  "numbered_rule_cells": 1665236030,
+  "zero_suffix_inverse_steps": 6748036,
+  "levels": [
+    {
+      "initial_ones": 0,
+      "nodes": 1,
+      "maximum_first_X_block": 2,
+      "all_width_bound": 2,
+      "maximum_initial_cone": 15,
+      "maximum_node_width": 0,
+      "sharp_seeds": [
+        "0"
+      ]
+    },
+    {
+      "initial_ones": 1,
+      "nodes": 15,
+      "maximum_first_X_block": 47,
+      "all_width_bound": 47,
+      "maximum_initial_cone": 174,
+      "maximum_node_width": 15,
+      "sharp_seeds": [
+        "1"
+      ]
+    },
+    {
+      "initial_ones": 2,
+      "nodes": 760,
+      "maximum_first_X_block": 127,
+      "all_width_bound": 127,
+      "maximum_initial_cone": 466,
+      "maximum_node_width": 174,
+      "sharp_seeds": [
+        "67109888"
+      ]
+    },
+    {
+      "initial_ones": 3,
+      "nodes": 41382,
+      "maximum_first_X_block": 136,
+      "all_width_bound": 136,
+      "maximum_initial_cone": 502,
+      "maximum_node_width": 466,
+      "sharp_seeds": [
+        "680564733841876926926749214863603532800"
+      ]
+    }
+  ],
+  "compiler": "Apple clang version 21.0.0 (clang-2100.3.34.2)",
+  "scope": "Every normalized finite core with at most three initial ones reaches X under T by block 136, for arbitrary initial bit positions. Every initially-01 row with such a core rises or captures by that block, for every initial relay count. Raw-prefix induction includes non-normalized truncations. No unrestricted termination theorem.",
+  "certificate": "sparse-core-certificate.json",
+  "certificate_sha256": "765d559fa81180200741e131eac37ae03e4e289ce9d5af134463668a07cabc3a",
+  "sha256": {
+    "RESULTS.md": "148208c4f33782b4610d9d14c4b22b8ccb2326b1cee467b1d09df6e2bb189c59",
+    "sparse_core.py": "e4be1233c50452048211b5f46aed9e98d7adc664a3d8ea4c76a0a1efc3978fce",
+    "check_sparse_core.c": "7fdbada6d46809c8604ac2b199490fdd15e3569cdb76fd58c4683d3e3fa9b82c",
+    "test_sparse_core.py": "34ddef8ef66dba9770b5f99b5e5c31f945f8b22e000aadae352703af9cd99875",
+    "defect_rank.py": "a26a373a887adba1bbb0a01c9d689237c8143418aabd588f6e9a303c8c2d95db",
+    "zero_suffix.py": "b2c7d491665446c3302e9fa2185562f7b7468ff5d10a9047ba9ad79b74b0a165",
+    "relay_noncrossing.py": "bf9d830ec48e89b8671d8f6105a25757acd935bdf47870043c4ac793258cb19b",
+    "supports.py": "ed50d839eb9c1cdc61318dbb5cc4080a0e83445992d4daf2c096ab2c41bdd73d",
+    "survivors.py": "3a79e7f04f7f69a88b061d85187a227c6cc67a93b87c23f82c6f204561e9a075",
+    "verify.py": "c44b56f34239dd4dc3fa14ef0194be6fe440a8c405f1a2911f9c18304771eef4"
+  },
+  "cap_sha256": "90313885ec5ddcf4513dce996fce93c655e06b7343e62cdb348c6ace1a30d38b"
+}

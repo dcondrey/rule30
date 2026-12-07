@@ -1,0 +1,65 @@
+(A) single-cell seed, two-sided, T=8192, d <= 2000
+first depth with period P: {1: 0, 2: 3, 4: 8, 8: 29, 16: 400}
+tau_d vs d on d >= 50 with a resolved period: slope (LSQ through origin) = 1.303; tau_d > t_d = d on 1951 of 1951 depths; unresolved (tail < 8 periods) 0 of 2001
+  d=    3 P=2 tau=2  tau-d=-1
+  d=    8 P=4 tau=2  tau-d=-6
+  d=   29 P=8 tau=30  tau-d=1
+  d=  100 P=8 tau=134  tau-d=34
+  d=  200 P=8 tau=257  tau-d=57
+  d=  400 P=16 tau=498  tau-d=98
+  d=  800 P=16 tau=1032  tau-d=232
+  d= 1200 P=16 tau=1559  tau-d=359
+  d= 1600 P=16 tau=2099  tau-d=499
+  d= 2000 P=16 tau=2621  tau-d=621
+  regular width at t=256: 198 depths  (ratio 0.773)
+  regular width at t=512: 411 depths  (ratio 0.803)
+  regular width at t=1024: 795 depths  (ratio 0.776)
+  regular width at t=2048: 1559 depths  (ratio 0.761)
+  regular width at t=4096: 2000 depths  (ratio 0.488)
+GATE first depths for P=2,4,8,16: [3, 8, 29, 400] expected [3, 8, 29, 400]: PASS
+
+(B) pinned left half-line, T=4096, d <= 1500
+kind      w   M(pin kept)  pinned range d in [w, w+2M]: n | median(tau-t_d) | frac tau<=t_d || all resolved d>=w: slope tau/d | frac tau<=t_d
+hc-argmax  30    20            41 |     54.0 | 0.000 ||  1.271 | 0.000
+hc-argmax  31    21            43 |     55.0 | 0.000 ||  1.292 | 0.000
+hc-argmax  32    22            45 |     58.0 | 0.000 ||  1.272 | 0.000
+hc-argmax  33    23            47 |     61.0 | 0.000 ||  1.296 | 0.000
+hc-argmax  34    23            47 |     38.0 | 0.000 ||  1.267 | 0.000
+hc-argmax  35    26            53 |     62.0 | 0.000 ||  1.260 | 0.000
+hc-argmax  36    23            47 |     62.0 | 0.000 ||  1.323 | 0.000
+hc-argmax  37    30            61 |     58.0 | 0.000 ||  1.301 | 0.000
+hc-argmax  38    25            51 |     39.0 | 0.000 ||  1.249 | 0.000
+hc-argmax  39    27            55 |     70.0 | 0.000 ||  1.267 | 0.000
+hc-argmax  40    27            55 |     68.0 | 0.000 ||  1.321 | 0.000
+L1-argmax  30    26            53 |     38.0 | 0.000 ||  1.279 | 0.000
+L1-argmax  32    32            65 |     63.0 | 0.000 ||  1.272 | 0.000
+L1-argmax  34    31            63 |     63.0 | 0.000 ||  1.270 | 0.000
+L1-argmax  36    30            61 |     43.0 | 0.000 ||  1.255 | 0.000
+L1-argmax  38    34            69 |     70.0 | 0.000 ||  1.266 | 0.000
+L1-argmax  39    38            77 |     48.0 | 0.000 ||  1.251 | 0.000
+L1-argmax  40    36            73 |     67.0 | 0.000 ||  1.266 | 0.000
+random     40     0             1 |     58.0 | 0.000 ||  1.324 | 0.000
+random     40     0             1 |     35.0 | 0.000 ||  1.246 | 0.000
+random     40     0             1 |     30.0 | 0.000 ||  1.257 | 0.000
+random     40     0             1 |     31.0 | 0.000 ||  1.246 | 0.000
+random     40     0             1 |     61.0 | 0.000 ||  1.297 | 0.000
+random     40     0             1 |     43.0 | 0.000 ||  1.228 | 0.000
+random     40     3             7 |     59.0 | 0.000 ||  1.303 | 0.000
+random     40     0             1 |     41.0 | 0.000 ||  1.289 | 0.000
+random     40     1             3 |     60.0 | 0.000 ||  1.326 | 0.000
+random     40     0             1 |     37.0 | 0.000 ||  1.291 | 0.000
+random     40     0             1 |     35.0 | 0.000 ||  1.264 | 0.000
+random     40     2             5 |     55.0 | 0.000 ||  1.314 | 0.000
+random     40     0             1 |     57.0 | 0.000 ||  1.309 | 0.000
+random     40     0             1 |     34.0 | 0.000 ||  1.236 | 0.000
+random     40     4             9 |     55.0 | 0.000 ||  1.281 | 0.000
+random     40     2             5 |     54.0 | 0.000 ||  1.279 | 0.000
+random     40     1             3 |     39.0 | 0.000 ||  1.267 | 0.000
+random     40     0             1 |     37.0 | 0.000 ||  1.235 | 0.000
+random     40     0             1 |     40.0 | 0.000 ||  1.291 | 0.000
+random     40     0             1 |     32.0 | 0.000 ||  1.252 | 0.000
+
+group medians (M, median excess on pinned range, frac tau<=t_d pinned, slope, frac tau<=t_d all):
+  hc-argmax n=11:    23.00     58.00      0.00      1.27      0.00
+  L1-argmax n= 7:    32.00     63.00      0.00      1.27      0.00
+  random    n=20:     0.00     40.50      0.00      1.28      0.00

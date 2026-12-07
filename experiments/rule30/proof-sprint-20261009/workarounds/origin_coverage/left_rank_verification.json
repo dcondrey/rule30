@@ -1,0 +1,132 @@
+{
+  "verified": true,
+  "carry_local_cases": 48,
+  "left_guard_cones": 16,
+  "potential_states": 9232,
+  "potential_edges": 27696,
+  "strictness_augmented_states": [
+    2308,
+    2308
+  ],
+  "finite_census": {
+    "normalized_words": 59049,
+    "accepted_macros": 7411,
+    "rank_statistics": {
+      "phi_drops": 6933,
+      "flat_positive_phi_position_drops": 0,
+      "zero_phi_steps": 478
+    },
+    "flat_letter_counts": {
+      "1": [
+        204,
+        147,
+        126
+      ],
+      "2": [
+        53,
+        104,
+        320
+      ]
+    }
+  },
+  "free_step_zero_invariant": {
+    "reachable_states": 14,
+    "valid_input_edges": 32,
+    "boundary_appends": 28
+  },
+  "canonical_singleton_free_Phi_zero_invariance_proved": true,
+  "strict_Phi_rank_positive_on_canonical_singleton_orbits": false,
+  "complete_origin_controls": [
+    {
+      "onset": 6,
+      "complete_singleton_rows": 71,
+      "first_mismatch": 6
+    },
+    {
+      "onset": 20,
+      "complete_singleton_rows": 85,
+      "first_mismatch": 4
+    }
+  ],
+  "flat_change_controls": [
+    {
+      "branches": [
+        0,
+        1,
+        0
+      ],
+      "left_rows": 13,
+      "paired_seed": null
+    },
+    {
+      "branches": [
+        0,
+        1,
+        1
+      ],
+      "left_rows": 13,
+      "paired_seed": 14
+    },
+    {
+      "branches": [
+        1,
+        0,
+        0
+      ],
+      "left_rows": 13,
+      "paired_seed": 17
+    },
+    {
+      "branches": [
+        1,
+        0,
+        1
+      ],
+      "left_rows": 13,
+      "paired_seed": 9
+    }
+  ],
+  "Phi_positive_strict_descent_proved": true,
+  "all_finite_core_Phi_zero_entry_proved": true,
+  "all_onset_necessary_Phi_zero_entry_proved": true,
+  "all_finite_left_mortality_proved": false,
+  "all_onset_exclusion_proved": false,
+  "representatives_closed": [],
+  "negative_controls_rejected": 15,
+  "negative_controls": [
+    "discarded phase-two left pin",
+    "finite boundary flush truncated",
+    "altered all-edge potential",
+    "prefix dominance replaced by positive potential",
+    "missing reachable strictness state",
+    "zero terminal padding relabeled strict",
+    "changed full singleton history",
+    "complete legally evolving right tail truncated",
+    "complete left row truncated",
+    "origin-prefix defects suppressed",
+    "finite flat control promoted to singleton origin",
+    "finite flat control promoted to infinite compatibility",
+    "Phi-zero entry promoted to mortality",
+    "250000-state cap promoted to emptiness",
+    "missing free-step invariant state"
+  ],
+  "source_sha256": {
+    "experiments/rule30/proof-sprint-20261009/workarounds/origin_coverage/left_guard.py": "7e87e74c39b69cd5bda23bf0099ccd92384bcd6e9ad4703fd32ed12ea66acbd1",
+    "experiments/rule30/proof-sprint-20261009/workarounds/origin_coverage/left_rank.py": "95f7826f127f000739094176076927010f94e98282bf9d1b5588f5cdf1ec1769",
+    "experiments/rule30/proof-sprint-20261009/workarounds/origin_coverage/verify_left_rank.py": "c82771e881f52ea4f3cbe4099c927798d2dbbeca2da4faa3be1a8fc89a8b1235",
+    "experiments/rule30/proof-sprint-20261009/workarounds/origin_coverage/verify_coverage.py": "6fb4889892f3867c25a92ea2fb64da60b2b8d3c1ba9a11378571f1c926fec599",
+    "experiments/rule30/proof-sprint-20261009/workarounds/origin_coverage/verify_origin_defects.py": "3db125a3bf024a368b81cf746559586cb7561ab66f4d4926bcb1cceb98f7ba45",
+    "experiments/rule30/proof-sprint-20261009/workarounds/origin_coverage/origin_defects.py": "9c16e2d3edbe29555ea950d961b33b023319ebd39eb12b0ca9cc29ebc687a0ac",
+    "experiments/rule30/proof-sprint-20261009/workarounds/origin_coverage/finite_bridge.py": "422ac5b0ac3f56993c4cb73c4d13f3ae662a6667055fb54a727b3882d9397b34",
+    "experiments/rule30/proof-sprint-20261009/workarounds/origin_coverage/PREREGISTRATION.md": "d55e80c7a5ea291df9961a79874ffc9931d96c4a94d643f441b8861a85a2f659",
+    "experiments/rule30/proof-sprint-20261009/workarounds/origin_coverage/RESULTS.md": "b7a18119f9ab229c879fe9d73f1e4848c7946d22dc5f25f2124a008f0880492b",
+    "experiments/rule30/period3_active_core.py": "db8c422aeb72cb17f3ed0ccecac49f7f5d9ee1a96d52eac7b1b767f1d61f1e63",
+    "experiments/rule30/period3_signature.py": "3511960660580cfdf37ac153c0140c3a300e44ca5e7f713a5437b392f3b4cb4f",
+    "experiments/rule30/period3_011_zero_tail_dual.py": "6d1e678e3390c6055e899ed1ce5f197b11a48e7524f71a1a12b5c0a8dc25ce84",
+    "experiments/rule30/tp3-image-rank/RESULTS-CORE-DUALITY.md": "151fd30002cf8449ca6e33afcbbffe03491c0ecd2e18510eab2fc1f24e3a86f6"
+  },
+  "artifact_sha256": {
+    "left_guard.json": "75e7849c1d7223232cd5f0de28453d983d95257a61256bb56dced8878a5d3a29",
+    "left_rank.json": "5d68c3bb830bf20fafd91ee6625cef942b3f5eb306153ad1ff861d550f95486d"
+  }
+}

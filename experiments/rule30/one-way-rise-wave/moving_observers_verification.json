@@ -1,0 +1,167 @@
+{
+  "status": "pass",
+  "inverse_rule30_cases": 8,
+  "inverse_and_reflection_rule90_cases": 8,
+  "symbolic_clock_controls": [
+    {
+      "p": -1,
+      "q": 2,
+      "phase": 0,
+      "reset_delay": 0
+    },
+    {
+      "p": -1,
+      "q": 2,
+      "phase": 1,
+      "reset_delay": 0
+    },
+    {
+      "p": -2,
+      "q": 3,
+      "phase": 0,
+      "reset_delay": 0
+    },
+    {
+      "p": -2,
+      "q": 3,
+      "phase": 1,
+      "reset_delay": 0
+    },
+    {
+      "p": -2,
+      "q": 3,
+      "phase": 2,
+      "reset_delay": 0
+    },
+    {
+      "p": 0,
+      "q": 1,
+      "phase": 0,
+      "reset_delay": 0
+    },
+    {
+      "p": 1,
+      "q": 2,
+      "phase": 0,
+      "reset_delay": 0
+    },
+    {
+      "p": 1,
+      "q": 2,
+      "phase": 1,
+      "reset_delay": 1
+    },
+    {
+      "p": 1,
+      "q": 3,
+      "phase": 0,
+      "reset_delay": 0
+    },
+    {
+      "p": 1,
+      "q": 3,
+      "phase": 1,
+      "reset_delay": 0
+    },
+    {
+      "p": 1,
+      "q": 3,
+      "phase": 2,
+      "reset_delay": 1
+    },
+    {
+      "p": 2,
+      "q": 3,
+      "phase": 0,
+      "reset_delay": 0
+    },
+    {
+      "p": 2,
+      "q": 3,
+      "phase": 1,
+      "reset_delay": 2
+    },
+    {
+      "p": 2,
+      "q": 3,
+      "phase": 2,
+      "reset_delay": 1
+    },
+    {
+      "p": 2,
+      "q": 5,
+      "phase": 0,
+      "reset_delay": 0
+    },
+    {
+      "p": 2,
+      "q": 5,
+      "phase": 1,
+      "reset_delay": 0
+    },
+    {
+      "p": 2,
+      "q": 5,
+      "phase": 2,
+      "reset_delay": 1
+    },
+    {
+      "p": 2,
+      "q": 5,
+      "phase": 3,
+      "reset_delay": 0
+    },
+    {
+      "p": 2,
+      "q": 5,
+      "phase": 4,
+      "reset_delay": 1
+    },
+    {
+      "p": 4,
+      "q": 5,
+      "phase": 0,
+      "reset_delay": 0
+    },
+    {
+      "p": 4,
+      "q": 5,
+      "phase": 1,
+      "reset_delay": 4
+    },
+    {
+      "p": 4,
+      "q": 5,
+      "phase": 2,
+      "reset_delay": 3
+    },
+    {
+      "p": 4,
+      "q": 5,
+      "phase": 3,
+      "reset_delay": 2
+    },
+    {
+      "p": 4,
+      "q": 5,
+      "phase": 4,
+      "reset_delay": 1
+    }
+  ],
+  "boundary_gate_controls": [
+    "001->1",
+    "011->1",
+    "100->1",
+    "000->0"
+  ],
+  "negative_controls": {
+    "wrong_terminal_time_on_100": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "unit_speed_has_no_reset": true
+  },
+  "evidence_scope": "The uniform theorem and Rule 90 control are written proofs. Finite checks validate local gates, symbolic indices, and excluded endpoints; no orbit census is used.",
+  "checker_sha256": "ded9700961ef6d914ac3403742fdb04278f07b3bb8a08b44b1e647feed8f4984",
+  "report_sha256": "79260a15987e1d147631164338778c9500149c7c51c645dd85f953b4423f1ffb"
+}

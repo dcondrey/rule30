@@ -1,0 +1,28 @@
+  WIDTH=16 M=8192: traces and reconstruction 120.8s
+  WIDTH=16 M=8192: runs 135.6s; distinct traces to k=4096: 31779
+    M'=  256: max Z all seeds 20 (fair-coin mean max over 65536 = 23.20, P(max>=20) = 0.999); distinct 20 x6 (p99 14.0, p90 10.0, median 7.0; fair-coin mean max over 31779 = 22.17, mode 21, P(max>=20) = 0.973, P(max<=20) = 0.166; log2(NM) = 22.96)
+    M'=  512: max Z all seeds 20 (fair-coin mean max over 65536 = 24.27, P(max>=20) = 1.000); distinct 20 x7 (p99 15.0, p90 11.0, median 8.0; fair-coin mean max over 31779 = 23.23, mode 22, P(max>=20) = 0.999, P(max<=20) = 0.024; log2(NM) = 23.96)
+    M'= 1024: max Z all seeds 23 (fair-coin mean max over 65536 = 25.30, P(max>=23) = 0.980); distinct 23 x2 (p99 15.0, p90 12.0, median 9.0; fair-coin mean max over 31779 = 24.26, mode 23, P(max>=23) = 0.850, P(max<=23) = 0.387; log2(NM) = 24.96)
+    M'= 2048: max Z all seeds 25 (fair-coin mean max over 65536 = 26.32, P(max>=25) = 0.862); distinct 25 x2 (p99 16.0, p90 13.0, median 10.0; fair-coin mean max over 31779 = 25.27, mode 24, P(max>=25) = 0.617, P(max<=25) = 0.619; log2(NM) = 25.96)
+    M'= 4096: max Z all seeds 26 (fair-coin mean max over 65536 = 27.32, P(max>=26) = 0.863); distinct 26 x1 (p99 17.0, p90 14.0, median 11.0; fair-coin mean max over 31779 = 26.28, mode 26, P(max>=26) = 0.619, P(max<=26) = 0.618; log2(NM) = 26.96)
+    M'= 8192: max Z all seeds 26 (fair-coin mean max over 65536 = 28.33, P(max>=26) = 0.981); distinct 26 x2 (p99 18.0, p90 15.0, median 12.0; fair-coin mean max over 31779 = 27.28, mode 27, P(max>=26) = 0.855, P(max<=26) = 0.380; log2(NM) = 27.96)
+    longest tail run: all seeds 16, distinct 16; growth of the distinct max per doubling from 256: [0, 3, 2, 1, 0]; top distinct (seed, Z, a, p): [(17650, 26, 2141, 2168), (1114, 26, 5349, 5376), (3930, 25, 1238, 1264), (29634, 25, 1158, 1184), (8982, 24, 1032, 1057)]; 137.8s
+  WIDTH=18 M=4096: traces and reconstruction 136.7s
+  WIDTH=18 M=4096: runs 179.0s; distinct traces to k=2048: 126762
+    M'=  256: max Z all seeds 20 (fair-coin mean max over 262144 = 25.19, P(max>=20) = 1.000); distinct 20 x15 (p99 14.0, p90 10.0, median 7.0; fair-coin mean max over 126762 = 24.15, mode 23, P(max>=20) = 1.000, P(max<=20) = 0.001; log2(NM) = 24.95)
+    M'=  512: max Z all seeds 21 (fair-coin mean max over 262144 = 26.26, P(max>=21) = 1.000); distinct 21 x5 (p99 15.0, p90 11.0, median 8.0; fair-coin mean max over 126762 = 25.22, mode 24, P(max>=21) = 1.000, P(max<=21) = 0.001; log2(NM) = 25.95)
+    M'= 1024: max Z all seeds 23 (fair-coin mean max over 262144 = 27.30, P(max>=23) = 1.000); distinct 23 x2 (p99 15.0, p90 12.0, median 9.0; fair-coin mean max over 126762 = 26.25, mode 25, P(max>=23) = 0.999, P(max<=23) = 0.023; log2(NM) = 26.95)
+    M'= 2048: max Z all seeds 25 (fair-coin mean max over 262144 = 28.31, P(max>=25) = 1.000); distinct 25 x2 (p99 16.0, p90 13.0, median 10.0; fair-coin mean max over 126762 = 27.27, mode 26, P(max>=25) = 0.978, P(max<=25) = 0.148; log2(NM) = 27.95)
+    M'= 4096: max Z all seeds 28 (fair-coin mean max over 262144 = 29.32, P(max>=28) = 0.863); distinct 28 x1 (p99 17.0, p90 14.0, median 11.0; fair-coin mean max over 126762 = 28.28, mode 27, P(max>=28) = 0.617, P(max<=28) = 0.619; log2(NM) = 28.95)
+    longest tail run: all seeds 17, distinct 17; growth of the distinct max per doubling from 256: [1, 2, 2, 3]; top distinct (seed, Z, a, p): [(257658, 28, 3703, 3732), (17650, 26, 2141, 2168), (3930, 25, 1238, 1264), (237624, 25, 2791, 2817), (29634, 25, 1158, 1184)]; 180.4s
+  WIDTH=20 M=2048: traces and reconstruction 116.3s
+  WIDTH=20 M=2048: runs 198.4s; distinct traces to k=1024: 505964
+    M'=  256: max Z all seeds 20 (fair-coin mean max over 1048576 = 27.18, P(max>=20) = 1.000); distinct 20 x43 (p99 14.0, p90 10.0, median 7.0; fair-coin mean max over 505964 = 26.14, mode 25, P(max>=20) = 1.000, P(max<=20) = 0.000; log2(NM) = 26.95)
+    M'=  512: max Z all seeds 22 (fair-coin mean max over 1048576 = 28.26, P(max>=22) = 1.000); distinct 22 x1 (p99 15.0, p90 11.0, median 8.0; fair-coin mean max over 505964 = 27.21, mode 26, P(max>=22) = 1.000, P(max<=22) = 0.000; log2(NM) = 27.95)
+    M'= 1024: max Z all seeds 25 (fair-coin mean max over 1048576 = 29.29, P(max>=25) = 1.000); distinct 25 x1 (p99 15.0, p90 12.0, median 9.0; fair-coin mean max over 505964 = 28.24, mode 27, P(max>=25) = 0.999, P(max<=25) = 0.023; log2(NM) = 28.95)
+    M'= 2048: max Z all seeds 26 (fair-coin mean max over 1048576 = 30.31, P(max>=26) = 1.000); distinct 26 x1 (p99 16.0, p90 13.0, median 10.0; fair-coin mean max over 505964 = 29.26, mode 28, P(max>=26) = 1.000, P(max<=26) = 0.022; log2(NM) = 29.95)
+    longest tail run: all seeds 21, distinct 21; growth of the distinct max per doubling from 256: [2, 3, 1]; top distinct (seed, Z, a, p): [(1010570, 26, 1532, 1559), (29634, 25, 1158, 1184), (639486, 25, 1997, 2023), (630074, 25, 713, 739), (3930, 25, 1238, 1264)]; 198.9s
+summary (WIDTH, M): distinct N, max Z distinct / all, fair mean max over N, log2(NM), tail max, growth per doubling
+  (16, 8192): N=31779, max 26 / 26, fair 27.28, log2(NM) 27.96, tail 16, growth [0, 3, 2, 1, 0]
+  (18, 4096): N=126762, max 28 / 28, fair 28.28, log2(NM) 28.95, tail 17, growth [1, 2, 2, 3]
+  (20, 2048): N=505964, max 26 / 26, fair 29.26, log2(NM) 29.95, tail 21, growth [2, 3, 1]

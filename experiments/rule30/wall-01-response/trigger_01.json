@@ -1,0 +1,63 @@
+{
+ "sample_after_one_block_by_cells_1_2_3": {
+  "000": 1,
+  "001": 0,
+  "010": 0,
+  "011": 0,
+  "100": 0,
+  "101": 0,
+  "110": 0,
+  "111": 0
+ },
+ "trigger_identity": "G2(y) & 1 == 1 iff y % 8 == 0; checked y < 2^20 packed, y < 2^14 cell-list (whole row equal)",
+ "width_law": "bitlen(U_b(y)) = bitlen(y)+1 for 0<y<2^20, b in {0,1}; G2(0)=1",
+ "sample_language_counts": {
+  "1": 2,
+  "2": 3,
+  "3": 5,
+  "4": 8,
+  "5": 12,
+  "6": 17,
+  "7": 25,
+  "8": 36,
+  "9": 50,
+  "10": 68,
+  "11": 91,
+  "12": 119
+ },
+ "minimal_forbidden_sample_words_to_L12": [
+  "11",
+  "00000",
+  "101001",
+  "0100101",
+  "010010001",
+  "0101010000",
+  "0101000101",
+  "10010001001",
+  "01010001001",
+  "100100010000",
+  "010100010001",
+  "010010000101"
+ ],
+ "language_equals_hardcore_and_no_00000": {
+  "1": true,
+  "2": true,
+  "3": true,
+  "4": true,
+  "5": true,
+  "6": false,
+  "7": false,
+  "8": false,
+  "9": false,
+  "10": false,
+  "11": false,
+  "12": false
+ },
+ "first_return_gaps_H2_rows_below_2^16": {
+  "4": 2560,
+  "5": 2560,
+  "2": 1536,
+  "3": 1536
+ },
+ "return_widening": "bitlen(h') = bitlen(h) + 2*tau, tau in {2..5}: +4..+10 cells per return (h>0)"
+}

@@ -1,0 +1,14 @@
+== Prefix lemma: 300 random (W, y) pairs, xhat to M = 200
+[PASS] prefix lemma: first pin failure == min{m : W_m != xhat_m} on 300/300 pairs ({'random': 100, 'truncated': 100, 'flipped': 100}); max m* = 62; longest zero run of xhat entered via truncation = 6
+== By-construction step: driven left half-line from xhat reproduces the reconstruction (60 seeds)
+[PASS] by construction: s(t,-1) = l_t for t <= 199 and col_m[t] = s(t,-m) on m+t <= 200, 60/60 seeds
+[PASS] seed 0x0020: rho_0..rho_4000 = (01)^omega, first 12 symbols 010101010101 (0.0s)
+[PASS] seed 0x00a0: rho_0..rho_4000 = (01)^omega, first 12 symbols 010101010101 (0.0s)
+== Eventually periodic lemma: seed 0x0020, every left row of width <= 20, direct evolution to t = 44
+  xhat_1..xhat_120 of 0x0020: period 7 from m = 1, longest zero run 6, first 28 symbols 1000000100000010000001000000
+[PASS] seed 0x0020: 1048576/1048576 left rows of width <= 20 lose the pin by t = 44 (0.1s)
+  max loss time = 22; loss-time histogram t:count = 1:524288 2:262144 3:131072 4:65536 5:32768 6:16384 7:8192 8:4096 9:2048 10:1024 11:512 12:256 13:128 14:64 15:32 16:16 17:8 18:4 19:2 20:1 22:1
+  a row attaining the max: W = 0x04081 (bit m-1 = W_m), width 15
+[PASS] seed 0x0020: direct loss time == min{m : W_m != xhat_m} for all 1048576 rows (mismatches 0)
+[PASS] seed 0x0020: max loss time 22 <= width + period = 27
+== 0 failures, 0.7s total

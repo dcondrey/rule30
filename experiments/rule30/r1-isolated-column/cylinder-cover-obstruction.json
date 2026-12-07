@@ -1,0 +1,97 @@
+{
+  "evidence": "U symbolic theorem plus C finite inverse gates and controls",
+  "scope": "No two disjoint source cylinders can both cover a nonempty target cylinder under any finite driven Rule 30 composition; R1 remains open",
+  "pair_encoding": "state = 2*left_bit + right_bit",
+  "rule30_inverse_maps": [
+    [
+      0,
+      2,
+      3,
+      3
+    ],
+    [
+      2,
+      0,
+      1,
+      1
+    ]
+  ],
+  "rule90_inverse_maps": [
+    [
+      0,
+      2,
+      1,
+      3
+    ],
+    [
+      2,
+      0,
+      3,
+      1
+    ]
+  ],
+  "words_checked_per_rule": 30,
+  "shortest_reset_words": [
+    {
+      "word": "0010",
+      "mapping": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    {
+      "word": "1010",
+      "mapping": [
+        1,
+        1,
+        1,
+        1
+      ]
+    }
+  ],
+  "frozen_six_cell_inputs": 64,
+  "reset_1010_six_cell_preimages": [
+    "010101",
+    "010110",
+    "010111",
+    "011000"
+  ],
+  "rule90_target_words": 512,
+  "rule90_inverse_branches": 1024,
+  "rule90_forward_cells": 8192,
+  "unchanged_rule90_control": [
+    {
+      "T": 2,
+      "L90_bijective": true,
+      "max_col_m1_period": 2,
+      "V": "00",
+      "spatial_period": 6,
+      "torus_ok": true,
+      "msg": "ok",
+      "col_m1": "10"
+    },
+    {
+      "T": 4,
+      "L90_bijective": true,
+      "max_col_m1_period": 4,
+      "V": "1000",
+      "spatial_period": 12,
+      "torus_ok": true,
+      "msg": "ok",
+      "col_m1": "0010"
+    },
+    {
+      "T": 6,
+      "L90_bijective": true,
+      "max_col_m1_period": 6,
+      "V": "100000",
+      "spatial_period": 30,
+      "torus_ok": true,
+      "msg": "ok",
+      "col_m1": "001010"
+    }
+  ],
+  "frozen_ladder_sha256": "589ab8443e8e61a604561823335d1066eeac5d6b093800a70e8d4a1f943ff96e"
+}

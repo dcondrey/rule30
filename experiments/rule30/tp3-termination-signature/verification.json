@@ -1,0 +1,60 @@
+{
+ "date": "2026-09-29",
+ "status": "PASS",
+ "checks": {
+  "census": {
+   "recomputed_L_through_n": 12,
+   "runs": 14,
+   "witnesses": 112
+  },
+  "cascade_pattern_rule210_011": {
+   "starts": 16384,
+   "forced_cells_checked": 54560
+  },
+  "pin_cascade": {
+   "words": 452,
+   "max_period": 10
+  },
+  "dual_agreement": {
+   "words_checked": 2186,
+   "max_length": 6
+  },
+  "integer_map_certificate": {
+   "001": {
+    "length": 12,
+    "words": 531441,
+    "max_macros": 16,
+    "seconds": 83.2
+   },
+   "011": {
+    "length": 12,
+    "words": 531441,
+    "max_macros": 6,
+    "seconds": 42.6
+   }
+  },
+  "sat": {
+   "rows": 2,
+   "witnesses_verified": 0
+  }
+ },
+ "controls": {
+  "altered_census_L": "rejected",
+  "altered_census_witness": "rejected"
+ },
+ "sha256": {
+  "RESULTS.md": "cb6e81691df6f7bd63aa109e164acd83c04fe6fe89fc21ad1d96bf066652f130",
+  "SCOPE.md": "1171743dc34d78aae28e96efba3cd338b82bbafef154dc52a8275f1631c0419c",
+  "census-14.json": "e9e819b4463802fd279d46bd3e4ae49642470f769224d18a804464f7c9283fa9",
+  "census-16.json": "d23abaa3306bef7fa785e80da23a91050dfb9d1a00cfe947129099a6e161aff7",
+  "census-24.json": "b3acefaf0612d54762886f5ae307afa515ccf6f6943e18b08df835e1428175d1",
+  "census.py": "540c603ad02cdd100d15ab08090362a62481dea958108c9d6cbeeb006b57a7a4",
+  "integer-map-certificate.json": "7ddd5daa848b258aa50d762e445147f6b83217a30163f285dc438dc71fa9a78b",
+  "integer_map.py": "9f6aea18e2c674e555aefd942259330e2b95d77f406ce62a8915145453ccf20e",
+  "pin-cascade.json": "f05a93f4c023d861ce92ac1c8cb50af0c5b42deff2014108511b1dbf1df65110",
+  "pin_cascade.py": "30b8622fa7d9e4b3f0f3d237b7bab4aa358de2f1a53f9eebe1a8453a3b23dfc6",
+  "sat-bound.jsonl": "b6325176878db4e761060137bc2c954dfacb92a8102fd4abaf3fe9d197aaa6ff",
+  "sat_bound.py": "6c1488c90bbe4f31f1d4f8a154ac26f392070ad7248b2d3c4ed9b675fecc1463",
+  "verify.py": "14f541bcd98c1f938560cfc9635cc5bedb59de9931e94acae06bc80557b3fb00"
+ }
+}

@@ -1,0 +1,165 @@
+{
+  "status": "verified",
+  "date": "2026-09-26",
+  "toolchain": "leanprover/lean4:v4.33.1",
+  "lean_version": "Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "method": "Direct Lean compilation of the three new modules after compiling their two existing local imports; axiom reports checked transitively.",
+  "scope": "RW -> SEP and SEP -> nonconstant period-two exclusion. This verifies implications, not their open dynamical hypotheses.",
+  "inputs": [
+    {
+      "path": "lean-toolchain",
+      "sha256": "3aac669c7a910ec2389f4e4f921b605adf6ebf2d1e0c9b9cd0be4d33f3f5db71"
+    },
+    {
+      "path": "experiments/rule30/formalize-the-reduction-chain/Rule30WedgeBridge.lean",
+      "sha256": "2f102b777b50f0f5d90a14f498e688280d33b54a79ab88ad03efc425cc0692fd"
+    },
+    {
+      "path": "experiments/rule30/formalize-the-reduction-chain/Rule30AlternatingTraceBridge.lean",
+      "sha256": "053b15fc3b502b57714e5eaf5d46526e340cc3659fa96a3ccbcb27ec3c8663f1"
+    },
+    {
+      "path": "experiments/rule30/formalize-the-reduction-chain/Rule30SeparatorBridge.lean",
+      "sha256": "cfc18af86fe1d9713bc757c89dcedabc0215e5607c267861e7dc3e0423da2c2f"
+    },
+    {
+      "path": "experiments/rule30/formalize-the-reduction-chain/Rule30SeparatorEquivalences.lean",
+      "sha256": "16334fc71d08596e451fb659d5087ae41fdc00cb8b0afe632fc6a96aea18b9bf"
+    },
+    {
+      "path": "experiments/rule30/formalize-the-reduction-chain/Rule30SEPToPeriodTwo.lean",
+      "sha256": "d7b9ed77848548082dc2c167ded7fb996406391b613d33f36a863f06aa67a920"
+    }
+  ],
+  "checked": [
+    {
+      "module": "Rule30SeparatorBridge",
+      "exit_code": 0,
+      "axioms": {
+        "rotated_iterate": [
+          "propext",
+          "Quot.sound"
+        ],
+        "late_pull_witness": [
+          "propext",
+          "Quot.sound"
+        ],
+        "rw_forces_eventual_twos": [
+          "propext",
+          "Quot.sound"
+        ],
+        "inverse_eventual_twos": [
+          "propext",
+          "Quot.sound"
+        ],
+        "rw_implies_constant_tail_separator": [
+          "propext",
+          "Quot.sound"
+        ],
+        "peelPow_liftWord": [
+          "propext",
+          "Quot.sound"
+        ],
+        "constant_separator_implies_full_orbit_separator": [
+          "propext",
+          "Quot.sound"
+        ],
+        "rw_implies_orbit_separator": [
+          "propext",
+          "Quot.sound"
+        ],
+        "no_pull_without_hard_core_control": [
+          "propext",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "Rule30SeparatorEquivalences",
+      "exit_code": 0,
+      "axioms": {
+        "stack_factorization": [
+          "propext",
+          "Quot.sound"
+        ],
+        "separator_equivalence": [
+          "propext",
+          "Quot.sound"
+        ],
+        "separator_excludes_zero_cut": [
+          "propext",
+          "Quot.sound"
+        ],
+        "separator_excludes_finite_peel_rank": [
+          "propext",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "Rule30SEPToPeriodTwo",
+      "exit_code": 0,
+      "axioms": {
+        "pair_inverse_table": [
+          "propext"
+        ],
+        "actual_cone_chart": [
+          "propext",
+          "Quot.sound"
+        ],
+        "actual_endpoint_hardcore": [
+          "propext",
+          "Quot.sound"
+        ],
+        "actual_endpoint_finite_rank": [
+          "propext",
+          "Quot.sound"
+        ],
+        "sep_implies_period_two": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bwh_small_implies_period_two": [
+          "propext",
+          "Quot.sound"
+        ],
+        "finite_origin_control": [
+          "propext",
+          "Quot.sound"
+        ]
+      }
+    }
+  ],
+  "controls": {
+    "no_pull_without_hard_core": "kernel_checked_counterexample: 1^infinity has no 12 but is not eventually 2",
+    "finite_origin": "kernel_checked_seven_periodic_counterexample to dropping finite support",
+    "wrong_chart_time": {
+      "exit_code": 1,
+      "expected": "rejected",
+      "source": "experiments/rule30/formalize-the-reduction-chain/Rule30SEPToPeriodTwo.lean",
+      "replace_once": {
+        "from": "cellPair y (o+2*j+n+1) (-(n+2 : Nat)) := by",
+        "to": "cellPair y (o+2*j+n+2) (-(n+2 : Nat)) := by"
+      }
+    }
+  },
+  "replay": [
+    {
+      "path": "experiments/rule30/formalize-the-reduction-chain/replay-Rule30SeparatorBridge.txt",
+      "sha256": "ebd1b2d712da9722a91633d9c61695ff89c928eaf643e7e712e2c85dcf8c1fc8"
+    },
+    {
+      "path": "experiments/rule30/formalize-the-reduction-chain/replay-Rule30SeparatorEquivalences.txt",
+      "sha256": "154794eab2c8ebfd4b0afbc1170c447b949ef0d582d78367b180968d5192c44e"
+    },
+    {
+      "path": "experiments/rule30/formalize-the-reduction-chain/replay-Rule30SEPToPeriodTwo.txt",
+      "sha256": "95403a7db6fd1abb52adeda34ad2af49778f608e33f268868aec4843c7889c77"
+    },
+    {
+      "path": "experiments/rule30/formalize-the-reduction-chain/replay-separator-wrong-time-control.txt",
+      "sha256": "6c0067e7695e9a03971a511b237184d32bf1caa243e1625c39ebb75da04de7cf"
+    }
+  ],
+  "no_mathematical_census_repeated": true
+}

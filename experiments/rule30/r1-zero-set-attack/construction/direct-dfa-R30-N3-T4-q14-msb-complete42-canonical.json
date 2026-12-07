@@ -1,0 +1,881 @@
+{
+  "evidence": "C",
+  "rule": 30,
+  "states": 3,
+  "period": 4,
+  "spatial": 14,
+  "automatic_state_bound": 3,
+  "onset_bound": 8,
+  "period_bound": 48,
+  "witness_bits": 42,
+  "bound_mode": "msb",
+  "canonical_state_numbering": true,
+  "nonzero_clock_required": true,
+  "solver": "glucose3",
+  "solve_chunks": 1,
+  "solver_statistics": {
+    "restarts": 99,
+    "conflicts": 43838,
+    "decisions": 85725,
+    "propagations": 6596080
+  },
+  "witness_cap_complete": true,
+  "caps": {
+    "seconds": 45.0,
+    "iterations": 1000,
+    "closure_states": 500000,
+    "gate_batch": 32
+  },
+  "variables": 2236,
+  "clauses": 16150,
+  "sat": false,
+  "reason": "UNSAT",
+  "seconds": 0.5519431669963524,
+  "refinements": 81,
+  "resumed_cuts": 81,
+  "counterexamples": [
+    {
+      "kind": "centre",
+      "time": 20
+    },
+    {
+      "kind": "gate",
+      "time": 8,
+      "space": 1,
+      "values": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "kind": "centre",
+      "time": 13
+    },
+    {
+      "kind": "gate",
+      "time": 9,
+      "space": 4,
+      "values": [
+        1,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "kind": "gate",
+      "time": 8,
+      "space": 6,
+      "values": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "kind": "gate",
+      "time": 11,
+      "space": 1,
+      "values": [
+        1,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "kind": "gate",
+      "time": 12,
+      "space": 1,
+      "values": [
+        0,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "kind": "gate",
+      "time": 13,
+      "space": 1,
+      "values": [
+        1,
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "kind": "centre",
+      "time": 12
+    },
+    {
+      "kind": "gate",
+      "time": 12,
+      "space": 2,
+      "values": [
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "gate",
+      "time": 11,
+      "space": 3,
+      "values": [
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "kind": "gate",
+      "time": 14,
+      "space": 1,
+      "values": [
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "centre",
+      "time": 14
+    },
+    {
+      "kind": "centre",
+      "time": 11
+    },
+    {
+      "kind": "gate",
+      "time": 9,
+      "space": 3,
+      "values": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "kind": "gate",
+      "time": 8,
+      "space": 4,
+      "values": [
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "gate",
+      "time": 9,
+      "space": 5,
+      "values": [
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "kind": "gate",
+      "time": 9,
+      "space": 6,
+      "values": [
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "kind": "gate",
+      "time": 11,
+      "space": 4,
+      "values": [
+        0,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "kind": "gate",
+      "time": 10,
+      "space": 5,
+      "values": [
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "gate",
+      "time": 9,
+      "space": 2,
+      "values": [
+        1,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "kind": "gate",
+      "time": 9,
+      "space": 1,
+      "values": [
+        0,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "kind": "gate",
+      "time": 8,
+      "space": 2,
+      "values": [
+        0,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "kind": "gate",
+      "time": 10,
+      "space": 1,
+      "values": [
+        0,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "kind": "centre",
+      "time": 10
+    },
+    {
+      "kind": "gate",
+      "time": 10,
+      "space": 2,
+      "values": [
+        1,
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "kind": "gate",
+      "time": 8,
+      "space": 3,
+      "values": [
+        0,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "kind": "gate",
+      "time": 10,
+      "space": 3,
+      "values": [
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "gate",
+      "time": 11,
+      "space": 2,
+      "values": [
+        0,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "kind": "gate",
+      "time": 12,
+      "space": 3,
+      "values": [
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "kind": "gate",
+      "time": 13,
+      "space": 2,
+      "values": [
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "gate",
+      "time": 13,
+      "space": 3,
+      "values": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "kind": "gate",
+      "time": 14,
+      "space": 3,
+      "values": [
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "gate",
+      "time": 12,
+      "space": 7,
+      "values": [
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "centre",
+      "time": 15
+    },
+    {
+      "kind": "gate",
+      "time": 13,
+      "space": 8,
+      "values": [
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "gate",
+      "time": 10,
+      "space": 11,
+      "values": [
+        0,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "kind": "gate",
+      "time": 10,
+      "space": 12,
+      "values": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "kind": "gate",
+      "time": 9,
+      "space": 13,
+      "values": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "kind": "gate",
+      "time": 13,
+      "space": 9,
+      "values": [
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "gate",
+      "time": 13,
+      "space": 16,
+      "values": [
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "centre",
+      "time": 28
+    },
+    {
+      "kind": "gate",
+      "time": 11,
+      "space": 6,
+      "values": [
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "kind": "gate",
+      "time": 13,
+      "space": 4,
+      "values": [
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "kind": "gate",
+      "time": 14,
+      "space": 4,
+      "values": [
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "gate",
+      "time": 13,
+      "space": 5,
+      "values": [
+        1,
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "kind": "gate",
+      "time": 14,
+      "space": 5,
+      "values": [
+        0,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "kind": "gate",
+      "time": 13,
+      "space": 7,
+      "values": [
+        0,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "kind": "gate",
+      "time": 12,
+      "space": 8,
+      "values": [
+        0,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "kind": "gate",
+      "time": 11,
+      "space": 10,
+      "values": [
+        1,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "kind": "gate",
+      "time": 11,
+      "space": 12,
+      "values": [
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "kind": "gate",
+      "time": 12,
+      "space": 10,
+      "values": [
+        0,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "kind": "gate",
+      "time": 14,
+      "space": 8,
+      "values": [
+        0,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "kind": "gate",
+      "time": 14,
+      "space": 9,
+      "values": [
+        0,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "kind": "gate",
+      "time": 12,
+      "space": 12,
+      "values": [
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "gate",
+      "time": 11,
+      "space": 11,
+      "values": [
+        0,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "kind": "gate",
+      "time": 11,
+      "space": 13,
+      "values": [
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "kind": "gate",
+      "time": 13,
+      "space": 13,
+      "values": [
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "gate",
+      "time": 14,
+      "space": 12,
+      "values": [
+        0,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "kind": "gate",
+      "time": 14,
+      "space": 16,
+      "values": [
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "gate",
+      "time": 13,
+      "space": 17,
+      "values": [
+        0,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "kind": "gate",
+      "time": 14,
+      "space": 13,
+      "values": [
+        0,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "kind": "gate",
+      "time": 9,
+      "space": 25,
+      "values": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "kind": "gate",
+      "time": 10,
+      "space": 25,
+      "values": [
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "gate",
+      "time": 10,
+      "space": 23,
+      "values": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "kind": "gate",
+      "time": 19,
+      "space": 1,
+      "values": [
+        0,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "kind": "gate",
+      "time": 21,
+      "space": 7,
+      "values": [
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "gate",
+      "time": 14,
+      "space": 7,
+      "values": [
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "kind": "gate",
+      "time": 14,
+      "space": 10,
+      "values": [
+        1,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "kind": "gate",
+      "time": 27,
+      "space": 1,
+      "values": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "kind": "gate",
+      "time": 11,
+      "space": 5,
+      "values": [
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "kind": "gate",
+      "time": 12,
+      "space": 4,
+      "values": [
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "gate",
+      "time": 12,
+      "space": 6,
+      "values": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "kind": "gate",
+      "time": 13,
+      "space": 6,
+      "values": [
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "gate",
+      "time": 14,
+      "space": 6,
+      "values": [
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "gate",
+      "time": 12,
+      "space": 9,
+      "values": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "kind": "gate",
+      "time": 13,
+      "space": 10,
+      "values": [
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "gate",
+      "time": 12,
+      "space": 11,
+      "values": [
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "gate",
+      "time": 13,
+      "space": 11,
+      "values": [
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "kind": "gate",
+      "time": 14,
+      "space": 11,
+      "values": [
+        1,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "kind": "gate",
+      "time": 27,
+      "space": 2,
+      "values": [
+        1,
+        1,
+        0,
+        1
+      ]
+    }
+  ],
+  "candidate_models": [],
+  "extra_bits": 36,
+  "proof_verified": true,
+  "proof_files": {
+    "direct-dfa-certificates/R30-N3-T4-q14-msb-complete42-canonical.cnf": "e3e30c587915f00171b851ff5cc6c6e6b15d4e96e6c39858fdfa606aa77ad926",
+    "direct-dfa-certificates/R30-N3-T4-q14-msb-complete42-canonical.drup": "a1709351e1cc7cfa81637f6ef30204d1e00d8522c9f3944070d631386fadd8a9",
+    "direct-dfa-certificates/R30-N3-T4-q14-msb-complete42-canonical.log": "b04ccbb7c8db7a329af702921931a46683b7cf95e06371a8ebdb9362c47ca65a"
+  }
+}

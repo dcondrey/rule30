@@ -1,0 +1,16 @@
+name: Counterexample or new result
+description: A seed, configuration or argument that settles or contradicts something in the catalog.
+labels: [counterexample]
+body:
+  - type: textarea
+    id: statement
+    attributes: {label: Statement, and the record ids it bears on}
+    validations: {required: true}
+  - type: textarea
+    id: evidence
+    attributes: {label: Evidence (seed, certificate, proof sketch, script)}
+    validations: {required: true}
+  - type: dropdown
+    id: kind
+    attributes: {label: Kind of evidence, options: ["Proof", "Exact finite check", "Solver certificate", "Numerical observation"]}
+    validations: {required: true}

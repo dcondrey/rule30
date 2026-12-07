@@ -1,0 +1,1088 @@
+{
+ "date": "2026-09-29",
+ "g": {
+  "30": {
+   "00": 0,
+   "01": 1,
+   "10": 1,
+   "11": 1
+  },
+  "210": {
+   "00": 0,
+   "01": 1,
+   "10": 0,
+   "11": 0
+  },
+  "90": {
+   "00": 0,
+   "01": 1,
+   "10": 0,
+   "11": 1
+  },
+  "150": {
+   "00": 0,
+   "01": 1,
+   "10": 1,
+   "11": 0
+  }
+ },
+ "left_guard_exists": {
+  "30": true,
+  "210": true,
+  "90": false,
+  "150": false
+ },
+ "rule30_generic_equals_repository_step": {
+  "words": 21844,
+  "mismatches": 0
+ },
+ "dictionary_check": {
+  "30": {
+   "rows": 4000,
+   "rows_with_alternation": 2640,
+   "frontier_steps_checked": 3430,
+   "legal_failures": 0,
+   "step_mismatches": 0,
+   "guard_failures": 0,
+   "parity_even": 592,
+   "parity_odd": 2048,
+   "max_n": 4
+  },
+  "210": {
+   "rows": 4000,
+   "rows_with_alternation": 2120,
+   "frontier_steps_checked": 2937,
+   "legal_failures": 0,
+   "step_mismatches": 0,
+   "guard_failures": 0,
+   "parity_even": 0,
+   "parity_odd": 2120,
+   "max_n": 4
+  }
+ },
+ "legal_origins": {
+  "30": [
+   2,
+   3
+  ],
+  "210": [
+   2,
+   1
+  ]
+ },
+ "lifetime_census": {
+  "210_origin_2": {
+   "1": {
+    "frontiers": 1,
+    "max_N": 0,
+    "max_D": 0,
+    "max_no_repeat_run": 0,
+    "survive_cap": 0,
+    "lifetime_histogram": {
+     "0": 1
+    }
+   },
+   "2": {
+    "frontiers": 4,
+    "max_N": 1,
+    "max_D": 0,
+    "max_no_repeat_run": 1,
+    "survive_cap": 0,
+    "lifetime_histogram": {
+     "0": 2,
+     "1": 2
+    }
+   },
+   "3": {
+    "frontiers": 16,
+    "max_N": 2,
+    "max_D": 0,
+    "max_no_repeat_run": 2,
+    "survive_cap": 0,
+    "lifetime_histogram": {
+     "0": 10,
+     "1": 4,
+     "2": 2
+    }
+   },
+   "4": {
+    "frontiers": 64,
+    "max_N": 3,
+    "max_D": 0,
+    "max_no_repeat_run": 3,
+    "survive_cap": 0,
+    "lifetime_histogram": {
+     "0": 36,
+     "1": 16,
+     "2": 4,
+     "3": 8
+    }
+   },
+   "5": {
+    "frontiers": 256,
+    "max_N": 4,
+    "max_D": 1,
+    "max_no_repeat_run": 3,
+    "survive_cap": 0,
+    "lifetime_histogram": {
+     "0": 144,
+     "1": 64,
+     "2": 20,
+     "3": 16,
+     "4": 12
+    }
+   },
+   "6": {
+    "frontiers": 1024,
+    "max_N": 5,
+    "max_D": 2,
+    "max_no_repeat_run": 3,
+    "survive_cap": 0,
+    "lifetime_histogram": {
+     "0": 560,
+     "1": 288,
+     "2": 88,
+     "3": 56,
+     "4": 24,
+     "5": 8
+    }
+   },
+   "7": {
+    "frontiers": 4096,
+    "max_N": 6,
+    "max_D": 2,
+    "max_no_repeat_run": 3,
+    "survive_cap": 0,
+    "lifetime_histogram": {
+     "0": 2208,
+     "1": 1064,
+     "2": 488,
+     "3": 208,
+     "4": 104,
+     "5": 16,
+     "6": 8
+    }
+   },
+   "8": {
+    "frontiers": 16384,
+    "max_N": 7,
+    "max_D": 3,
+    "max_no_repeat_run": 4,
+    "survive_cap": 0,
+    "lifetime_histogram": {
+     "0": 8704,
+     "1": 4432,
+     "2": 1576,
+     "3": 1080,
+     "4": 368,
+     "5": 80,
+     "6": 16,
+     "7": 128
+    }
+   },
+   "9": {
+    "frontiers": 65536,
+    "max_N": 8,
+    "max_D": 4,
+    "max_no_repeat_run": 5,
+    "survive_cap": 0,
+    "lifetime_histogram": {
+     "0": 34432,
+     "1": 17104,
+     "2": 6488,
+     "3": 3792,
+     "4": 1448,
+     "5": 352,
+     "6": 80,
+     "7": 256,
+     "8": 1584
+    }
+   }
+  },
+  "210_origin_1": {
+   "1": {
+    "frontiers": 1,
+    "max_N": 200,
+    "max_D": 193,
+    "max_no_repeat_run": 1,
+    "survive_cap": 1,
+    "lifetime_histogram": {
+     "200": 1
+    }
+   },
+   "2": {
+    "frontiers": 4,
+    "max_N": 200,
+    "max_D": 193,
+    "max_no_repeat_run": 6,
+    "survive_cap": 3,
+    "lifetime_histogram": {
+     "0": 1,
+     "200": 3
+    }
+   },
+   "3": {
+    "frontiers": 16,
+    "max_N": 200,
+    "max_D": 194,
+    "max_no_repeat_run": 5,
+    "survive_cap": 12,
+    "lifetime_histogram": {
+     "0": 4,
+     "200": 12
+    }
+   },
+   "4": {
+    "frontiers": 64,
+    "max_N": 200,
+    "max_D": 194,
+    "max_no_repeat_run": 4,
+    "survive_cap": 42,
+    "lifetime_histogram": {
+     "0": 20,
+     "1": 2,
+     "200": 42
+    }
+   },
+   "5": {
+    "frontiers": 256,
+    "max_N": 200,
+    "max_D": 194,
+    "max_no_repeat_run": 5,
+    "survive_cap": 160,
+    "lifetime_histogram": {
+     "0": 88,
+     "1": 8,
+     "200": 160
+    }
+   },
+   "6": {
+    "frontiers": 1024,
+    "max_N": 200,
+    "max_D": 194,
+    "max_no_repeat_run": 8,
+    "survive_cap": 590,
+    "lifetime_histogram": {
+     "0": 384,
+     "1": 48,
+     "2": 2,
+     "200": 590
+    }
+   },
+   "7": {
+    "frontiers": 4096,
+    "max_N": 200,
+    "max_D": 195,
+    "max_no_repeat_run": 7,
+    "survive_cap": 2232,
+    "lifetime_histogram": {
+     "0": 1632,
+     "1": 208,
+     "2": 24,
+     "200": 2232
+    }
+   },
+   "8": {
+    "frontiers": 16384,
+    "max_N": 200,
+    "max_D": 195,
+    "max_no_repeat_run": 12,
+    "survive_cap": 8336,
+    "lifetime_histogram": {
+     "0": 6848,
+     "1": 1032,
+     "2": 96,
+     "3": 72,
+     "200": 8336
+    }
+   }
+  },
+  "210_origin_3_not_legal": {
+   "1": {
+    "frontiers": 1,
+    "max_N": 200,
+    "max_D": 182,
+    "max_no_repeat_run": 1,
+    "survive_cap": 1,
+    "lifetime_histogram": {
+     "200": 1
+    }
+   },
+   "2": {
+    "frontiers": 4,
+    "max_N": 200,
+    "max_D": 193,
+    "max_no_repeat_run": 6,
+    "survive_cap": 4,
+    "lifetime_histogram": {
+     "200": 4
+    }
+   },
+   "3": {
+    "frontiers": 16,
+    "max_N": 200,
+    "max_D": 184,
+    "max_no_repeat_run": 3,
+    "survive_cap": 14,
+    "lifetime_histogram": {
+     "0": 2,
+     "200": 14
+    }
+   },
+   "4": {
+    "frontiers": 64,
+    "max_N": 200,
+    "max_D": 194,
+    "max_no_repeat_run": 4,
+    "survive_cap": 48,
+    "lifetime_histogram": {
+     "0": 12,
+     "1": 4,
+     "200": 48
+    }
+   },
+   "5": {
+    "frontiers": 256,
+    "max_N": 200,
+    "max_D": 185,
+    "max_no_repeat_run": 4,
+    "survive_cap": 180,
+    "lifetime_histogram": {
+     "0": 64,
+     "1": 12,
+     "200": 180
+    }
+   },
+   "6": {
+    "frontiers": 1024,
+    "max_N": 200,
+    "max_D": 194,
+    "max_no_repeat_run": 8,
+    "survive_cap": 640,
+    "lifetime_histogram": {
+     "0": 304,
+     "1": 80,
+     "200": 640
+    }
+   },
+   "7": {
+    "frontiers": 4096,
+    "max_N": 200,
+    "max_D": 186,
+    "max_no_repeat_run": 7,
+    "survive_cap": 2380,
+    "lifetime_histogram": {
+     "0": 1376,
+     "1": 304,
+     "2": 36,
+     "200": 2380
+    }
+   }
+  },
+  "30_origins_2_3": {
+   "1": {
+    "frontiers": 2,
+    "max_N": 2,
+    "max_D": 0,
+    "max_no_repeat_run": 2,
+    "survive_cap": 0,
+    "lifetime_histogram": {
+     "0": 1,
+     "2": 1
+    }
+   },
+   "2": {
+    "frontiers": 8,
+    "max_N": 1,
+    "max_D": 0,
+    "max_no_repeat_run": 1,
+    "survive_cap": 0,
+    "lifetime_histogram": {
+     "0": 6,
+     "1": 2
+    }
+   },
+   "3": {
+    "frontiers": 32,
+    "max_N": 3,
+    "max_D": 1,
+    "max_no_repeat_run": 1,
+    "survive_cap": 0,
+    "lifetime_histogram": {
+     "0": 12,
+     "1": 12,
+     "2": 6,
+     "3": 2
+    }
+   },
+   "4": {
+    "frontiers": 128,
+    "max_N": 3,
+    "max_D": 1,
+    "max_no_repeat_run": 2,
+    "survive_cap": 0,
+    "lifetime_histogram": {
+     "0": 72,
+     "1": 20,
+     "2": 24,
+     "3": 12
+    }
+   },
+   "5": {
+    "frontiers": 512,
+    "max_N": 7,
+    "max_D": 2,
+    "max_no_repeat_run": 2,
+    "survive_cap": 0,
+    "lifetime_histogram": {
+     "0": 240,
+     "1": 142,
+     "2": 112,
+     "3": 12,
+     "7": 6
+    }
+   },
+   "6": {
+    "frontiers": 2048,
+    "max_N": 7,
+    "max_D": 3,
+    "max_no_repeat_run": 5,
+    "survive_cap": 0,
+    "lifetime_histogram": {
+     "0": 1056,
+     "1": 464,
+     "2": 330,
+     "3": 102,
+     "5": 24,
+     "6": 36,
+     "7": 36
+    }
+   },
+   "7": {
+    "frontiers": 8192,
+    "max_N": 10,
+    "max_D": 4,
+    "max_no_repeat_run": 4,
+    "survive_cap": 0,
+    "lifetime_histogram": {
+     "0": 4032,
+     "1": 2316,
+     "2": 1062,
+     "3": 162,
+     "4": 380,
+     "5": 72,
+     "6": 108,
+     "10": 60
+    }
+   },
+   "8": {
+    "frontiers": 32768,
+    "max_N": 9,
+    "max_D": 3,
+    "max_no_repeat_run": 5,
+    "survive_cap": 0,
+    "lifetime_histogram": {
+     "0": 16512,
+     "1": 7676,
+     "2": 4002,
+     "3": 2478,
+     "4": 1248,
+     "5": 300,
+     "7": 120,
+     "9": 432
+    }
+   }
+  }
+ },
+ "alternating_row_search": {
+  "30": {
+   "1": {
+    "rows": 7,
+    "survivors_by_step": [
+     4,
+     2,
+     1,
+     1,
+     1,
+     1,
+     0
+    ],
+    "last_step_with_survivor": 6,
+    "alive_after_all_steps": 0,
+    "witnesses": []
+   },
+   "2": {
+    "rows": 31,
+    "survivors_by_step": [
+     16,
+     8,
+     2,
+     2,
+     2,
+     1,
+     0
+    ],
+    "last_step_with_survivor": 6,
+    "alive_after_all_steps": 0,
+    "witnesses": []
+   },
+   "3": {
+    "rows": 127,
+    "survivors_by_step": [
+     64,
+     32,
+     16,
+     15,
+     5,
+     1,
+     0
+    ],
+    "last_step_with_survivor": 6,
+    "alive_after_all_steps": 0,
+    "witnesses": []
+   },
+   "4": {
+    "rows": 511,
+    "survivors_by_step": [
+     256,
+     128,
+     64,
+     32,
+     10,
+     2,
+     0
+    ],
+    "last_step_with_survivor": 6,
+    "alive_after_all_steps": 0,
+    "witnesses": []
+   },
+   "5": {
+    "rows": 2047,
+    "survivors_by_step": [
+     1024,
+     512,
+     256,
+     128,
+     64,
+     34,
+     7,
+     7,
+     0
+    ],
+    "last_step_with_survivor": 8,
+    "alive_after_all_steps": 0,
+    "witnesses": []
+   },
+   "6": {
+    "rows": 8191,
+    "survivors_by_step": [
+     4096,
+     2048,
+     1024,
+     512,
+     256,
+     128,
+     48,
+     30,
+     11,
+     0
+    ],
+    "last_step_with_survivor": 9,
+    "alive_after_all_steps": 0,
+    "witnesses": []
+   },
+   "7": {
+    "rows": 32767,
+    "survivors_by_step": [
+     16384,
+     8192,
+     4096,
+     2048,
+     1024,
+     512,
+     256,
+     174,
+     67,
+     0
+    ],
+    "last_step_with_survivor": 9,
+    "alive_after_all_steps": 0,
+    "witnesses": []
+   },
+   "8": {
+    "rows": 131071,
+    "survivors_by_step": [
+     65536,
+     32768,
+     16384,
+     8192,
+     4096,
+     2048,
+     1024,
+     512,
+     150,
+     6,
+     3,
+     3,
+     3,
+     3,
+     0
+    ],
+    "last_step_with_survivor": 14,
+    "alive_after_all_steps": 0,
+    "witnesses": []
+   },
+   "9": {
+    "rows": 524287,
+    "survivors_by_step": [
+     262144,
+     131072,
+     65536,
+     32768,
+     16384,
+     8192,
+     4096,
+     2048,
+     1024,
+     468,
+     182,
+     182,
+     154,
+     143,
+     72,
+     1,
+     0
+    ],
+    "last_step_with_survivor": 16,
+    "alive_after_all_steps": 0,
+    "witnesses": []
+   }
+  },
+  "210": {
+   "1": {
+    "rows": 7,
+    "survivors_by_step": [
+     4,
+     2,
+     2,
+     2,
+     0
+    ],
+    "last_step_with_survivor": 4,
+    "alive_after_all_steps": 0,
+    "witnesses": []
+   },
+   "2": {
+    "rows": 31,
+    "survivors_by_step": [
+     16,
+     8,
+     8,
+     4,
+     0
+    ],
+    "last_step_with_survivor": 4,
+    "alive_after_all_steps": 0,
+    "witnesses": []
+   },
+   "3": {
+    "rows": 127,
+    "survivors_by_step": [
+     64,
+     32,
+     16,
+     8,
+     0
+    ],
+    "last_step_with_survivor": 4,
+    "alive_after_all_steps": 0,
+    "witnesses": []
+   },
+   "4": {
+    "rows": 511,
+    "survivors_by_step": [
+     256,
+     128,
+     64,
+     32,
+     16,
+     16,
+     16,
+     0
+    ],
+    "last_step_with_survivor": 7,
+    "alive_after_all_steps": 0,
+    "witnesses": []
+   },
+   "5": {
+    "rows": 2047,
+    "survivors_by_step": [
+     1024,
+     512,
+     256,
+     128,
+     64,
+     64,
+     32,
+     0
+    ],
+    "last_step_with_survivor": 7,
+    "alive_after_all_steps": 0,
+    "witnesses": []
+   },
+   "6": {
+    "rows": 8191,
+    "survivors_by_step": [
+     4096,
+     2048,
+     1024,
+     512,
+     256,
+     128,
+     64,
+     0
+    ],
+    "last_step_with_survivor": 7,
+    "alive_after_all_steps": 0,
+    "witnesses": []
+   },
+   "7": {
+    "rows": 32767,
+    "survivors_by_step": [
+     16384,
+     8192,
+     4096,
+     2048,
+     1024,
+     512,
+     256,
+     128,
+     128,
+     128,
+     0
+    ],
+    "last_step_with_survivor": 10,
+    "alive_after_all_steps": 0,
+    "witnesses": []
+   },
+   "8": {
+    "rows": 131071,
+    "survivors_by_step": [
+     65536,
+     32768,
+     16384,
+     8192,
+     4096,
+     2048,
+     1024,
+     512,
+     512,
+     256,
+     0
+    ],
+    "last_step_with_survivor": 10,
+    "alive_after_all_steps": 0,
+    "witnesses": []
+   },
+   "9": {
+    "rows": 524287,
+    "survivors_by_step": [
+     262144,
+     131072,
+     65536,
+     32768,
+     16384,
+     8192,
+     4096,
+     2048,
+     1024,
+     512,
+     0
+    ],
+    "last_step_with_survivor": 10,
+    "alive_after_all_steps": 0,
+    "witnesses": []
+   }
+  },
+  "90": {
+   "1": {
+    "rows": 7,
+    "survivors_by_step": [
+     4,
+     2,
+     2,
+     2,
+     0
+    ],
+    "last_step_with_survivor": 4,
+    "alive_after_all_steps": 0,
+    "witnesses": []
+   },
+   "2": {
+    "rows": 31,
+    "survivors_by_step": [
+     16,
+     8,
+     8,
+     4,
+     0
+    ],
+    "last_step_with_survivor": 4,
+    "alive_after_all_steps": 0,
+    "witnesses": []
+   },
+   "3": {
+    "rows": 127,
+    "survivors_by_step": [
+     64,
+     32,
+     16,
+     8,
+     0
+    ],
+    "last_step_with_survivor": 4,
+    "alive_after_all_steps": 0,
+    "witnesses": []
+   },
+   "4": {
+    "rows": 511,
+    "survivors_by_step": [
+     256,
+     128,
+     64,
+     32,
+     16,
+     16,
+     16,
+     0
+    ],
+    "last_step_with_survivor": 7,
+    "alive_after_all_steps": 0,
+    "witnesses": []
+   },
+   "5": {
+    "rows": 2047,
+    "survivors_by_step": [
+     1024,
+     512,
+     256,
+     128,
+     64,
+     64,
+     32,
+     0
+    ],
+    "last_step_with_survivor": 7,
+    "alive_after_all_steps": 0,
+    "witnesses": []
+   },
+   "6": {
+    "rows": 8191,
+    "survivors_by_step": [
+     4096,
+     2048,
+     1024,
+     512,
+     256,
+     128,
+     64,
+     0
+    ],
+    "last_step_with_survivor": 7,
+    "alive_after_all_steps": 0,
+    "witnesses": []
+   },
+   "7": {
+    "rows": 32767,
+    "survivors_by_step": [
+     16384,
+     8192,
+     4096,
+     2048,
+     1024,
+     512,
+     256,
+     128,
+     128,
+     128,
+     0
+    ],
+    "last_step_with_survivor": 10,
+    "alive_after_all_steps": 0,
+    "witnesses": []
+   },
+   "8": {
+    "rows": 131071,
+    "survivors_by_step": [
+     65536,
+     32768,
+     16384,
+     8192,
+     4096,
+     2048,
+     1024,
+     512,
+     512,
+     256,
+     0
+    ],
+    "last_step_with_survivor": 10,
+    "alive_after_all_steps": 0,
+    "witnesses": []
+   },
+   "9": {
+    "rows": 524287,
+    "survivors_by_step": [
+     262144,
+     131072,
+     65536,
+     32768,
+     16384,
+     8192,
+     4096,
+     2048,
+     1024,
+     512,
+     0
+    ],
+    "last_step_with_survivor": 10,
+    "alive_after_all_steps": 0,
+    "witnesses": []
+   }
+  },
+  "150": {
+   "1": {
+    "rows": 7,
+    "survivors_by_step": [
+     4,
+     4,
+     0
+    ],
+    "last_step_with_survivor": 2,
+    "alive_after_all_steps": 0,
+    "witnesses": []
+   },
+   "2": {
+    "rows": 31,
+    "survivors_by_step": [
+     16,
+     8,
+     0
+    ],
+    "last_step_with_survivor": 2,
+    "alive_after_all_steps": 0,
+    "witnesses": []
+   },
+   "3": {
+    "rows": 127,
+    "survivors_by_step": [
+     64,
+     32,
+     16,
+     16,
+     0
+    ],
+    "last_step_with_survivor": 4,
+    "alive_after_all_steps": 0,
+    "witnesses": []
+   },
+   "4": {
+    "rows": 511,
+    "survivors_by_step": [
+     256,
+     128,
+     64,
+     32,
+     0
+    ],
+    "last_step_with_survivor": 4,
+    "alive_after_all_steps": 0,
+    "witnesses": []
+   },
+   "5": {
+    "rows": 2047,
+    "survivors_by_step": [
+     1024,
+     512,
+     256,
+     128,
+     64,
+     64,
+     0
+    ],
+    "last_step_with_survivor": 6,
+    "alive_after_all_steps": 0,
+    "witnesses": []
+   },
+   "6": {
+    "rows": 8191,
+    "survivors_by_step": [
+     4096,
+     2048,
+     1024,
+     512,
+     256,
+     128,
+     0
+    ],
+    "last_step_with_survivor": 6,
+    "alive_after_all_steps": 0,
+    "witnesses": []
+   },
+   "7": {
+    "rows": 32767,
+    "survivors_by_step": [
+     16384,
+     8192,
+     4096,
+     2048,
+     1024,
+     512,
+     256,
+     256,
+     0
+    ],
+    "last_step_with_survivor": 8,
+    "alive_after_all_steps": 0,
+    "witnesses": []
+   },
+   "8": {
+    "rows": 131071,
+    "survivors_by_step": [
+     65536,
+     32768,
+     16384,
+     8192,
+     4096,
+     2048,
+     1024,
+     512,
+     0
+    ],
+    "last_step_with_survivor": 8,
+    "alive_after_all_steps": 0,
+    "witnesses": []
+   },
+   "9": {
+    "rows": 524287,
+    "survivors_by_step": [
+     262144,
+     131072,
+     65536,
+     32768,
+     16384,
+     8192,
+     4096,
+     2048,
+     1024,
+     1024,
+     0
+    ],
+    "last_step_with_survivor": 10,
+    "alive_after_all_steps": 0,
+    "witnesses": []
+   }
+  }
+ },
+ "seconds": 57.6
+}

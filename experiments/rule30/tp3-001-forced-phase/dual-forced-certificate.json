@@ -1,0 +1,481 @@
+{
+ "date": "2026-10-07",
+ "blocks": [
+  4,
+  6
+ ],
+ "prefixes": [
+  "222",
+  "212"
+ ],
+ "prefix_language_states": [
+  3,
+  2
+ ],
+ "lifetime_crosscheck": {
+  "rows": [
+   {
+    "length": 0,
+    "words": 1,
+    "max_macros": 0
+   },
+   {
+    "length": 1,
+    "words": 3,
+    "max_macros": 0
+   },
+   {
+    "length": 2,
+    "words": 9,
+    "max_macros": 2
+   },
+   {
+    "length": 3,
+    "words": 27,
+    "max_macros": 2
+   },
+   {
+    "length": 4,
+    "words": 81,
+    "max_macros": 2
+   },
+   {
+    "length": 5,
+    "words": 243,
+    "max_macros": 2
+   },
+   {
+    "length": 6,
+    "words": 729,
+    "max_macros": 4
+   },
+   {
+    "length": 7,
+    "words": 2187,
+    "max_macros": 4
+   },
+   {
+    "length": 8,
+    "words": 6561,
+    "max_macros": 4
+   },
+   {
+    "length": 9,
+    "words": 19683,
+    "max_macros": 4
+   },
+   {
+    "length": 10,
+    "words": 59049,
+    "max_macros": 5
+   },
+   {
+    "length": 11,
+    "words": 177147,
+    "max_macros": 5
+   },
+   {
+    "length": 12,
+    "words": 531441,
+    "max_macros": 6
+   }
+  ],
+  "distinct_signatures": 8206
+ },
+ "lex_closure": {
+  "graph_initial_states": [
+   580,
+   580,
+   580,
+   580
+  ],
+  "lex_order": [
+   {
+    "factor": "001",
+    "max": 0,
+    "states_after": 9024
+   },
+   {
+    "factor": "010",
+    "max": 0,
+    "states_after": 8768
+   },
+   {
+    "factor": "011",
+    "max": 0,
+    "states_after": 8512
+   },
+   {
+    "factor": "012",
+    "max": 0,
+    "states_after": 7496
+   },
+   {
+    "factor": "211",
+    "max": 0,
+    "states_after": 6728
+   },
+   {
+    "factor": "111",
+    "max": 0,
+    "states_after": 6228
+   },
+   {
+    "factor": "220",
+    "max": 0,
+    "states_after": 5972
+   },
+   {
+    "factor": "101",
+    "max": 0,
+    "states_after": 5968
+   },
+   {
+    "factor": "201",
+    "max": 0,
+    "states_after": 5960
+   },
+   {
+    "factor": "110",
+    "max": 0,
+    "states_after": 5956
+   },
+   {
+    "factor": "112",
+    "max": 0,
+    "states_after": 5944
+   }
+  ],
+  "final_equality_states": [
+   452,
+   452,
+   452,
+   452
+  ],
+  "final_consumed_trigrams": [
+   "000",
+   "002",
+   "020",
+   "021",
+   "022",
+   "100",
+   "102",
+   "120",
+   "121",
+   "122",
+   "200",
+   "202",
+   "210",
+   "212",
+   "221",
+   "222"
+  ]
+ },
+ "additive_trigram_rank_lp": {
+  "feasible": false,
+  "status": 2,
+  "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+  "constraints": 7004,
+  "variables": 2347,
+  "weights": null
+ },
+ "branch_words": {
+  "1": [
+   2,
+   2
+  ],
+  "2": [
+   4,
+   4
+  ],
+  "3": [
+   8,
+   8
+  ],
+  "4": [
+   15,
+   16
+  ],
+  "5": [
+   11,
+   32
+  ],
+  "6": [
+   3,
+   64
+  ]
+ },
+ "residual_census": [
+  {
+   "length": 0,
+   "words": 1,
+   "forced_max": 0,
+   "forced_witness": "",
+   "forced_histogram": {
+    "0": 1
+   },
+   "four_branch_max": 0,
+   "r011_max": 1
+  },
+  {
+   "length": 1,
+   "words": 3,
+   "forced_max": 0,
+   "forced_witness": "0",
+   "forced_histogram": {
+    "0": 3
+   },
+   "four_branch_max": 1,
+   "r011_max": 1
+  },
+  {
+   "length": 2,
+   "words": 7,
+   "forced_max": 2,
+   "forced_witness": "12",
+   "forced_histogram": {
+    "0": 4,
+    "1": 1,
+    "2": 2
+   },
+   "four_branch_max": 4,
+   "r011_max": 1
+  },
+  {
+   "length": 3,
+   "words": 16,
+   "forced_max": 2,
+   "forced_witness": "120",
+   "forced_histogram": {
+    "0": 13,
+    "1": 2,
+    "2": 1
+   },
+   "four_branch_max": 4,
+   "r011_max": 2
+  },
+  {
+   "length": 4,
+   "words": 36,
+   "forced_max": 2,
+   "forced_witness": "0022",
+   "forced_histogram": {
+    "0": 26,
+    "1": 8,
+    "2": 2
+   },
+   "four_branch_max": 4,
+   "r011_max": 2
+  },
+  {
+   "length": 5,
+   "words": 81,
+   "forced_max": 2,
+   "forced_witness": "02121",
+   "forced_histogram": {
+    "0": 64,
+    "1": 11,
+    "2": 6
+   },
+   "four_branch_max": 7,
+   "r011_max": 3
+  },
+  {
+   "length": 6,
+   "words": 182,
+   "forced_max": 4,
+   "forced_witness": "000022",
+   "forced_histogram": {
+    "0": 131,
+    "1": 40,
+    "2": 8,
+    "3": 2,
+    "4": 1
+   },
+   "four_branch_max": 7,
+   "r011_max": 3
+  },
+  {
+   "length": 7,
+   "words": 409,
+   "forced_max": 4,
+   "forced_witness": "1212022",
+   "forced_histogram": {
+    "0": 312,
+    "1": 73,
+    "2": 15,
+    "3": 7,
+    "4": 2
+   },
+   "four_branch_max": 7,
+   "r011_max": 3
+  },
+  {
+   "length": 8,
+   "words": 919,
+   "forced_max": 4,
+   "forced_witness": "12100212",
+   "forced_histogram": {
+    "0": 679,
+    "1": 158,
+    "2": 34,
+    "3": 44,
+    "4": 4
+   },
+   "four_branch_max": 7,
+   "r011_max": 3
+  },
+  {
+   "length": 9,
+   "words": 2065,
+   "forced_max": 4,
+   "forced_witness": "020221202",
+   "forced_histogram": {
+    "0": 1569,
+    "1": 357,
+    "2": 89,
+    "3": 47,
+    "4": 3
+   },
+   "four_branch_max": 8,
+   "r011_max": 4
+  },
+  {
+   "length": 10,
+   "words": 4640,
+   "forced_max": 5,
+   "forced_witness": "0212022121",
+   "forced_histogram": {
+    "0": 3448,
+    "1": 845,
+    "2": 228,
+    "3": 70,
+    "4": 48,
+    "5": 1
+   },
+   "four_branch_max": 11,
+   "r011_max": 6
+  },
+  {
+   "length": 11,
+   "words": 10426,
+   "forced_max": 5,
+   "forced_witness": "02100221212",
+   "forced_histogram": {
+    "0": 7864,
+    "1": 1887,
+    "2": 491,
+    "3": 105,
+    "4": 69,
+    "5": 10
+   },
+   "four_branch_max": 11,
+   "r011_max": 6
+  },
+  {
+   "length": 12,
+   "words": 23427,
+   "forced_max": 6,
+   "forced_witness": "002022102002",
+   "forced_histogram": {
+    "0": 17488,
+    "1": 4492,
+    "2": 1026,
+    "3": 260,
+    "4": 85,
+    "5": 65,
+    "6": 11
+   },
+   "four_branch_max": 16,
+   "r011_max": 6
+  },
+  {
+   "length": 13,
+   "words": 52640,
+   "forced_max": 6,
+   "forced_witness": "0020221020020",
+   "forced_histogram": {
+    "0": 39620,
+    "1": 9684,
+    "2": 2495,
+    "3": 643,
+    "4": 140,
+    "5": 51,
+    "6": 7
+   },
+   "four_branch_max": 11,
+   "r011_max": 6
+  },
+  {
+   "length": 14,
+   "words": 118281,
+   "forced_max": 8,
+   "forced_witness": "21202121020021",
+   "forced_histogram": {
+    "0": 88483,
+    "1": 22463,
+    "2": 5257,
+    "3": 1504,
+    "4": 359,
+    "5": 202,
+    "6": 11,
+    "8": 2
+   },
+   "four_branch_max": 15,
+   "r011_max": 6
+  },
+  {
+   "length": 15,
+   "words": 265775,
+   "forced_max": 8,
+   "forced_witness": "212021210200210",
+   "forced_histogram": {
+    "0": 199691,
+    "1": 49454,
+    "2": 12306,
+    "3": 3269,
+    "4": 729,
+    "5": 232,
+    "6": 17,
+    "7": 75,
+    "8": 2
+   },
+   "four_branch_max": 15,
+   "r011_max": 7
+  },
+  {
+   "length": 16,
+   "words": 597191,
+   "forced_max": 8,
+   "forced_witness": "2120212102002100",
+   "forced_histogram": {
+    "0": 447255,
+    "1": 111336,
+    "2": 29090,
+    "3": 7089,
+    "4": 1702,
+    "5": 581,
+    "6": 67,
+    "7": 69,
+    "8": 2
+   }
+  },
+  {
+   "length": 17,
+   "words": 1341876,
+   "forced_max": 8,
+   "forced_witness": "21202121020021000",
+   "forced_histogram": {
+    "0": 1007459,
+    "1": 249771,
+    "2": 63694,
+    "3": 16309,
+    "4": 3455,
+    "5": 767,
+    "6": 345,
+    "7": 74,
+    "8": 2
+   }
+  }
+ ]
+}

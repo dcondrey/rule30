@@ -1,0 +1,177 @@
+{
+  "evidence": "C exact sampled cones; U any missing word excludes full binary covering",
+  "boundary_one_pair_identity": "G1(G1(x))_1=x1 AND(x2 OR x3)",
+  "identity_frozen_truth_rows": [
+    [
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      1,
+      0
+    ],
+    [
+      0,
+      1,
+      0,
+      0
+    ],
+    [
+      0,
+      1,
+      1,
+      0
+    ],
+    [
+      1,
+      0,
+      0,
+      0
+    ],
+    [
+      1,
+      0,
+      1,
+      1
+    ],
+    [
+      1,
+      1,
+      0,
+      1
+    ],
+    [
+      1,
+      1,
+      1,
+      1
+    ]
+  ],
+  "results": [
+    {
+      "drive": "0111",
+      "rule": 30,
+      "initial_cells": 5,
+      "initial_rows": 32,
+      "observed_samples": 2,
+      "counts": [
+        {
+          "samples": 1,
+          "words": 2,
+          "full": 2
+        },
+        {
+          "samples": 2,
+          "words": 3,
+          "full": 4
+        }
+      ],
+      "first_missing": {
+        "samples": 2,
+        "forbidden_words": [
+          "11"
+        ],
+        "least_word": "11",
+        "proper_prefix": "1",
+        "proper_prefix_initial_row": "10000",
+        "every_shorter_word_realized": true
+      },
+      "scalar_witnesses_replayed": 3
+    },
+    {
+      "drive": "0011",
+      "rule": 30,
+      "initial_cells": 21,
+      "initial_rows": 2097152,
+      "observed_samples": 6,
+      "counts": [
+        {
+          "samples": 1,
+          "words": 2,
+          "full": 2
+        },
+        {
+          "samples": 2,
+          "words": 4,
+          "full": 4
+        },
+        {
+          "samples": 3,
+          "words": 7,
+          "full": 8
+        },
+        {
+          "samples": 4,
+          "words": 11,
+          "full": 16
+        },
+        {
+          "samples": 5,
+          "words": 19,
+          "full": 32
+        },
+        {
+          "samples": 6,
+          "words": 30,
+          "full": 64
+        }
+      ],
+      "first_missing": {
+        "samples": 3,
+        "forbidden_words": [
+          "010"
+        ],
+        "least_word": "010",
+        "proper_prefix": "01",
+        "proper_prefix_initial_row": "001000000000000000000",
+        "every_shorter_word_realized": true
+      },
+      "scalar_witnesses_replayed": 30
+    },
+    {
+      "drive": "0011",
+      "rule": 90,
+      "initial_cells": 21,
+      "initial_rows": 2097152,
+      "observed_samples": 6,
+      "counts": [
+        {
+          "samples": 1,
+          "words": 2,
+          "full": 2
+        },
+        {
+          "samples": 2,
+          "words": 4,
+          "full": 4
+        },
+        {
+          "samples": 3,
+          "words": 8,
+          "full": 8
+        },
+        {
+          "samples": 4,
+          "words": 16,
+          "full": 16
+        },
+        {
+          "samples": 5,
+          "words": 32,
+          "full": 32
+        },
+        {
+          "samples": 6,
+          "words": 64,
+          "full": 64
+        }
+      ],
+      "first_missing": null,
+      "scalar_witnesses_replayed": 64
+    }
+  ]
+}

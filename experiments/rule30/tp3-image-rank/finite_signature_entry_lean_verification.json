@@ -1,0 +1,37 @@
+{
+  "status": "PASS",
+  "admissions": false,
+  "toolchain": "Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "replay_command": "uv run --no-project python experiments/rule30/tp3-image-rank/verify_finite_signature_entry.py",
+  "source": "experiments/rule30/tp3-image-rank/FiniteSignatureEntry.lean",
+  "source_sha256": "b94725c5db9ba4086140dfc3eb9d7dcd5efca136d7d7e155e87d19e796619931",
+  "dependency": "experiments/rule30/signature-wall-audit/SignatureWall.lean",
+  "dependency_sha256": "21bf834b1ca60606530dd014499b5de18323a1b205d409773993690a08cbaf29",
+  "checker_sha256": "0b4a3e2bf4f8a78a06dc7f460938b43bd651565e1acfda018d2b0b5dd50eee41",
+  "axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependency_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "compiler_output": "'FiniteSignatureEntry.orbit_factorization' depends on axioms: [propext, Quot.sound]\n'FiniteSignatureEntry.signature_is_cascade' depends on axioms: [propext, Quot.sound]\n'FiniteSignatureEntry.finite_stream_entry' depends on axioms: [propext, Quot.sound]\n'FiniteSignatureEntry.finite_integer_entry' depends on axioms: [propext, Quot.sound]\n'FiniteSignatureEntry.wrong_word_order_control' depends on axioms: [propext]\n'FiniteSignatureEntry.too_early_entry_control' depends on axioms: [propext]\n",
+  "proved": [
+    "Exact whole-stream forward-word factorization for every initial stream, boundary history, and time",
+    "Word cascade on zero equals the signature given by successive interior-scan parities",
+    "Entry for every stream vanishing at and above N, for every time t>=N, with a constructed word of length t",
+    "Entry for Nat.testBit x at every t>=bitLength(x), where bitLength(0)=0 and bitLength(x)=log2(x)+1 otherwise",
+    "Explicit counterexamples to reversing the constructed word and to the constructed length-t signature identity before the bit-length threshold; no sharpness of arbitrary signature-image entry is claimed"
+  ],
+  "not_formalized": [
+    "The separate packed natural-number bitwise formula for H_c; the orbit uses the exact Rule30 wall on bit streams",
+    "Periodic mortality, arithmetic-progression zeros, or any prize conclusion",
+    "The separate 011 reversal conjugacy and full coding-origin lifetime reduction"
+  ],
+  "wrong_chronology_control": {
+    "status": "REJECTED",
+    "exit_code": 1,
+    "compiler_output": "<temporary>/WrongEntryChronology.lean:100:14: error: unsolved goals\ncase succ\ns : Stream\nc : Nat \u2192 Bool\nt : Nat\nih : List.length (core s c t) = t\n\u22a2 0 + 1 + t = t + 1\n<temporary>/WrongEntryChronology.lean:119:6: error: Tactic `rfl` failed: The left-hand side\n  act (residual (core s c t) (s t) ++ [choose (root (core s c t) (s t)) (c t)]) (drop s (t + 1))\nis not definitionally equal to the right-hand side\n  act (core s c (t + 1)) (drop s (t + 1))\n\ncase succ\ns : Stream\nc : Nat \u2192 Bool\nt : Nat\nih : orbit s c t = act (core s c t) (drop s t)\nhzero : drop s t 0 = s t\nhd : tail (drop s t) = drop s (t + 1)\n\u22a2 act (residual (core s c t) (s t) ++ [choose (root (core s c t) (s t)) (c t)]) (drop s (t + 1)) =\n    act (core s c (t + 1)) (drop s (t + 1))\n'FiniteSignatureEntry.orbit_factorization' depends on axioms: [propext, sorryAx]\n'FiniteSignatureEntry.signature_is_cascade' depends on axioms: [propext, Quot.sound]\n'FiniteSignatureEntry.finite_stream_entry' depends on axioms: [propext, sorryAx, Quot.sound]\n'FiniteSignatureEntry.finite_integer_entry' depends on axioms: [propext, sorryAx, Quot.sound]\n'FiniteSignatureEntry.wrong_word_order_control' depends on axioms: [propext]\n'FiniteSignatureEntry.too_early_entry_control' depends on axioms: [propext]\n"
+  }
+}

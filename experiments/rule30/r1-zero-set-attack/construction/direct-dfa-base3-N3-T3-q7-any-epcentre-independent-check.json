@@ -1,0 +1,52 @@
+{
+  "evidence": "C independent exact endpoint, gate import, final CNF and DRUP replay",
+  "source_sha256": "5c931ce2f3e9c935e4bcc57a131e7d70453f9b57cf28f0c31fa09bbf4023f82e",
+  "axis_tables": 6561,
+  "endpoint_pairs": 40979,
+  "candidate_count": 2266,
+  "centre_pair_checks": 52425,
+  "seed_gate_checks": 190344,
+  "imported_gate_cuts": 14314,
+  "new_gate_cuts": 64716,
+  "paths": 316120,
+  "steps": 1016734,
+  "truth_rows": 632240,
+  "variables": 609,
+  "clauses": 162372,
+  "centre_constraints_imported": 0,
+  "exact_final_cnf": true,
+  "independent_drup_verified": true,
+  "unchanged_rule90_control": [
+    {
+      "T": 2,
+      "L90_bijective": true,
+      "max_col_m1_period": 2,
+      "V": "00",
+      "spatial_period": 6,
+      "torus_ok": true,
+      "msg": "ok",
+      "col_m1": "10"
+    },
+    {
+      "T": 4,
+      "L90_bijective": true,
+      "max_col_m1_period": 4,
+      "V": "1000",
+      "spatial_period": 12,
+      "torus_ok": true,
+      "msg": "ok",
+      "col_m1": "0010"
+    },
+    {
+      "T": 6,
+      "L90_bijective": true,
+      "max_col_m1_period": 6,
+      "V": "100000",
+      "spatial_period": 30,
+      "torus_ok": true,
+      "msg": "ok",
+      "col_m1": "001010"
+    }
+  ],
+  "scope": "Excludes only the padded N3/base3/T3/q7 class with any eventually periodic centre and aperiodic zero-set neighbour."
+}

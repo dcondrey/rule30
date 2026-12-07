@@ -1,0 +1,4545 @@
+{
+  "schema": "rule30-guarded-history-bdd-v1",
+  "complete": true,
+  "scope": "Exact counts and complete continuations of the listed original history classes only; the unrestricted cumulative inequality and mortality remain open.",
+  "original_variable_invariant": "Every guard is conjoined over the same 2*r-1 original variables.",
+  "controls": {
+    "originals": 170,
+    "membership_and_endpoint_comparisons": 612,
+    "cuts": [
+      {
+        "r": 1,
+        "cut": 1,
+        "history_classes": 3
+      },
+      {
+        "r": 2,
+        "cut": 1,
+        "history_classes": 2
+      },
+      {
+        "r": 2,
+        "cut": 2,
+        "history_classes": 2
+      },
+      {
+        "r": 3,
+        "cut": 1,
+        "history_classes": 5
+      },
+      {
+        "r": 3,
+        "cut": 3,
+        "history_classes": 5
+      },
+      {
+        "r": 4,
+        "cut": 1,
+        "history_classes": 6
+      },
+      {
+        "r": 4,
+        "cut": 4,
+        "history_classes": 6
+      }
+    ],
+    "cap_control": {
+      "kind": "summary",
+      "mode": "tree",
+      "r": 32,
+      "cut": 10,
+      "requested_prefix": "000111000",
+      "completed_prefix": "",
+      "base_count": null,
+      "status": "time_cap",
+      "complete": false,
+      "visits": 0,
+      "peak_live_nodes": 65,
+      "cache_evictions": 0
+    },
+    "empty_prefix_control": {
+      "kind": "summary",
+      "mode": "tree",
+      "r": 1,
+      "cut": 1,
+      "requested_prefix": "0000",
+      "completed_prefix": "0",
+      "base_count": "0",
+      "status": "complete_empty",
+      "complete": true,
+      "visits": 0,
+      "peak_live_nodes": 4,
+      "cache_evictions": 0
+    }
+  },
+  "trees": [
+    {
+      "kind": "summary",
+      "mode": "tree",
+      "r": 22,
+      "cut": 8,
+      "requested_prefix": "000111111",
+      "completed_prefix": "000111111",
+      "base_count": "14955516",
+      "status": "complete",
+      "complete": true,
+      "visits": 10,
+      "peak_live_nodes": 65351,
+      "cache_evictions": 0,
+      "max_N": 17,
+      "max_D": 14,
+      "mortality_mass": "14955516",
+      "largest_one_bit_ratio": "1229823/134217728",
+      "largest_ratio_tape": "00011111111111000",
+      "one_bit_violations": {},
+      "records": [
+        {
+          "kind": "prefix",
+          "tape": "0",
+          "count": "2199023255552",
+          "D": 0,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "prefix",
+          "tape": "00",
+          "count": "548318871360",
+          "D": 1,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "prefix",
+          "tape": "000",
+          "count": "137674990188",
+          "D": 2,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "prefix",
+          "tape": "0001",
+          "count": "34260538392",
+          "D": 2,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "prefix",
+          "tape": "00011",
+          "count": "7853848434",
+          "D": 3,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "prefix",
+          "tape": "000111",
+          "count": "1972431594",
+          "D": 4,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "prefix",
+          "tape": "0001111",
+          "count": "517531572",
+          "D": 5,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "prefix",
+          "tape": "00011111",
+          "count": "32368572",
+          "D": 6,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "prefix",
+          "tape": "000111111",
+          "count": "14955516",
+          "D": 7,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "000111111",
+          "count": "14955516",
+          "D": 7,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "0001111110",
+          "count": "250776",
+          "D": 7,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "0001111111",
+          "count": "8164152",
+          "D": 8,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "00011111111",
+          "count": "8164152",
+          "D": 9,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "000111111111",
+          "count": "4919292",
+          "D": 10,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "0001111111111",
+          "count": "4919292",
+          "D": 11,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "00011111111111",
+          "count": "4919292",
+          "D": 12,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "000111111111110",
+          "count": "4919292",
+          "D": 12,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "0001111111111100",
+          "count": "4919292",
+          "D": 13,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "00011111111111000",
+          "count": "4919292",
+          "D": 14,
+          "one_bit_passes": true
+        }
+      ]
+    },
+    {
+      "kind": "summary",
+      "mode": "tree",
+      "r": 24,
+      "cut": 8,
+      "requested_prefix": "000111000",
+      "completed_prefix": "000111000",
+      "base_count": "380628720",
+      "status": "complete",
+      "complete": true,
+      "visits": 15,
+      "peak_live_nodes": 125787,
+      "cache_evictions": 0,
+      "max_N": 20,
+      "max_D": 15,
+      "mortality_mass": "380628720",
+      "largest_one_bit_ratio": "13971285/1073741824",
+      "largest_ratio_tape": "00011100001111111100",
+      "one_bit_violations": {},
+      "records": [
+        {
+          "kind": "prefix",
+          "tape": "0",
+          "count": "35184372088832",
+          "D": 0,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "prefix",
+          "tape": "00",
+          "count": "8783396721792",
+          "D": 1,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "prefix",
+          "tape": "000",
+          "count": "2199483509796",
+          "D": 2,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "prefix",
+          "tape": "0001",
+          "count": "548644277070",
+          "D": 2,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "prefix",
+          "tape": "00011",
+          "count": "148508455698",
+          "D": 3,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "prefix",
+          "tape": "000111",
+          "count": "34505731980",
+          "D": 4,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "prefix",
+          "tape": "0001110",
+          "count": "6995131956",
+          "D": 4,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "prefix",
+          "tape": "00011100",
+          "count": "1128932316",
+          "D": 5,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "prefix",
+          "tape": "000111000",
+          "count": "380628720",
+          "D": 6,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "000111000",
+          "count": "380628720",
+          "D": 6,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "0001110000",
+          "count": "62426052",
+          "D": 7,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "00011100001",
+          "count": "55885140",
+          "D": 7,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "000111000011",
+          "count": "55885140",
+          "D": 8,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "0001110000111",
+          "count": "55885140",
+          "D": 9,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "00011100001111",
+          "count": "55885140",
+          "D": 10,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "000111000011111",
+          "count": "55885140",
+          "D": 11,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "0001110000111111",
+          "count": "55885140",
+          "D": 12,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "00011100001111111",
+          "count": "55885140",
+          "D": 13,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "000111000011111111",
+          "count": "55885140",
+          "D": 14,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "0001110000111111110",
+          "count": "55885140",
+          "D": 14,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "00011100001111111100",
+          "count": "55885140",
+          "D": 15,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "0001110001",
+          "count": "85740768",
+          "D": 6,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "00011100010",
+          "count": "79372224",
+          "D": 6,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "000111000100",
+          "count": "22622976",
+          "D": 7,
+          "one_bit_passes": true
+        }
+      ]
+    },
+    {
+      "kind": "summary",
+      "mode": "tree",
+      "r": 29,
+      "cut": 10,
+      "requested_prefix": "000111000",
+      "completed_prefix": "000111000",
+      "base_count": "667110554910",
+      "status": "complete",
+      "complete": true,
+      "visits": 34,
+      "peak_live_nodes": 471785,
+      "cache_evictions": 0,
+      "max_N": 17,
+      "max_D": 11,
+      "mortality_mass": "667110554910",
+      "largest_one_bit_ratio": "333555277455/1125899906842624",
+      "largest_ratio_tape": "000111000",
+      "one_bit_violations": {},
+      "records": [
+        {
+          "kind": "prefix",
+          "tape": "0",
+          "count": "36028797018963968",
+          "D": 0,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "prefix",
+          "tape": "00",
+          "count": "9010275256722944",
+          "D": 1,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "prefix",
+          "tape": "000",
+          "count": "2247107285185128",
+          "D": 2,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "prefix",
+          "tape": "0001",
+          "count": "560864480396748",
+          "D": 2,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "prefix",
+          "tape": "00011",
+          "count": "140505284508792",
+          "D": 3,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "prefix",
+          "tape": "000111",
+          "count": "33448290794532",
+          "D": 4,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "prefix",
+          "tape": "0001110",
+          "count": "8232290583426",
+          "D": 4,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "prefix",
+          "tape": "00011100",
+          "count": "2458395440514",
+          "D": 5,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "prefix",
+          "tape": "000111000",
+          "count": "667110554910",
+          "D": 6,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "000111000",
+          "count": "667110554910",
+          "D": 6,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "0001110000",
+          "count": "144459609840",
+          "D": 7,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "00011100000",
+          "count": "61186469580",
+          "D": 8,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "000111000001",
+          "count": "56685646908",
+          "D": 8,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "0001110000011",
+          "count": "48242936232",
+          "D": 9,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "00011100001",
+          "count": "29766366000",
+          "D": 7,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "000111000010",
+          "count": "6386951412",
+          "D": 7,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "0001110000100",
+          "count": "1898805888",
+          "D": 8,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "00011100001000",
+          "count": "1898805888",
+          "D": 9,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "000111000010001",
+          "count": "1898805888",
+          "D": 9,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "0001110000100011",
+          "count": "1898805888",
+          "D": 10,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "00011100001000111",
+          "count": "1898805888",
+          "D": 11,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "000111000011",
+          "count": "4419512928",
+          "D": 8,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "0001110000110",
+          "count": "3102624",
+          "D": 8,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "00011100001100",
+          "count": "1102248",
+          "D": 9,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "00011100001101",
+          "count": "2000376",
+          "D": 8,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "0001110001",
+          "count": "171991033290",
+          "D": 6,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "00011100010",
+          "count": "39424183920",
+          "D": 6,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "000111000100",
+          "count": "640586880",
+          "D": 7,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "0001110001001",
+          "count": "640586880",
+          "D": 7,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "00011100010010",
+          "count": "141740928",
+          "D": 7,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "000111000101",
+          "count": "29970648",
+          "D": 6,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "0001110001010",
+          "count": "29970648",
+          "D": 6,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "00011100011",
+          "count": "88740029844",
+          "D": 7,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "000111000110",
+          "count": "499843224",
+          "D": 7,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "0001110001100",
+          "count": "499843224",
+          "D": 8,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "00011100011000",
+          "count": "499843224",
+          "D": 9,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "000111000110001",
+          "count": "499843224",
+          "D": 9,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "0001110001100010",
+          "count": "499843224",
+          "D": 9,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "000111000111",
+          "count": "55275523956",
+          "D": 8,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "0001110001110",
+          "count": "55085937300",
+          "D": 8,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "00011100011101",
+          "count": "55085937300",
+          "D": 8,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "000111000111010",
+          "count": "55085937300",
+          "D": 8,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "0001110001110101",
+          "count": "55085937300",
+          "D": 8,
+          "one_bit_passes": true
+        }
+      ]
+    },
+    {
+      "kind": "summary",
+      "mode": "tree",
+      "r": 32,
+      "cut": 10,
+      "requested_prefix": "000111000",
+      "completed_prefix": "000111000",
+      "base_count": "36977226550344",
+      "status": "complete",
+      "complete": true,
+      "visits": 83,
+      "peak_live_nodes": 1253263,
+      "cache_evictions": 0,
+      "max_N": 18,
+      "max_D": 13,
+      "mortality_mass": "36977226550344",
+      "largest_one_bit_ratio": "4622153318793/18014398509481984",
+      "largest_ratio_tape": "000111000",
+      "one_bit_violations": {},
+      "records": [
+        {
+          "kind": "prefix",
+          "tape": "0",
+          "count": "2305843009213693952",
+          "D": 0,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "prefix",
+          "tape": "00",
+          "count": "576376397360501760",
+          "D": 1,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "prefix",
+          "tape": "000",
+          "count": "144179300921339448",
+          "D": 2,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "prefix",
+          "tape": "0001",
+          "count": "36048739417531524",
+          "D": 2,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "prefix",
+          "tape": "00011",
+          "count": "9119488263030108",
+          "D": 3,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "prefix",
+          "tape": "000111",
+          "count": "2290137378307038",
+          "D": 4,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "prefix",
+          "tape": "0001110",
+          "count": "546963800030118",
+          "D": 4,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "prefix",
+          "tape": "00011100",
+          "count": "126345892890204",
+          "D": 5,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "prefix",
+          "tape": "000111000",
+          "count": "36977226550344",
+          "D": 6,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "000111000",
+          "count": "36977226550344",
+          "D": 6,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "0001110000",
+          "count": "7920132963300",
+          "D": 7,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "00011100000",
+          "count": "2236286197008",
+          "D": 8,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "000111000000",
+          "count": "525721078404",
+          "D": 9,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "0001110000000",
+          "count": "131513501232",
+          "D": 10,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "00011100000000",
+          "count": "274617216",
+          "D": 11,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "00011100000001",
+          "count": "131238884016",
+          "D": 10,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "000111000000010",
+          "count": "110962501344",
+          "D": 10,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "000111000000011",
+          "count": "20276382672",
+          "D": 11,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "0001110000000111",
+          "count": "1146501216",
+          "D": 12,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "00011100000001110",
+          "count": "1146501216",
+          "D": 12,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "0001110000001",
+          "count": "16104578112",
+          "D": 9,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "00011100000010",
+          "count": "11217735360",
+          "D": 9,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "000111000001",
+          "count": "659516463036",
+          "D": 8,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "0001110000010",
+          "count": "12375673128",
+          "D": 8,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "00011100000101",
+          "count": "62093304",
+          "D": 8,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "000111000001011",
+          "count": "62093304",
+          "D": 9,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "0001110000010111",
+          "count": "62093304",
+          "D": 10,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "00011100000101111",
+          "count": "62093304",
+          "D": 11,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "000111000001011111",
+          "count": "62093304",
+          "D": 12,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "0001110000011",
+          "count": "72018564156",
+          "D": 9,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "00011100000111",
+          "count": "3060575280",
+          "D": 10,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "000111000001110",
+          "count": "3060575280",
+          "D": 10,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "0001110000011101",
+          "count": "3060575280",
+          "D": 10,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "00011100000111011",
+          "count": "3060575280",
+          "D": 11,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "00011100001",
+          "count": "975683972988",
+          "D": 7,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "000111000010",
+          "count": "89239741848",
+          "D": 7,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "0001110000100",
+          "count": "42183582084",
+          "D": 8,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "00011100001001",
+          "count": "40975701984",
+          "D": 8,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "0001110000101",
+          "count": "14470792884",
+          "D": 7,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "00011100001010",
+          "count": "311778720",
+          "D": 7,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "000111000010100",
+          "count": "311778720",
+          "D": 8,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "00011100001011",
+          "count": "8707129344",
+          "D": 8,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "000111000011",
+          "count": "334093643928",
+          "D": 8,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "0001110000110",
+          "count": "214900638624",
+          "D": 8,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "00011100001100",
+          "count": "66458118600",
+          "D": 9,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "000111000011000",
+          "count": "6401856384",
+          "D": 10,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "000111000011001",
+          "count": "38398891104",
+          "D": 9,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "0001110000110011",
+          "count": "38398891104",
+          "D": 10,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "00011100001101",
+          "count": "148442520024",
+          "D": 8,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "000111000011010",
+          "count": "1301142528",
+          "D": 8,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "0001110000110101",
+          "count": "1301142528",
+          "D": 8,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "00011100001101011",
+          "count": "1301142528",
+          "D": 9,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "000111000011010111",
+          "count": "1301142528",
+          "D": 10,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "0001110000111",
+          "count": "109754928072",
+          "D": 9,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "00011100001110",
+          "count": "8839609056",
+          "D": 9,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "000111000011100",
+          "count": "8839609056",
+          "D": 10,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "0001110000111000",
+          "count": "8839609056",
+          "D": 11,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "00011100001110000",
+          "count": "8839609056",
+          "D": 12,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "000111000011100000",
+          "count": "8839609056",
+          "D": 13,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "0001110001",
+          "count": "8916426990036",
+          "D": 6,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "00011100010",
+          "count": "3068666783586",
+          "D": 6,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "000111000100",
+          "count": "155854471518",
+          "D": 7,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "0001110001000",
+          "count": "27348504984",
+          "D": 8,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "00011100010001",
+          "count": "26836064640",
+          "D": 8,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "0001110001001",
+          "count": "28238129928",
+          "D": 7,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "00011100010010",
+          "count": "20092114800",
+          "D": 7,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "00011100010011",
+          "count": "3155683536",
+          "D": 8,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "000111000100110",
+          "count": "3155683536",
+          "D": 8,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "0001110001001101",
+          "count": "3155683536",
+          "D": 8,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "00011100010011010",
+          "count": "3155683536",
+          "D": 8,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "000111000100110100",
+          "count": "3155683536",
+          "D": 9,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "000111000101",
+          "count": "113580786492",
+          "D": 6,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "0001110001010",
+          "count": "6683358276",
+          "D": 6,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "00011100010101",
+          "count": "6358746240",
+          "D": 6,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "000111000101010",
+          "count": "6358746240",
+          "D": 6,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "0001110001011",
+          "count": "81408820932",
+          "D": 7,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "00011100010110",
+          "count": "171950688",
+          "D": 7,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "000111000101100",
+          "count": "171950688",
+          "D": 8,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "0001110001011001",
+          "count": "171950688",
+          "D": 8,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "00011100010110010",
+          "count": "171950688",
+          "D": 8,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "00011100011",
+          "count": "1716563596446",
+          "D": 7,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "000111000110",
+          "count": "336096334584",
+          "D": 7,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "0001110001100",
+          "count": "21407554476",
+          "D": 8,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "00011100011000",
+          "count": "1116209808",
+          "D": 9,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "000111000110000",
+          "count": "1116209808",
+          "D": 10,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "0001110001101",
+          "count": "67479132672",
+          "D": 7,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "00011100011011",
+          "count": "13983363072",
+          "D": 8,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "000111000110110",
+          "count": "13983363072",
+          "D": 8,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "000111000111",
+          "count": "437769715266",
+          "D": 8,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "0001110001110",
+          "count": "96302591280",
+          "D": 8,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "00011100011101",
+          "count": "94850458272",
+          "D": 8,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "0001110001111",
+          "count": "60253160742",
+          "D": 9,
+          "one_bit_passes": true
+        }
+      ]
+    },
+    {
+      "kind": "summary",
+      "mode": "tree",
+      "r": 35,
+      "cut": 11,
+      "requested_prefix": "000111000",
+      "completed_prefix": "000111000",
+      "base_count": "2248825019423562",
+      "status": "complete",
+      "complete": true,
+      "visits": 161,
+      "peak_live_nodes": 2803323,
+      "cache_evictions": 0,
+      "max_N": 20,
+      "max_D": 13,
+      "mortality_mass": "2248825019423562",
+      "largest_one_bit_ratio": "1124412509711781/4611686018427387904",
+      "largest_ratio_tape": "000111000",
+      "one_bit_violations": {},
+      "records": [
+        {
+          "kind": "prefix",
+          "tape": "0",
+          "count": "147573952589676412928",
+          "D": 0,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "prefix",
+          "tape": "00",
+          "count": "36895834956755419136",
+          "D": 1,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "prefix",
+          "tape": "000",
+          "count": "9219094469027551824",
+          "D": 2,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "prefix",
+          "tape": "0001",
+          "count": "2308728685800264870",
+          "D": 2,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "prefix",
+          "tape": "00011",
+          "count": "576074575051690968",
+          "D": 3,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "prefix",
+          "tape": "000111",
+          "count": "145452961965210894",
+          "D": 4,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "prefix",
+          "tape": "0001110",
+          "count": "36345252236364756",
+          "D": 4,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "prefix",
+          "tape": "00011100",
+          "count": "9158275556649792",
+          "D": 5,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "prefix",
+          "tape": "000111000",
+          "count": "2248825019423562",
+          "D": 6,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "000111000",
+          "count": "2248825019423562",
+          "D": 6,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "0001110000",
+          "count": "480589644032658",
+          "D": 7,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "00011100000",
+          "count": "164186984181834",
+          "D": 8,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "000111000000",
+          "count": "22409165708532",
+          "D": 9,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "0001110000000",
+          "count": "3046170799872",
+          "D": 10,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "00011100000000",
+          "count": "1500050303388",
+          "D": 11,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "000111000000001",
+          "count": "327567553632",
+          "D": 11,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "0001110000000010",
+          "count": "324532365048",
+          "D": 11,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "00011100000001",
+          "count": "421420990680",
+          "D": 10,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "0001110000001",
+          "count": "2141327254788",
+          "D": 9,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "00011100000010",
+          "count": "1316635399296",
+          "D": 9,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "000111000000101",
+          "count": "1316635399296",
+          "D": 9,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "0001110000001011",
+          "count": "1316635399296",
+          "D": 10,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "00011100000010111",
+          "count": "1316635399296",
+          "D": 11,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "00011100000011",
+          "count": "200953760544",
+          "D": 10,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "000111000000110",
+          "count": "153279260064",
+          "D": 10,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "0001110000001101",
+          "count": "133568231472",
+          "D": 10,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "00011100000011011",
+          "count": "133568231472",
+          "D": 11,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "000111000001",
+          "count": "46510155592236",
+          "D": 8,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "0001110000010",
+          "count": "23407456079250",
+          "D": 8,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "00011100000100",
+          "count": "3316129715592",
+          "D": 9,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "000111000001000",
+          "count": "2781199175328",
+          "D": 10,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "0001110000010000",
+          "count": "2751835288608",
+          "D": 11,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "000111000001001",
+          "count": "467739251784",
+          "D": 9,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "00011100000101",
+          "count": "2011347140904",
+          "D": 8,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "000111000001011",
+          "count": "135630724104",
+          "D": 9,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "0001110000011",
+          "count": "6779322256986",
+          "D": 9,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "00011100000110",
+          "count": "189851562936",
+          "D": 9,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "000111000001100",
+          "count": "129583581624",
+          "D": 10,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "000111000001101",
+          "count": "22011787584",
+          "D": 9,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "00011100000111",
+          "count": "4561872103404",
+          "D": 10,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "000111000001111",
+          "count": "4551566434524",
+          "D": 11,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "0001110000011110",
+          "count": "4306228232148",
+          "D": 11,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "00011100000111100",
+          "count": "15719631120",
+          "D": 12,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "000111000001111001",
+          "count": "15719631120",
+          "D": 12,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "0001110000011110010",
+          "count": "15719631120",
+          "D": 12,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "00011100001",
+          "count": "140272602081012",
+          "D": 7,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "000111000010",
+          "count": "52471086833124",
+          "D": 7,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "0001110000100",
+          "count": "29630505901122",
+          "D": 8,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "00011100001000",
+          "count": "1283771894130",
+          "D": 9,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "000111000010000",
+          "count": "589719925224",
+          "D": 10,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "0001110000100000",
+          "count": "585147065688",
+          "D": 11,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "00011100001000001",
+          "count": "585147065688",
+          "D": 11,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "000111000010000010",
+          "count": "585147065688",
+          "D": 11,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "0001110000100001",
+          "count": "4572859536",
+          "D": 10,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "00011100001000011",
+          "count": "4572859536",
+          "D": 11,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "000111000010000111",
+          "count": "4572859536",
+          "D": 12,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "000111000010001",
+          "count": "229590621396",
+          "D": 9,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "00011100001001",
+          "count": "23994106540308",
+          "D": 8,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "000111000010010",
+          "count": "251349137856",
+          "D": 8,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "0001110000100100",
+          "count": "148346686656",
+          "D": 9,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "000111000010011",
+          "count": "1918919858220",
+          "D": 9,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "0001110000100110",
+          "count": "4384742544",
+          "D": 9,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "00011100001001100",
+          "count": "4384742544",
+          "D": 10,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "0001110000101",
+          "count": "1097289088308",
+          "D": 7,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "00011100001010",
+          "count": "489643405920",
+          "D": 7,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "000111000010100",
+          "count": "354772970496",
+          "D": 8,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "00011100001011",
+          "count": "98257536",
+          "D": 8,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "000111000010111",
+          "count": "98257536",
+          "D": 9,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "0001110000101110",
+          "count": "98257536",
+          "D": 9,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "00011100001011100",
+          "count": "98257536",
+          "D": 10,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "000111000011",
+          "count": "37330157033658",
+          "D": 8,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "0001110000110",
+          "count": "8933328266166",
+          "D": 8,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "00011100001100",
+          "count": "6645827724498",
+          "D": 9,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "000111000011000",
+          "count": "6277398566130",
+          "D": 10,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "0001110000110000",
+          "count": "6116088245490",
+          "D": 11,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "00011100001100000",
+          "count": "1239750743616",
+          "D": 12,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "000111000011000000",
+          "count": "1239750743616",
+          "D": 13,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "00011100001101",
+          "count": "541886290848",
+          "D": 8,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "000111000011010",
+          "count": "10266652800",
+          "D": 8,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "0001110000110100",
+          "count": "4931772480",
+          "D": 9,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "00011100001101001",
+          "count": "4931772480",
+          "D": 9,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "000111000011010011",
+          "count": "4931772480",
+          "D": 10,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "0001110000110100110",
+          "count": "4931772480",
+          "D": 10,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "0001110000111",
+          "count": "9266017676112",
+          "D": 9,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "00011100001110",
+          "count": "5972948155080",
+          "D": 9,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "000111000011101",
+          "count": "5652940786344",
+          "D": 9,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "0001110000111010",
+          "count": "2036954304",
+          "D": 9,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "00011100001110100",
+          "count": "2036954304",
+          "D": 10,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "0001110000111011",
+          "count": "6007986432",
+          "D": 10,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "00011100001110111",
+          "count": "6007986432",
+          "D": 11,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "00011100001111",
+          "count": "904800120984",
+          "D": 10,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "000111000011110",
+          "count": "895180645224",
+          "D": 10,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "0001110000111101",
+          "count": "775275776928",
+          "D": 10,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "00011100001111010",
+          "count": "775275776928",
+          "D": 10,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "000111000011110101",
+          "count": "775275776928",
+          "D": 10,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "0001110000111101010",
+          "count": "775275776928",
+          "D": 10,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "00011100001111010101",
+          "count": "775275776928",
+          "D": 10,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "000111000011111",
+          "count": "9619475760",
+          "D": 11,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "0001110000111111",
+          "count": "5104667952",
+          "D": 12,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "00011100001111111",
+          "count": "17006112",
+          "D": 13,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "0001110001",
+          "count": "680217045278562",
+          "D": 6,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "00011100010",
+          "count": "221682222153774",
+          "D": 6,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "000111000100",
+          "count": "33886495040868",
+          "D": 7,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "0001110001000",
+          "count": "419302216332",
+          "D": 8,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "00011100010000",
+          "count": "98032467456",
+          "D": 9,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "00011100010001",
+          "count": "179906679072",
+          "D": 8,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "000111000100010",
+          "count": "21057345792",
+          "D": 8,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "0001110001001",
+          "count": "20770553821104",
+          "D": 7,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "00011100010010",
+          "count": "19526847780096",
+          "D": 7,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "000111000100100",
+          "count": "1587237120",
+          "D": 8,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "000111000100101",
+          "count": "100142438400",
+          "D": 7,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "0001110001001011",
+          "count": "100142438400",
+          "D": 8,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "00011100010010111",
+          "count": "100142438400",
+          "D": 9,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "00011100010011",
+          "count": "313366254552",
+          "D": 8,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "000111000100111",
+          "count": "312854811480",
+          "D": 9,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "0001110001001110",
+          "count": "243746748720",
+          "D": 9,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "00011100010011100",
+          "count": "243746748720",
+          "D": 10,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "000111000100111000",
+          "count": "243746748720",
+          "D": 11,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "000111000101",
+          "count": "14242775868882",
+          "D": 6,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "0001110001010",
+          "count": "7658268763788",
+          "D": 6,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "00011100010100",
+          "count": "748349176320",
+          "D": 7,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "000111000101000",
+          "count": "511471683792",
+          "D": 8,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "000111000101001",
+          "count": "195671158272",
+          "D": 7,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "0001110001010011",
+          "count": "195671158272",
+          "D": 8,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "00011100010101",
+          "count": "793985060376",
+          "D": 6,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "000111000101010",
+          "count": "5389835256",
+          "D": 6,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "000111000101011",
+          "count": "12286391040",
+          "D": 7,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "0001110001011",
+          "count": "1628798367906",
+          "D": 7,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "00011100010110",
+          "count": "740692111698",
+          "D": 7,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "000111000101100",
+          "count": "132895301778",
+          "D": 8,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "00011100010111",
+          "count": "56615918760",
+          "D": 8,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "000111000101110",
+          "count": "56615918760",
+          "D": 8,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "00011100011",
+          "count": "107695904049378",
+          "D": 7,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "000111000110",
+          "count": "31181938566120",
+          "D": 7,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "0001110001100",
+          "count": "14845432230072",
+          "D": 8,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "00011100011000",
+          "count": "2151463961880",
+          "D": 9,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "000111000110000",
+          "count": "2059804429920",
+          "D": 10,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "00011100011001",
+          "count": "6737156312328",
+          "D": 8,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "000111000110010",
+          "count": "5738995008144",
+          "D": 8,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "0001110001100101",
+          "count": "5463664690176",
+          "D": 8,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "000111000110011",
+          "count": "88197475968",
+          "D": 9,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "0001110001100111",
+          "count": "88197475968",
+          "D": 10,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "00011100011001111",
+          "count": "88197475968",
+          "D": 11,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "000111000110011110",
+          "count": "88197475968",
+          "D": 11,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "0001110001101",
+          "count": "3186155811816",
+          "D": 7,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "00011100011010",
+          "count": "2481754377168",
+          "D": 7,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "000111000110101",
+          "count": "2332861084368",
+          "D": 7,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "0001110001101011",
+          "count": "2332861084368",
+          "D": 8,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "00011100011011",
+          "count": "35676933408",
+          "D": 8,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "000111000110110",
+          "count": "6481218240",
+          "D": 8,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "000111000111",
+          "count": "18357637294260",
+          "D": 8,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "0001110001110",
+          "count": "10241613790344",
+          "D": 8,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "00011100011100",
+          "count": "4957085593656",
+          "D": 9,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "000111000111000",
+          "count": "762390456984",
+          "D": 10,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "0001110001110001",
+          "count": "762390456984",
+          "D": 10,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "000111000111001",
+          "count": "777697943580",
+          "D": 9,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "0001110001110010",
+          "count": "176359680",
+          "D": 9,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "00011100011101",
+          "count": "2355362395452",
+          "D": 8,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "000111000111010",
+          "count": "50208621120",
+          "D": 8,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "0001110001110100",
+          "count": "925888320",
+          "D": 9,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "00011100011101000",
+          "count": "925888320",
+          "D": 10,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "000111000111010000",
+          "count": "925888320",
+          "D": 11,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "0001110001110101",
+          "count": "3135283200",
+          "D": 8,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "000111000111011",
+          "count": "306981130176",
+          "D": 9,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "0001110001111",
+          "count": "1727177843412",
+          "D": 9,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "00011100011110",
+          "count": "108653939136",
+          "D": 9,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "000111000111101",
+          "count": "986354496",
+          "D": 9,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "0001110001111010",
+          "count": "986354496",
+          "D": 9,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "00011100011111",
+          "count": "284012568",
+          "D": 10,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "000111000111110",
+          "count": "36006768",
+          "D": 10,
+          "one_bit_passes": true
+        }
+      ]
+    },
+    {
+      "kind": "summary",
+      "mode": "tree",
+      "r": 29,
+      "cut": 10,
+      "requested_prefix": "000111111",
+      "completed_prefix": "000111111",
+      "base_count": "792254285262",
+      "status": "complete",
+      "complete": true,
+      "visits": 36,
+      "peak_live_nodes": 471785,
+      "cache_evictions": 0,
+      "max_N": 19,
+      "max_D": 13,
+      "mortality_mass": "792254285262",
+      "largest_one_bit_ratio": "109540571373/140737488355328",
+      "largest_ratio_tape": "0001111111",
+      "one_bit_violations": {},
+      "records": [
+        {
+          "kind": "prefix",
+          "tape": "0",
+          "count": "36028797018963968",
+          "D": 0,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "prefix",
+          "tape": "00",
+          "count": "9010275256722944",
+          "D": 1,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "prefix",
+          "tape": "000",
+          "count": "2247107285185128",
+          "D": 2,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "prefix",
+          "tape": "0001",
+          "count": "560864480396748",
+          "D": 2,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "prefix",
+          "tape": "00011",
+          "count": "140505284508792",
+          "D": 3,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "prefix",
+          "tape": "000111",
+          "count": "33448290794532",
+          "D": 4,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "prefix",
+          "tape": "0001111",
+          "count": "8357657755248",
+          "D": 5,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "prefix",
+          "tape": "00011111",
+          "count": "2349358712442",
+          "D": 6,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "prefix",
+          "tape": "000111111",
+          "count": "792254285262",
+          "D": 7,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "000111111",
+          "count": "792254285262",
+          "D": 7,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "0001111110",
+          "count": "87003258786",
+          "D": 7,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "00011111100",
+          "count": "17042311710",
+          "D": 8,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "000111111001",
+          "count": "5163976476",
+          "D": 8,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "00011111101",
+          "count": "39290514480",
+          "D": 7,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "000111111010",
+          "count": "572454540",
+          "D": 7,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "0001111110100",
+          "count": "85179276",
+          "D": 8,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "0001111110101",
+          "count": "487275264",
+          "D": 7,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "000111111011",
+          "count": "11143479420",
+          "D": 8,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "0001111110110",
+          "count": "2638221840",
+          "D": 8,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "00011111101101",
+          "count": "1533874320",
+          "D": 8,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "0001111110111",
+          "count": "5516905788",
+          "D": 9,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "00011111101110",
+          "count": "5326797168",
+          "D": 9,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "00011111101111",
+          "count": "190108620",
+          "D": 10,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "000111111011111",
+          "count": "190108620",
+          "D": 11,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "0001111110111110",
+          "count": "190108620",
+          "D": 11,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "00011111101111100",
+          "count": "190108620",
+          "D": 12,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "000111111011111001",
+          "count": "190108620",
+          "D": 12,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "0001111110111110011",
+          "count": "190108620",
+          "D": 13,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "0001111111",
+          "count": "438162285492",
+          "D": 8,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "00011111110",
+          "count": "9939245616",
+          "D": 8,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "000111111100",
+          "count": "8398835244",
+          "D": 9,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "0001111111000",
+          "count": "167629176",
+          "D": 10,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "000111111101",
+          "count": "848373588",
+          "D": 8,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "0001111111010",
+          "count": "21502584",
+          "D": 8,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "00011111110100",
+          "count": "21502584",
+          "D": 9,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "000111111101001",
+          "count": "21502584",
+          "D": 9,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "0001111111011",
+          "count": "826871004",
+          "D": 9,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "00011111110111",
+          "count": "826871004",
+          "D": 10,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "00011111111",
+          "count": "49655496744",
+          "D": 9,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "000111111110",
+          "count": "21266613504",
+          "D": 9,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "0001111111100",
+          "count": "239123664",
+          "D": 10,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "00011111111000",
+          "count": "164030832",
+          "D": 11,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "000111111110000",
+          "count": "164030832",
+          "D": 12,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "0001111111101",
+          "count": "168573960",
+          "D": 9,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "000111111111",
+          "count": "15336116856",
+          "D": 10,
+          "one_bit_passes": true
+        }
+      ]
+    },
+    {
+      "kind": "summary",
+      "mode": "tree",
+      "r": 32,
+      "cut": 10,
+      "requested_prefix": "001110000",
+      "completed_prefix": "001110000",
+      "base_count": "38168795487780",
+      "status": "complete",
+      "complete": true,
+      "visits": 75,
+      "peak_live_nodes": 1373805,
+      "cache_evictions": 0,
+      "max_N": 17,
+      "max_D": 12,
+      "mortality_mass": "38168795487780",
+      "largest_one_bit_ratio": "9542198871945/36028797018963968",
+      "largest_ratio_tape": "001110000",
+      "one_bit_violations": {},
+      "records": [
+        {
+          "kind": "prefix",
+          "tape": "0",
+          "count": "2305843009213693952",
+          "D": 0,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "prefix",
+          "tape": "00",
+          "count": "576376397360501760",
+          "D": 1,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "prefix",
+          "tape": "001",
+          "count": "144097192669899960",
+          "D": 1,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "prefix",
+          "tape": "0011",
+          "count": "36024517847568852",
+          "D": 2,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "prefix",
+          "tape": "00111",
+          "count": "9034380172011870",
+          "D": 3,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "prefix",
+          "tape": "001110",
+          "count": "2227230446611500",
+          "D": 3,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "prefix",
+          "tape": "0011100",
+          "count": "551481232136670",
+          "D": 4,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "prefix",
+          "tape": "00111000",
+          "count": "143881287283260",
+          "D": 5,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "prefix",
+          "tape": "001110000",
+          "count": "38168795487780",
+          "D": 6,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "001110000",
+          "count": "38168795487780",
+          "D": 6,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "0011100000",
+          "count": "8828143963812",
+          "D": 7,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "00111000000",
+          "count": "1591608201084",
+          "D": 8,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "001110000000",
+          "count": "172218459906",
+          "D": 9,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "0011100000000",
+          "count": "7699954608",
+          "D": 10,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "00111000000000",
+          "count": "7699954608",
+          "D": 11,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "001110000000000",
+          "count": "555532992",
+          "D": 12,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "001110000000001",
+          "count": "4907173104",
+          "D": 11,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "0011100000001",
+          "count": "111125817756",
+          "D": 9,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "001110000001",
+          "count": "311553580500",
+          "D": 8,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "0011100000010",
+          "count": "60444362376",
+          "D": 8,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "00111000000101",
+          "count": "59987314368",
+          "D": 8,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "001110000001010",
+          "count": "228427776",
+          "D": 8,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "001110000001011",
+          "count": "2215308528",
+          "D": 9,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "0011100000010110",
+          "count": "2215308528",
+          "D": 9,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "0011100000011",
+          "count": "248277543012",
+          "D": 9,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "00111000000110",
+          "count": "4336644096",
+          "D": 9,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "00111000000111",
+          "count": "149592978252",
+          "D": 10,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "001110000001111",
+          "count": "149592978252",
+          "D": 11,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "00111000001",
+          "count": "1458073108656",
+          "D": 7,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "001110000010",
+          "count": "87963344496",
+          "D": 7,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "0011100000100",
+          "count": "16441866000",
+          "D": 8,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "00111000001000",
+          "count": "8036568900",
+          "D": 9,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "001110000010000",
+          "count": "8036568900",
+          "D": 10,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "00111000001001",
+          "count": "571069440",
+          "D": 8,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "001110000010011",
+          "count": "571069440",
+          "D": 9,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "0011100000101",
+          "count": "58193305632",
+          "D": 7,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "00111000001010",
+          "count": "897894720",
+          "D": 7,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "001110000011",
+          "count": "283753184940",
+          "D": 8,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "0011100000110",
+          "count": "1127862144",
+          "D": 8,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "00111000001100",
+          "count": "1127862144",
+          "D": 9,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "001110000011000",
+          "count": "1127862144",
+          "D": 10,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "0011100000110000",
+          "count": "757506816",
+          "D": 11,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "00111000001100000",
+          "count": "757506816",
+          "D": 12,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "0011100000110001",
+          "count": "370355328",
+          "D": 10,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "0011100000111",
+          "count": "190093232268",
+          "D": 9,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "00111000001110",
+          "count": "189549036684",
+          "D": 9,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "001110000011101",
+          "count": "99410134572",
+          "D": 9,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "0011100001",
+          "count": "11565481350294",
+          "D": 6,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "00111000010",
+          "count": "4197488767866",
+          "D": 6,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "001110000100",
+          "count": "513427763808",
+          "D": 7,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "0011100001000",
+          "count": "1225227384",
+          "D": 8,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "00111000010000",
+          "count": "1130748984",
+          "D": 9,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "0011100001001",
+          "count": "491669574912",
+          "D": 7,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "00111000010010",
+          "count": "5432158080",
+          "D": 7,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "001110000101",
+          "count": "632995447734",
+          "D": 6,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "0011100001010",
+          "count": "56779144776",
+          "D": 6,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "00111000010101",
+          "count": "16408308672",
+          "D": 6,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "001110000101010",
+          "count": "11453336496",
+          "D": 6,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "0011100001010100",
+          "count": "11453336496",
+          "D": 7,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "001110000101011",
+          "count": "543775680",
+          "D": 7,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "0011100001011",
+          "count": "13882485510",
+          "D": 7,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "00111000010110",
+          "count": "1497207078",
+          "D": 7,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "00111000010111",
+          "count": "3092103072",
+          "D": 8,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "001110000101110",
+          "count": "2571212160",
+          "D": 8,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "0011100001011100",
+          "count": "2571212160",
+          "D": 9,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "00111000010111001",
+          "count": "2571212160",
+          "D": 9,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "001110000101111",
+          "count": "366576192",
+          "D": 9,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "00111000011",
+          "count": "1641487965768",
+          "D": 7,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "001110000110",
+          "count": "127306309068",
+          "D": 7,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "0011100001100",
+          "count": "7563870720",
+          "D": 8,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "00111000011001",
+          "count": "252782208",
+          "D": 8,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "001110000110011",
+          "count": "252782208",
+          "D": 9,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "0011100001101",
+          "count": "9601804800",
+          "D": 7,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "00111000011010",
+          "count": "8896366080",
+          "D": 7,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "001110000110101",
+          "count": "1025183952",
+          "D": 7,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "0011100001101010",
+          "count": "1025183952",
+          "D": 7,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "001110000111",
+          "count": "721638339624",
+          "D": 8,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "0011100001110",
+          "count": "496337971680",
+          "D": 8,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "00111000011100",
+          "count": "456996209472",
+          "D": 9,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "001110000111000",
+          "count": "456996209472",
+          "D": 10,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "00111000011101",
+          "count": "36488082960",
+          "D": 8,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "001110000111011",
+          "count": "36488082960",
+          "D": 9,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "0011100001111",
+          "count": "85385013408",
+          "D": 9,
+          "one_bit_passes": true
+        },
+        {
+          "kind": "node",
+          "tape": "00111000011110",
+          "count": "10258534656",
+          "D": 9,
+          "one_bit_passes": true
+        }
+      ]
+    }
+  ],
+  "old_endpoint_checks": [
+    {
+      "r": 22,
+      "prefix": "000111111",
+      "all_tree_counts_match": true,
+      "independently_recomputed_endpoints": [
+        {
+          "endpoint": "2121032121212132030303030303032",
+          "independent_count": {
+            "ancestors": 2422224,
+            "oracle_recomputed_edges": 4412,
+            "column_class_widths": [
+              1,
+              2,
+              2,
+              6,
+              11,
+              20,
+              34,
+              40,
+              43,
+              84,
+              76,
+              132,
+              86,
+              164,
+              38,
+              26,
+              38,
+              74,
+              44,
+              88,
+              94,
+              176
+            ],
+            "accepted_terminal_columns": [
+              419096
+            ],
+            "example_original_words": [
+              "2333103103333311210231"
+            ]
+          }
+        },
+        {
+          "endpoint": "2121213203102132030303030303032",
+          "independent_count": {
+            "ancestors": 250776,
+            "oracle_recomputed_edges": 6204,
+            "column_class_widths": [
+              1,
+              2,
+              2,
+              6,
+              3,
+              6,
+              12,
+              28,
+              7,
+              16,
+              16,
+              22,
+              24,
+              48,
+              104,
+              144,
+              129,
+              262,
+              170,
+              296,
+              253,
+              428
+            ],
+            "accepted_terminal_columns": [
+              419097
+            ],
+            "example_original_words": [
+              "2331023121212100033312"
+            ]
+          }
+        },
+        {
+          "endpoint": "3210213121212132030303030303032",
+          "independent_count": {
+            "ancestors": 6540588,
+            "oracle_recomputed_edges": 6928,
+            "column_class_widths": [
+              1,
+              1,
+              4,
+              8,
+              10,
+              18,
+              36,
+              26,
+              28,
+              60,
+              86,
+              162,
+              128,
+              232,
+              130,
+              118,
+              92,
+              166,
+              104,
+              174,
+              148,
+              260
+            ],
+            "accepted_terminal_columns": [
+              419096
+            ],
+            "example_original_words": [
+              "3102121233121212312131"
+            ]
+          }
+        },
+        {
+          "endpoint": "3210213203102132030303030303032",
+          "independent_count": {
+            "ancestors": 822636,
+            "oracle_recomputed_edges": 13260,
+            "column_class_widths": [
+              1,
+              1,
+              4,
+              8,
+              10,
+              18,
+              36,
+              42,
+              28,
+              46,
+              70,
+              104,
+              123,
+              224,
+              320,
+              380,
+              359,
+              646,
+              234,
+              366,
+              295,
+              496
+            ],
+            "accepted_terminal_columns": [
+              419097
+            ],
+            "example_original_words": [
+              "3103312100002313121212"
+            ]
+          }
+        },
+        {
+          "endpoint": "3210303121212132030303030303032",
+          "independent_count": {
+            "ancestors": 4919292,
+            "oracle_recomputed_edges": 5196,
+            "column_class_widths": [
+              1,
+              1,
+              4,
+              8,
+              4,
+              8,
+              18,
+              36,
+              12,
+              26,
+              28,
+              58,
+              80,
+              164,
+              120,
+              110,
+              85,
+              142,
+              88,
+              146,
+              160,
+              294
+            ],
+            "accepted_terminal_columns": [
+              419096
+            ],
+            "example_original_words": [
+              "3133313102121000021021"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "r": 24,
+      "prefix": "000111000",
+      "all_tree_counts_match": true,
+      "independently_recomputed_endpoints": [
+        {
+          "endpoint": "212103212130322121310303203030303",
+          "independent_count": {
+            "ancestors": 85812048,
+            "oracle_recomputed_edges": 11316,
+            "column_class_widths": [
+              1,
+              2,
+              2,
+              6,
+              11,
+              20,
+              34,
+              40,
+              43,
+              84,
+              28,
+              32,
+              60,
+              110,
+              113,
+              196,
+              305,
+              546,
+              630,
+              192,
+              102,
+              158,
+              114,
+              190
+            ],
+            "accepted_terminal_columns": [
+              460056
+            ],
+            "example_original_words": [
+              "233310002331210310012331"
+            ]
+          }
+        },
+        {
+          "endpoint": "212103220303222121310303203030303",
+          "independent_count": {
+            "ancestors": 883548,
+            "oracle_recomputed_edges": 3068,
+            "column_class_widths": [
+              1,
+              2,
+              2,
+              6,
+              11,
+              20,
+              34,
+              18,
+              22,
+              44,
+              72,
+              128,
+              97,
+              38,
+              4,
+              6,
+              8,
+              20,
+              44,
+              30,
+              38,
+              66,
+              56,
+              108
+            ],
+            "accepted_terminal_columns": [
+              460057,
+              460056
+            ],
+            "example_original_words": [
+              "231031310212131012331033",
+              "231031310212131012331000"
+            ]
+          }
+        },
+        {
+          "endpoint": "212103221213222121310303203030303",
+          "independent_count": {
+            "ancestors": 6368544,
+            "oracle_recomputed_edges": 2468,
+            "column_class_widths": [
+              1,
+              2,
+              2,
+              6,
+              11,
+              20,
+              34,
+              18,
+              20,
+              30,
+              64,
+              62,
+              66,
+              28,
+              11,
+              22,
+              14,
+              26,
+              38,
+              18,
+              28,
+              54,
+              42,
+              80
+            ],
+            "accepted_terminal_columns": [
+              460057
+            ],
+            "example_original_words": [
+              "231233331213312312133312"
+            ]
+          }
+        },
+        {
+          "endpoint": "212121321030322121310303203030303",
+          "independent_count": {
+            "ancestors": 64447488,
+            "oracle_recomputed_edges": 5244,
+            "column_class_widths": [
+              1,
+              2,
+              2,
+              6,
+              3,
+              6,
+              12,
+              28,
+              24,
+              16,
+              34,
+              44,
+              74,
+              104,
+              53,
+              86,
+              106,
+              164,
+              176,
+              88,
+              64,
+              122,
+              96,
+              158
+            ],
+            "accepted_terminal_columns": [
+              460056
+            ],
+            "example_original_words": [
+              "233333312331021212333331"
+            ]
+          }
+        },
+        {
+          "endpoint": "213203032030322121310303203030303",
+          "independent_count": {
+            "ancestors": 682344,
+            "oracle_recomputed_edges": 2732,
+            "column_class_widths": [
+              1,
+              2,
+              2,
+              4,
+              3,
+              4,
+              10,
+              22,
+              33,
+              26,
+              56,
+              54,
+              80,
+              38,
+              22,
+              32,
+              34,
+              52,
+              98,
+              16,
+              18,
+              36,
+              40,
+              80
+            ],
+            "accepted_terminal_columns": [
+              460056
+            ],
+            "example_original_words": [
+              "212131123333310210313331"
+            ]
+          }
+        },
+        {
+          "endpoint": "213221212130322121310303203030303",
+          "independent_count": {
+            "ancestors": 1143072,
+            "oracle_recomputed_edges": 3480,
+            "column_class_widths": [
+              1,
+              2,
+              2,
+              4,
+              5,
+              10,
+              22,
+              40,
+              11,
+              20,
+              22,
+              18,
+              40,
+              34,
+              22,
+              32,
+              59,
+              126,
+              186,
+              52,
+              32,
+              68,
+              62,
+              138
+            ],
+            "accepted_terminal_columns": [
+              460056
+            ],
+            "example_original_words": [
+              "210210313133313331310031"
+            ]
+          }
+        },
+        {
+          "endpoint": "213221213030322121310303203030303",
+          "independent_count": {
+            "ancestors": 22622976,
+            "oracle_recomputed_edges": 4520,
+            "column_class_widths": [
+              1,
+              2,
+              2,
+              4,
+              5,
+              10,
+              22,
+              40,
+              46,
+              26,
+              54,
+              36,
+              82,
+              89,
+              42,
+              72,
+              79,
+              144,
+              134,
+              58,
+              40,
+              70,
+              72,
+              136
+            ],
+            "accepted_terminal_columns": [
+              460056
+            ],
+            "example_original_words": [
+              "210211233333313100000031"
+            ]
+          }
+        },
+        {
+          "endpoint": "213221213032222121310303203030303",
+          "independent_count": {
+            "ancestors": 10163232,
+            "oracle_recomputed_edges": 2864,
+            "column_class_widths": [
+              1,
+              2,
+              2,
+              4,
+              5,
+              10,
+              22,
+              40,
+              46,
+              26,
+              54,
+              66,
+              124,
+              50,
+              46,
+              8,
+              14,
+              26,
+              54,
+              20,
+              20,
+              40,
+              36,
+              78
+            ],
+            "accepted_terminal_columns": [
+              460057,
+              460056
+            ],
+            "example_original_words": [
+              "210211233100313100233123",
+              "210211233100313100233310"
+            ]
+          }
+        },
+        {
+          "endpoint": "303132102132222121310303203030303",
+          "independent_count": {
+            "ancestors": 56749248,
+            "oracle_recomputed_edges": 2840,
+            "column_class_widths": [
+              1,
+              1,
+              2,
+              4,
+              6,
+              12,
+              22,
+              24,
+              22,
+              46,
+              90,
+              134,
+              18,
+              36,
+              20,
+              6,
+              8,
+              14,
+              32,
+              36,
+              42,
+              84,
+              50,
+              88
+            ],
+            "accepted_terminal_columns": [
+              460056,
+              460057
+            ],
+            "example_original_words": [
+              "333131310023123331333100",
+              "333131310023123331333133"
+            ]
+          }
+        },
+        {
+          "endpoint": "303132121303222121310303203030303",
+          "independent_count": {
+            "ancestors": 48914280,
+            "oracle_recomputed_edges": 3460,
+            "column_class_widths": [
+              1,
+              1,
+              2,
+              4,
+              6,
+              12,
+              22,
+              26,
+              42,
+              56,
+              48,
+              92,
+              72,
+              111,
+              48,
+              20,
+              16,
+              32,
+              54,
+              40,
+              38,
+              66,
+              56,
+              108
+            ],
+            "accepted_terminal_columns": [
+              460056,
+              460057
+            ],
+            "example_original_words": [
+              "333121210121000123312310",
+              "333121210121000313100312"
+            ]
+          }
+        },
+        {
+          "endpoint": "321021321030322121310303203030303",
+          "independent_count": {
+            "ancestors": 55885140,
+            "oracle_recomputed_edges": 7464,
+            "column_class_widths": [
+              1,
+              1,
+              4,
+              8,
+              10,
+              18,
+              36,
+              42,
+              52,
+              76,
+              72,
+              100,
+              178,
+              144,
+              72,
+              110,
+              138,
+              210,
+              212,
+              92,
+              68,
+              126,
+              96,
+              158
+            ],
+            "accepted_terminal_columns": [
+              460056
+            ],
+            "example_original_words": [
+              "310333131311233123331121"
+            ]
+          }
+        },
+        {
+          "endpoint": "321030310213222121310303203030303",
+          "independent_count": {
+            "ancestors": 5397840,
+            "oracle_recomputed_edges": 3772,
+            "column_class_widths": [
+              1,
+              1,
+              4,
+              8,
+              4,
+              8,
+              18,
+              36,
+              42,
+              48,
+              90,
+              56,
+              90,
+              44,
+              50,
+              44,
+              27,
+              50,
+              96,
+              28,
+              42,
+              84,
+              72,
+              140
+            ],
+            "accepted_terminal_columns": [
+              460057
+            ],
+            "example_original_words": [
+              "313112331123312313333312"
+            ]
+          }
+        },
+        {
+          "endpoint": "321030313030322121310303203030303",
+          "independent_count": {
+            "ancestors": 16100208,
+            "oracle_recomputed_edges": 2664,
+            "column_class_widths": [
+              1,
+              1,
+              4,
+              8,
+              4,
+              8,
+              18,
+              36,
+              28,
+              20,
+              32,
+              22,
+              40,
+              20,
+              26,
+              42,
+              48,
+              90,
+              124,
+              32,
+              8,
+              18,
+              36,
+              78
+            ],
+            "accepted_terminal_columns": [
+              460056
+            ],
+            "example_original_words": [
+              "313312131031212312100031"
+            ]
+          }
+        },
+        {
+          "endpoint": "321030313032222121310303203030303",
+          "independent_count": {
+            "ancestors": 5458752,
+            "oracle_recomputed_edges": 2648,
+            "column_class_widths": [
+              1,
+              1,
+              4,
+              8,
+              4,
+              8,
+              18,
+              36,
+              28,
+              20,
+              32,
+              36,
+              65,
+              18,
+              7,
+              4,
+              10,
+              22,
+              46,
+              44,
+              48,
+              106,
+              96,
+              164
+            ],
+            "accepted_terminal_columns": [
+              460056,
+              460057
+            ],
+            "example_original_words": [
+              "313331233333123123112100",
+              "313331233333123123112133"
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "independent_transfer_root_counts": [
+    {
+      "r": 22,
+      "prefix": "000111111",
+      "ancestors": "14955516"
+    },
+    {
+      "r": 24,
+      "prefix": "000111000",
+      "ancestors": "380628720"
+    },
+    {
+      "r": 29,
+      "prefix": "000111000",
+      "ancestors": "667110554910"
+    },
+    {
+      "r": 29,
+      "prefix": "000111111",
+      "ancestors": "792254285262"
+    },
+    {
+      "r": 32,
+      "prefix": "000111000",
+      "ancestors": "36977226550344"
+    },
+    {
+      "r": 32,
+      "prefix": "001110000",
+      "ancestors": "38168795487780"
+    },
+    {
+      "r": 35,
+      "prefix": "000111000",
+      "ancestors": "2248825019423562"
+    }
+  ],
+  "new_independent_fiber_checks": [
+    {
+      "r": 32,
+      "tape": "000111000011100000",
+      "D": 13,
+      "ancestors": 8839609056,
+      "one_bit_ratio": "276237783/35184372088832",
+      "endpoint_fibers": [
+        {
+          "endpoint": "30312121310303131021322121310303203030303",
+          "representative_original": "33023121212312103330101331013131",
+          "independent_count": {
+            "ancestors": 8839609056,
+            "oracle_recomputed_edges": 5316,
+            "column_class_widths": [
+              1,
+              1,
+              2,
+              4,
+              2,
+              6,
+              14,
+              32,
+              44,
+              30,
+              56,
+              30,
+              58,
+              108,
+              42,
+              34,
+              16,
+              22,
+              26,
+              52,
+              108,
+              102,
+              37,
+              34,
+              66,
+              124,
+              108,
+              22,
+              26,
+              54,
+              68,
+              112
+            ],
+            "accepted_terminal_columns": [
+              460056
+            ],
+            "example_original_words": [
+              "33123121212331000231121331213131"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "r": 35,
+      "tape": "000111000011000000",
+      "D": 13,
+      "ancestors": 1239750743616,
+      "one_bit_ratio": "19371105369/1125899906842624",
+      "endpoint_fibers": [
+        {
+          "endpoint": "21320303203103210321032222121310303203030303",
+          "representative_original": "21213133313331123121333101212233133",
+          "independent_count": {
+            "ancestors": 293998812408,
+            "oracle_recomputed_edges": 16724,
+            "column_class_widths": [
+              1,
+              2,
+              2,
+              4,
+              3,
+              4,
+              10,
+              22,
+              33,
+              26,
+              56,
+              54,
+              76,
+              64,
+              124,
+              126,
+              118,
+              182,
+              240,
+              276,
+              442,
+              524,
+              574,
+              122,
+              61,
+              49,
+              48,
+              72,
+              108,
+              188,
+              142,
+              134,
+              182,
+              112,
+              180
+            ],
+            "accepted_terminal_columns": [
+              460057,
+              460056
+            ],
+            "example_original_words": [
+              "21213133313121233102333131121312312",
+              "21213133313121233333312331231213100"
+            ]
+          }
+        },
+        {
+          "endpoint": "21320303203103210321030322121310303203030303",
+          "representative_original": "21212100212221021322013101130301121",
+          "independent_count": {
+            "ancestors": 945751931208,
+            "oracle_recomputed_edges": 18116,
+            "column_class_widths": [
+              1,
+              2,
+              2,
+              4,
+              3,
+              4,
+              10,
+              22,
+              33,
+              26,
+              56,
+              54,
+              76,
+              64,
+              124,
+              126,
+              118,
+              182,
+              240,
+              276,
+              442,
+              524,
+              370,
+              556,
+              142,
+              58,
+              100,
+              126,
+              200,
+              206,
+              92,
+              68,
+              126,
+              96,
+              158
+            ],
+            "accepted_terminal_columns": [
+              460056
+            ],
+            "example_original_words": [
+              "21213133123121003100012131333331121"
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "source_sha256": {
+    "guarded_history_bdd.py": "097ad2553db85586e10a091961b2f494218fff84ac8c104ce6fa9ba5b92ae3a4",
+    "guarded_history_bdd.cpp": "73483c762b3695d7307cb91371864a3e54092affac6737be73469acef0bde4c5",
+    "weighted_history_endpoints.py": "bfc6b3be19bbc4ce67ce8867365e65c8395ea17410f13e58366e9764cc08f35c",
+    "cumulative_history_transfer.py": "63fbc2090b863a47feca1f8e995ea2d2e88ebfd0b4029434f8b8cf1199edb1c2",
+    "panel/cert33.py": "fc723bdceb17641934264d158c49952d89400e207312a11d9ab4007e63e4637f",
+    "weighted-history-endpoints.json": "80a647843df0eed056a7a50d6875cb3c3b16d2cf60714f1c96c0320b2d9bd910"
+  },
+  "seconds": 15.012060083994584
+}

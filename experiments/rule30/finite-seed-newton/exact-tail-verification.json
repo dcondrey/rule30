@@ -1,0 +1,227 @@
+{
+  "status": "passed",
+  "scope": "The sixteen-exterior game under-approximates exact tail-independent quietness; at the X window the exact set is 185 words, certified by game windows through 21, and every other head-01 word has a replayed rising tail. No universal attraction theorem.",
+  "front_moves": {
+    "table": {
+      "0": [
+        "advance",
+        "advance",
+        "advance",
+        "stay",
+        "advance",
+        "advance",
+        "advance"
+      ],
+      "1": [
+        "advance",
+        "advance",
+        "decision",
+        "decision",
+        "stay",
+        "advance",
+        "advance"
+      ],
+      "2": [
+        "advance",
+        "decision",
+        "stay",
+        "advance",
+        "advance",
+        "stay",
+        "advance"
+      ],
+      "3": [
+        "decision",
+        "retreat",
+        "advance",
+        "decision",
+        "decision",
+        "decision",
+        "decision"
+      ]
+    },
+    "decisions": [
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        3,
+        3
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        3,
+        5
+      ],
+      [
+        3,
+        6
+      ]
+    ],
+    "unconditional_retreat": [
+      [
+        3,
+        1
+      ]
+    ],
+    "every_block_moves": true,
+    "always_stay": {
+      "microsteps": 12,
+      "cells": 7,
+      "decisions": 3
+    }
+  },
+  "empty_safe_sets": {
+    "6": 0,
+    "7": 0,
+    "8": 0,
+    "9": 0,
+    "10": 0,
+    "11": 0,
+    "12": 0,
+    "13": 0
+  },
+  "exterior_image_sizes": {
+    "1": 32,
+    "2": 120,
+    "3": 72,
+    "4": 22,
+    "5": 4,
+    "6": 6
+  },
+  "reachable_window_gap_two_blocks": 1711,
+  "alternating_word": {
+    "word": 682,
+    "images": [
+      674
+    ]
+  },
+  "certificate_check": {
+    "head01_words": 4096,
+    "exact_words": 185,
+    "game_safe_words": 171,
+    "exact_chain": {
+      "sizes": {
+        "14": 185,
+        "13": 65,
+        "12": 17,
+        "11": 6,
+        "10": 1,
+        "9": 0
+      },
+      "members": {
+        "11": [
+          426,
+          674,
+          682,
+          1122,
+          1130,
+          1706
+        ],
+        "10": [
+          682
+        ]
+      },
+      "least_width": 10
+    },
+    "extras": 14,
+    "extras_verified_in_pure_python": 12,
+    "extras_by_level": {
+      "1": 10,
+      "2": 2,
+      "5": 1,
+      "6": 1
+    },
+    "pullback_sizes_recomputed": {
+      "1": 181,
+      "2": 183
+    },
+    "witnesses": 3911,
+    "longest_witness_blocks": 33,
+    "game_depth_max": 15,
+    "depth_agreement_levels": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ]
+  },
+  "pullback_sizes": {
+    "14": 171,
+    "15": 181,
+    "16": 183,
+    "17": 183,
+    "18": 183,
+    "19": 184,
+    "20": 185,
+    "21": 185
+  },
+  "search": {
+    "compiler": "Apple clang version 21.0.0 (clang-2100.3.34.2)",
+    "dfs_budget_per_depth": 200000,
+    "dfs_max_blocks": 28,
+    "dfs_witnesses": 3871,
+    "dfs_longest_blocks": 28,
+    "structured_witnesses": 40,
+    "structured_longest_blocks": 33,
+    "structured_free_groups": 2,
+    "structured_continuation_blocks": 300
+  },
+  "depth_agreement": [
+    {
+      "K": 1,
+      "exact": 2560,
+      "game": 2560
+    },
+    {
+      "K": 2,
+      "exact": 2144,
+      "game": 2144
+    },
+    {
+      "K": 3,
+      "exact": 1760,
+      "game": 1760
+    },
+    {
+      "K": 4,
+      "exact": 1559,
+      "game": 1559
+    },
+    {
+      "K": 5,
+      "exact": 1436,
+      "game": 1436
+    }
+  ],
+  "certificate": "exact-tail-certificate.json",
+  "certificate_sha256": "ebfa1bc7908fd8ac6243d74d7561312142457dd1b15a342a7825d4fed7471af4",
+  "sha256": {
+    "RESULTS.md": "148208c4f33782b4610d9d14c4b22b8ccb2326b1cee467b1d09df6e2bb189c59",
+    "exact_tails.py": "b46bc882579ecec5d1a67e2bfbdef11c0edbaf27d7018fde99505d85e53980d2",
+    "search_rising_tails.c": "38e7acc8e33df4072949f37e2cbe45a17de8fe16cf9e97fbd8ce8883aac060d0",
+    "test_exact_tails.py": "e909cffcfb6d15dde62957eca4839b20463906d5cae92fd7c2d1840e872d84f4",
+    "lattice_frame.py": "be185bc62f030f899b6c3c6cfb4fa50991e2fb79eee90cf9c7dd8b00112142e2",
+    "survivors.py": "3a79e7f04f7f69a88b061d85187a227c6cc67a93b87c23f82c6f204561e9a075",
+    "zero_suffix.py": "b2c7d491665446c3302e9fa2185562f7b7468ff5d10a9047ba9ad79b74b0a165",
+    "verify.py": "c44b56f34239dd4dc3fa14ef0194be6fe440a8c405f1a2911f9c18304771eef4"
+  },
+  "cap_sha256": "90313885ec5ddcf4513dce996fce93c655e06b7343e62cdb348c6ace1a30d38b"
+}

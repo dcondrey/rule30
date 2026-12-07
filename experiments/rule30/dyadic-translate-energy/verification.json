@@ -1,0 +1,164 @@
+{
+  "checker": {
+    "path": "experiments/rule30/dyadic-translate-energy/verify.py",
+    "sha256": "b95b852f68a211c96c5a27f5d32d420e5620bd2975c6421174c686223f994df9"
+  },
+  "controls": {
+    "decimation": {
+      "actual_witness": {
+        "coarse_energy": "2",
+        "coarse_sums": [
+          -2,
+          0
+        ],
+        "cross_term": 2,
+        "fine_energy": "5",
+        "signs": [
+          -1,
+          -1,
+          1,
+          -1,
+          -1
+        ]
+      },
+      "five_sign_words": 32,
+      "two_branch_energy_identities": 64,
+      "wrong_odd_shift_rejections": 32
+    },
+    "periodic": {
+      "balanced_period_two_normalized_energy": "(m-2)^2/m^2 -> 1",
+      "cyclic_words": 126,
+      "energies": 1134,
+      "residue_class_identities": 2114
+    },
+    "reaction": {
+      "actual_center_sign_prefix": [
+        -1,
+        -1,
+        1,
+        -1,
+        -1
+      ],
+      "boundary_comparisons": 3,
+      "center_controls": [
+        {
+          "B": 0,
+          "D": 0,
+          "cones": [
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              1,
+              1,
+              1
+            ]
+          ],
+          "source_energy": 0,
+          "t": 0,
+          "target_energy": 0
+        },
+        {
+          "B": -1,
+          "D": -1,
+          "cones": [
+            [
+              1,
+              1,
+              1
+            ],
+            [
+              1,
+              0,
+              0
+            ]
+          ],
+          "source_energy": 4,
+          "t": 1,
+          "target_energy": 0
+        },
+        {
+          "B": 1,
+          "D": -1,
+          "cones": [
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              1
+            ]
+          ],
+          "source_energy": 0,
+          "t": 2,
+          "target_energy": 4
+        },
+        {
+          "B": 2,
+          "D": 0,
+          "cones": [
+            [
+              0,
+              1,
+              1
+            ],
+            [
+              0,
+              1,
+              0
+            ]
+          ],
+          "source_energy": 4,
+          "t": 3,
+          "target_energy": 4
+        }
+      ],
+      "characteristic_checks": 6,
+      "coupled_increment_coefficients_in_lambda": [
+        4,
+        0
+      ],
+      "independently_matched_singleton_rows": 9,
+      "local_two_cone_cases": 64,
+      "two_step_source_and_target": [
+        0,
+        4
+      ]
+    },
+    "separator": {
+      "aggregate_translation_counts_checked": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "exact_correlations": {
+        "1": "1/2",
+        "2": "0",
+        "3": "0",
+        "4": "0",
+        "5": "0",
+        "6": "0",
+        "7": "0"
+      },
+      "independent_fair_configurations": 32,
+      "phase_resolved_lag_cases": 448
+    }
+  },
+  "scope": "Exact finite controls for written infinite proofs; no singleton asymptotic estimate.",
+  "source": {
+    "path": "docs/rule30/RESULTS-p2/RESULTS-p2-sparse-difference-correlations.md",
+    "preserved_prefix_bytes": 15576,
+    "preserved_prefix_sha256": "27cc574a61007197e38951e073ababf41ac6ff2c48765f46ef8be413caaf1350",
+    "sha256": "dfe4c5906ce94ebbe98000d652f249d709326a3a9e11dd67df0359deda6e5d3e"
+  },
+  "status": "PASS"
+}

@@ -1,0 +1,233 @@
+{
+  "status": "verified",
+  "date": "2026-09-26",
+  "horizon": 8,
+  "scope": "Finite implementation controls; all-length theorem is a written proof.",
+  "local_cross_term_cases": 64,
+  "basis": [
+    {
+      "n": 0,
+      "seed": [
+        0
+      ],
+      "word": "111001101"
+    },
+    {
+      "n": 1,
+      "seed": [
+        0,
+        1
+      ],
+      "word": "010011000"
+    },
+    {
+      "n": 2,
+      "seed": [
+        0,
+        3
+      ],
+      "word": "001010010"
+    },
+    {
+      "n": 3,
+      "seed": [
+        0,
+        5
+      ],
+      "word": "000110010"
+    },
+    {
+      "n": 4,
+      "seed": [
+        0,
+        7
+      ],
+      "word": "000010001"
+    },
+    {
+      "n": 5,
+      "seed": [
+        0,
+        9
+      ],
+      "word": "000001100"
+    },
+    {
+      "n": 6,
+      "seed": [
+        0,
+        11
+      ],
+      "word": "000000101"
+    },
+    {
+      "n": 7,
+      "seed": [
+        0,
+        13
+      ],
+      "word": "000000011"
+    },
+    {
+      "n": 8,
+      "seed": [
+        0,
+        15
+      ],
+      "word": "000000001"
+    }
+  ],
+  "constructions": [
+    {
+      "word": "000000000",
+      "coefficients": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "seed": []
+    },
+    {
+      "word": "111111111",
+      "coefficients": [
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "seed": [
+        0,
+        96,
+        101
+      ]
+    },
+    {
+      "word": "101001011",
+      "coefficients": [
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        1,
+        0
+      ],
+      "seed": [
+        0,
+        32,
+        33,
+        128,
+        135,
+        160,
+        169,
+        224,
+        237
+      ]
+    },
+    {
+      "word": "000000001",
+      "coefficients": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "seed": [
+        256,
+        271
+      ]
+    },
+    {
+      "word": "110010100",
+      "coefficients": [
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      "seed": [
+        0,
+        64,
+        67,
+        160,
+        169,
+        192,
+        203,
+        224,
+        237,
+        256,
+        271
+      ]
+    }
+  ],
+  "nonzero_all_zero_word_seed": [
+    0,
+    17
+  ],
+  "controls": {
+    "shifted_pair": [
+      5,
+      6
+    ],
+    "correct_pi": 1,
+    "wrong_pi": 0,
+    "shifted_output": [
+      4,
+      5,
+      7
+    ],
+    "wrong_even_gaps_rejected": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "rule150_delayed_one_rejected": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ]
+  },
+  "inputs": [
+    {
+      "path": "experiments/rule30/row-parity-delay/RESULTS.md",
+      "sha256": "06fb880b2127389712233eae5176b54ce292b972ce2eb666d11a8d8502911ab4"
+    },
+    {
+      "path": "experiments/rule30/row-parity-delay/verify_row_parity_words.py",
+      "sha256": "443cd97545aa9854821f81a4f2c0c87e28ae75adbe8120a5e3e8c322bbc1ba66"
+    }
+  ]
+}

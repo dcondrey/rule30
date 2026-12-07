@@ -1,0 +1,1069 @@
+{
+ "tables": {
+  "30": {
+   "phi": [
+    [
+     0,
+     1,
+     3,
+     2
+    ],
+    [
+     3,
+     2,
+     1,
+     0
+    ],
+    [
+     3,
+     2,
+     0,
+     1
+    ],
+    [
+     3,
+     2,
+     1,
+     0
+    ]
+   ],
+   "phi21": 2,
+   "phi12": 1,
+   "I_of_2^8": "12121212"
+  },
+  "90": {
+   "phi": [
+    [
+     0,
+     1,
+     2,
+     3
+    ],
+    [
+     1,
+     0,
+     3,
+     2
+    ],
+    [
+     2,
+     3,
+     0,
+     1
+    ],
+    [
+     3,
+     2,
+     1,
+     0
+    ]
+   ],
+   "phi21": 3,
+   "phi12": 3,
+   "I_of_2^8": "13213213"
+  },
+  "150": {
+   "phi": [
+    [
+     0,
+     1,
+     3,
+     2
+    ],
+    [
+     2,
+     3,
+     1,
+     0
+    ],
+    [
+     3,
+     2,
+     0,
+     1
+    ],
+    [
+     1,
+     0,
+     2,
+     3
+    ]
+   ],
+   "phi21": 2,
+   "phi12": 1,
+   "I_of_2^8": "12121212"
+  },
+  "210": {
+   "phi": [
+    [
+     0,
+     1,
+     2,
+     3
+    ],
+    [
+     1,
+     0,
+     2,
+     3
+    ],
+    [
+     2,
+     3,
+     0,
+     1
+    ],
+    [
+     1,
+     0,
+     2,
+     3
+    ]
+   ],
+   "phi21": 3,
+   "phi12": 2,
+   "I_of_2^8": "13333333"
+  },
+  "210d": {
+   "I_of_2^8": "02202202"
+  }
+ },
+ "rule30_checks": {
+  "phi_matches_lean": true,
+  "F4_22122Q": "11230303",
+  "F4_22222Q": "21230303",
+  "F5_222122Q": "01333210",
+  "F5_222222Q": "20333210",
+  "I_2^8": "12121212"
+ },
+ "identity_replays": {
+  "30": {
+   "122~222@F3": {
+    "holds_to_L6": true,
+    "first_failure_v": null
+   },
+   "2122~2222@F3": {
+    "holds_to_L6": true,
+    "first_failure_v": null
+   },
+   "22122~22222@F3 (refuted for 30)": {
+    "holds_to_L6": false,
+    "first_failure_v": ""
+   },
+   "2212222~2222222@F7": {
+    "holds_to_L6": true,
+    "first_failure_v": null
+   },
+   "22212222~22222222@F8": {
+    "holds_to_L6": true,
+    "first_failure_v": null
+   },
+   "1221~2221@F4 (k=2 absorption)": {
+    "holds_to_L6": true,
+    "first_failure_v": null
+   },
+   "12221~22221@F5 (k=3 absorption)": {
+    "holds_to_L6": true,
+    "first_failure_v": null
+   },
+   "22122 correction 02R2^3": {
+    "holds_to_L6": true,
+    "first_failure_v": null
+   }
+  },
+  "90": {
+   "122~222@F3": {
+    "holds_to_L6": false,
+    "first_failure_v": "00"
+   },
+   "2122~2222@F3": {
+    "holds_to_L6": false,
+    "first_failure_v": "00"
+   },
+   "22122~22222@F3 (refuted for 30)": {
+    "holds_to_L6": false,
+    "first_failure_v": ""
+   },
+   "2212222~2222222@F7": {
+    "holds_to_L6": false,
+    "first_failure_v": "0000"
+   },
+   "22212222~22222222@F8": {
+    "holds_to_L6": false,
+    "first_failure_v": "0000"
+   },
+   "1221~2221@F4 (k=2 absorption)": {
+    "holds_to_L6": false,
+    "first_failure_v": "0"
+   },
+   "12221~22221@F5 (k=3 absorption)": {
+    "holds_to_L6": false,
+    "first_failure_v": "00"
+   },
+   "22122 correction 02R2^3": {
+    "holds_to_L6": false,
+    "first_failure_v": ""
+   }
+  },
+  "150": {
+   "122~222@F3": {
+    "holds_to_L6": false,
+    "first_failure_v": "0"
+   },
+   "2122~2222@F3": {
+    "holds_to_L6": false,
+    "first_failure_v": ""
+   },
+   "22122~22222@F3 (refuted for 30)": {
+    "holds_to_L6": false,
+    "first_failure_v": "0"
+   },
+   "2212222~2222222@F7": {
+    "holds_to_L6": false,
+    "first_failure_v": "000"
+   },
+   "22212222~22222222@F8": {
+    "holds_to_L6": false,
+    "first_failure_v": "0"
+   },
+   "1221~2221@F4 (k=2 absorption)": {
+    "holds_to_L6": false,
+    "first_failure_v": "00"
+   },
+   "12221~22221@F5 (k=3 absorption)": {
+    "holds_to_L6": false,
+    "first_failure_v": "0"
+   },
+   "22122 correction 02R2^3": {
+    "holds_to_L6": false,
+    "first_failure_v": ""
+   }
+  },
+  "210": {
+   "122~222@F3": {
+    "holds_to_L6": true,
+    "first_failure_v": null
+   },
+   "2122~2222@F3": {
+    "holds_to_L6": false,
+    "first_failure_v": ""
+   },
+   "22122~22222@F3 (refuted for 30)": {
+    "holds_to_L6": false,
+    "first_failure_v": ""
+   },
+   "2212222~2222222@F7": {
+    "holds_to_L6": true,
+    "first_failure_v": null
+   },
+   "22212222~22222222@F8": {
+    "holds_to_L6": true,
+    "first_failure_v": null
+   },
+   "1221~2221@F4 (k=2 absorption)": {
+    "holds_to_L6": true,
+    "first_failure_v": null
+   },
+   "12221~22221@F5 (k=3 absorption)": {
+    "holds_to_L6": true,
+    "first_failure_v": null
+   },
+   "22122 correction 02R2^3": {
+    "holds_to_L6": false,
+    "first_failure_v": ""
+   }
+  },
+  "210d": {
+   "122~222@F3": {
+    "holds_to_L6": false,
+    "first_failure_v": "0"
+   },
+   "2122~2222@F3": {
+    "holds_to_L6": false,
+    "first_failure_v": ""
+   },
+   "22122~22222@F3 (refuted for 30)": {
+    "holds_to_L6": false,
+    "first_failure_v": "00"
+   },
+   "2212222~2222222@F7": {
+    "holds_to_L6": false,
+    "first_failure_v": "0"
+   },
+   "22212222~22222222@F8": {
+    "holds_to_L6": false,
+    "first_failure_v": "00"
+   },
+   "1221~2221@F4 (k=2 absorption)": {
+    "holds_to_L6": true,
+    "first_failure_v": null
+   },
+   "12221~22221@F5 (k=3 absorption)": {
+    "holds_to_L6": true,
+    "first_failure_v": null
+   },
+   "22122 correction 02R2^3": {
+    "holds_to_L6": false,
+    "first_failure_v": ""
+   }
+  }
+ },
+ "rw_replays": {
+  "30": {
+   "n1 r0 c2": {
+    "count": 0,
+    "examples": []
+   },
+   "n1 r0 c3": {
+    "count": 0,
+    "examples": []
+   },
+   "n1 r1 c2": {
+    "count": 0,
+    "examples": []
+   },
+   "n1 r1 c3": {
+    "count": 0,
+    "examples": []
+   },
+   "n1 r2 c2": {
+    "count": 0,
+    "examples": []
+   },
+   "n1 r2 c3": {
+    "count": 0,
+    "examples": []
+   },
+   "n2 r0 c2": {
+    "count": 0,
+    "examples": []
+   },
+   "n2 r0 c3": {
+    "count": 0,
+    "examples": []
+   },
+   "n2 r1 c2": {
+    "count": 0,
+    "examples": []
+   },
+   "n2 r1 c3": {
+    "count": 0,
+    "examples": []
+   },
+   "n2 r2 c2": {
+    "count": 0,
+    "examples": []
+   },
+   "n2 r2 c3": {
+    "count": 0,
+    "examples": []
+   },
+   "n3 r0 c2": {
+    "count": 0,
+    "examples": []
+   },
+   "n3 r0 c3": {
+    "count": 0,
+    "examples": []
+   },
+   "n3 r1 c2": {
+    "count": 0,
+    "examples": []
+   },
+   "n3 r1 c3": {
+    "count": 0,
+    "examples": []
+   },
+   "n3 r2 c2": {
+    "count": 0,
+    "examples": []
+   },
+   "n3 r2 c3": {
+    "count": 0,
+    "examples": []
+   },
+   "n4 r0 c2": {
+    "count": 0,
+    "examples": []
+   },
+   "n4 r0 c3": {
+    "count": 0,
+    "examples": []
+   },
+   "n4 r1 c2": {
+    "count": 0,
+    "examples": []
+   },
+   "n4 r1 c3": {
+    "count": 0,
+    "examples": []
+   },
+   "n4 r2 c2": {
+    "count": 0,
+    "examples": []
+   },
+   "n4 r2 c3": {
+    "count": 0,
+    "examples": []
+   },
+   "n5 r0 c2": {
+    "count": 0,
+    "examples": []
+   },
+   "n5 r0 c3": {
+    "count": 0,
+    "examples": []
+   },
+   "n5 r1 c2": {
+    "count": 0,
+    "examples": []
+   },
+   "n5 r1 c3": {
+    "count": 0,
+    "examples": []
+   },
+   "n5 r2 c2": {
+    "count": 0,
+    "examples": []
+   },
+   "n5 r2 c3": {
+    "count": 0,
+    "examples": []
+   },
+   "n6 r0 c2": {
+    "count": 0,
+    "examples": []
+   },
+   "n6 r0 c3": {
+    "count": 0,
+    "examples": []
+   },
+   "n6 r1 c2": {
+    "count": 0,
+    "examples": []
+   },
+   "n6 r1 c3": {
+    "count": 0,
+    "examples": []
+   },
+   "n6 r2 c2": {
+    "count": 0,
+    "examples": []
+   },
+   "n6 r2 c3": {
+    "count": 0,
+    "examples": []
+   }
+  },
+  "90": {
+   "n1 r0 c2": {
+    "count": 0,
+    "examples": []
+   },
+   "n1 r0 c3": {
+    "count": 0,
+    "examples": []
+   },
+   "n1 r1 c2": {
+    "count": 0,
+    "examples": []
+   },
+   "n1 r1 c3": {
+    "count": 0,
+    "examples": []
+   },
+   "n1 r2 c2": {
+    "count": 0,
+    "examples": []
+   },
+   "n1 r2 c3": {
+    "count": 0,
+    "examples": []
+   },
+   "n2 r0 c2": {
+    "count": 0,
+    "examples": []
+   },
+   "n2 r0 c3": {
+    "count": 0,
+    "examples": []
+   },
+   "n2 r1 c2": {
+    "count": 0,
+    "examples": []
+   },
+   "n2 r1 c3": {
+    "count": 0,
+    "examples": []
+   },
+   "n2 r2 c2": {
+    "count": 0,
+    "examples": []
+   },
+   "n2 r2 c3": {
+    "count": 0,
+    "examples": []
+   },
+   "n3 r0 c2": {
+    "count": 0,
+    "examples": []
+   },
+   "n3 r0 c3": {
+    "count": 0,
+    "examples": []
+   },
+   "n3 r1 c2": {
+    "count": 0,
+    "examples": []
+   },
+   "n3 r1 c3": {
+    "count": 0,
+    "examples": []
+   },
+   "n3 r2 c2": {
+    "count": 0,
+    "examples": []
+   },
+   "n3 r2 c3": {
+    "count": 0,
+    "examples": []
+   },
+   "n4 r0 c2": {
+    "count": 0,
+    "examples": []
+   },
+   "n4 r0 c3": {
+    "count": 0,
+    "examples": []
+   },
+   "n4 r1 c2": {
+    "count": 0,
+    "examples": []
+   },
+   "n4 r1 c3": {
+    "count": 0,
+    "examples": []
+   },
+   "n4 r2 c2": {
+    "count": 0,
+    "examples": []
+   },
+   "n4 r2 c3": {
+    "count": 0,
+    "examples": []
+   },
+   "n5 r0 c2": {
+    "count": 0,
+    "examples": []
+   },
+   "n5 r0 c3": {
+    "count": 0,
+    "examples": []
+   },
+   "n5 r1 c2": {
+    "count": 0,
+    "examples": []
+   },
+   "n5 r1 c3": {
+    "count": 0,
+    "examples": []
+   },
+   "n5 r2 c2": {
+    "count": 0,
+    "examples": []
+   },
+   "n5 r2 c3": {
+    "count": 0,
+    "examples": []
+   },
+   "n6 r0 c2": {
+    "count": 0,
+    "examples": []
+   },
+   "n6 r0 c3": {
+    "count": 0,
+    "examples": []
+   },
+   "n6 r1 c2": {
+    "count": 0,
+    "examples": []
+   },
+   "n6 r1 c3": {
+    "count": 0,
+    "examples": []
+   },
+   "n6 r2 c2": {
+    "count": 0,
+    "examples": []
+   },
+   "n6 r2 c3": {
+    "count": 0,
+    "examples": []
+   }
+  },
+  "150": {
+   "n1 r0 c2": {
+    "count": 0,
+    "examples": []
+   },
+   "n1 r0 c3": {
+    "count": 0,
+    "examples": []
+   },
+   "n1 r1 c2": {
+    "count": 0,
+    "examples": []
+   },
+   "n1 r1 c3": {
+    "count": 0,
+    "examples": []
+   },
+   "n1 r2 c2": {
+    "count": 0,
+    "examples": []
+   },
+   "n1 r2 c3": {
+    "count": 0,
+    "examples": []
+   },
+   "n2 r0 c2": {
+    "count": 0,
+    "examples": []
+   },
+   "n2 r0 c3": {
+    "count": 0,
+    "examples": []
+   },
+   "n2 r1 c2": {
+    "count": 0,
+    "examples": []
+   },
+   "n2 r1 c3": {
+    "count": 0,
+    "examples": []
+   },
+   "n2 r2 c2": {
+    "count": 0,
+    "examples": []
+   },
+   "n2 r2 c3": {
+    "count": 0,
+    "examples": []
+   },
+   "n3 r0 c2": {
+    "count": 0,
+    "examples": []
+   },
+   "n3 r0 c3": {
+    "count": 0,
+    "examples": []
+   },
+   "n3 r1 c2": {
+    "count": 0,
+    "examples": []
+   },
+   "n3 r1 c3": {
+    "count": 0,
+    "examples": []
+   },
+   "n3 r2 c2": {
+    "count": 0,
+    "examples": []
+   },
+   "n3 r2 c3": {
+    "count": 0,
+    "examples": []
+   },
+   "n4 r0 c2": {
+    "count": 0,
+    "examples": []
+   },
+   "n4 r0 c3": {
+    "count": 0,
+    "examples": []
+   },
+   "n4 r1 c2": {
+    "count": 0,
+    "examples": []
+   },
+   "n4 r1 c3": {
+    "count": 0,
+    "examples": []
+   },
+   "n4 r2 c2": {
+    "count": 0,
+    "examples": []
+   },
+   "n4 r2 c3": {
+    "count": 0,
+    "examples": []
+   },
+   "n5 r0 c2": {
+    "count": 0,
+    "examples": []
+   },
+   "n5 r0 c3": {
+    "count": 0,
+    "examples": []
+   },
+   "n5 r1 c2": {
+    "count": 0,
+    "examples": []
+   },
+   "n5 r1 c3": {
+    "count": 0,
+    "examples": []
+   },
+   "n5 r2 c2": {
+    "count": 0,
+    "examples": []
+   },
+   "n5 r2 c3": {
+    "count": 0,
+    "examples": []
+   },
+   "n6 r0 c2": {
+    "count": 0,
+    "examples": []
+   },
+   "n6 r0 c3": {
+    "count": 0,
+    "examples": []
+   },
+   "n6 r1 c2": {
+    "count": 0,
+    "examples": []
+   },
+   "n6 r1 c3": {
+    "count": 0,
+    "examples": []
+   },
+   "n6 r2 c2": {
+    "count": 0,
+    "examples": []
+   },
+   "n6 r2 c3": {
+    "count": 0,
+    "examples": []
+   }
+  },
+  "210": {
+   "n1 r0 c2": {
+    "count": 0,
+    "examples": []
+   },
+   "n1 r0 c3": {
+    "count": 0,
+    "examples": []
+   },
+   "n1 r1 c2": {
+    "count": 0,
+    "examples": []
+   },
+   "n1 r1 c3": {
+    "count": 0,
+    "examples": []
+   },
+   "n1 r2 c2": {
+    "count": 0,
+    "examples": []
+   },
+   "n1 r2 c3": {
+    "count": 0,
+    "examples": []
+   },
+   "n2 r0 c2": {
+    "count": 0,
+    "examples": []
+   },
+   "n2 r0 c3": {
+    "count": 0,
+    "examples": []
+   },
+   "n2 r1 c2": {
+    "count": 0,
+    "examples": []
+   },
+   "n2 r1 c3": {
+    "count": 0,
+    "examples": []
+   },
+   "n2 r2 c2": {
+    "count": 0,
+    "examples": []
+   },
+   "n2 r2 c3": {
+    "count": 0,
+    "examples": []
+   },
+   "n3 r0 c2": {
+    "count": 0,
+    "examples": []
+   },
+   "n3 r0 c3": {
+    "count": 0,
+    "examples": []
+   },
+   "n3 r1 c2": {
+    "count": 0,
+    "examples": []
+   },
+   "n3 r1 c3": {
+    "count": 0,
+    "examples": []
+   },
+   "n3 r2 c2": {
+    "count": 0,
+    "examples": []
+   },
+   "n3 r2 c3": {
+    "count": 0,
+    "examples": []
+   },
+   "n4 r0 c2": {
+    "count": 0,
+    "examples": []
+   },
+   "n4 r0 c3": {
+    "count": 0,
+    "examples": []
+   },
+   "n4 r1 c2": {
+    "count": 0,
+    "examples": []
+   },
+   "n4 r1 c3": {
+    "count": 0,
+    "examples": []
+   },
+   "n4 r2 c2": {
+    "count": 0,
+    "examples": []
+   },
+   "n4 r2 c3": {
+    "count": 0,
+    "examples": []
+   },
+   "n5 r0 c2": {
+    "count": 0,
+    "examples": []
+   },
+   "n5 r0 c3": {
+    "count": 0,
+    "examples": []
+   },
+   "n5 r1 c2": {
+    "count": 0,
+    "examples": []
+   },
+   "n5 r1 c3": {
+    "count": 0,
+    "examples": []
+   },
+   "n5 r2 c2": {
+    "count": 0,
+    "examples": []
+   },
+   "n5 r2 c3": {
+    "count": 0,
+    "examples": []
+   },
+   "n6 r0 c2": {
+    "count": 0,
+    "examples": []
+   },
+   "n6 r0 c3": {
+    "count": 0,
+    "examples": []
+   },
+   "n6 r1 c2": {
+    "count": 0,
+    "examples": []
+   },
+   "n6 r1 c3": {
+    "count": 0,
+    "examples": []
+   },
+   "n6 r2 c2": {
+    "count": 0,
+    "examples": []
+   },
+   "n6 r2 c3": {
+    "count": 0,
+    "examples": []
+   }
+  },
+  "210d": {
+   "n1 r0 c2": {
+    "count": 0,
+    "examples": []
+   },
+   "n1 r0 c3": {
+    "count": 0,
+    "examples": []
+   },
+   "n1 r1 c2": {
+    "count": 0,
+    "examples": []
+   },
+   "n1 r1 c3": {
+    "count": 0,
+    "examples": []
+   },
+   "n1 r2 c2": {
+    "count": 0,
+    "examples": []
+   },
+   "n1 r2 c3": {
+    "count": 0,
+    "examples": []
+   },
+   "n2 r0 c2": {
+    "count": 0,
+    "examples": []
+   },
+   "n2 r0 c3": {
+    "count": 0,
+    "examples": []
+   },
+   "n2 r1 c2": {
+    "count": 0,
+    "examples": []
+   },
+   "n2 r1 c3": {
+    "count": 0,
+    "examples": []
+   },
+   "n2 r2 c2": {
+    "count": 0,
+    "examples": []
+   },
+   "n2 r2 c3": {
+    "count": 0,
+    "examples": []
+   },
+   "n3 r0 c2": {
+    "count": 0,
+    "examples": []
+   },
+   "n3 r0 c3": {
+    "count": 0,
+    "examples": []
+   },
+   "n3 r1 c2": {
+    "count": 0,
+    "examples": []
+   },
+   "n3 r1 c3": {
+    "count": 0,
+    "examples": []
+   },
+   "n3 r2 c2": {
+    "count": 0,
+    "examples": []
+   },
+   "n3 r2 c3": {
+    "count": 0,
+    "examples": []
+   },
+   "n4 r0 c2": {
+    "count": 0,
+    "examples": []
+   },
+   "n4 r0 c3": {
+    "count": 0,
+    "examples": []
+   },
+   "n4 r1 c2": {
+    "count": 0,
+    "examples": []
+   },
+   "n4 r1 c3": {
+    "count": 0,
+    "examples": []
+   },
+   "n4 r2 c2": {
+    "count": 0,
+    "examples": []
+   },
+   "n4 r2 c3": {
+    "count": 0,
+    "examples": []
+   },
+   "n5 r0 c2": {
+    "count": 0,
+    "examples": []
+   },
+   "n5 r0 c3": {
+    "count": 0,
+    "examples": []
+   },
+   "n5 r1 c2": {
+    "count": 0,
+    "examples": []
+   },
+   "n5 r1 c3": {
+    "count": 0,
+    "examples": []
+   },
+   "n5 r2 c2": {
+    "count": 0,
+    "examples": []
+   },
+   "n5 r2 c3": {
+    "count": 0,
+    "examples": []
+   },
+   "n6 r0 c2": {
+    "count": 0,
+    "examples": []
+   },
+   "n6 r0 c3": {
+    "count": 0,
+    "examples": []
+   },
+   "n6 r1 c2": {
+    "count": 0,
+    "examples": []
+   },
+   "n6 r1 c3": {
+    "count": 0,
+    "examples": []
+   },
+   "n6 r2 c2": {
+    "count": 0,
+    "examples": []
+   },
+   "n6 r2 c3": {
+    "count": 0,
+    "examples": []
+   }
+  }
+ },
+ "pt2": {
+  "90": {
+   "width": 14,
+   "T": 64,
+   "survivors": 0,
+   "examples": []
+  },
+  "150": {
+   "width": 14,
+   "T": 64,
+   "survivors": 0,
+   "examples": []
+  },
+  "210": {
+   "width": 14,
+   "T": 64,
+   "survivors": 0,
+   "examples": []
+  },
+  "30": {
+   "width": 14,
+   "T": 64,
+   "survivors": 0,
+   "examples": []
+  }
+ }
+}

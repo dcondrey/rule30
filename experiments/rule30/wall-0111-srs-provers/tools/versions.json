@@ -1,0 +1,77 @@
+{
+ "source": "TermCOMP/registration branch 2026, SRS_Relative.txt and SRS_Standard.txt",
+ "host_vm": "lima 2.2.0, Debian 12.15 aarch64 (kernel 6.1.0-50-cloud-arm64), vz with Rosetta for linux/amd64 images, nerdctl 2.3.5",
+ "provers": [
+  {
+   "name": "matchbox",
+   "image": "jwaldmann/termcomp2026-mbox:27-06-2026.c3",
+   "digest": "sha256:f284a86af8a173ac3d03bf4ead503bf3980434b4242bf655b52ee95374387bfa",
+   "files": {
+    "/app/pure-matchbox": "f81a067733c27c3e9e0b456ea3a84fec603953aaf8b8089b46c8d1878c5b9e93",
+    "/app/c3.strat": "125b2f1029367d0c60abadc39ea3b62b65bb8734d426a371e8bef250900a135f"
+   }
+  },
+  {
+   "name": "AProVE",
+   "image": "jckassing/aprove_solver:aprove_termcomp26_v3",
+   "digest": "sha256:cfd8993faa67c305b8fb36e9086238103b664bedd72d20163af64426951705ae",
+   "files": {
+    "/opt/bundle/aprove.jar": "63f5fd92038d31a8f8eb21def82479a092ea949b6823e3523e6e42ef9eab419a"
+   }
+  },
+  {
+   "name": "MultumNonMulta",
+   "image": "dieterhofbauer/multumnonmulta:3.25.0",
+   "digest": "sha256:da0a0af1fe2ab5f0ee576d75eb5038e521ccc55e13f4738508d0ebf14b9ca4e2",
+   "files": {
+    "/bin/MnM-3.25.0.jar": "3ac759733f887f0558bb728e5e27589c333d2678032c051e5ec9af6b9f1f9a47"
+   }
+  },
+  {
+   "name": "NaTT",
+   "image": "akihisayamada/natt:termcomp2025.1",
+   "digest": "sha256:4a478987d0412c0cb92104b982b2a68990458c33fd90332d6f372c219b804c3b",
+   "files": {
+    "/natt/bin/NaTT.exe": "7421a8525ba47364295f2b4c314bbc2680fd0fbc26752536a1f2e5d8cd96b329"
+   }
+  },
+  {
+   "name": "Mint",
+   "image": "tspn/mint-termcomp:2026",
+   "digest": "sha256:61b2adda922d2d16c943b9c8bb4cd0415649a375bba4695eb967c8f768a6ea76",
+   "files": {
+    "/usr/local/bin/mint": "36a41d3203c84dedb381b1f614d34034de0547490456b1c953d8dba81eb26653"
+   }
+  },
+  {
+   "name": "MU-TERM",
+   "image": "raulgut/muterm-image:term-comp2025",
+   "digest": "sha256:3c465151fcab8e605493d867435c36c6effcf5e31eaf2abc432930adb83d9033",
+   "note": "registered for SRS_Standard only; not run on relative problems"
+  },
+  {
+   "name": "MultumNonMulta (native aarch64 rebuild, not the competition environment)",
+   "image": "mnm-arm64:3.25.0 built locally from tools/mnm-arm64/Dockerfile",
+   "image_id": "sha256:1ef74d23da3642161869ea5aade0943e716d3c182d2f7e7048ccfc36353d2c80",
+   "base": "ubuntu:26.04@sha256:f144425ff09be612d6d9ad965196e9cdc23dae1f42110a8a11a3e9a8198759f7 (aarch64)",
+   "java": "Temurin 26.0.2.1+1 (Adoptium API latest/26/ga, linux aarch64)",
+   "lp_solvers": {
+    "highs": "1.12.0+ds1-3ubuntu1 (competition image ships HiGHS 1.14.0)",
+    "glpk-utils": "5.0-2build1"
+   },
+   "files": {
+    "/bin/MnM-3.25.0.jar": "3ac759733f887f0558bb728e5e27589c333d2678032c051e5ec9af6b9f1f9a47"
+   }
+  }
+ ],
+ "certifier": {
+  "name": "CeTA",
+  "version": "3.9",
+  "url": "https://isafor-ceta.uibk.ac.at/bin/linux_arm/ceta",
+  "sha256": "bff545dc6b6c3f3b64ba977281d8bc9465a9af7f993b59bebe4ccd0dac524494"
+ },
+ "z3": {
+  "version": "5.1.0",
+  "python": "3.11.14"
+ }
+}

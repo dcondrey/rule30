@@ -1,0 +1,75 @@
+Proof that Problem 2 is equivalent to a(n)/n -> infinity
+David L. Condrey, Sep 23 2026
+
+NOTATION
+
+  c(j)   = A051023(j), the middle column of rule-30 1-D cellular automaton
+           started from a lone 1 cell.
+  S(k)   = Sum_{j=0..k-1} (2*c(j) - 1),  with S(0) = 0.
+           S is a walk with steps +1 and -1, and S(k) = 2*A327982(k-1) - k.
+  M(k)   = max_{0 <= j <= k} |S(j)|.
+  a(n)   = min{ k : |S(k)| = n }.
+
+Problem 2 of Stephen Wolfram's 2019 Rule 30 Prizes asks whether each color
+occurs on average equally often in the middle column, i.e. whether
+Sum_{j<k} c(j) / k -> 1/2.  Since S(k) = 2*Sum_{j<k} c(j) - k, this is
+exactly S(k) = o(k).
+
+Everything below uses only that |S(k+1) - S(k)| = 1.  It therefore holds for
+any +-1 walk and carries no rule-30-specific content.
+
+
+LEMMA 0.  M is non-decreasing, M(0) = 0, and M(k+1) - M(k) is 0 or 1.
+Consequently M attains every value 0, 1, 2, ... up to its supremum, and
+
+  a(n) = min{ k : M(k) >= n },     so     a(n) <= k  <==>  M(k) >= n.
+
+Moreover M(a(n)) = n exactly.
+
+Proof.  |S| changes by at most 1 per step, so M does too.  To exceed n, |S|
+must first equal n; hence for j < a(n) we have |S(j)| <= n-1, so
+M(a(n)) = n.  []
+
+
+LEMMA 1.  a(n) >= n.
+
+Proof.  |S(k)| <= k, so |S(k)| = n forces k >= n.  []
+
+
+LEMMA 2.  S(k) = o(k)  <==>  M(k) = o(k).
+
+Proof.  (<==) |S(k)| <= M(k).
+(==>) Let eps > 0 and pick J with |S(j)| <= eps*j for all j >= J.  For k >= J,
+M(k) <= max( M(J), max_{J <= j <= k} eps*j ) = max( M(J), eps*k ), so
+M(k)/k <= M(J)/k + eps and limsup M(k)/k <= eps.  As eps was arbitrary,
+M(k) = o(k).  []
+
+
+THEOREM.  Suppose |S| is unbounded, equivalently a(n) is defined for every n.
+Then S(k) = o(k)  <==>  a(n)/n -> infinity.
+
+Proof.
+(==>)  Assume M(k) = o(k), which holds by Lemma 2.  Fix C > 0 and choose K
+with M(k) < k/C for all k >= K.  By Lemma 1, a(n) >= n -> infinity, so choose
+N with a(n) >= K for all n >= N.  For n >= N put k = a(n).  Then k >= K and,
+by Lemma 0, M(k) = n.  Hence n = M(k) < k/C = a(n)/C, i.e. a(n) > C*n.  Since
+C was arbitrary, a(n)/n -> infinity.
+
+(<==)  Assume a(n)/n -> infinity.  Fix eps > 0, set C = 1/eps, and choose N
+with a(n) > C*n for all n >= N.  Since |S| is unbounded, M(k) -> infinity, so
+choose K with M(k) >= N for all k >= K.  For k >= K put n = M(k) >= N.  By
+Lemma 0, a(n) <= k, while a(n) > C*n, so C*n < k and n < k/C = eps*k.  Hence
+M(k) < eps*k for all k >= K, so M(k) = o(k), and S(k) = o(k) by Lemma 2.  []
+
+
+EDGE CASE.  If |S| is bounded by B, then S(k)/k -> 0, so Problem 2 holds
+outright, and a(n) is defined only for n <= B, making the sequence finite.
+
+Therefore: either this sequence is finite and Problem 2 is true, or it is
+infinite and Problem 2 is equivalent to a(n)/n -> infinity.
+
+
+REMARK ON SCOPE.  The theorem is a restatement of Problem 2 in different
+coordinates, not evidence bearing on it.  No step uses the rule-30 update, so
+the same statement holds for the record-position sequence of any +-1 walk, and
+deciding either side remains open.

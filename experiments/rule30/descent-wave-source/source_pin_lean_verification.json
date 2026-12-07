@@ -1,0 +1,21 @@
+{
+  "source": "SourcePin.lean",
+  "source_sha256": "c4df87244d649e9511b0b32e2044111e29c810c99cc94db34ce226ff9a00ae08",
+  "compiler": "Lean 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6",
+  "command": "lean experiments/rule30/descent-wave-source/SourcePin.lean",
+  "exit_code": 0,
+  "compiler_output": "'SourcePin.source_or' does not depend on any axioms\n'SourcePin.neighbor_identity' does not depend on any axioms\n'SourcePin.masked_neighbor' does not depend on any axioms\n'SourcePin.local_budget' does not depend on any axioms\n'SourcePin.interval_budget' depends on axioms: [propext, Quot.sound]\n'SourcePin.periodic_source_forces_left' depends on axioms: [propext, Quot.sound]\n'SourcePin.source_disagreement_witness' depends on axioms: [propext, Quot.sound]\n",
+  "scope": "Local source pin and masked observation identities, a local source/error discrepancy budget, its count inequality for every natural horizon, source/center periodicity implying left periodicity, and transfer of a left discrepancy to one of two source discrepancies.",
+  "not_formalized": [
+    "Translation from full Rule 30 diagrams to the scalar trace hypotheses",
+    "Finite-origin mismatch existence",
+    "Logarithmic disjoint-interval count",
+    "Driven 0001 invariant source word"
+  ],
+  "local_axioms": [],
+  "time_indexed_axioms": [
+    "propext",
+    "Quot.sound"
+  ],
+  "admissions": false
+}

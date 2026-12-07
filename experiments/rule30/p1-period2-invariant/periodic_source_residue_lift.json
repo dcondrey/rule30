@@ -1,0 +1,174 @@
+{
+  "task": {
+    "id": 147,
+    "word": "221",
+    "phase": 0,
+    "tail": 3,
+    "last": 2,
+    "base": 7,
+    "stride": 42,
+    "prefix": "21200303212031",
+    "block": "230032112303031203120312123030303030321123212123211203112121112030300321200303212031",
+    "driver_start": 1,
+    "driver_stop": 85
+  },
+  "controls": {
+    "small_widths": 6,
+    "section_input_cases": 68
+  },
+  "result": {
+    "levels": [
+      {
+        "width": 16,
+        "period": 65536,
+        "initial_state": 4294967295,
+        "sections": [
+          {
+            "k": 1267,
+            "lower_state": 2381920310,
+            "endpoint_prefix": "1212222212222212",
+            "map": [
+              2,
+              3,
+              1,
+              0
+            ]
+          }
+        ],
+        "final_state": 4294967295,
+        "return_map": [
+          3,
+          2,
+          1,
+          0
+        ],
+        "next_period": 131072,
+        "next_offsets": [
+          66803
+        ]
+      },
+      {
+        "width": 17,
+        "period": 131072,
+        "initial_state": 17179869183,
+        "sections": [
+          {
+            "k": 66803,
+            "lower_state": 15266822198,
+            "endpoint_prefix": "12122222122222122",
+            "map": [
+              0,
+              1,
+              3,
+              2
+            ]
+          }
+        ],
+        "final_state": 17179869183,
+        "return_map": [
+          1,
+          0,
+          3,
+          2
+        ],
+        "next_period": 262144,
+        "next_offsets": [
+          66803
+        ]
+      },
+      {
+        "width": 18,
+        "period": 262144,
+        "initial_state": 68719476735,
+        "sections": [
+          {
+            "k": 66803,
+            "lower_state": 32446691382,
+            "endpoint_prefix": "121222221222221222",
+            "map": [
+              2,
+              3,
+              1,
+              0
+            ]
+          }
+        ],
+        "final_state": 68719476735,
+        "return_map": [
+          3,
+          2,
+          1,
+          0
+        ],
+        "next_period": 524288,
+        "next_offsets": [
+          328947
+        ]
+      },
+      {
+        "width": 19,
+        "period": 524288,
+        "initial_state": 274877906943,
+        "sections": [
+          {
+            "k": 328947,
+            "lower_state": 238605121590,
+            "endpoint_prefix": "1212222212222212222",
+            "map": [
+              0,
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "final_state": 274877906943,
+        "return_map": [
+          1,
+          0,
+          3,
+          2
+        ],
+        "next_period": 1048576,
+        "next_offsets": [
+          853235
+        ]
+      },
+      {
+        "width": 20,
+        "period": 1048576,
+        "initial_state": 1099511627775,
+        "sections": [
+          {
+            "k": 853235,
+            "lower_state": 788360935478,
+            "endpoint_prefix": "12122222122222122222",
+            "map": [
+              3,
+              2,
+              1,
+              0
+            ]
+          }
+        ],
+        "final_state": 1099511627775,
+        "return_map": [
+          1,
+          0,
+          3,
+          2
+        ],
+        "next_period": 2097152,
+        "next_offsets": [
+          1901811
+        ]
+      }
+    ],
+    "extinct": false,
+    "final_depth": 21,
+    "remaining_period": 2097152,
+    "remaining_offsets": [
+      1901811
+    ]
+  }
+}

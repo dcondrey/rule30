@@ -1,0 +1,614 @@
+\documentclass[11pt]{article}
+
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{booktabs}
+\usepackage[margin=0.85in]{geometry}
+\usepackage{microtype}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{
+  pdftitle={Finite Configurations Cannot Generate a Constant Trace in Rule 30},
+  pdfauthor={David Lee Condrey},
+  pdfsubject={Rule 30 finite-support constant-trace theorems},
+  pdfkeywords={cellular automata, Rule 30, temporal trace, symbolic dynamics}
+}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning}
+\usepackage{caption}
+\captionsetup{font=small,labelfont=bf,skip=6pt}
+
+\definecolor{ruleblue}{RGB}{31,78,121}
+\definecolor{rulegold}{RGB}{191,125,17}
+\definecolor{ruleink}{RGB}{23,33,48}
+\definecolor{ruleband}{RGB}{250,232,199}
+\tikzset{
+  rulecard/.style={draw=ruleblue!70!black, line width=0.7pt,
+    rounded corners=4pt, fill=ruleblue!4, inner sep=7pt, align=center,
+    minimum height=1.38cm},
+  rulecardfill/.style={fill=ruleblue!4, rounded corners=2.4pt},
+  rulecardline/.style={draw=ruleblue!70!black, line width=0.6pt,
+    rounded corners=2.4pt},
+  rulearrow/.style={-{Latex[length=2.8mm]}, very thick, rulegold!90!black},
+}
+\newcommand{\stlabel}[1]{{\small\textcolor{ruleblue!90!black}{\bfseries #1}}}
+\newcommand{\stnote}[1]{{\small\textcolor{rulegold!90!black}{\bfseries #1}}}
+\newcommand{\stpanel}[3]{%
+  \begin{tabular}[t]{@{}c@{}}
+    \stlabel{#1}\\[0.5pt]
+    {\scriptsize #2}\\[3.5pt]
+    #3
+  \end{tabular}}
+
+\renewcommand{\qedsymbol}{}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{proposition}[theorem]{Proposition}
+\newcommand{\F}{\mathcal F}
+\newcommand{\Tr}{\operatorname{Tr}}
+\newcommand{\supp}{\operatorname{supp}}
+
+\title{\vspace{-2.2em}Finite Configurations Cannot Generate a Constant Trace in Rule 30}
+\author{David Lee Condrey\\WritersLogic, Inc.\\\texttt{david@writerslogic.com}}
+\date{September 2026\vspace{-1.5em}}
+
+\renewenvironment{abstract}{\small\quotation}{\endquotation}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+For every right half we determine the unique left half whose Rule-30 central
+trace is constant: an alternating tail selected by the leading one of the right
+half when the initial center is $0$, and a single universal checkerboard when it
+is $1$.  Every nonzero member of either fiber carries infinitely many ones, so
+the zero row is the only finite configuration with a constant trace.  For
+support radius $w$ the sharp maximum constant-prefix length is
+$2\lceil w/2\rceil+1$ when the initial center is $0$ and $2\lfloor w/2\rfloor+2$
+when it is $1$, so the maximum over both is $w+2$, attained by exactly $2^w$
+configurations for even $w$ and $2^w-1$ for odd $w$.  Hence no column of a
+nonzero finite Rule 30 orbit is eventually constant.
+\end{abstract}
+
+\noindent\textbf{Keywords.} cellular automata; Rule 30; temporal trace;
+finite configuration; symbolic dynamics
+
+\noindent\textbf{2020 Mathematics Subject Classification.} 37B15, 68Q80,
+68R15.
+
+\section{Introduction}
+
+Rule 30 is the binary cellular automaton on $\{0,1\}^{\mathbb Z}$ with local rule
+\begin{equation}\label{eq:rule30}
+ F(x)_i=x_{i-1}\mathbin{\oplus}(x_i\mathbin{\lor}x_{i+1}),
+\end{equation}
+where $\oplus$ is addition modulo $2$ and $\lor$ is disjunction.  It is left
+permutive: fixing $x_i$ and $x_{i+1}$, the value $F(x)_i$ is a bijection of
+$x_{i-1}$.
+
+\begin{figure}[!ht]
+\centering
+\begin{tikzpicture}[scale=2.5]\input{figures/fig-fiber}\end{tikzpicture}
+\caption{Filled cells are $1$, empty cells are $0$.  A member of $\mathcal C_3$: the right half has its first one at depth
+$3$, and the left half forced by a zero center trace is
+$L_1,L_2,\ldots=0,0,1,0,1,0,1,\ldots$, one at every odd depth from $3$ on.  The
+ones do not stop, which is what Corollary~\ref{cor:finite} uses.}
+\label{fig:fiber}
+\end{figure}
+
+Wolfram's Prize Problem~1 asks whether the center trace of the lone seed is
+eventually periodic \cite{wolfram}, restated as Problem~3.10 of \cite{kopra};
+Kopra records the broader
+finite-configuration version as open \cite{kopra-thesis}.  Jen proved that a
+finite Rule 30 orbit has at most one eventually periodic column
+\cite[Thm.~2b]{jen1986}\cite[Prop.~3]{jen}, and Kopra's width-two theorem does
+not decide whether that exceptional column exists \cite{kopra}.  Rule 90 is
+left permutive as well and admits a finite configuration whose center trace is
+identically zero (Figure~\ref{fig:panels}, left), so permutivity alone cannot
+separate the two rules.
+
+We settle the eventual-period-one subcase for every nonzero finite
+configuration, a class strictly broader than the lone seed.  For each right half
+exactly one left half gives a constant center trace: an alternating tail
+selected by the leading one of the right half when the center starts at $0$, and
+one universal checkerboard when it starts at $1$
+(Theorems~\ref{thm:fiber} and~\ref{thm:onefiber}).  Every nonzero member of
+either fiber carries infinitely many ones, so the zero row is the only finite
+configuration with a constant trace (Corollaries~\ref{cor:finite}
+and~\ref{cor:constant}).  A row of support radius $w$ holds its center constant
+for at most $2\lceil w/2\rceil+1$ steps when the center starts at $0$ and
+$2\lfloor w/2\rfloor+2$ when it starts at $1$, hence $w+2$ overall, attained by
+exactly $2^w$ rows for even $w$ and $2^w-1$ for odd $w$
+(Theorems~\ref{thm:horizon} and~\ref{thm:onehorizon},
+Corollary~\ref{cor:bothhorizon}).
+
+Demanding an all-zero center forces the left half cell by cell via exact
+inversion, acting as a prefix-OR of the prescribed right half.  A right half
+whose \emph{first} one sits at depth $3$ forces
+$L_1,L_2,\ldots=0,0,1,0,1,0,1,\ldots$, ones at every subsequent odd depth.  This
+one-sided bijectivity mirrors Rowland's unique-history construction
+\cite[Prop.~1]{rowland}.  Where the argument stops being available to Rule 90
+is identified in Section~\ref{sec:finite}.
+
+Jen gives necessary and sufficient conditions for a finite initial condition to
+generate an eventually-one temporal sequence \cite[Thm.~7a]{jen1986}.  Rule 30
+meets the hypothesis $a_0=0$, $a_1=a_4=1$ but none of the four alternatives,
+which require respectively $a_6=a_7=1$, $a_6=1$, $a_7=1$, or $a_5=1$, while
+Rule 30 has $a_5=a_6=a_7=0$; necessity therefore already excludes an
+eventually-one column for every finite Rule 30 configuration.  Jen remarks that
+symmetric results hold for constant-zero sequences but states neither a
+zero-fiber classification nor a finite-radius horizon.
+
+Deciding whether a subconfiguration of length $K$ has a $K$-step preimage is
+NP-complete already for a nearest-neighbor rule \cite{green}, and one-step
+inversion has been solved for the \emph{additive} class over $\mathbb Z_p$ by
+an operator analogous to backward integration \cite{voorhees};
+Theorem~\ref{thm:fiber} inverts a constraint imposed over all future time, for
+a rule that is not additive.
+
+\paragraph{Scope and status.}
+Results labelled Theorem, Lemma or Corollary are proved for all lengths;
+Proposition~\ref{prop:ptwo} is an exhaustive computation over a finite range.
+The exclusion of an eventually-one column is Jen's \cite[Thm.~7a]{jen1986}.
+New here are the classification of both constant-trace fibers, the
+eventual-zero exclusion, and the two horizons with their extremizer counts.
+Prize Problem~1 asks about eventual periodicity of every period and is not
+addressed.
+
+\section{The constant-trace fibers}
+
+The trace and the two halves of a row are written as follows.
+
+\begin{equation}\label{eq:notation}
+ c_t:=\Tr(x)_t=F^t(x)_0,\qquad R_j:=x_j,\qquad L_j:=x_{-j}\quad(j\geq0)
+\end{equation}
+
+Throughout, $\F$ denotes the finite-support configurations and $\sigma$ the
+shift, $(\sigma^kx)_i=x_{i+k}$, which commutes with $F$; moving column $j$ to
+the origin means passing to $\sigma^jx$.
+
+Locality bounds how far the trace can see in finite time.
+
+\begin{lemma}[Dependency cone]\label{lem:cone}
+For every $s\geq0$ the value $F^s(x)_0$ is a function of $x_{-s},\ldots,x_s$
+alone.  Hence two rows agreeing on $[-s,s]$ have equal traces for
+$0\leq t\leq s$.
+\end{lemma}
+\begin{proof}
+Induction on $s$: \eqref{eq:rule30} reads $F(x)_i$ from $x_{i-1},x_i,x_{i+1}$,
+so each step widens the required window by one cell on each side.
+\end{proof}
+
+The two ends of that window behave differently.  Flipping $x_{-s}$ always flips
+$F^s(x)_0$, by the diagonal of Lemma~\ref{lem:unique} below; flipping $x_s$
+changes it only when the intervening cells leave the disjunction of
+\eqref{eq:rule30} unsatisfied.
+
+The trace sees only column $0$, but under a left-permutive rule a discrepancy
+left of the origin propagates rightward along a diagonal and must eventually
+reach it.  The classification rests on this one fact, which uses only locality
+and left permutivity, not the specific form of \eqref{eq:rule30}.
+
+\begin{lemma}[Triangular uniqueness]\label{lem:unique}
+If two configurations agree at every coordinate $i\geq0$ and have the same
+central trace, then they are equal.
+\end{lemma}
+\begin{proof}
+Suppose they differ.  Their differing coordinates form a nonempty set of
+negative integers, which is bounded above and therefore has a greatest element
+$-n$, $n\geq1$; infinitely many further disagreements to the left of $-n$ are
+permitted and play no role.  Locality preserves agreement to the right of $-n$
+through time $n$.  Left permutivity preserves the discrepancy along
+$(-n,0),(-n+1,1),\ldots,(0,n)$, so the traces differ at time $n$.
+\end{proof}
+
+Stopping the same induction at a finite depth gives the form the horizon proofs
+use.
+
+\begin{lemma}[Finite-prefix uniqueness]\label{lem:finite}
+Let two configurations agree at every coordinate $i\geq0$ and let their traces
+agree for $0\leq t\leq r$.  Then they agree at $-r,-r+1,\ldots,-1$ as well.
+\end{lemma}
+\begin{proof}
+Were $-j$ with $1\leq j\leq r$ the rightmost differing coordinate, the diagonal
+of Lemma~\ref{lem:unique} would separate the traces at time $j\leq r$.
+\end{proof}
+
+Uniqueness alone does not say what the forced left half looks like.  The next
+result computes it: the rows with zero trace form one invariant class
+$\mathcal C_m$ for each position $m$ of the first right-hand one, each class is
+carried to its predecessor by $F$, and the left half is a prefix-OR of the
+right.  Figure~\ref{fig:fiber} shows a member of $\mathcal C_3$.
+
+\begin{theorem}[Zero-trace fiber]\label{thm:fiber}
+For a prescribed right half with $R_0=0$, the zero-trace-compatible left half
+is unique.  Suppose the positive half is nonzero, and let
+$m=\min\{j\geq1:R_j=1\}$.  The forced left half is then the following, with
+$R_j$ for $j>m$ arbitrary.
+
+\begin{equation}\label{eq:pattern}
+ L_j=0\ (j<m),\qquad L_m=1,\qquad L_j=j\bmod2\ (j>m)
+\end{equation}
+
+If instead the positive half is zero, the unique row is zero.  The same
+classification in prefix-OR form is the following.
+
+\begin{align}
+ L_{2k+1}&=\bigvee_{j=1}^{2k+1}R_j &&(k\geq0) \label{eq:odd}\\[-2pt]
+ L_{2k}&=R_{2k}\land\neg\!\bigvee_{j=1}^{2k-1}R_j &&(k\geq1) \label{eq:even}
+\end{align}
+\end{theorem}
+\begin{proof}
+For $m\geq1$, let $\mathcal C_m$ consist of rows satisfying these conditions.
+One Rule 30 step gives the three identities below.
+
+\begin{equation}\label{eq:updates}
+\begin{aligned}
+ x'_0&=L_1\oplus R_1\\
+ R'_j&=R_{j-1}\oplus(R_j\lor R_{j+1})\\
+ L'_j&=L_{j+1}\oplus(L_j\lor L_{j-1})
+\end{aligned}
+\end{equation}
+
+Suppose $m>1$.  These identities then give the following.
+
+\begin{equation}\label{eq:step}
+ x'_0=0,\quad R'_j=L'_j=0\ (j<m-1),\quad R'_{m-1}=L'_{m-1}=1,
+ \quad L'_m=m\bmod2
+\end{equation}
+
+For $j>m$, including $j=m+1$ because $L_m=1$, the OR in the last update is
+one, so $L'_j=(1-(j\bmod2))\oplus1=j\bmod2$.  Thus
+$F(\mathcal C_m)\subseteq\mathcal C_{m-1}$.  For $m=1$, the alternating left
+half is fixed, $x'_0=1\oplus1=0$, and
+$R'_1=0\oplus(1\lor R_2)=1$ independently of the right tail; hence
+$F(\mathcal C_1)\subseteq\mathcal C_1$.  Every $\mathcal C_m$ therefore
+realizes the zero trace.
+
+A nonzero right half selects a realization by its first one.  Let $y$ be the
+member of $\mathcal C_m$ just built and let $x$ be any row with that same right
+half and zero trace.  Then $x_i=y_i$ for every $i\geq0$ and
+$\Tr(x)=\Tr(y)=0^{\mathbb N}$, so $x=y$ by Lemma~\ref{lem:unique}.  A zero
+right half forces a zero left half by the same comparison against the zero
+row.
+\end{proof}
+
+The other constant trace has a simpler fiber: one row per right half, and the
+left half no longer depends on which right half it is.
+
+\begin{theorem}[All-one fiber]\label{thm:onefiber}
+For a prescribed right half with $R_0=1$, the left half compatible with an
+identically one trace is unique and is the same for every such right half.
+
+\begin{equation}\label{eq:checker}
+ L_j=1\iff j\text{ is positive and even}
+\end{equation}
+\end{theorem}
+\begin{proof}
+Write $L_0:=x_0=R_0=1$, so that the third identity of \eqref{eq:updates},
+$L'_j=L_{j+1}\oplus(L_j\lor L_{j-1})$, applies at every $j\geq1$.  Under
+\eqref{eq:checker} it gives $0\oplus(1\lor0)=1$ for even $j$ and
+$1\oplus(0\lor1)=0$ for odd $j$, so the left half is fixed by $F$ whatever the
+right half is.  At the origin, $F(x)_0=L_1\oplus(L_0\lor R_1)=0\oplus1=1$
+independently of $R_1$, so the trace is identically one and $L_0=1$ is restored
+at every step.  Lemma~\ref{lem:unique} makes the left half unique.
+\end{proof}
+
+\section{Finite configurations}\label{sec:finite}
+
+Every nonzero row in Theorem~\ref{thm:fiber} carries ones arbitrarily far to
+the left, so none is finitely supported.  The next statement adds only the
+check that a finite orbit cannot become the zero row.
+
+\begin{corollary}\label{cor:finite}
+$\Tr^{-1}(0^{\mathbb N})\cap\F=\{0\}$.  Moreover, no column of the orbit of a
+nonzero $x\in\F$ is eventually zero.
+\end{corollary}
+\begin{proof}
+Every nonzero row in Theorem~\ref{thm:fiber} has ones at all sufficiently
+large odd left depths.  Suppose column $j$ of the orbit of $x$ were zero from
+time $T$ onward, and set $y=\sigma^jF^T(x)$, a finite row with zero trace.
+Then $y$ is nonzero: if $[a,b]$ is the support interval of a nonzero finite
+row, its next row has ones at $a-1$ and $b+1$ because Rule 30 maps $001$ and
+$100$ to one, so no finite orbit reaches the zero row.  Theorem~\ref{thm:fiber}
+then makes $y$ infinitely supported, a contradiction.
+\end{proof}
+
+Corollary~\ref{cor:finite} is not a consequence of left permutivity alone:
+Rule 90 is also left permutive, yet the finite row with ones at $\pm1$ keeps a
+zero center forever (Figure~\ref{fig:panels}, the two left panels).  The proof of
+Theorem~\ref{thm:fiber} uses Rule 30's disjunction at the step
+$R'_1=0\oplus(1\lor R_2)=1$, which holds whatever the right tail is; that step
+has no additive analogue.
+
+\begin{figure}[!ht]
+\centering
+\begin{tabular}{@{}c@{\hspace{16mm}}c@{}}
+\stpanel{Rule 90}{center column stays $0$}{%
+  \begin{tikzpicture}[scale=4.2]\input{figures/fig-rule90}\end{tikzpicture}}
+&
+\stpanel{Rule 30}{center column reaches $1$ at $t=3$}{%
+  \begin{tikzpicture}[scale=4.2]\input{figures/fig-rule30}\end{tikzpicture}}
+\end{tabular}
+\\[2mm]
+\caption{Left permutivity alone does not exclude a constant center trace.
+\emph{Filled cells are $1$, empty cells are $0$}; time runs downward with $t$ at
+the left, and the band and caret mark column $0$, the only column at issue.
+\emph{The two panels are not meant to agree.}  They share the boxed row $t=0$,
+which is the same initial configuration $x=\delta_{-1}+\delta_1$ in both, and
+they differ at every row below it.  That is the content: Rule 90 is left
+permutive too, so a proof using only left permutivity would apply to it as well,
+and here its center column is $0$ at every $t$ while Rule 30's is not.  The two
+orbits part at the circled cells $t=1$, $x=\pm1$, where the neighbourhood is
+$(0,1,0)$: Rule 30 returns $0\oplus(1\lor0)=1$ while Rule 90, whose local rule
+does not read $x_i$, returns $0\oplus0=0$.  The Rule 30 center then reaches $1$
+at $t=3$, circled.}
+\label{fig:panels}
+\end{figure}
+
+The eventual-one case reduces to the eventual-zero exclusion by the local
+identity at the origin and Corollary~\ref{cor:finite}.
+Theorem~\ref{thm:onefiber} gives it again and independently, since
+\eqref{eq:checker} has ones at every positive even depth; the argument below is
+shorter.
+
+\begin{corollary}\label{cor:constant}
+No column of the orbit of a nonzero $x\in\F$ is eventually constant.
+\end{corollary}
+\begin{proof}
+The eventually-zero case is Corollary~\ref{cor:finite}.  Suppose instead some
+column $j$ is eventually one; replacing $x$ by $\sigma^jx$, take it to be
+column $0$, so $c_t=1$ for
+all $t\geq T$.  Applying \eqref{eq:rule30} at the origin gives
+$l_t=c_{t+1}\oplus(c_t\lor r_t)$, and $c_t=1$ collapses the disjunction, so
+$l_t=1\oplus c_{t+1}$.  For $t\geq T$ we also have $c_{t+1}=1$, hence $l_t=0$.
+Column $-1$ is then zero from time $T$ onward, which
+Corollary~\ref{cor:finite} forbids.
+\end{proof}
+
+\begin{figure}[t]
+\centering
+\begin{tabular}{@{}c@{\hspace{5mm}}c@{\hspace{5mm}}c@{}}
+\stlabel{$w=1$} & \stlabel{$w=2$} & \stlabel{$w=3$}
+\\[3pt]
+\begin{tikzpicture}[scale=2.8224]\input{figures/fig-horizon-1}\end{tikzpicture} &
+\begin{tikzpicture}[scale=2.8224]\input{figures/fig-horizon-2}\end{tikzpicture} &
+\begin{tikzpicture}[scale=2.8224]\input{figures/fig-horizon-3}\end{tikzpicture}
+\\[3.5mm]
+\stlabel{$w=4$} & \stlabel{$w=5$} & \stlabel{$w=6$}
+\\[3pt]
+\begin{tikzpicture}[scale=2.8224]\input{figures/fig-horizon-4}\end{tikzpicture} &
+\begin{tikzpicture}[scale=2.8224]\input{figures/fig-horizon-5}\end{tikzpicture} &
+\begin{tikzpicture}[scale=2.8224]\input{figures/fig-horizon-6}\end{tikzpicture}
+\end{tabular}
+\\[3mm]
+\caption{The zero-center horizon is flat across each pair $w=2k-1,2k$, the
+parity effect of Theorem~\ref{thm:horizon}: raising the radius from odd to even (filled cells are $1$, empty cells $0$)
+buys no extra time.  One extremizer per radius $w=1,\ldots,6$, truncated from
+the zero-trace completion at left depth $w$.  Time runs downward, and the
+circled cell is the first nonzero center, occurring at time
+$2\lceil w/2\rceil+1$.}
+\label{fig:horizon}
+\end{figure}
+
+\section{A sharp finite horizon}
+
+Corollary~\ref{cor:finite} says a finite row's center cannot stay zero forever.
+How long it can stay zero, as a function of the support radius, is exactly one
+step past the light cone of the first odd depth beyond that radius.
+
+For $w\geq1$, let
+$\mathcal S_w=\{x\neq0:\supp(x)\subseteq[-w,w],\ x_0=0\}$.  For
+$x\in\mathcal S_w$, the zero-center horizon is defined as follows.
+
+\begin{equation}\label{eq:horizon}
+ H(x)=\max\{h:F^t(x)_0=0\text{ for }0\leq t\leq h\}
+\end{equation}
+
+Thus $H(x)$ is the last matching time index; the corresponding prefix contains
+$H(x)+1$ symbols, including the symbol at time zero.
+
+\begin{theorem}[Sharp finite horizon]\label{thm:horizon}
+Let $w\geq1$.  Then both of the following hold.
+
+\begin{equation}\label{eq:sharp}
+ \max_{x\in\mathcal S_w}H(x)=2\left\lceil\frac w2\right\rceil,
+ \qquad
+ \#\!\left\{x\in\mathcal S_w:H(x)=2\left\lceil\frac w2\right\rceil\right\}
+ =2^w-1
+\end{equation}
+\end{theorem}
+\begin{proof}
+Let $q$ be the least odd integer greater than $w$, so
+$q-1=2\lceil w/2\rceil$.  If the positive right half is nonzero, a trace zero
+through time $q$, compared with its zero-trace completion, would force by
+Lemma~\ref{lem:finite} and \eqref{eq:odd}
+$x_{-q}=\bigvee_{j=1}^qR_j=1$, contradicting $q>w$.  If that half is zero,
+comparison with the zero row makes every nonzero left cell visible by time
+$w$.  Thus $H(x)\leq q-1$.
+
+Conversely, choose any of the $2^w-1$ nonzero words
+$(R_1,\ldots,R_w)$, install \eqref{eq:odd}--\eqref{eq:even} through left
+depth $w$, and zero all other cells.  This row agrees with its infinite
+zero-trace completion on $[-(q-1),q-1]$, so by Lemma~\ref{lem:cone} their
+traces agree through time $q-1$; when $w$ is odd, the extra depth $w+1$ is
+even and forced to zero.  The missing odd cell at depth $q$ creates a
+discrepancy at time $q$, and Lemma~\ref{lem:finite} excludes further
+extremizers.
+\end{proof}
+
+The one-trace horizon is the same computation against \eqref{eq:checker}, and
+the parities exchange roles: ones sit at even depths, so the binding depth is
+the least \emph{even} one past the radius, and $R_0=1$ already makes the row
+nonzero, which is why no extremizer is lost here.
+
+\begin{theorem}[Sharp finite horizon, one]\label{thm:onehorizon}
+Let $w\geq1$, let
+$\mathcal T_w=\{x:\supp(x)\subseteq[-w,w],\ x_0=1\}$, and for
+$x\in\mathcal T_w$ let
+$H_1(x)=\max\{h:F^t(x)_0=1\text{ for }0\leq t\leq h\}$.  Let $q$ be the
+least even integer greater than $w$.  Then both of the following hold.
+
+\begin{equation}\label{eq:sharpone}
+ \max_{x\in\mathcal T_w}H_1(x)=q-1,
+ \qquad
+ \#\!\left\{x\in\mathcal T_w:H_1(x)=q-1\right\}=2^w
+\end{equation}
+\end{theorem}
+\begin{proof}
+A trace one through time $q$, compared with the all-one completion of
+Theorem~\ref{thm:onefiber}, would force by Lemma~\ref{lem:finite} and
+\eqref{eq:checker} $x_{-q}=1$, contradicting $q>w$; thus $H_1(x)\leq q-1$.
+Conversely, choose any of the $2^w$ words $(R_1,\ldots,R_w)$, install
+\eqref{eq:checker} through left depth $w$, and zero all other cells.  This row
+agrees with its all-one completion on $[-(q-1),q-1]$, so by
+Lemma~\ref{lem:cone} their traces agree through time $q-1$; when $w$ is even,
+the extra depth $w+1$ is odd and forced to zero.  The missing even cell at
+depth $q$ creates a discrepancy at time $q$, and Lemma~\ref{lem:finite}
+excludes further extremizers.
+\end{proof}
+
+Combining the two horizons, the sharp law over both constants is flat in the
+parity that splits each one separately.
+
+\begin{corollary}\label{cor:bothhorizon}
+Let $w\geq1$ and let $x\neq0$ have $\supp(x)\subseteq[-w,w]$.  The longest
+constant prefix of the central trace of $x$ has length at most $w+2$, and
+exactly $2^w$ configurations attain length $w+2$ when $w$ is even, while
+exactly $2^w-1$ attain it when $w$ is odd.
+\end{corollary}
+\begin{proof}
+For $x_0=0$ Theorem~\ref{thm:horizon} gives $2\lceil w/2\rceil$, which is $w$
+for even $w$ and $w+1$ for odd $w$; for $x_0=1$
+Theorem~\ref{thm:onehorizon} gives $q-1$, which is $w+1$ for even $w$ and $w$
+for odd $w$.  Hence the maximum horizon index is $w+1$, so the maximum prefix
+length is $w+2$.  It is attained in the one case when $w$ is even and in the
+zero case when $w$ is odd, with the corresponding counts $2^w$ and $2^w-1$.
+\end{proof}
+
+\section{Conclusion}
+
+Theorems~\ref{thm:fiber} and~\ref{thm:onefiber} classify the two constant fibers
+of the trace map, and Corollaries~\ref{cor:finite} and~\ref{cor:constant} show
+that neither meets the finite configurations away from the origin.
+
+Write $L(p,w)$ for the greatest length of a purely $p$-periodic central prefix,
+$c_{t+p}=c_t$ throughout, over rows of support radius $w$; it exceeds the
+horizon indices of \eqref{eq:horizon} by one, so Theorems~\ref{thm:horizon}
+and~\ref{thm:onehorizon} read $L(1,w)=w+2$.
+
+Both horizon proofs compare a finite row against the unique infinite completion
+of its constant trace and locate the first depth at which the two must differ.
+At $p=2$ there is no such completion to compare against: left permutivity
+supplies, for every prescribed trace of length $N$ and every compatible right
+prefix, a distinct left half, so each alternating prefix of length $N$ is
+realized by a finite row of support radius about $N$.  This gives $L(2,w)\ge w$
+and no upper bound.  Proposition~\ref{prop:ptwo} places $L(2,w)$ between $w+3$
+and $w+8$ for $w\leq10$, without a pattern that extrapolates.
+
+\appendix
+\section{Reproducibility and formalization}\label{app:repro}
+
+The computations recorded here reproduce the stated values and generate the
+figures.
+
+A numerical audit written independently of the proofs reproduces the horizon and
+the extremizer counts of Theorems~\ref{thm:horizon} and~\ref{thm:onehorizon}.  For support
+radius $w$, write $H_0$ and $H_1$ for the maximum horizon index
+\eqref{eq:horizon} when the initial center is zero and one respectively, each
+with the number of configurations attaining it.
+
+\begin{center}
+\small
+\begin{tabular}{@{}rrrrrrr@{}}
+\toprule
+$w$ & $H_0$ & count & $H_1$ & count & $\max H$ & count\\
+\midrule
+1&2&1&1&2&2&1\\
+2&2&3&3&4&3&4\\
+3&4&7&3&8&4&7\\
+4&4&15&5&16&5&16\\
+5&6&31&5&32&6&31\\
+6&6&63&7&64&7&64\\
+7&8&127&7&128&8&127\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+Prefix lengths are these indices plus one, so $\max H+1=w+2$ at every radius.
+The two horizons alternate which parity leads: $H_0$ is larger for odd $w$,
+$H_1$ for even $w$.  The final column confirms
+Corollary~\ref{cor:bothhorizon}, $2^w$ extremizers for even $w$ and $2^w-1$ for
+odd $w$.
+
+\begin{proposition}[finite computation]\label{prop:ptwo}
+For $1\leq w\leq10$ the greatest alternating central prefix over rows of support
+radius $w$ has length $L(2,w)=7,7,7,7,9,10,10,15,17,17$, attained respectively
+by $1,1,1,2,7,11,67,3,1,2$ rows.
+\end{proposition}
+\begin{proof}
+Exhaustion by \texttt{period\_two\_horizon.py} over all $2^{2w+1}$ rows of
+radius $w$, the zero row included and both phases of $0101\ldots$ counted.
+\end{proof}
+
+Every cell in Figures~\ref{fig:panels}, \ref{fig:fiber} and~\ref{fig:horizon} is
+generated from \eqref{eq:rule30}.  Figure~\ref{fig:panels} exhibits an all-zero
+Rule-90 center for the row with ones at $\{-1,1\}$ and escape of that same row
+under Rule 30; Figure~\ref{fig:fiber} an all-zero center for the displayed
+$\mathcal C_3$ row.  The six panels of
+Figure~\ref{fig:horizon}, for $w=1,\ldots,6$, have first nonzero center times
+$3,3,5,5,7,7$.
+
+The accompanying \texttt{Rule30ZeroTail.lean} is a partial formalization.  It
+formalizes the local equation and left permutivity, propagation of a rightmost
+discrepancy and triangular unit sensitivity, the prefix-OR closed form assuming
+a first positive right-hand one, the local Boolean identities for the
+$\mathcal C_m$ invariant, and the non-left-bounded conclusion conditional on
+the classification disjunction.  It does \emph{not} derive that disjunction from
+an all-zero trace, and it does not formalize the all-one fiber, the finite-support
+corollaries, or either sharp horizon and extremizer count.
+
+\paragraph{Code availability.}
+The audit script, the figure generator, the executable tests and the partial
+Lean formalization accompany this submission as ancillary files.
+
+\paragraph{Use of AI tools.}
+A large language model was used in preparing this manuscript.  The author is
+responsible for all of its contents.
+
+\section*{Acknowledgments}
+I thank Jarkko Kari for reading an earlier version of this note, and for
+suggesting the exclusion of nonconstant periodic traces as the natural next
+step.
+
+\begin{thebibliography}{5}\footnotesize
+\setlength{\itemsep}{1pt}\setlength{\parskip}{0pt}
+\bibitem{green} F. Green, NP-complete problems in cellular automata,
+\emph{Complex Systems} 1(3) (1987), 453--474.
+\href{https://www.complex-systems.com/abstracts/v01_i03_a04/}{complex-systems.com}.
+\bibitem{jen} E. Jen, Aperiodicity in one-dimensional cellular automata,
+\emph{Physica D: Nonlinear Phenomena} 45(1--3) (1990), 3--18.
+DOI: \href{https://doi.org/10.1016/0167-2789(90)90169-P}{10.1016/0167-2789(90)90169-P}.
+\bibitem{jen1986} E. Jen, Global properties of cellular automata,
+\emph{Journal of Statistical Physics} 43(1--2) (1986), 219--242.
+DOI: \href{https://doi.org/10.1007/BF01010579}{10.1007/BF01010579}.
+\bibitem{kopra} J. Kopra, Rapid left expansivity, a commonality between
+Wolfram's Rule 30 and powers of $p/q$, \emph{Theoretical Computer Science}
+946 (2023), 113668.
+DOI: \href{https://doi.org/10.1016/j.tcs.2022.12.018}{10.1016/j.tcs.2022.12.018}.
+\bibitem{kopra-thesis} J. Kopra, \emph{Cellular Automata with Complicated
+Dynamics}, doctoral dissertation, University of Turku (2019).
+\href{https://urn.fi/URN:ISBN:978-952-12-3891-8}{URN:ISBN:978-952-12-3891-8}.
+\bibitem{rowland} E. S. Rowland, Local nested structure in Rule 30,
+\emph{Complex Systems} 16(3) (2006), 239--258.
+DOI: \href{https://doi.org/10.25088/ComplexSystems.16.3.239}{10.25088/ComplexSystems.16.3.239}.
+\bibitem{voorhees} B. Voorhees, Predecessor states for certain cellular
+automata evolutions, \emph{Communications in Mathematical Physics} 117(3)
+(1988), 431--439.
+DOI: \href{https://doi.org/10.1007/BF01223374}{10.1007/BF01223374}.
+\bibitem{wolfram} S. Wolfram, Announcing the Rule 30 prizes, 2019.
+\href{https://writings.stephenwolfram.com/2019/10/announcing-the-rule-30-prizes/}
+{Stephen Wolfram Writings}.
+\end{thebibliography}
+
+\end{document}

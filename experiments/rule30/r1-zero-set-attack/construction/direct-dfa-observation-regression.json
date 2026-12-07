@@ -1,0 +1,96 @@
+{
+  "evidence": "U/C",
+  "exhaustive_output_partition_checks": [
+    {
+      "states": 1,
+      "transition_tables": 1,
+      "output_labelings": 2,
+      "endpoint_pairs": 1,
+      "exact_classifier_agreement": true
+    },
+    {
+      "states": 2,
+      "transition_tables": 8,
+      "output_labelings": 32,
+      "endpoint_pairs": 15,
+      "exact_classifier_agreement": true
+    },
+    {
+      "states": 3,
+      "transition_tables": 243,
+      "output_labelings": 1944,
+      "endpoint_pairs": 843,
+      "exact_classifier_agreement": true
+    }
+  ],
+  "rule90_observation": {
+    "aperiodic": true,
+    "witness": {
+      "phase": 1,
+      "coarse_time": 63,
+      "actual_times": [
+        127,
+        3967
+      ],
+      "onset_bound": 32,
+      "period_bound": 1920
+    },
+    "reachable_axis_states": [
+      0,
+      2,
+      3
+    ],
+    "all_diagonal": false,
+    "endpoint_relation": {
+      "onset_bound": 32,
+      "period_bound": 1920,
+      "product_states": 334,
+      "product_transitions": 667,
+      "closure_sha256": "e0e32fefe1e36586daa38f5f69c5e6a4616034947b8fa669b78f41220887ad73",
+      "pairs": [
+        {
+          "left": 2,
+          "right": 2,
+          "n": 127,
+          "shifted": 2047
+        },
+        {
+          "left": 2,
+          "right": 3,
+          "n": 63,
+          "shifted": 1983
+        },
+        {
+          "left": 3,
+          "right": 2,
+          "n": 2175,
+          "shifted": 4095
+        },
+        {
+          "left": 3,
+          "right": 3,
+          "n": 32,
+          "shifted": 1952
+        }
+      ]
+    },
+    "folded_edges": [
+      {
+        "phase": 0,
+        "left": 3,
+        "right": 4,
+        "witness_n": 63
+      },
+      {
+        "phase": 1,
+        "left": 0,
+        "right": 3,
+        "witness_n": 63
+      }
+    ]
+  },
+  "conditional_cut_accepts_actual_rule90": true,
+  "conditional_cut_rejects_all_zero_labels": true,
+  "lean_control_variables": 115,
+  "lean_control_clauses": 290
+}

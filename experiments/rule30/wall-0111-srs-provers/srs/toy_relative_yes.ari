@@ -1,0 +1,6 @@
+; Smoke test, relatively terminating: the strict rule deletes an a, the weak rule grows b without bound
+(format TRS)
+(fun a 1)
+(fun b 1)
+(rule (a (b x)) (b x))
+(rule (b x) (b (b x)) :cost 0)

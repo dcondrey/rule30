@@ -1,0 +1,615 @@
+{
+  "schema": "rule30.constant-zero-history-sat.v1",
+  "complete": true,
+  "scope": "Finite exact original-ancestry emptiness certificate; no all-length mortality claim",
+  "r": 41,
+  "tape": "0000000000000000000000",
+  "D": 21,
+  "exact_original_ancestor_count": 0,
+  "variables": 4465,
+  "clauses": 15372,
+  "gate_truth_table_controls": 352,
+  "frozen_oracle_controls": [
+    {
+      "original": "2",
+      "tape": "000",
+      "cnf_accepts_iff_frozen_oracle_accepts": true,
+      "accepted": false
+    },
+    {
+      "original": "2",
+      "tape": "001",
+      "cnf_accepts_iff_frozen_oracle_accepts": true,
+      "accepted": false
+    },
+    {
+      "original": "2",
+      "tape": "010",
+      "cnf_accepts_iff_frozen_oracle_accepts": true,
+      "accepted": false
+    },
+    {
+      "original": "2",
+      "tape": "011",
+      "cnf_accepts_iff_frozen_oracle_accepts": true,
+      "accepted": false
+    },
+    {
+      "original": "2",
+      "tape": "100",
+      "cnf_accepts_iff_frozen_oracle_accepts": true,
+      "accepted": false
+    },
+    {
+      "original": "2",
+      "tape": "101",
+      "cnf_accepts_iff_frozen_oracle_accepts": true,
+      "accepted": false
+    },
+    {
+      "original": "2",
+      "tape": "110",
+      "cnf_accepts_iff_frozen_oracle_accepts": true,
+      "accepted": false
+    },
+    {
+      "original": "2",
+      "tape": "111",
+      "cnf_accepts_iff_frozen_oracle_accepts": true,
+      "accepted": false
+    },
+    {
+      "original": "3",
+      "tape": "000",
+      "cnf_accepts_iff_frozen_oracle_accepts": true,
+      "accepted": false
+    },
+    {
+      "original": "3",
+      "tape": "001",
+      "cnf_accepts_iff_frozen_oracle_accepts": true,
+      "accepted": false
+    },
+    {
+      "original": "3",
+      "tape": "010",
+      "cnf_accepts_iff_frozen_oracle_accepts": true,
+      "accepted": false
+    },
+    {
+      "original": "3",
+      "tape": "011",
+      "cnf_accepts_iff_frozen_oracle_accepts": true,
+      "accepted": false
+    },
+    {
+      "original": "3",
+      "tape": "100",
+      "cnf_accepts_iff_frozen_oracle_accepts": true,
+      "accepted": false
+    },
+    {
+      "original": "3",
+      "tape": "101",
+      "cnf_accepts_iff_frozen_oracle_accepts": true,
+      "accepted": false
+    },
+    {
+      "original": "3",
+      "tape": "110",
+      "cnf_accepts_iff_frozen_oracle_accepts": true,
+      "accepted": false
+    },
+    {
+      "original": "3",
+      "tape": "111",
+      "cnf_accepts_iff_frozen_oracle_accepts": true,
+      "accepted": false
+    },
+    {
+      "original": "32",
+      "tape": "000",
+      "cnf_accepts_iff_frozen_oracle_accepts": true,
+      "accepted": false
+    },
+    {
+      "original": "32",
+      "tape": "001",
+      "cnf_accepts_iff_frozen_oracle_accepts": true,
+      "accepted": false
+    },
+    {
+      "original": "32",
+      "tape": "010",
+      "cnf_accepts_iff_frozen_oracle_accepts": true,
+      "accepted": false
+    },
+    {
+      "original": "32",
+      "tape": "011",
+      "cnf_accepts_iff_frozen_oracle_accepts": true,
+      "accepted": false
+    },
+    {
+      "original": "32",
+      "tape": "100",
+      "cnf_accepts_iff_frozen_oracle_accepts": true,
+      "accepted": false
+    },
+    {
+      "original": "32",
+      "tape": "101",
+      "cnf_accepts_iff_frozen_oracle_accepts": true,
+      "accepted": false
+    },
+    {
+      "original": "32",
+      "tape": "110",
+      "cnf_accepts_iff_frozen_oracle_accepts": true,
+      "accepted": false
+    },
+    {
+      "original": "32",
+      "tape": "111",
+      "cnf_accepts_iff_frozen_oracle_accepts": true,
+      "accepted": false
+    },
+    {
+      "original": "30",
+      "tape": "000",
+      "cnf_accepts_iff_frozen_oracle_accepts": true,
+      "accepted": false
+    },
+    {
+      "original": "30",
+      "tape": "001",
+      "cnf_accepts_iff_frozen_oracle_accepts": true,
+      "accepted": false
+    },
+    {
+      "original": "30",
+      "tape": "010",
+      "cnf_accepts_iff_frozen_oracle_accepts": true,
+      "accepted": false
+    },
+    {
+      "original": "30",
+      "tape": "011",
+      "cnf_accepts_iff_frozen_oracle_accepts": true,
+      "accepted": false
+    },
+    {
+      "original": "30",
+      "tape": "100",
+      "cnf_accepts_iff_frozen_oracle_accepts": true,
+      "accepted": false
+    },
+    {
+      "original": "30",
+      "tape": "101",
+      "cnf_accepts_iff_frozen_oracle_accepts": true,
+      "accepted": false
+    },
+    {
+      "original": "30",
+      "tape": "110",
+      "cnf_accepts_iff_frozen_oracle_accepts": true,
+      "accepted": false
+    },
+    {
+      "original": "30",
+      "tape": "111",
+      "cnf_accepts_iff_frozen_oracle_accepts": true,
+      "accepted": false
+    },
+    {
+      "original": "320",
+      "tape": "000",
+      "cnf_accepts_iff_frozen_oracle_accepts": true,
+      "accepted": false
+    },
+    {
+      "original": "320",
+      "tape": "001",
+      "cnf_accepts_iff_frozen_oracle_accepts": true,
+      "accepted": false
+    },
+    {
+      "original": "320",
+      "tape": "010",
+      "cnf_accepts_iff_frozen_oracle_accepts": true,
+      "accepted": false
+    },
+    {
+      "original": "320",
+      "tape": "011",
+      "cnf_accepts_iff_frozen_oracle_accepts": true,
+      "accepted": false
+    },
+    {
+      "original": "320",
+      "tape": "100",
+      "cnf_accepts_iff_frozen_oracle_accepts": true,
+      "accepted": false
+    },
+    {
+      "original": "320",
+      "tape": "101",
+      "cnf_accepts_iff_frozen_oracle_accepts": true,
+      "accepted": false
+    },
+    {
+      "original": "320",
+      "tape": "110",
+      "cnf_accepts_iff_frozen_oracle_accepts": true,
+      "accepted": false
+    },
+    {
+      "original": "320",
+      "tape": "111",
+      "cnf_accepts_iff_frozen_oracle_accepts": true,
+      "accepted": false
+    },
+    {
+      "original": "300",
+      "tape": "000",
+      "cnf_accepts_iff_frozen_oracle_accepts": true,
+      "accepted": false
+    },
+    {
+      "original": "300",
+      "tape": "001",
+      "cnf_accepts_iff_frozen_oracle_accepts": true,
+      "accepted": false
+    },
+    {
+      "original": "300",
+      "tape": "010",
+      "cnf_accepts_iff_frozen_oracle_accepts": true,
+      "accepted": false
+    },
+    {
+      "original": "300",
+      "tape": "011",
+      "cnf_accepts_iff_frozen_oracle_accepts": true,
+      "accepted": false
+    },
+    {
+      "original": "300",
+      "tape": "100",
+      "cnf_accepts_iff_frozen_oracle_accepts": true,
+      "accepted": false
+    },
+    {
+      "original": "300",
+      "tape": "101",
+      "cnf_accepts_iff_frozen_oracle_accepts": true,
+      "accepted": false
+    },
+    {
+      "original": "300",
+      "tape": "110",
+      "cnf_accepts_iff_frozen_oracle_accepts": true,
+      "accepted": false
+    },
+    {
+      "original": "300",
+      "tape": "111",
+      "cnf_accepts_iff_frozen_oracle_accepts": true,
+      "accepted": false
+    },
+    {
+      "original": "3011",
+      "tape": "000",
+      "cnf_accepts_iff_frozen_oracle_accepts": true,
+      "accepted": false
+    },
+    {
+      "original": "3011",
+      "tape": "001",
+      "cnf_accepts_iff_frozen_oracle_accepts": true,
+      "accepted": false
+    },
+    {
+      "original": "3011",
+      "tape": "010",
+      "cnf_accepts_iff_frozen_oracle_accepts": true,
+      "accepted": false
+    },
+    {
+      "original": "3011",
+      "tape": "011",
+      "cnf_accepts_iff_frozen_oracle_accepts": true,
+      "accepted": false
+    },
+    {
+      "original": "3011",
+      "tape": "100",
+      "cnf_accepts_iff_frozen_oracle_accepts": true,
+      "accepted": false
+    },
+    {
+      "original": "3011",
+      "tape": "101",
+      "cnf_accepts_iff_frozen_oracle_accepts": true,
+      "accepted": false
+    },
+    {
+      "original": "3011",
+      "tape": "110",
+      "cnf_accepts_iff_frozen_oracle_accepts": true,
+      "accepted": false
+    },
+    {
+      "original": "3011",
+      "tape": "111",
+      "cnf_accepts_iff_frozen_oracle_accepts": true,
+      "accepted": false
+    },
+    {
+      "original": "3030",
+      "tape": "000",
+      "cnf_accepts_iff_frozen_oracle_accepts": true,
+      "accepted": false
+    },
+    {
+      "original": "3030",
+      "tape": "001",
+      "cnf_accepts_iff_frozen_oracle_accepts": true,
+      "accepted": false
+    },
+    {
+      "original": "3030",
+      "tape": "010",
+      "cnf_accepts_iff_frozen_oracle_accepts": true,
+      "accepted": false
+    },
+    {
+      "original": "3030",
+      "tape": "011",
+      "cnf_accepts_iff_frozen_oracle_accepts": true,
+      "accepted": false
+    },
+    {
+      "original": "3030",
+      "tape": "100",
+      "cnf_accepts_iff_frozen_oracle_accepts": true,
+      "accepted": false
+    },
+    {
+      "original": "3030",
+      "tape": "101",
+      "cnf_accepts_iff_frozen_oracle_accepts": true,
+      "accepted": false
+    },
+    {
+      "original": "3030",
+      "tape": "110",
+      "cnf_accepts_iff_frozen_oracle_accepts": true,
+      "accepted": false
+    },
+    {
+      "original": "3030",
+      "tape": "111",
+      "cnf_accepts_iff_frozen_oracle_accepts": true,
+      "accepted": false
+    },
+    {
+      "original": "210123",
+      "tape": "000",
+      "cnf_accepts_iff_frozen_oracle_accepts": true,
+      "accepted": false
+    },
+    {
+      "original": "210123",
+      "tape": "001",
+      "cnf_accepts_iff_frozen_oracle_accepts": true,
+      "accepted": false
+    },
+    {
+      "original": "210123",
+      "tape": "010",
+      "cnf_accepts_iff_frozen_oracle_accepts": true,
+      "accepted": false
+    },
+    {
+      "original": "210123",
+      "tape": "011",
+      "cnf_accepts_iff_frozen_oracle_accepts": true,
+      "accepted": false
+    },
+    {
+      "original": "210123",
+      "tape": "100",
+      "cnf_accepts_iff_frozen_oracle_accepts": true,
+      "accepted": false
+    },
+    {
+      "original": "210123",
+      "tape": "101",
+      "cnf_accepts_iff_frozen_oracle_accepts": true,
+      "accepted": true
+    },
+    {
+      "original": "210123",
+      "tape": "110",
+      "cnf_accepts_iff_frozen_oracle_accepts": true,
+      "accepted": false
+    },
+    {
+      "original": "210123",
+      "tape": "111",
+      "cnf_accepts_iff_frozen_oracle_accepts": true,
+      "accepted": false
+    },
+    {
+      "original": "201200",
+      "tape": "000",
+      "cnf_accepts_iff_frozen_oracle_accepts": true,
+      "accepted": false
+    },
+    {
+      "original": "201200",
+      "tape": "001",
+      "cnf_accepts_iff_frozen_oracle_accepts": true,
+      "accepted": false
+    },
+    {
+      "original": "201200",
+      "tape": "010",
+      "cnf_accepts_iff_frozen_oracle_accepts": true,
+      "accepted": false
+    },
+    {
+      "original": "201200",
+      "tape": "011",
+      "cnf_accepts_iff_frozen_oracle_accepts": true,
+      "accepted": false
+    },
+    {
+      "original": "201200",
+      "tape": "100",
+      "cnf_accepts_iff_frozen_oracle_accepts": true,
+      "accepted": true
+    },
+    {
+      "original": "201200",
+      "tape": "101",
+      "cnf_accepts_iff_frozen_oracle_accepts": true,
+      "accepted": false
+    },
+    {
+      "original": "201200",
+      "tape": "110",
+      "cnf_accepts_iff_frozen_oracle_accepts": true,
+      "accepted": false
+    },
+    {
+      "original": "201200",
+      "tape": "111",
+      "cnf_accepts_iff_frozen_oracle_accepts": true,
+      "accepted": false
+    },
+    {
+      "original": "303000000",
+      "tape": "000",
+      "cnf_accepts_iff_frozen_oracle_accepts": true,
+      "accepted": false
+    },
+    {
+      "original": "303000000",
+      "tape": "001",
+      "cnf_accepts_iff_frozen_oracle_accepts": true,
+      "accepted": false
+    },
+    {
+      "original": "303000000",
+      "tape": "010",
+      "cnf_accepts_iff_frozen_oracle_accepts": true,
+      "accepted": false
+    },
+    {
+      "original": "303000000",
+      "tape": "011",
+      "cnf_accepts_iff_frozen_oracle_accepts": true,
+      "accepted": false
+    },
+    {
+      "original": "303000000",
+      "tape": "100",
+      "cnf_accepts_iff_frozen_oracle_accepts": true,
+      "accepted": false
+    },
+    {
+      "original": "303000000",
+      "tape": "101",
+      "cnf_accepts_iff_frozen_oracle_accepts": true,
+      "accepted": false
+    },
+    {
+      "original": "303000000",
+      "tape": "110",
+      "cnf_accepts_iff_frozen_oracle_accepts": true,
+      "accepted": false
+    },
+    {
+      "original": "303000000",
+      "tape": "111",
+      "cnf_accepts_iff_frozen_oracle_accepts": true,
+      "accepted": false
+    },
+    {
+      "original": "3210202130",
+      "tape": "000",
+      "cnf_accepts_iff_frozen_oracle_accepts": true,
+      "accepted": false
+    },
+    {
+      "original": "3210202130",
+      "tape": "001",
+      "cnf_accepts_iff_frozen_oracle_accepts": true,
+      "accepted": false
+    },
+    {
+      "original": "3210202130",
+      "tape": "010",
+      "cnf_accepts_iff_frozen_oracle_accepts": true,
+      "accepted": false
+    },
+    {
+      "original": "3210202130",
+      "tape": "011",
+      "cnf_accepts_iff_frozen_oracle_accepts": true,
+      "accepted": false
+    },
+    {
+      "original": "3210202130",
+      "tape": "100",
+      "cnf_accepts_iff_frozen_oracle_accepts": true,
+      "accepted": false
+    },
+    {
+      "original": "3210202130",
+      "tape": "101",
+      "cnf_accepts_iff_frozen_oracle_accepts": true,
+      "accepted": false
+    },
+    {
+      "original": "3210202130",
+      "tape": "110",
+      "cnf_accepts_iff_frozen_oracle_accepts": true,
+      "accepted": false
+    },
+    {
+      "original": "3210202130",
+      "tape": "111",
+      "cnf_accepts_iff_frozen_oracle_accepts": true,
+      "accepted": false
+    }
+  ],
+  "proof": {
+    "producer": "PySAT Glucose4",
+    "lines": 3233,
+    "independent_rup_check": {
+      "checked": true,
+      "additions": 266,
+      "deletions": 2967,
+      "max_width": 42,
+      "empty_seen": true
+    }
+  },
+  "excluded_discovery_result": {
+    "producer": "PySAT CaDiCaL195",
+    "status": "UNSAT result not used as a certificate",
+    "reason": "its exported proof failed the final-empty-clause RUP check, including an independent final unit-propagation check"
+  },
+  "source_hashes": {
+    "constant_zero_history_sat.py": "1b73f0ddcd3505925551b7d3a56250ceb8d15eef10764af4437ad96510530c37",
+    "aperiodic_mortality_audit.py": "957317a0548dbcae9f55ed4a033cda0044be4d654517027019316ce634d2d5e4",
+    "p1-period2-invariant/verify_drup.py": "15d436f5995e06de2141ace50b3c6980d5df639e234dbfb450f59560e1aa5320",
+    "panel/cert33.py": "fc723bdceb17641934264d158c49952d89400e207312a11d9ab4007e63e4637f",
+    "constant-zero-history-sat/r41-n22.cnf": "2ee5d969de9afb36e0f3e52e3de1a9c0439d9c81e086a914703611f2d301aa32",
+    "constant-zero-history-sat/r41-n22.drup": "b05b3f4f01b2037e079c71a69150725b44a3b5de7adee83f65ba8140dc74f58c"
+  },
+  "elapsed_seconds": 0.30647595901973546
+}

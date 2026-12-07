@@ -1,0 +1,131 @@
+{
+  "evidence": "C observation-only regression, with symbolic centre formulas",
+  "variables": 172,
+  "clauses": 80606,
+  "controls": [
+    {
+      "name": "centre_period_two",
+      "scalar_centre_checks": 256,
+      "observation": {
+        "centre_eventually_periodic": true,
+        "centre_onset_bound": 81,
+        "centre_period_bound": 486,
+        "masked_neighbour_aperiodic": true,
+        "witness": {
+          "phase": 0,
+          "coarse_time": 243,
+          "actual_times": [
+            729,
+            1215
+          ]
+        },
+        "exact": {
+          "base": 3,
+          "H": 27,
+          "P": 162,
+          "product_states": 175,
+          "product_bound": 630,
+          "pairs": [
+            {
+              "states": [
+                0,
+                0
+              ],
+              "witness": 28
+            },
+            {
+              "states": [
+                1,
+                1
+              ],
+              "witness": 27
+            },
+            {
+              "states": [
+                1,
+                2
+              ],
+              "witness": 243
+            },
+            {
+              "states": [
+                2,
+                1
+              ],
+              "witness": 245
+            },
+            {
+              "states": [
+                2,
+                2
+              ],
+              "witness": 29
+            }
+          ]
+        }
+      },
+      "exact_composition_bits": 18,
+      "accepted": true,
+      "same_core_constant_neighbour_rejected": true
+    },
+    {
+      "name": "centre_transient_at_time_one",
+      "scalar_centre_checks": 256,
+      "observation": {
+        "centre_eventually_periodic": true,
+        "centre_onset_bound": 81,
+        "centre_period_bound": 486,
+        "masked_neighbour_aperiodic": true,
+        "witness": {
+          "phase": 1,
+          "coarse_time": 27,
+          "actual_times": [
+            82,
+            568
+          ]
+        },
+        "exact": {
+          "base": 3,
+          "H": 27,
+          "P": 162,
+          "product_states": 160,
+          "product_bound": 630,
+          "pairs": [
+            {
+              "states": [
+                1,
+                1
+              ],
+              "witness": 32
+            },
+            {
+              "states": [
+                1,
+                2
+              ],
+              "witness": 27
+            },
+            {
+              "states": [
+                2,
+                1
+              ],
+              "witness": 29
+            },
+            {
+              "states": [
+                2,
+                2
+              ],
+              "witness": 28
+            }
+          ]
+        }
+      },
+      "exact_composition_bits": 18,
+      "accepted": true,
+      "same_core_constant_neighbour_rejected": true
+    }
+  ],
+  "scope": "Neither positive control is claimed to satisfy Rule30 gates; they test centre periods and transients that the previous class excluded"
+}

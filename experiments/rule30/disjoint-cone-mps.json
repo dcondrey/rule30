@@ -1,0 +1,982 @@
+{
+  "schema": "rule30.disjoint-cone-mps.v1",
+  "work_budget_seconds": 20,
+  "state_cap": 4096,
+  "maximum_split_row_support": 8,
+  "subset_test_cap": 200000,
+  "controls": {
+    "recursive_split_control": {
+      "old_rows": 5,
+      "nonzero_rows": 5,
+      "distinct_normalized_rows": 5,
+      "irreducible_rows": 3,
+      "genuine_disjoint_splits": 2,
+      "subset_tests": 3,
+      "rows_with_search_skipped_or_capped": 0,
+      "exact_flattened_row_equalities": 5,
+      "split_witnesses": [
+        {
+          "normalized_row": [
+            [
+              0,
+              0,
+              2
+            ],
+            [
+              1,
+              0,
+              3
+            ]
+          ],
+          "first_scale": 2,
+          "first_row": [
+            [
+              0,
+              0,
+              1
+            ]
+          ],
+          "second_scale": 3,
+          "second_row": [
+            [
+              1,
+              0,
+              1
+            ]
+          ]
+        },
+        {
+          "normalized_row": [
+            [
+              0,
+              0,
+              2
+            ],
+            [
+              1,
+              0,
+              3
+            ],
+            [
+              2,
+              0,
+              5
+            ]
+          ],
+          "first_scale": 1,
+          "first_row": [
+            [
+              0,
+              0,
+              2
+            ],
+            [
+              1,
+              0,
+              3
+            ]
+          ],
+          "second_scale": 5,
+          "second_row": [
+            [
+              2,
+              0,
+              1
+            ]
+          ]
+        }
+      ]
+    },
+    "generic_nondeterministic_column_comparisons": 32,
+    "generic_control_sweep_splits": 2,
+    "frozen_oracle_origin_comparisons": 9,
+    "frozen_oracle_start_tape_checks": 126
+  },
+  "probe": {
+    "tape": "0000000000000000000000",
+    "seed_spatial_steps": 13,
+    "target_original_length": 41,
+    "requested_count_computed": false,
+    "experiment": "One exact conic sweep on a shared-prefix branching seed",
+    "before_dimensions": [
+      2,
+      6,
+      24,
+      96,
+      384,
+      1082,
+      305,
+      9,
+      2,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "after_dimensions": [
+      2,
+      6,
+      24,
+      96,
+      381,
+      594,
+      9,
+      3,
+      2,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "before_max_bond": 1082,
+    "after_max_bond": 594,
+    "before_branching": {
+      "rows_accepting_multiple_physical_symbols": 1859,
+      "rows_with_multiple_children_for_one_physical_symbol": 0,
+      "nonzero_tensor_entries": 5470
+    },
+    "after_branching": {
+      "rows_accepting_multiple_physical_symbols": 1087,
+      "rows_with_multiple_children_for_one_physical_symbol": 497,
+      "nonzero_tensor_entries": 4564
+    },
+    "exact_origin_count_at_seed_length_14": "0",
+    "selected_column_equality_controls": 129,
+    "sweep": {
+      "sites": [
+        {
+          "old_rows": 1,
+          "nonzero_rows": 1,
+          "distinct_normalized_rows": 1,
+          "irreducible_rows": 1,
+          "genuine_disjoint_splits": 0,
+          "subset_tests": 0,
+          "rows_with_search_skipped_or_capped": 0,
+          "exact_flattened_row_equalities": 1,
+          "split_witnesses": [],
+          "temporal_site": 22
+        },
+        {
+          "old_rows": 1,
+          "nonzero_rows": 1,
+          "distinct_normalized_rows": 1,
+          "irreducible_rows": 1,
+          "genuine_disjoint_splits": 0,
+          "subset_tests": 0,
+          "rows_with_search_skipped_or_capped": 0,
+          "exact_flattened_row_equalities": 1,
+          "split_witnesses": [],
+          "temporal_site": 21
+        },
+        {
+          "old_rows": 1,
+          "nonzero_rows": 1,
+          "distinct_normalized_rows": 1,
+          "irreducible_rows": 1,
+          "genuine_disjoint_splits": 0,
+          "subset_tests": 0,
+          "rows_with_search_skipped_or_capped": 0,
+          "exact_flattened_row_equalities": 1,
+          "split_witnesses": [],
+          "temporal_site": 20
+        },
+        {
+          "old_rows": 1,
+          "nonzero_rows": 1,
+          "distinct_normalized_rows": 1,
+          "irreducible_rows": 1,
+          "genuine_disjoint_splits": 0,
+          "subset_tests": 0,
+          "rows_with_search_skipped_or_capped": 0,
+          "exact_flattened_row_equalities": 1,
+          "split_witnesses": [],
+          "temporal_site": 19
+        },
+        {
+          "old_rows": 1,
+          "nonzero_rows": 1,
+          "distinct_normalized_rows": 1,
+          "irreducible_rows": 1,
+          "genuine_disjoint_splits": 0,
+          "subset_tests": 0,
+          "rows_with_search_skipped_or_capped": 0,
+          "exact_flattened_row_equalities": 1,
+          "split_witnesses": [],
+          "temporal_site": 18
+        },
+        {
+          "old_rows": 1,
+          "nonzero_rows": 1,
+          "distinct_normalized_rows": 1,
+          "irreducible_rows": 1,
+          "genuine_disjoint_splits": 0,
+          "subset_tests": 0,
+          "rows_with_search_skipped_or_capped": 0,
+          "exact_flattened_row_equalities": 1,
+          "split_witnesses": [],
+          "temporal_site": 17
+        },
+        {
+          "old_rows": 1,
+          "nonzero_rows": 1,
+          "distinct_normalized_rows": 1,
+          "irreducible_rows": 1,
+          "genuine_disjoint_splits": 0,
+          "subset_tests": 0,
+          "rows_with_search_skipped_or_capped": 0,
+          "exact_flattened_row_equalities": 1,
+          "split_witnesses": [],
+          "temporal_site": 16
+        },
+        {
+          "old_rows": 1,
+          "nonzero_rows": 1,
+          "distinct_normalized_rows": 1,
+          "irreducible_rows": 1,
+          "genuine_disjoint_splits": 0,
+          "subset_tests": 0,
+          "rows_with_search_skipped_or_capped": 0,
+          "exact_flattened_row_equalities": 1,
+          "split_witnesses": [],
+          "temporal_site": 15
+        },
+        {
+          "old_rows": 1,
+          "nonzero_rows": 1,
+          "distinct_normalized_rows": 1,
+          "irreducible_rows": 1,
+          "genuine_disjoint_splits": 0,
+          "subset_tests": 0,
+          "rows_with_search_skipped_or_capped": 0,
+          "exact_flattened_row_equalities": 1,
+          "split_witnesses": [],
+          "temporal_site": 14
+        },
+        {
+          "old_rows": 1,
+          "nonzero_rows": 1,
+          "distinct_normalized_rows": 1,
+          "irreducible_rows": 1,
+          "genuine_disjoint_splits": 0,
+          "subset_tests": 0,
+          "rows_with_search_skipped_or_capped": 0,
+          "exact_flattened_row_equalities": 1,
+          "split_witnesses": [],
+          "temporal_site": 13
+        },
+        {
+          "old_rows": 1,
+          "nonzero_rows": 1,
+          "distinct_normalized_rows": 1,
+          "irreducible_rows": 1,
+          "genuine_disjoint_splits": 0,
+          "subset_tests": 0,
+          "rows_with_search_skipped_or_capped": 0,
+          "exact_flattened_row_equalities": 1,
+          "split_witnesses": [],
+          "temporal_site": 12
+        },
+        {
+          "old_rows": 1,
+          "nonzero_rows": 1,
+          "distinct_normalized_rows": 1,
+          "irreducible_rows": 1,
+          "genuine_disjoint_splits": 0,
+          "subset_tests": 0,
+          "rows_with_search_skipped_or_capped": 0,
+          "exact_flattened_row_equalities": 1,
+          "split_witnesses": [],
+          "temporal_site": 11
+        },
+        {
+          "old_rows": 1,
+          "nonzero_rows": 1,
+          "distinct_normalized_rows": 1,
+          "irreducible_rows": 1,
+          "genuine_disjoint_splits": 0,
+          "subset_tests": 0,
+          "rows_with_search_skipped_or_capped": 0,
+          "exact_flattened_row_equalities": 1,
+          "split_witnesses": [],
+          "temporal_site": 10
+        },
+        {
+          "old_rows": 2,
+          "nonzero_rows": 2,
+          "distinct_normalized_rows": 2,
+          "irreducible_rows": 2,
+          "genuine_disjoint_splits": 0,
+          "subset_tests": 0,
+          "rows_with_search_skipped_or_capped": 0,
+          "exact_flattened_row_equalities": 2,
+          "split_witnesses": [],
+          "temporal_site": 9
+        },
+        {
+          "old_rows": 9,
+          "nonzero_rows": 9,
+          "distinct_normalized_rows": 9,
+          "irreducible_rows": 3,
+          "genuine_disjoint_splits": 6,
+          "subset_tests": 6,
+          "rows_with_search_skipped_or_capped": 0,
+          "exact_flattened_row_equalities": 9,
+          "split_witnesses": [
+            {
+              "normalized_row": [
+                [
+                  0,
+                  1,
+                  43
+                ],
+                [
+                  1,
+                  0,
+                  60
+                ]
+              ],
+              "first_scale": 43,
+              "first_row": [
+                [
+                  0,
+                  1,
+                  1
+                ]
+              ],
+              "second_scale": 60,
+              "second_row": [
+                [
+                  1,
+                  0,
+                  1
+                ]
+              ]
+            },
+            {
+              "normalized_row": [
+                [
+                  0,
+                  1,
+                  79
+                ],
+                [
+                  1,
+                  0,
+                  216
+                ]
+              ],
+              "first_scale": 79,
+              "first_row": [
+                [
+                  0,
+                  1,
+                  1
+                ]
+              ],
+              "second_scale": 216,
+              "second_row": [
+                [
+                  1,
+                  0,
+                  1
+                ]
+              ]
+            },
+            {
+              "normalized_row": [
+                [
+                  0,
+                  1,
+                  98
+                ],
+                [
+                  1,
+                  0,
+                  83
+                ]
+              ],
+              "first_scale": 98,
+              "first_row": [
+                [
+                  0,
+                  1,
+                  1
+                ]
+              ],
+              "second_scale": 83,
+              "second_row": [
+                [
+                  1,
+                  0,
+                  1
+                ]
+              ]
+            }
+          ],
+          "temporal_site": 8
+        },
+        {
+          "old_rows": 305,
+          "nonzero_rows": 305,
+          "distinct_normalized_rows": 305,
+          "irreducible_rows": 9,
+          "genuine_disjoint_splits": 296,
+          "subset_tests": 301,
+          "rows_with_search_skipped_or_capped": 0,
+          "exact_flattened_row_equalities": 305,
+          "split_witnesses": [
+            {
+              "normalized_row": [
+                [
+                  0,
+                  0,
+                  7
+                ],
+                [
+                  1,
+                  2,
+                  452
+                ]
+              ],
+              "first_scale": 7,
+              "first_row": [
+                [
+                  0,
+                  0,
+                  1
+                ]
+              ],
+              "second_scale": 452,
+              "second_row": [
+                [
+                  1,
+                  2,
+                  1
+                ]
+              ]
+            },
+            {
+              "normalized_row": [
+                [
+                  0,
+                  0,
+                  9
+                ],
+                [
+                  3,
+                  1,
+                  34
+                ]
+              ],
+              "first_scale": 9,
+              "first_row": [
+                [
+                  0,
+                  0,
+                  1
+                ]
+              ],
+              "second_scale": 34,
+              "second_row": [
+                [
+                  3,
+                  1,
+                  1
+                ]
+              ]
+            },
+            {
+              "normalized_row": [
+                [
+                  0,
+                  0,
+                  17
+                ],
+                [
+                  3,
+                  0,
+                  52
+                ]
+              ],
+              "first_scale": 17,
+              "first_row": [
+                [
+                  0,
+                  0,
+                  1
+                ]
+              ],
+              "second_scale": 52,
+              "second_row": [
+                [
+                  3,
+                  0,
+                  1
+                ]
+              ]
+            }
+          ],
+          "temporal_site": 7
+        },
+        {
+          "old_rows": 1082,
+          "nonzero_rows": 1082,
+          "distinct_normalized_rows": 1082,
+          "irreducible_rows": 594,
+          "genuine_disjoint_splits": 488,
+          "subset_tests": 4688,
+          "rows_with_search_skipped_or_capped": 0,
+          "exact_flattened_row_equalities": 1082,
+          "split_witnesses": [
+            {
+              "normalized_row": [
+                [
+                  0,
+                  2,
+                  14
+                ],
+                [
+                  3,
+                  5,
+                  117
+                ]
+              ],
+              "first_scale": 14,
+              "first_row": [
+                [
+                  0,
+                  2,
+                  1
+                ]
+              ],
+              "second_scale": 117,
+              "second_row": [
+                [
+                  3,
+                  5,
+                  1
+                ]
+              ]
+            },
+            {
+              "normalized_row": [
+                [
+                  0,
+                  2,
+                  28
+                ],
+                [
+                  3,
+                  5,
+                  117
+                ]
+              ],
+              "first_scale": 28,
+              "first_row": [
+                [
+                  0,
+                  2,
+                  1
+                ]
+              ],
+              "second_scale": 117,
+              "second_row": [
+                [
+                  3,
+                  5,
+                  1
+                ]
+              ]
+            },
+            {
+              "normalized_row": [
+                [
+                  0,
+                  2,
+                  43
+                ],
+                [
+                  3,
+                  5,
+                  1233
+                ]
+              ],
+              "first_scale": 43,
+              "first_row": [
+                [
+                  0,
+                  2,
+                  1
+                ]
+              ],
+              "second_scale": 1233,
+              "second_row": [
+                [
+                  3,
+                  5,
+                  1
+                ]
+              ]
+            }
+          ],
+          "temporal_site": 6
+        },
+        {
+          "old_rows": 384,
+          "nonzero_rows": 384,
+          "distinct_normalized_rows": 384,
+          "irreducible_rows": 381,
+          "genuine_disjoint_splits": 3,
+          "subset_tests": 9741,
+          "rows_with_search_skipped_or_capped": 14,
+          "exact_flattened_row_equalities": 384,
+          "split_witnesses": [
+            {
+              "normalized_row": [
+                [
+                  0,
+                  281,
+                  6
+                ],
+                [
+                  1,
+                  6,
+                  7128
+                ],
+                [
+                  1,
+                  7,
+                  375
+                ],
+                [
+                  2,
+                  8,
+                  360
+                ],
+                [
+                  2,
+                  48,
+                  4
+                ],
+                [
+                  3,
+                  4,
+                  688
+                ],
+                [
+                  3,
+                  207,
+                  1
+                ]
+              ],
+              "first_scale": 1,
+              "first_row": [
+                [
+                  0,
+                  281,
+                  6
+                ],
+                [
+                  2,
+                  8,
+                  360
+                ],
+                [
+                  3,
+                  207,
+                  1
+                ]
+              ],
+              "second_scale": 1,
+              "second_row": [
+                [
+                  1,
+                  6,
+                  7128
+                ],
+                [
+                  1,
+                  7,
+                  375
+                ],
+                [
+                  2,
+                  48,
+                  4
+                ],
+                [
+                  3,
+                  4,
+                  688
+                ]
+              ]
+            },
+            {
+              "normalized_row": [
+                [
+                  0,
+                  4,
+                  7524
+                ],
+                [
+                  0,
+                  15,
+                  45928
+                ],
+                [
+                  1,
+                  98,
+                  24
+                ],
+                [
+                  1,
+                  123,
+                  3
+                ],
+                [
+                  2,
+                  181,
+                  3
+                ],
+                [
+                  2,
+                  328,
+                  1
+                ],
+                [
+                  3,
+                  2,
+                  3321
+                ],
+                [
+                  3,
+                  4,
+                  1926
+                ]
+              ],
+              "first_scale": 1,
+              "first_row": [
+                [
+                  0,
+                  4,
+                  7524
+                ],
+                [
+                  0,
+                  15,
+                  45928
+                ],
+                [
+                  1,
+                  98,
+                  24
+                ],
+                [
+                  2,
+                  181,
+                  3
+                ],
+                [
+                  3,
+                  2,
+                  3321
+                ]
+              ],
+              "second_scale": 1,
+              "second_row": [
+                [
+                  1,
+                  123,
+                  3
+                ],
+                [
+                  2,
+                  328,
+                  1
+                ],
+                [
+                  3,
+                  4,
+                  1926
+                ]
+              ]
+            },
+            {
+              "normalized_row": [
+                [
+                  0,
+                  13,
+                  13500
+                ],
+                [
+                  0,
+                  60,
+                  432
+                ],
+                [
+                  1,
+                  11,
+                  2952
+                ],
+                [
+                  1,
+                  230,
+                  3
+                ],
+                [
+                  2,
+                  1,
+                  1836
+                ],
+                [
+                  2,
+                  364,
+                  2
+                ],
+                [
+                  3,
+                  1,
+                  17626
+                ],
+                [
+                  3,
+                  5,
+                  12594
+                ]
+              ],
+              "first_scale": 3,
+              "first_row": [
+                [
+                  0,
+                  13,
+                  4500
+                ],
+                [
+                  1,
+                  230,
+                  1
+                ],
+                [
+                  2,
+                  1,
+                  612
+                ]
+              ],
+              "second_scale": 2,
+              "second_row": [
+                [
+                  0,
+                  60,
+                  216
+                ],
+                [
+                  1,
+                  11,
+                  1476
+                ],
+                [
+                  2,
+                  364,
+                  1
+                ],
+                [
+                  3,
+                  1,
+                  8813
+                ],
+                [
+                  3,
+                  5,
+                  6297
+                ]
+              ]
+            }
+          ],
+          "temporal_site": 5
+        },
+        {
+          "old_rows": 96,
+          "nonzero_rows": 96,
+          "distinct_normalized_rows": 96,
+          "irreducible_rows": 96,
+          "genuine_disjoint_splits": 0,
+          "subset_tests": 696,
+          "rows_with_search_skipped_or_capped": 0,
+          "exact_flattened_row_equalities": 96,
+          "split_witnesses": [],
+          "temporal_site": 4
+        },
+        {
+          "old_rows": 24,
+          "nonzero_rows": 24,
+          "distinct_normalized_rows": 24,
+          "irreducible_rows": 24,
+          "genuine_disjoint_splits": 0,
+          "subset_tests": 168,
+          "rows_with_search_skipped_or_capped": 0,
+          "exact_flattened_row_equalities": 24,
+          "split_witnesses": [],
+          "temporal_site": 3
+        },
+        {
+          "old_rows": 6,
+          "nonzero_rows": 6,
+          "distinct_normalized_rows": 6,
+          "irreducible_rows": 6,
+          "genuine_disjoint_splits": 0,
+          "subset_tests": 42,
+          "rows_with_search_skipped_or_capped": 0,
+          "exact_flattened_row_equalities": 6,
+          "split_witnesses": [],
+          "temporal_site": 2
+        },
+        {
+          "old_rows": 2,
+          "nonzero_rows": 2,
+          "distinct_normalized_rows": 2,
+          "irreducible_rows": 2,
+          "genuine_disjoint_splits": 0,
+          "subset_tests": 14,
+          "rows_with_search_skipped_or_capped": 0,
+          "exact_flattened_row_equalities": 2,
+          "split_witnesses": [],
+          "temporal_site": 1
+        }
+      ],
+      "exact_flattened_row_equalities": 1923,
+      "terminal_boundary_equalities": 1,
+      "genuine_disjoint_splits": 793
+    },
+    "outcome": "genuine_conic_reductions",
+    "scope": "Exact representation reduction at one bounded message; no count bound at r=41, positive repeat rate, or general MPS limitation follows."
+  },
+  "subset_tests_used": 15789,
+  "elapsed_seconds": 0.099411,
+  "source_sha256": {
+    "disjoint_cone_mps.py": "f0b2e80bfad3bd01cf6987083266d9815f94202d3b4a8e7815a07d74c2a2ed99",
+    "shared_prefix_mps.py": "ca9b1c5bfccd90c592102e4fd9f7bc5780b9c1944285b17218a4ac5111d2d361",
+    "deterministic_mps_quotient_probe.py": "9406302a59473517e7fd452bfd9ac23cb1f720c071f100ef7b3ebdcb7ff327c8",
+    "guarded_history_mpo.py": "619550a68a5affe3d98fcf55f26012da46c9121807778148cc2a5e480dc8f640",
+    "cert33.py": "fc723bdceb17641934264d158c49952d89400e207312a11d9ab4007e63e4637f"
+  }
+}

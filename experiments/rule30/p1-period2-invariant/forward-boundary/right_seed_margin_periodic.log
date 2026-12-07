@@ -1,0 +1,50 @@
+(1) purely periodic rho: xhat eventual (period, preperiod), longest zero run in the periodic part, in the preperiod
+  p=2 01: xhat period 7, preperiod 0, longest zero run in periodic part 6, in preperiod 0, density 0.143
+  p=2 10: xhat period 7, preperiod 0, longest zero run in periodic part 2, in preperiod 0, density 0.429
+  p=3 001: xhat period 84, preperiod 0, longest zero run in periodic part 5, in preperiod 0, density 0.512
+  p=3 010: xhat period 84, preperiod 0, longest zero run in periodic part 5, in preperiod 0, density 0.512
+  p=3 100: xhat period 84, preperiod 0, longest zero run in periodic part 5, in preperiod 0, density 0.512
+  p=5 00001: xhat period 155, preperiod 0, longest zero run in periodic part 6, in preperiod 0, density 0.439
+  p=5 00010: xhat period 155, preperiod 0, longest zero run in periodic part 6, in preperiod 0, density 0.439
+  p=5 00100: xhat period 155, preperiod 0, longest zero run in periodic part 6, in preperiod 0, density 0.439
+  p=5 01000: xhat period 155, preperiod 0, longest zero run in periodic part 6, in preperiod 0, density 0.439
+  p=5 10000: xhat period 155, preperiod 0, longest zero run in periodic part 6, in preperiod 0, density 0.439
+  p=7 1010000: xhat period 728, preperiod 0, longest zero run in periodic part 9, in preperiod 0, density 0.470
+  p=7 0100001: xhat period 728, preperiod 0, longest zero run in periodic part 9, in preperiod 0, density 0.470
+  p=7 1000010: xhat period 728, preperiod 0, longest zero run in periodic part 9, in preperiod 0, density 0.470
+  p=7 0000101: xhat period 728, preperiod 0, longest zero run in periodic part 9, in preperiod 0, density 0.470
+  p=7 0001010: xhat period 728, preperiod 0, longest zero run in periodic part 9, in preperiod 0, density 0.470
+  p=7 0010100: xhat period 728, preperiod 0, longest zero run in periodic part 9, in preperiod 0, density 0.470
+  p=7 0101000: xhat period 728, preperiod 0, longest zero run in periodic part 9, in preperiod 0, density 0.470
+  period-5 with one displaced 1 (00001)^40 + defect + (00001)^*: longest zero run of xhat near the defect
+    defect 001           : longest zero run in m = 300..1200: 7; whole row 9
+    defect 0001          : longest zero run in m = 300..1200: 8; whole row 13
+    defect 000001        : longest zero run in m = 300..1200: 13; whole row 13
+    defect 0000001       : longest zero run in m = 300..1200: 9; whole row 9
+    defect 0000100001001 : longest zero run in m = 300..1200: 8; whole row 8
+    defect 1             : longest zero run in m = 300..1200: 14; whole row 14
+
+(2) width-16 traces: period-5 regime and eventual periodicity
+  distinct traces 31779; fraction of positions inside period-5 stretches of >= 4 periods: mean 0.969, median 0.986, quartiles 0.979 0.992; traces with fraction > 0.9: 30125, < 0.1: 234
+  density of 1 inside period-5 stretches: 0.214 (00001 has 0.200); overall trace density 0.217
+  longest period-2 stretch (in symbols beyond the first period): max 2046, traces with a stretch >= 4 periods: 2261
+  longest period-3 stretch (in symbols beyond the first period): max 137, traces with a stretch >= 4 periods: 3035
+  longest period-4 stretch (in symbols beyond the first period): max 2044, traces with a stretch >= 4 periods: 1413
+  longest period-6 stretch (in symbols beyond the first period): max 2042, traces with a stretch >= 4 periods: 905
+  longest period-7 stretch (in symbols beyond the first period): max 2041, traces with a stretch >= 4 periods: 3153
+  longest period-8 stretch (in symbols beyond the first period): max 2040, traces with a stretch >= 4 periods: 212
+  eventually periodic traces (period <= 200, at least 4 periods in the tail, to k = 2048): 12584
+  by period: [(2, 139), (5, 9755), (7, 95), (18, 2591), (28, 3), (46, 1)]; preperiod max 2023
+
+(3) eventually periodic traces: eventual period of xhat and its zero block test
+  of 400 such traces, xhat eventually periodic (period <= 2048) in 91; xhat periods: [(1, 59), (2, 4), (3, 1), (7, 4), (14, 5), (28, 10), (728, 8)]; zero period blocks: 38
+    seed 0000: rho period 5 preperiod 2022 -> xhat period None preperiod None
+    seed 0001: rho period 5 preperiod 2021 -> xhat period None preperiod None
+    seed 0004: rho period 5 preperiod 2020 -> xhat period None preperiod None
+    seed 0009: rho period 2 preperiod 0 -> xhat period 7 preperiod 0
+    seed 0011: rho period 5 preperiod 2022 -> xhat period None preperiod None
+    seed 0012: rho period 5 preperiod 2019 -> xhat period None preperiod None
+    seed 001c: rho period 5 preperiod 2016 -> xhat period 1 preperiod 4091
+    seed 0020: rho period 2 preperiod 0 -> xhat period 7 preperiod 0
+    seed 0021: rho period 5 preperiod 1991 -> xhat period None preperiod None
+    seed 0022: rho period 5 preperiod 1985 -> xhat period 1 preperiod 4092

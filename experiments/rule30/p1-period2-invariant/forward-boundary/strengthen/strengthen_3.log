@@ -1,0 +1,16 @@
+traps rebuilt and re-verified closed, 11 groups [(4, 20, 825), (4, 22, 3126), (4, 24, 8844), (4, 26, 19110), (4, 28, 36889), (8, 20, 2423), (8, 22, 3730), (8, 24, 7638), (8, 26, 23953), (8, 27, 442), (8, 28, 44442)]: 4.5s
+  chunk 0: 147.6s, entered so far 237
+  chunk 1: 317.8s, entered so far 478
+  chunk 2: 481.7s, entered so far 724
+  chunk 3: 609.9s, entered so far 957
+  chunk 4: 728.5s, entered so far 1190
+  chunk 5: 840.6s, entered so far 1423
+  chunk 6: 939.9s, entered so far 1669
+  chunk 7: 1039.3s, entered so far 1895
+gate: entries at t < 4096 equal shield_traps.json: PASS
+seeds whose driven evolution enters a trap by t < 16384: 1895 of 65536; not in the certified list: 1518, entry times min 3, median 20, max 147
+  histogram of entry times over [0, 1, 2, 4, 8, 16, 32, 64, 128, 256, 512, 1024, 2048, 4096, 8192, 16384]: [0, 0, 7, 69, 472, 562, 294, 113, 1, 0, 0, 0, 0, 0, 0]
+  entries with t >= 4096: 0; entries with t >= 148: 0
+  by trap group: [(0, 460), (1, 194), (2, 217), (3, 61), (4, 58), (5, 310), (6, 46), (7, 76), (8, 43), (9, 22), (10, 31)]
+  latest entries: 9c1f@147, 950c@122, d675@115, 0e75@115, 3675@115, 1675@115, 5675@115, 3cf4@114
+done in 1039.4s

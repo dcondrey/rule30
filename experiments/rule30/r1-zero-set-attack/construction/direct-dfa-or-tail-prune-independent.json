@@ -1,0 +1,71 @@
+{
+  "evidence": "U OR latch implication; C independent all-catalog clause replay",
+  "catalog_compressed_sha256": "b667a28e1d03c2a6a8198d85557d669c4efff83306467aa6bc23b2484b6da890",
+  "axis_records": 21091,
+  "cuts": 20927,
+  "skipped_unobservable_axes": 164,
+  "actual_coordinate_prefixes": 390036,
+  "complete_tail_label_assignments": 25088,
+  "zero_centre_rule30_truth_table": [
+    [
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      1,
+      1
+    ],
+    [
+      1,
+      0,
+      1
+    ],
+    [
+      1,
+      1,
+      1
+    ]
+  ],
+  "rule90_monotonicity_counterexample": [
+    0,
+    1,
+    0,
+    0
+  ],
+  "rule90_and_unlifted_odd_period_application_rejected": true,
+  "unchanged_rule90_control": [
+    {
+      "T": 2,
+      "L90_bijective": true,
+      "max_col_m1_period": 2,
+      "V": "00",
+      "spatial_period": 6,
+      "torus_ok": true,
+      "msg": "ok",
+      "col_m1": "10"
+    },
+    {
+      "T": 4,
+      "L90_bijective": true,
+      "max_col_m1_period": 4,
+      "V": "1000",
+      "spatial_period": 12,
+      "torus_ok": true,
+      "msg": "ok",
+      "col_m1": "0010"
+    },
+    {
+      "T": 6,
+      "L90_bijective": true,
+      "max_col_m1_period": 6,
+      "V": "100000",
+      "spatial_period": 30,
+      "torus_ok": true,
+      "msg": "ok",
+      "col_m1": "001010"
+    }
+  ],
+  "scope": "Necessary prune for Rule30 countermodel synthesis; no R1 proof or model-class exclusion."
+}

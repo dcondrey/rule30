@@ -1,0 +1,53 @@
+[
+  {
+    "command": [
+      "<workspace>/.venv/bin/python3",
+      "scripts/research-pipeline/build_research_atlas.py",
+      "--write-db"
+    ],
+    "cwd": "/Volumes/A/p3-atlas-snapshots/six-state-20261008",
+    "exit_code": 0,
+    "seconds": 3.989,
+    "log": "experiments/rule30/p3-regeneration-transfer/query-restricted/state-synthesis-six/atlas_research_build.log"
+  },
+  {
+    "command": [
+      "<workspace>/.venv/bin/python3",
+      "build/1-build-base.py"
+    ],
+    "cwd": "/Volumes/A/p3-atlas-snapshots/six-state-20261008/rule30-proof-atlas",
+    "exit_code": 0,
+    "seconds": 0.609,
+    "log": "experiments/rule30/p3-regeneration-transfer/query-restricted/state-synthesis-six/atlas_proof_base.log"
+  },
+  {
+    "command": [
+      "<workspace>/.venv/bin/python3",
+      "build/2-enrich.py"
+    ],
+    "cwd": "/Volumes/A/p3-atlas-snapshots/six-state-20261008/rule30-proof-atlas",
+    "exit_code": 0,
+    "seconds": 15.328,
+    "log": "experiments/rule30/p3-regeneration-transfer/query-restricted/state-synthesis-six/atlas_proof_enrich.log"
+  },
+  {
+    "command": [
+      "<workspace>/.venv/bin/python3",
+      "scripts/research-pipeline/inline_proof_atlas.py"
+    ],
+    "cwd": "/Volumes/A/p3-atlas-snapshots/six-state-20261008",
+    "exit_code": 0,
+    "seconds": 0.081,
+    "log": "experiments/rule30/p3-regeneration-transfer/query-restricted/state-synthesis-six/atlas_inline.log"
+  },
+  {
+    "command": [
+      "<workspace>/.venv/bin/python3",
+      "scripts/research-pipeline/verify_research_snapshot.py"
+    ],
+    "cwd": "/Volumes/A/p3-atlas-snapshots/six-state-20261008",
+    "exit_code": 0,
+    "seconds": 3.277,
+    "log": "experiments/rule30/p3-regeneration-transfer/query-restricted/state-synthesis-six/atlas_snapshot_verify.log"
+  }
+]

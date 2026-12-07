@@ -1,0 +1,399 @@
+{
+ "date": "2026-10-01",
+ "status": "pass",
+ "ok": true,
+ "results_sha256": "4ea188eab7173f973e4538042f950aab9b9fd63c2881aa117e73799580165997",
+ "scope_sha256": "0518273ed98d7171953638dc1c62ab23691798d3cce444a0014cebbfc550aa75",
+ "inputs": {
+  "density-latch.json": "1718213a240526abe2255bead379c5775a80713695cf59e00c435222c4d63184",
+  "census-settling.json": "e084816ece6275570fa36122b31db5c0ac20436462214a00eeff4dee85f1947f",
+  "census-settling-seeded.json": "33c915f71c373ab85cc7ba79abf2da181f79622409bf5bcbcb350d99d9173dd7",
+  "census-settling-seeded-p8.json": "785beb729b80219d2b75e90dc296cc6ddc9815195f7afd4c3316ecbb4f433bb4",
+  "census-settling-seeded-p8-slow.json": "1cbdf005ee13635c65c284a2828f04bbd8b85f25486ea5cbef3b1ab439a60b85",
+  "census-settling-seeded-w16.json": "c7ab216058a4c0549f4c929da61cf115ba08426c85253bf0620956355edcc652",
+  "census-forgetting.json": "2ab14dc8f723017e7f92c53c452e576a7169b64b01b80ffdf06895091a39625b",
+  "census-forgetting-sampled.json": "b143879c6f194c47cf22803ec2e26f63c401dcc3a8216a90e4caa5edb1605476",
+  "shield-certificate-j14.json": "fa629f7ee399fe110ba1fe4eb350e0deb7b8842fb37332f69caf902774e49837",
+  "shield-certificate-j10.json": "8bc62e19b7d8ccff2638bf7a0192ebc10480e0f3fb7339f259a7e9debee9b6df",
+  "shield-certificate-j16.json": "2e8a0b35a00779573b322bf82730e00d29717eb9933294b41d27436292c3629a",
+  "shield-certificate-j18.json": "6235d3539c1358d0ff4418766e5614b9ff482c6c9c77d2f0820a9339c49bfc17",
+  "shield-certificate-j20.json": "23d2d8d9a41758c76ed33949b9a1b658e90117f39354819fd19fb9422b6ea41e",
+  "recheck-witnesses.json": "90fcf2ccbb4f7b0a6ccc548049652930e54f577f89c0ce2f15a1fa925f67cf62",
+  "recheck-p8-nonsurvivors.json": "b85a4143a27f363efa44adf56b656dcfe54fc4fd80a50b3b63124fb0e54740ca",
+  "settling-certificate.json": "4f0249877507d7d8c55407fbd11feefe9c84a1d36758032cf4f8482bb3124b80",
+  "settling-certificate-j16-20.json": "2545502b7cd7832db8dae2d4e20bb2f446286c7f8b677e04bc2568ceb7ae2811",
+  "shield-structure.json": "001a31b58ff5db1db8158a98b4799fe2c19fb2b39572dc89e2ffa394f443fb42",
+  "attractor-selection-0111.json": "88a0c3539a2c979265a9d6b97e241ae01d62510ab2b63beec3020af8d9fd4c80",
+  "attractor-selection-0011.json": "9b08565154f94e27c1299aff576dffe51610f14bd91485ebc0efab5957742720",
+  "attractor-selection-0001.json": "59a4a0d621bbba3b52b406566fa6ca468bcb2fde2cceb9f34d8a1d54552c721e",
+  "capture-onset.json": "8ccfb4e450a481deaa84d0a5434dc0f2d30a873373547a2190205dce81bc447c",
+  "spatial-certificate.json": "bfe06c52b1eeed77954c88266a2aa505e64aca49564b6572db35e5fa1aa951b8",
+  "invasion-front.json": "bcd78dec3ec78433c87381d502629b946a15da602138b160bd38d45301a896fb",
+  "factor-complexity.json": "4e49411366e423ee01a7b1842564cd8e304bce68c7df92f9e001fc8ff14d7b6a",
+  "boundary-language.json": "f5b30a73dfffb4fe54a51e087179e4b96a7f12c634514e0895c78e904feba3e1",
+  "anchored-language.json": "1471e65606ad426820e4458cbfd433be9bb755de3c971242e4cf7db595e32b09",
+  "adjacent-periodicity.json": "d477cc02540b1bb5447af1dedaaff8beb19519acc6f3f1a9b9d8f9495c073686",
+  "adjacent-periodicity-exhaustive.json": "8c10194591191fecbe50436d4c1ccfcce74dde4982bc66a5eb0d11d56734a0b1",
+  "adjacent-periodicity-other-periods.json": "23fd67da12d56bbce05cd63a5a7ed188844e7181e0c3d907390f161114e4f822",
+  "adversarial-seed-search.json": "0a7d7fe0794153e7039468c6d5a17994c33d8a10b9260647d2ea8d2cfcaae4e6",
+  "cone-certificate.json": "c63e09babb9a824d7653fb16a3cbad654ddcba83cf5f7ba9ef81881d1626369c"
+ },
+ "checks": [
+  {
+   "check": "cone: capture constant nine is sharp",
+   "source": "cone-certificate.json",
+   "ok": true,
+   "detail": "pairs at t=8 ['01', '10'], at t=9 ['01'], witness pair 10, recorded sharp L 9"
+  },
+  {
+   "check": "cone: 01111111 certificate at depth 12",
+   "source": "cone-certificate.json",
+   "ok": true,
+   "detail": "x_1(12) over all 2^13 prefixes = [0], x_1(4) = [0, 1], every phase certified with value 0, least depth 12"
+  },
+  {
+   "check": "cone: rule and target controls",
+   "source": "cone-certificate.json",
+   "ok": true,
+   "detail": "rule 90 x_1(12) = [0, 1], rule 210 x_1(4) = [1], wrong target holds False, 0111 certificate None"
+  },
+  {
+   "check": "cone: 0111 depth lower bound and lone cells",
+   "source": "cone-certificate.json",
+   "ok": true,
+   "detail": "maxima [(12, 404), (13, 404), (14, 460), (15, 520)], lone cell disagreements {12: 2, 20: 2, 40: 0, 80: 0, 160: 0, 320: 0, 640: 0, 1280: 0}, problems none"
+  },
+  {
+   "check": "local tables",
+   "source": "density-latch.json",
+   "ok": true,
+   "detail": "rules 30, 90, 210 reproduced from their local tables"
+  },
+  {
+   "check": "latch",
+   "source": "density-latch.json",
+   "ok": true,
+   "detail": "latch table exact and shared by rules 30 and 210 only"
+  },
+  {
+   "check": "column-1 density",
+   "source": "density-latch.json",
+   "ok": true,
+   "detail": "column-1 density minima agree across the family: {30: 0.125, 90: 0.1249, 210: 0.1249}"
+  },
+  {
+   "check": "C1 settlers",
+   "source": "census-settling.json",
+   "ok": true,
+   "detail": "5 recorded settlers are q-periodic on the tail of an independent run at T=4096; mismatches []"
+  },
+  {
+   "check": "C1 non-settlers",
+   "source": "census-settling.json",
+   "ok": true,
+   "detail": "8 recorded non-settlers show no period <= q_eff at T=2048; exceptions []"
+  },
+  {
+   "check": "C2b width<=12",
+   "source": "census-settling-seeded.json",
+   "ok": true,
+   "detail": "6 clean rows and 6 witnesses reproduced; problems []"
+  },
+  {
+   "check": "C2b period 8",
+   "source": "census-settling-seeded-p8.json",
+   "ok": true,
+   "detail": "6 clean rows and 6 witnesses reproduced; problems []"
+  },
+  {
+   "check": "C2b period 8, all witnesses recorded",
+   "source": "census-settling-seeded-p8-slow.json",
+   "ok": true,
+   "detail": "0 clean rows and 6 witnesses reproduced; problems []"
+  },
+  {
+   "check": "C2b width<=16",
+   "source": "census-settling-seeded-w16.json",
+   "ok": true,
+   "detail": "3 clean rows and 0 witnesses reproduced; problems []"
+  },
+  {
+   "check": "C2 forgetting",
+   "source": "census-forgetting.json",
+   "ok": true,
+   "detail": "5 late-disagreement witnesses still disagree on Z(c) past T/2; problems []"
+  },
+  {
+   "check": "C2 forgetting sampled",
+   "source": "census-forgetting-sampled.json",
+   "ok": true,
+   "detail": "5 late-disagreement witnesses still disagree on Z(c) past T/2; problems []"
+  },
+  {
+   "check": "C5 shield recomputation at j=10",
+   "source": "shield-certificate-j10.json",
+   "ok": true,
+   "detail": "18 shield rows recomputed; mismatches []"
+  },
+  {
+   "check": "C5 separation at j=10",
+   "source": "shield-certificate-j10.json",
+   "ok": true,
+   "detail": "forcing recorded for rule 210 only, at ['001', '0011', '011', '0111']"
+  },
+  {
+   "check": "C5 separation at j=14",
+   "source": "shield-certificate-j14.json",
+   "ok": true,
+   "detail": "forcing recorded for rule 210 only, at ['0011', '0111']"
+  },
+  {
+   "check": "C5 separation at j=16",
+   "source": "shield-certificate-j16.json",
+   "ok": true,
+   "detail": "forcing recorded for rule 210 only, at ['0011', '0111']"
+  },
+  {
+   "check": "C5 separation at j=18",
+   "source": "shield-certificate-j18.json",
+   "ok": true,
+   "detail": "forcing recorded for rule 210 only, at ['0011', '0111']"
+  },
+  {
+   "check": "C5 separation at j=20",
+   "source": "shield-certificate-j20.json",
+   "ok": true,
+   "detail": "forcing recorded for rule 210 only, at ['0011', '0111']"
+  },
+  {
+   "check": "C5 certificate recomputed at j=10",
+   "source": "settling-certificate.json",
+   "ok": true,
+   "detail": "9 certificate rows recomputed at j<=10; mismatches []"
+  },
+  {
+   "check": "C5 certificate pattern",
+   "source": "settling-certificate.json",
+   "ok": true,
+   "detail": "certified exactly for [(210, '0011'), (210, '0111')]"
+  },
+  {
+   "check": "C5 certificate still fails for rule 30 at j=16..20",
+   "source": "settling-certificate-j16-20.json",
+   "ok": true,
+   "detail": "9 rows, none certified"
+  },
+  {
+   "check": "attractor selection 0111",
+   "source": "attractor-selection-0111.json",
+   "ok": true,
+   "detail": "6 seeds under 0111 give the recorded constant 0 on Z(c); exceptions []"
+  },
+  {
+   "check": "attractor selection 0011",
+   "source": "attractor-selection-0011.json",
+   "ok": true,
+   "detail": "0011 is not recorded as single-attractor; nothing to check"
+  },
+  {
+   "check": "period-eight non-survivors",
+   "source": "recheck-p8-nonsurvivors.json",
+   "ok": true,
+   "detail": "5 of the 22 non-surviving period-eight words show no period <= q_eff at T=4096; problems []"
+  },
+  {
+   "check": "capture onset at 0111",
+   "source": "capture-onset.json",
+   "ok": true,
+   "detail": "independent worst onset 288 at W=8, recorded 288"
+  },
+  {
+   "check": "spatial consistency vacuous",
+   "source": "spatial-certificate.json",
+   "ok": true,
+   "detail": "interior set recorded full at j=6: 64 of 64"
+  },
+  {
+   "check": "invasion front",
+   "source": "invasion-front.json",
+   "ok": true,
+   "detail": "constant wall advances, nonconstant walls do not; problems []"
+  },
+  {
+   "check": "factor saturation",
+   "source": "factor-complexity.json",
+   "ok": true,
+   "detail": "band 9 k=6 saturation reproduced: 64 of 64"
+  },
+  {
+   "check": "anchored language at 0111",
+   "source": "anchored-language.json",
+   "ok": true,
+   "detail": "0111 anchored sets contained and x_1 = 0 at the zero phase, W=8 warmup=500; problems []"
+  },
+  {
+   "check": "two-cell exclusion at 0111",
+   "source": "anchored-language.json",
+   "ok": true,
+   "detail": "no anchored window at the phase before the zero has (x_1,x_2)=(0,0); exceptions []"
+  },
+  {
+   "check": "adjacent-column periodicity",
+   "source": "adjacent-periodicity.json",
+   "ok": true,
+   "detail": "all rows have every seed periodic, and an independent sweep at W=6 agrees; problems []"
+  },
+  {
+   "check": "adjacent-column periodicity, exhaustive",
+   "source": "adjacent-periodicity-exhaustive.json",
+   "ok": true,
+   "detail": "all rows have every seed periodic, and an independent sweep at W=6 agrees; problems []"
+  },
+  {
+   "check": "adjacent-column periodicity, other periods",
+   "source": "adjacent-periodicity-other-periods.json",
+   "ok": true,
+   "detail": "26 clean rows and 10 wholly aperiodic rows, four clean words resweept at W=6; problems []"
+  },
+  {
+   "check": "targeted counterexample search",
+   "source": "adversarial-seed-search.json",
+   "ok": true,
+   "detail": "3 words, no counterexample by any route, guided scan discriminates; problems []"
+  },
+  {
+   "check": "adjacent-column periodicity, other periods",
+   "source": "adjacent-periodicity-other-periods.json",
+   "ok": true,
+   "detail": "26 clean rows and 10 wholly aperiodic rows, four clean words resweept at W=6; problems []"
+  }
+ ],
+ "controls": [
+  {
+   "control": "flipped latch flag",
+   "rejected": true,
+   "detail": "latch flags disagree for rule 30"
+  },
+  {
+   "control": "zeroed column-1 density",
+   "rejected": true,
+   "detail": "zero column-1 density recorded: [(30, '01')]"
+  },
+  {
+   "control": "non-settler relabelled as settling",
+   "rejected": true,
+   "detail": "1 recorded settlers are q-periodic on the tail of an independent run at T=4096; mismatches [(30, '01', 3)]"
+  },
+  {
+   "control": "settler relabelled as non-settling",
+   "rejected": true,
+   "detail": "1 recorded non-settlers show no period <= q_eff at T=2048; exceptions [(30, '001', 14)]"
+  },
+  {
+   "control": "witness row relabelled clean",
+   "rejected": true,
+   "detail": "1 clean rows and 0 witnesses reproduced; problems [('clean row has a non-settling seed', 30, '01', 1068)]"
+  },
+  {
+   "control": "invented late-disagreement witness",
+   "rejected": true,
+   "detail": "1 late-disagreement witnesses still disagree on Z(c) past T/2; problems [(30, '0111', 0, None)]"
+  },
+  {
+   "control": "interior set claimed to shrink",
+   "rejected": true,
+   "detail": "recorded interior set is not full: 3 of 64"
+  },
+  {
+   "control": "invasion front claimed at 0111",
+   "rejected": true,
+   "detail": "constant wall advances, nonconstant walls do not; problems [('0111', 'recorded a front', 150)]"
+  },
+  {
+   "control": "x_1 = 0 claim withdrawn",
+   "rejected": true,
+   "detail": "0111 anchored sets contained and x_1 = 0 at the zero phase, W=8 warmup=500; problems [('record does not assert x_1 = 0',)]"
+  },
+  {
+   "control": "zero-phase set replaced by an x_1 = 1 window",
+   "rejected": true,
+   "detail": "0111 anchored sets contained and x_1 = 0 at the zero phase, W=8 warmup=500; problems [('phase set not contained', 0, ['0010', '0100', '0101'], ['1111'])]"
+  },
+  {
+   "control": "rule 30 settling certificate asserted",
+   "rejected": true,
+   "detail": "9 certificate rows recomputed at j<=10; mismatches [(30, '0001', 10, True, False, 5, 5, '241 windows, mixed cyclic components 5')]"
+  },
+  {
+   "control": "rule 30 certificate in the pattern check",
+   "rejected": true,
+   "detail": "a Rule 30 certificate is recorded: [(30, '0001'), (210, '0011'), (210, '0111')]"
+  },
+  {
+   "control": "0111 attractor value flipped",
+   "rejected": true,
+   "detail": "3 seeds under 0111 give the recorded constant 1 on Z(c); exceptions [(2092, [0]), (2937, [0]), (237, [0])]"
+  },
+  {
+   "control": "period-eight word relabelled as settling",
+   "rejected": true,
+   "detail": "1 of the 22 non-surviving period-eight words show no period <= q_eff at T=4096; problems [('recorded as settling', '00000111')]"
+  },
+  {
+   "control": "a seed recorded with no period",
+   "rejected": true,
+   "detail": "all rows have every seed periodic, and an independent sweep at W=6 agrees; problems [('recorded a seed with no period', '0111', 10, 1, 3)]"
+  },
+  {
+   "control": "recorded period set replaced",
+   "rejected": true,
+   "detail": "all rows have every seed periodic, and an independent sweep at W=6 agrees; problems [('independent period not in the record', '0001', 0, 4, [37])]"
+  },
+  {
+   "control": "a counterexample claimed by the climb",
+   "rejected": true,
+   "detail": "3 words, no counterexample by any route, guided scan discriminates; problems [('recorded climb counterexample', '0111')]"
+  },
+  {
+   "control": "guided scan recorded as never firing",
+   "rejected": true,
+   "detail": "3 words, no counterexample by any route, guided scan discriminates; problems [('guided scan never fires', '0011'), ('guided scan never fires', '0001')]"
+  },
+  {
+   "control": "rule 30 shield forcing asserted",
+   "rejected": true,
+   "detail": "18 shield rows recomputed; mismatches [(30, '0001', 10, True, False, 4, 4)]"
+  },
+  {
+   "control": "capture constant claimed sharp at eight",
+   "rejected": true,
+   "detail": "pairs at t=8 ['01', '10'], at t=9 ['01'], witness pair 10, recorded sharp L 8"
+  },
+  {
+   "control": "01111111 certificate claimed at depth 4",
+   "rejected": true,
+   "detail": "x_1(4) over all 2^5 prefixes = [0, 1], x_1(-4) = [0, 1], every phase certified with value 0, least depth 4"
+  },
+  {
+   "control": "01111111 certificate value flipped to 1",
+   "rejected": true,
+   "detail": "x_1(12) over all 2^13 prefixes = [0], x_1(4) = [0, 1], every phase certified with value 1, least depth 12"
+  },
+  {
+   "control": "rule 90 claimed certified",
+   "rejected": true,
+   "detail": "rule 90 x_1(12) = [0, 1], rule 210 x_1(4) = [1], wrong target holds False, 0111 certificate None"
+  },
+  {
+   "control": "width-15 onset lowered to 400",
+   "rejected": true,
+   "detail": "maxima [(12, 404), (13, 404), (14, 460), (15, 400)], lone cell disagreements {12: 2, 20: 2, 40: 0, 80: 0, 160: 0, 320: 0, 640: 0, 1280: 0}, problems [(15, 400, 456)]"
+  },
+  {
+   "control": "lone cell at column 12 claimed absorbed",
+   "rejected": true,
+   "detail": "maxima [(12, 404), (13, 404), (14, 460), (15, 520)], lone cell disagreements {12: 0, 20: 2, 40: 0, 80: 0, 160: 0, 320: 0, 640: 0, 1280: 0}, problems [('lone', 12, 2, 0)]"
+  }
+ ],
+ "failures": []
+}

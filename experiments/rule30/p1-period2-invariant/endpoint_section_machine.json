@@ -1,0 +1,660 @@
+{
+  "schema": "rule30.endpoint-section-machine.v1",
+  "local_square_and_transition_equalities": 144,
+  "minimality": {
+    "formal_state_classes": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      3,
+      8,
+      9,
+      0,
+      10,
+      11,
+      12,
+      13
+    ],
+    "formal_minimal_states": 14,
+    "refinement_rounds": 3,
+    "reachable_raw_states": [
+      0,
+      3,
+      4,
+      8,
+      9,
+      12,
+      13,
+      14
+    ],
+    "reachable_prefix_representatives": {
+      "A": 0,
+      "B": 4,
+      "C": 8,
+      "D": 9,
+      "E": 12,
+      "F": 13,
+      "G": 14
+    },
+    "reachable_minimal_states": 7,
+    "distinguishing_witnesses": [
+      {
+        "first": "A",
+        "second": "B",
+        "distinguishing_word": [
+          0
+        ]
+      },
+      {
+        "first": "A",
+        "second": "C",
+        "distinguishing_word": [
+          0
+        ]
+      },
+      {
+        "first": "A",
+        "second": "D",
+        "distinguishing_word": [
+          0
+        ]
+      },
+      {
+        "first": "A",
+        "second": "E",
+        "distinguishing_word": [
+          0
+        ]
+      },
+      {
+        "first": "A",
+        "second": "F",
+        "distinguishing_word": [
+          2
+        ]
+      },
+      {
+        "first": "A",
+        "second": "G",
+        "distinguishing_word": [
+          0
+        ]
+      },
+      {
+        "first": "B",
+        "second": "C",
+        "distinguishing_word": [
+          0
+        ]
+      },
+      {
+        "first": "B",
+        "second": "D",
+        "distinguishing_word": [
+          2
+        ]
+      },
+      {
+        "first": "B",
+        "second": "E",
+        "distinguishing_word": [
+          0
+        ]
+      },
+      {
+        "first": "B",
+        "second": "F",
+        "distinguishing_word": [
+          0
+        ]
+      },
+      {
+        "first": "B",
+        "second": "G",
+        "distinguishing_word": [
+          2
+        ]
+      },
+      {
+        "first": "C",
+        "second": "D",
+        "distinguishing_word": [
+          0
+        ]
+      },
+      {
+        "first": "C",
+        "second": "E",
+        "distinguishing_word": [
+          0
+        ]
+      },
+      {
+        "first": "C",
+        "second": "F",
+        "distinguishing_word": [
+          0
+        ]
+      },
+      {
+        "first": "C",
+        "second": "G",
+        "distinguishing_word": [
+          0
+        ]
+      },
+      {
+        "first": "D",
+        "second": "E",
+        "distinguishing_word": [
+          0
+        ]
+      },
+      {
+        "first": "D",
+        "second": "F",
+        "distinguishing_word": [
+          0
+        ]
+      },
+      {
+        "first": "D",
+        "second": "G",
+        "distinguishing_word": [
+          0,
+          0
+        ]
+      },
+      {
+        "first": "E",
+        "second": "F",
+        "distinguishing_word": [
+          0
+        ]
+      },
+      {
+        "first": "E",
+        "second": "G",
+        "distinguishing_word": [
+          0
+        ]
+      },
+      {
+        "first": "F",
+        "second": "G",
+        "distinguishing_word": [
+          0
+        ]
+      }
+    ]
+  },
+  "machine": {
+    "A": {
+      "root_permutation": [
+        2,
+        3,
+        1,
+        0
+      ],
+      "sections": "CEBA"
+    },
+    "B": {
+      "root_permutation": [
+        0,
+        1,
+        3,
+        2
+      ],
+      "sections": "ABFD"
+    },
+    "C": {
+      "root_permutation": [
+        1,
+        0,
+        2,
+        3
+      ],
+      "sections": "BACE"
+    },
+    "D": {
+      "root_permutation": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "sections": "ABCE"
+    },
+    "E": {
+      "root_permutation": [
+        3,
+        2,
+        0,
+        1
+      ],
+      "sections": "GDCB"
+    },
+    "F": {
+      "root_permutation": [
+        2,
+        3,
+        0,
+        1
+      ],
+      "sections": "DGCB"
+    },
+    "G": {
+      "root_permutation": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "sections": "CBDG"
+    }
+  },
+  "finite_endpoint_prefix_controls": 336,
+  "rewrites": {
+    "safe_prefix_rules": [
+      {
+        "left": [
+          1,
+          2,
+          2
+        ],
+        "right": [
+          2,
+          2,
+          2
+        ],
+        "peel_steps": 3,
+        "left_J_prefix": [
+          1,
+          3,
+          0
+        ],
+        "right_J_prefix": [
+          2,
+          2,
+          2
+        ],
+        "left_section": "CCC",
+        "right_section": "CCC",
+        "certificate": {
+          "equal": true,
+          "states_checked": 141,
+          "all_word_bisimulation": true
+        }
+      },
+      {
+        "left": [
+          2,
+          1,
+          2,
+          2
+        ],
+        "right": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "peel_steps": 3,
+        "left_J_prefix": [
+          2,
+          0,
+          0,
+          2
+        ],
+        "right_J_prefix": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "left_section": "CCCC",
+        "right_section": "CCCC",
+        "certificate": {
+          "equal": true,
+          "states_checked": 517,
+          "all_word_bisimulation": true
+        }
+      }
+    ],
+    "failed_extension": {
+      "left": [
+        2,
+        2,
+        1,
+        2,
+        2
+      ],
+      "right": [
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "left_section": "BCCCC",
+      "right_section": "CCCCC",
+      "certificate": {
+        "equal": false,
+        "states_checked": 1,
+        "distinguishing_word": [
+          0
+        ]
+      },
+      "common_suffix": [
+        1,
+        2,
+        1,
+        2,
+        1,
+        2,
+        1
+      ],
+      "F5_outputs": [
+        [
+          1,
+          3,
+          3,
+          3,
+          2,
+          1,
+          0
+        ],
+        [
+          0,
+          3,
+          3,
+          3,
+          2,
+          1,
+          0
+        ]
+      ],
+      "hard_core_junction_and_12a_preserved": true
+    }
+  },
+  "indexed_run": {
+    "C_orbit_of_130": [
+      {
+        "input": [
+          1,
+          3,
+          0
+        ],
+        "output": [
+          0,
+          0,
+          2
+        ],
+        "section": "C"
+      },
+      {
+        "input": [
+          0,
+          0,
+          2
+        ],
+        "output": [
+          1,
+          0,
+          1
+        ],
+        "section": "B"
+      },
+      {
+        "input": [
+          1,
+          0,
+          1
+        ],
+        "output": [
+          0,
+          2,
+          0
+        ],
+        "section": "A"
+      },
+      {
+        "input": [
+          0,
+          2,
+          0
+        ],
+        "output": [
+          1,
+          3,
+          2
+        ],
+        "section": "D"
+      },
+      {
+        "input": [
+          1,
+          3,
+          2
+        ],
+        "output": [
+          0,
+          0,
+          1
+        ],
+        "section": "B"
+      },
+      {
+        "input": [
+          0,
+          0,
+          1
+        ],
+        "output": [
+          1,
+          0,
+          3
+        ],
+        "section": "E"
+      },
+      {
+        "input": [
+          1,
+          0,
+          3
+        ],
+        "output": [
+          0,
+          2,
+          3
+        ],
+        "section": "E"
+      },
+      {
+        "input": [
+          0,
+          2,
+          3
+        ],
+        "output": [
+          1,
+          3,
+          1
+        ],
+        "section": "B"
+      },
+      {
+        "input": [
+          1,
+          3,
+          1
+        ],
+        "output": [
+          0,
+          0,
+          3
+        ],
+        "section": "E"
+      },
+      {
+        "input": [
+          0,
+          0,
+          3
+        ],
+        "output": [
+          1,
+          0,
+          0
+        ],
+        "section": "A"
+      },
+      {
+        "input": [
+          1,
+          0,
+          0
+        ],
+        "output": [
+          0,
+          2,
+          1
+        ],
+        "section": "B"
+      },
+      {
+        "input": [
+          0,
+          2,
+          1
+        ],
+        "output": [
+          1,
+          3,
+          3
+        ],
+        "section": "G"
+      },
+      {
+        "input": [
+          1,
+          3,
+          3
+        ],
+        "output": [
+          0,
+          0,
+          0
+        ],
+        "section": "A"
+      },
+      {
+        "input": [
+          0,
+          0,
+          0
+        ],
+        "output": [
+          1,
+          0,
+          2
+        ],
+        "section": "C"
+      },
+      {
+        "input": [
+          1,
+          0,
+          2
+        ],
+        "output": [
+          0,
+          2,
+          2
+        ],
+        "section": "C"
+      },
+      {
+        "input": [
+          0,
+          2,
+          2
+        ],
+        "output": [
+          1,
+          3,
+          0
+        ],
+        "section": "C"
+      }
+    ],
+    "period": 16,
+    "return_section": "CCCAGBAEBEEBDABC",
+    "return_root_permutation": [
+      1,
+      0,
+      3,
+      2
+    ],
+    "gap_block_sections": [
+      {
+        "gap": 1,
+        "J_prefix": [
+          1,
+          3
+        ],
+        "section": "FC"
+      },
+      {
+        "gap": 2,
+        "J_prefix": [
+          1,
+          3,
+          0
+        ],
+        "section": "CCC"
+      },
+      {
+        "gap": 3,
+        "J_prefix": [
+          1,
+          3,
+          0,
+          2
+        ],
+        "section": "CCCC"
+      },
+      {
+        "gap": 4,
+        "J_prefix": [
+          1,
+          3,
+          0,
+          2,
+          2
+        ],
+        "section": "CCCCC"
+      }
+    ],
+    "neutral_nonidentity_section": {
+      "word": "CCC",
+      "input": 2,
+      "output": 2,
+      "section": "CCC"
+    },
+    "scope": "An indexed residual, not an erasure rule or a finite quotient of the whole word; finiteness of the generated group is not decided."
+  },
+  "separator_proved": false,
+  "elapsed_seconds": 0.005004,
+  "source_sha256": {
+    "endpoint_section_machine.py": "078875602105fa438ab42bb11812dd00e936b6871d0e77adb61bb6c91312b9b0",
+    "core_craig_morph.py": "53974cbd6e5f6d568ed9291a457fa4f1d4cabc12367ab673786cc110cb2660ab",
+    "dyadic_periodicity_analyzer.py": "09c28d575f8067ddea73bf3591b8669318df6159a1edb36259a91d4c5a73a1d9",
+    "RESULTS-ENDPOINT-SECTION-MACHINE.md": "043aa28de3be253f974eef46a21df2f8d9bd41b5e4bc9e77c2ab4dbf52f16bd3"
+  }
+}

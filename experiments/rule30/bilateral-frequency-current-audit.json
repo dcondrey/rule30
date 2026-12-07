@@ -1,0 +1,192 @@
+{
+  "status": "PASS",
+  "exact_checks": {
+    "arithmetic": "exact pairs of rational real and imaginary parts",
+    "local_defect_assignments": 8,
+    "source_checks": 200,
+    "seven_bit_row_current_checks": 1024,
+    "eight_step_telescope_checks": 24,
+    "endpoint_source_checks": 66,
+    "modes": [
+      {
+        "r_real_imag": [
+          "1/2",
+          "0"
+        ],
+        "lambda_real_imag": [
+          "7/2",
+          "0"
+        ],
+        "C_real_imag": [
+          "-2/3",
+          "0"
+        ],
+        "lambda_unit_modulus_claimed": false
+      },
+      {
+        "r_real_imag": [
+          "-1/2",
+          "0"
+        ],
+        "lambda_real_imag": [
+          "-3/2",
+          "0"
+        ],
+        "C_real_imag": [
+          "2/3",
+          "0"
+        ],
+        "lambda_unit_modulus_claimed": false
+      },
+      {
+        "r_real_imag": [
+          "0",
+          "1/2"
+        ],
+        "lambda_real_imag": [
+          "1",
+          "-3/2"
+        ],
+        "C_real_imag": [
+          "0",
+          "-2/5"
+        ],
+        "lambda_unit_modulus_claimed": false
+      },
+      {
+        "r_real_imag": [
+          "0",
+          "-1/2"
+        ],
+        "lambda_real_imag": [
+          "1",
+          "3/2"
+        ],
+        "C_real_imag": [
+          "0",
+          "2/5"
+        ],
+        "lambda_unit_modulus_claimed": false
+      },
+      {
+        "r_real_imag": [
+          "-1/2",
+          "-1/2"
+        ],
+        "lambda_real_imag": [
+          "-1/2",
+          "1/2"
+        ],
+        "C_real_imag": [
+          "1/5",
+          "3/5"
+        ],
+        "lambda_unit_modulus_claimed": false
+      },
+      {
+        "r_real_imag": [
+          "-1/2",
+          "1/2"
+        ],
+        "lambda_real_imag": [
+          "-1/2",
+          "-1/2"
+        ],
+        "C_real_imag": [
+          "1/5",
+          "-3/5"
+        ],
+        "lambda_unit_modulus_claimed": false
+      },
+      {
+        "r_real_imag": [
+          "1/2",
+          "-1/2"
+        ],
+        "lambda_real_imag": [
+          "5/2",
+          "1/2"
+        ],
+        "C_real_imag": [
+          "-1/5",
+          "3/5"
+        ],
+        "lambda_unit_modulus_claimed": false
+      },
+      {
+        "r_real_imag": [
+          "1/2",
+          "1/2"
+        ],
+        "lambda_real_imag": [
+          "5/2",
+          "-1/2"
+        ],
+        "C_real_imag": [
+          "-1/5",
+          "-3/5"
+        ],
+        "lambda_unit_modulus_claimed": false
+      }
+    ]
+  },
+  "optimal_localization_exact_checks": {
+    "arithmetic": "exact Q(i*sqrt(2))",
+    "r": "(-1-i*sqrt(2))/3",
+    "lambda": "(-1+2i*sqrt(2))/3",
+    "C": "(1+2i*sqrt(2))/6",
+    "rho_squared": "1/3",
+    "lambda_plus_inverse": "-2/3",
+    "claim": "Minimum kernel decay modulus; no centre tone claimed."
+  },
+  "numerical_calibration": {
+    "evidence": "floating calibration only; not a proof of asymptotics",
+    "zero_frequency_limit": [
+      {
+        "alpha": 0.125,
+        "rho": 0.7048373100616676,
+        "abs_C": 0.4749211334545997,
+        "pi_alpha_W": 1.0772161676594103,
+        "one_minus_rho_over_pi_alpha": 0.7516256179197767
+      },
+      {
+        "alpha": 0.03125,
+        "rho": 0.9071970780160711,
+        "abs_C": 0.49766039994323175,
+        "pi_alpha_W": 1.00407672657991,
+        "one_minus_rho_over_pi_alpha": 0.9452828010952838
+      },
+      {
+        "alpha": 0.00390625,
+        "rho": 0.9878046667546886,
+        "abs_C": 0.4999623679230367,
+        "pi_alpha_W": 1.0000627643392048,
+        "one_minus_rho_over_pi_alpha": 0.9937651551458495
+      },
+      {
+        "alpha": 0.000244140625,
+        "rho": 0.9992333040437157,
+        "abs_C": 0.49999985293170063,
+        "pi_alpha_W": 1.0000002451144692,
+        "one_minus_rho_over_pi_alpha": 0.999616112977643
+      },
+      {
+        "alpha": 1.52587890625e-05,
+        "rho": 0.9999520642494252,
+        "abs_C": 0.49999999942551343,
+        "pi_alpha_W": 1.0000000009574095,
+        "one_minus_rho_over_pi_alpha": 0.9999760300183805
+      }
+    ],
+    "optimal_frequency_alpha": 0.3040867239846963,
+    "one_third": {
+      "rho": 0.5806918319929524,
+      "abs_C": 0.5266403878479265,
+      "W": 1.985308713220264,
+      "signed_current_tail_at_R30": 7.252359461155095e-07,
+      "logarithmic_radius_coefficient_for_N4k_scale3k": 0.5292796859082326
+    }
+  },
+  "scope": "Exact current reformulation; no independence or spectral cancellation theorem.",
+  "script_sha256": "926564b053a682bc98088a07773960ad4fd2aa8afb874795786334b49fe7a8ab"
+}

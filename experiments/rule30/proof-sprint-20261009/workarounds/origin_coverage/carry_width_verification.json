@@ -1,0 +1,106 @@
+{
+  "verified": true,
+  "local_projection_transitions": 3840,
+  "finite_basis_words": 364,
+  "complete_pump_cycles": 346,
+  "results": [
+    {
+      "width": 4,
+      "variables": 2156,
+      "exact_inequalities": 14179,
+      "status": "exact_feasible",
+      "uniform_all_word_lower_bound": "-755913904373679347/176721976920565494"
+    },
+    {
+      "width": 5,
+      "variables": 4268,
+      "exact_inequalities": 16291,
+      "status": "exact_feasible",
+      "uniform_all_word_lower_bound": "-70265749836642604360898199114730978256612077992419278684271588560963779139554577488555662080131936355/34880453366137619659751097486006025919878818493696060273997350362280019356391421046021261254610432756"
+    },
+    {
+      "width": 6,
+      "variables": 8492,
+      "exact_inequalities": 20515,
+      "status": "exact_feasible",
+      "uniform_all_word_lower_bound": "-260566437951431297479623412901076954937147515909737818085786212626603744099955466743142970046033774883/220995494543265918006123329330431933244754482245665516841399204032832108735033671016081855522810564936"
+    },
+    {
+      "width": 7,
+      "variables": 16940,
+      "exact_inequalities": 28963,
+      "status": "exact_feasible",
+      "uniform_all_word_lower_bound": "0"
+    }
+  ],
+  "counter_validation": {
+    "word_length": 27,
+    "unique_singleton_clock": 53,
+    "all_width_exact_gains": [
+      {
+        "width": 4,
+        "gain": "1522732811350022/2677605710917659",
+        "bound": -1,
+        "this_point_rejected": true
+      },
+      {
+        "width": 5,
+        "gain": "-2941476167663708586615552433855581257782419406232751781146628289114665202048431278495960309095916231/34880453366137619659751097486006025919878818493696060273997350362280019356391421046021261254610432756",
+        "bound": -1,
+        "this_point_rejected": true
+      },
+      {
+        "width": 6,
+        "gain": "-10968151407839962208651328132216990158571766785296243774982825885116530212056947538154858049640613048/27624436817908239750765416166303991655594310280708189605174900504104013591879208877010231940351320617",
+        "bound": -1,
+        "this_point_rejected": true
+      },
+      {
+        "width": 7,
+        "gain": "0",
+        "bound": -1,
+        "this_point_rejected": true
+      }
+    ],
+    "counter_excluded_from_actual_singleton_left": true,
+    "counter_excluded_from_actual_singleton_right": true,
+    "independent_complete_physical_updates": 12
+  },
+  "negative_controls_passed": [
+    "negative projected weight",
+    "false uniform lower bound",
+    "projected rational model digest altered",
+    "projected carry width altered",
+    "retained full word omitted",
+    "third carry in closed pump altered",
+    "legal original-rule control altered",
+    "finite master promoted to universal descent",
+    "finite master promoted to all-onset closure",
+    "complete-domain counter gain altered",
+    "full twelve-step original-rule control altered",
+    "complete counterword altered",
+    "complete actual singleton origin altered"
+  ],
+  "negative_controls_rejected": 13,
+  "all_word_rank_proved": false,
+  "all_onset_exclusion_proved": false,
+  "representatives_closed": [],
+  "source_sha256": {
+    "experiments/rule30/proof-sprint-20261009/workarounds/origin_coverage/verify_carry_width.py": "d6cbe0e28ee5c25889ae2d95fcc8751714b11e95556ec6629460fe6dd60c9320",
+    "experiments/rule30/proof-sprint-20261009/workarounds/origin_coverage/verify_two_carry_rank.py": "5309e5f9eb6fb85f7a5b99f5c38689b2561466c5908f58557a6a5b083078260f",
+    "experiments/rule30/proof-sprint-20261009/workarounds/origin_coverage/verify_left_rank.py": "c82771e881f52ea4f3cbe4099c927798d2dbbeca2da4faa3be1a8fc89a8b1235",
+    "experiments/rule30/proof-sprint-20261009/workarounds/origin_coverage/verify_coupled_image_rank.py": "1428a400e8b1a862a90c2d65517e149488ff5e7f16a6a4161419658d3ac66d74",
+    "experiments/rule30/proof-sprint-20261009/workarounds/origin_coverage/verify_front_word_rank.py": "16b4086b159e1144d1e3622fa99a7c37942273599432802fdbeb30d0e6371150",
+    "experiments/rule30/proof-sprint-20261009/workarounds/origin_coverage/verify_second_origin_image.py": "008ce7c151e041458a6bba3791b8a3acf2bbc8c49fe09e67d5c3f816dadd3ae8",
+    "experiments/rule30/proof-sprint-20261009/workarounds/origin_coverage/verify_third_guard_rank.py": "e78c91783db36c98600e55432bc04f1c84af0e3fb1fdf2a1b59ae536cc6c08c9",
+    "experiments/rule30/proof-sprint-20261009/workarounds/origin_coverage/CARRY_WIDTH_PREREGISTRATION.md": "ca2f8d24dbe46cb4bfd9e64cd7e17954ca97b4e6725ee9a4cd37fbe8b08a31d1",
+    "experiments/rule30/proof-sprint-20261009/workarounds/origin_coverage/CARRY_COUNTERTRANSFER_PREREGISTRATION.md": "78d25d8fd374762275539eb9a283e869a3b43100ec96c327b0ee340f5db11b7f"
+  },
+  "artifact_sha256": {
+    "carry_width.json": "c8f42e6bda317242dc7c301a7f8223512a8372d11656e2d7e83a9d0fa5f83544",
+    "carry_width_input.json": "e45066853d8605f25c89c05200c93e0cbd8cd862cd34959ace01dc11eba31e62",
+    "carry_width_validation.json": "903a5ea4e0f245e7da34f51edb9d98873929d348ac0a790ea211c68f9c7e5c02",
+    "front_word_rank.json": "0924bd724c6a44e135fa8b50c6df4e36f459ac35e90e239c96fbde83d4682b0b",
+    "third_guard_counter_origins.json": "fd6ad0ad6e235febc2e55f050f213dce34683733201fc401b814a3c6c30b6116"
+  }
+}

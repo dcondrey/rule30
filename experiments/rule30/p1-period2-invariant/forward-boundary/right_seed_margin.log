@@ -1,0 +1,134 @@
+right-seed margin: WIDTH=16 N=65536 M=4096 K=2048
+  chunk 0: 1.4s
+  chunk 1: 2.9s
+  chunk 2: 4.3s
+  chunk 3: 5.6s
+  chunk 4: 6.9s
+  chunk 5: 8.3s
+  chunk 6: 9.6s
+  chunk 7: 10.9s
+traces, reconstruction, runs: 14.9s
+G1 distinct rho prefixes vs |R_m|: [(1, 2, 2), (2, 3, 3), (3, 5, 5), (4, 8, 8), (5, 12, 12), (6, 17, 17), (7, 25, 25), (8, 36, 36)]; distinct rho words (K=2048): 31779; length-60 prefixes outside R_60: 0: PASS
+G2 prefix lemma by plain forward Rule 30: 200 configurations, 0 mismatches: PASS
+G3 vacuum trace first 96 = logged: PASS (0100010100001010000101000010100001010000...)
+gates: 17.3s
+null entropies: N2 log2 lambda = 0.6942, N3 = 0.6174; densities 0.500 0.276 0.334
+  null N1: 29.7s
+  null N2: 38.1s
+  null N3: 45.7s
+
+Z1  longest zero run of xhat_1..xhat_M' (max / p99 / p90 / median), by prefix M'
+    Mp             seeds(all)        seeds(distinct)                     N1                     N2                     N3
+   256   20  14.0  10.0   7.0   20  14.0  10.0   7.0   23  13.0  10.0   7.0   23  13.0  10.0   7.0   22  13.0  10.0   7.0
+   512   20  15.0  11.0   8.0   20  15.0  11.0   8.0   24  14.0  11.0   8.0   23  14.0  11.0   8.0   22  14.0  11.0   8.0
+  1024   23  15.0  12.0   9.0   23  15.0  12.0   9.0   28  15.0  12.0   9.0   24  15.0  12.0   9.0   24  15.0  12.0   9.0
+  2048   25  16.0  13.0  10.0   25  16.0  13.0  10.0   28  16.0  13.0  10.0   24  16.0  13.0  10.0   24  16.0  13.0  10.0
+  4096   26  17.0  14.0  11.0   26  17.0  14.0  11.0   28  17.0  14.0  11.0   29  17.0  14.0  11.0   27  17.0  14.0  11.0
+Z1: max Z over distinct rho = 26 against bound 32; growth per doubling [0, 3, 2, 1]: HOLDS
+    max Z_tail over all seeds = 17 (a counterexample has Z_tail = M - m0)
+Z1': distinct-rho max 26 vs N3[:31779] max 27 (diff -1); p99 17.0 vs 17.0 (diff +0.0): HOLDS
+Z2: distinct pinned rho windows among the 50 deepest distinct runs: 28 (N3: 47); Z range 20..26: INDETERMINATE
+
+Z3  n : z_n(2)=max gap after 2n+3 | z_n(3)=max gap after 2n+4 with 11 | floor((z+3)/2) | joint j_n (doc)
+  13 :   8 |   3 |  5  3 | 3 3   <-- VIOLATION
+  14 :   7 |   6 |  5  4 | 4 5 
+  15 :   6 |   6 |  4  4 | 4 3 
+  16 :   7 |   5 |  5  4 | 3 3   <-- VIOLATION
+  17 :   6 |   6 |  4  4 | 4 3 
+  18 :   9 |   5 |  6  4 | 4 4   <-- VIOLATION
+  19 :   7 |   7 |  5  5 | 4 4 
+  20 :   7 |   5 |  5  4 | 4 4 
+  21 :   9 |   9 |  6  6 | 6 6 
+  22 :  11 |   9 |  7  6 | 4 4   <-- VIOLATION
+  23 :  10 |   7 |  6  5 | 6 4 
+  24 :  10 |   9 |  6  6 | 4 5   <-- VIOLATION
+  25 :   7 |   8 |  5  5 | 4 6 
+  26 :  10 |  10 |  6  6 | 4 5   <-- VIOLATION
+  27 :   8 |   7 |  5  5 | 5 5 
+  28 :   9 |   9 |  6  6 | 5 5 
+  29 :  12 |   8 |  7  5 | 4 5   <-- VIOLATION
+  30 :  12 |   8 |  7  5 | 5 5   <-- VIOLATION
+  31 :   8 |   8 |  5  5 | 5 5 
+  32 :  12 |  10 |  7  6 | 7 5 
+  33 :   8 |   8 |  5  5 | 6 6 
+  34 :   7 |   7 |  5  5 | 6 5 
+  35 :  10 |   7 |  6  5 | 5 5 
+  36 :   9 |   9 |  6  6 | 5 6 
+  37 :  11 |  10 |  7  6 | 5 5   <-- VIOLATION
+  38 :  10 |   8 |  6  5 | 5 5 
+  39 :   9 |   8 |  6  5 | 6 5 
+  40 :   9 |  10 |  6  6 | 5 7 
+  41 :   9 |   8 |  6  5 | 6 6 
+Z3: floor((z+3)/2) <= j + 1 at every (n, c): KILL FIRED
+    max gap after a 1 at position m (any seed), m = 1..100:
+    6 0 2 0 3 3 2 8 6 4 2 0 3 5 6 9 5 5 4 14 5 10 6 7 2 8 4 5 8 8 7 6 6 7 7 7 6 9 9 8 7 9 7 9 9 9 11 9 10 9 10 9 7 11 10 10 8 8 9 9 12 11 12 10 8 8 12 10 8 10 7 8 10 9 9 10 11 10 10 11 9 14 9 12 9 9 11 11 11 10 10 11 17 11 15 9 12 11 11 11
+
+Anatomy of the ten deepest distinct runs
+  seed  |   a    z    p  parity | end symbol: k, delivered rho_k, demanded; demanded prefix hard-core? avoids forbidden factors <= 60?
+  44f2 |  2141  26  2168  even  | condition C_1083 = 0 (left-side, no rho symbol at stake)
+  73c2 |  1158  25  1184  even  | condition C_591 = 0 (left-side, no rho symbol at stake)
+  0f5a |  1238  25  1264  even  | condition C_631 = 0 (left-side, no rho symbol at stake)
+  2316 |  1032  24  1057   odd  | k=528 delivered 0 demanded 1; hard-core True; excluded
+  7230 |   604  23   628  even  | condition C_313 = 0 (left-side, no rho symbol at stake)
+  9e5e |   616  23   640  even  | condition C_319 = 0 (left-side, no rho symbol at stake)
+  eb6b |  1738  23  1762  even  | condition C_880 = 0 (left-side, no rho symbol at stake)
+  74b6 |  2497  23  2521   odd  | k=1260 delivered 0 demanded 1; hard-core True; excluded
+  717b |  3895  23  3919   odd  | k=1959 delivered 0 demanded 1; hard-core False; excluded
+  245c |  3982  23  4006  even  | condition C_2002 = 0 (left-side, no rho symbol at stake)
+run ends of the longest run, z >= 10: odd (rho symbol refused) 14126 of 27239 distinct seeds (0.519); N3: 28435 of 56451 (0.504)
+
+  zero triangle over the run of seed 44f2 (a=2141, z=26); columns -2140..-2169, rows t = 0..15
+    t=  0 ##..........................##
+    t=  1 .##........................#.#
+    t=  2 ..##......................##..
+    t=  3 ##.##....................#.###
+    t=  4 .#..##..................##...#
+    t=  5 ####.##................#.##.#.
+    t=  6 ...#..##..............##..#.#.
+    t=  7 ..####.##............#.####.##
+    t=  8 .#...#..##..........##....#...
+    t=  9 .##.####.##........#.##..###.#
+    t= 10 ..#....#..##......##..###..#..
+    t= 11 ####..####.##....#.###..#####.
+    t= 12 ...###...#..##..##...###....#.
+    t= 13 ..#..##.####.###.##.#..##..###
+    t= 14 .####.#....#...#..#.###.###...
+    t= 15 ....#.##..###.#####...#...##..
+
+  zero triangle over the run of seed 73c2 (a=1158, z=25); columns -1157..-1185, rows t = 0..14
+    t=  0 .#.........................#.
+    t=  1 .##.......................##.
+    t=  2 ..##.....................#.#.
+    t=  3 ##.##...................##.#.
+    t=  4 .#..##.................#.#.#.
+    t=  5 ####.##...............##.#.#.
+    t=  6 ...#..##.............#.#.#.##
+    t=  7 #.####.##...........##.#.#...
+    t=  8 #....#..##.........#.#.#.##.#
+    t=  9 ##..####.##.......##.#.#..#..
+    t= 10 .###...#..##.....#.#.#.######
+    t= 11 #..##.####.##...##.#.#.......
+    t= 12 ###.#....#..##.#.#.#.##.....#
+    t= 13 ..#.##..####.#.#.#.#..##...##
+    t= 14 .##..###...#.#.#.#.###.##.#..
+
+  zero triangle over the run of seed 0f5a (a=1238, z=25); columns -1237..-1265, rows t = 0..14
+    t=  0 ##.........................#.
+    t=  1 .##.......................##.
+    t=  2 #.##.....................#.#.
+    t=  3 #..##...................##.#.
+    t=  4 ###.##.................#.#.#.
+    t=  5 ..#..##...............##.#.#.
+    t=  6 .####.##.............#.#.#.#.
+    t=  7 ....#..##...........##.#.#.#.
+    t=  8 #..####.##.........#.#.#.#.##
+    t=  9 ###...#..##.......##.#.#.#..#
+    t= 10 ..##.####.##.....#.#.#.#.###.
+    t= 11 ##.#....#..##...##.#.#.#...##
+    t= 12 .#.##..####.##.#.#.#.#.##.#.#
+    t= 13 ##..###...#..#.#.#.#.#..#.#..
+    t= 14 .###..##.#####.#.#.#.####.##.
+
+top 30 distinct runs (seed a z p): 44f2:2141:26:2168 73c2:1158:25:1184 0f5a:1238:25:1264 2316:1032:24:1057 7230:604:23:628 9e5e:616:23:640 eb6b:1738:23:1762 74b6:2497:23:2521 717b:3895:23:3919 245c:3982:23:4006 1294:516:22:539 e9c4:1339:22:1362 4dfc:1979:22:2002 877b:3013:22:3036 43c8:4045:22:4068 4cce:1001:21:1023 3b78:1240:21:1262 87ac:1410:21:1432 443a:1491:21:1513 03cc:1518:21:1540 edb1:1543:21:1565 2632:1579:21:1601 9eb1:1787:21:1809 f6fd:2488:21:2510 433d:2596:21:2618 4347:3073:21:3095 4c3c:3126:21:3148 22ee:3429:21:3451 13be:164:20:185 2795:164:20:185
+
+done in 45.8s; record experiments/rule30/p1-period2-invariant/forward-boundary/right_seed_margin.json

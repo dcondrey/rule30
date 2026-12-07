@@ -1,0 +1,49 @@
+{
+  "substance": "certified finite computation; independent DRAT verification",
+  "input_width": 410,
+  "source": 21,
+  "fixed_body_mask": null,
+  "variables": 115477,
+  "clauses": 915346,
+  "table_sha256": "ad680b4260110bb4254ac5479287be841adfec2da5228284ef4816407eafc0c4",
+  "formula_sha256": "98630d259537842f0a561677bf5efd18fa36f233b584c6320b6e8e9a73097c7a",
+  "proof_sha256": "21ae27fcee92e21e7df7c2c468f2274546dcaa9c70760a0b552cc02354f83103",
+  "preserved_default_formula_sha256": "4a84762c9679f513ddd0002b8c2286e328444edb9e1a030be2d0d528219340e1",
+  "fixture": {
+    "seed": 1154,
+    "head_probe": 1152,
+    "initial_sigmas": [
+      1,
+      0
+    ],
+    "zero_counter_blocks": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      18,
+      19,
+      20,
+      21
+    ],
+    "unit_indicators": [
+      true,
+      false
+    ],
+    "numbered_cells_compared": {
+      "None": 54735,
+      "1": 54735
+    }
+  },
+  "checker": {
+    "repository": "https://github.com/marijnheule/drat-trim",
+    "commit": "2e3b2dc0ecf938addbd779d42877b6ed69d9a985",
+    "source_sha256": "d834b649f437e091597f5347f259b9f681087f89ca0844d0cee250a1a1a0c2ee"
+  },
+  "checker_source_sha256": "d834b649f437e091597f5347f259b9f681087f89ca0844d0cee250a1a1a0c2ee",
+  "checker_exit_code": 0,
+  "verdict": "s VERIFIED",
+  "scope": "every finite one-buffer F input with a critical admissible source21 unit has a head deletion neighbor"
+}

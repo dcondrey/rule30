@@ -1,0 +1,16 @@
+{
+  "schema": "rule30-primitive-lag-reset-v1",
+  "state_meaning": "0 is a one; j=1..4 is a zero run of length j",
+  "forbidden_words": ["11", "00000"],
+  "edges": [[0,1],[1,0],[1,2],[2,0],[2,3],[3,0],[3,4],[4,0]],
+  "potential": [0,3,1,-1,-3],
+  "flip_weight": 5,
+  "step_charge": 2,
+  "max_flip_gap_samples": 4,
+  "max_reset_ordinary_steps": 8,
+  "sharp_cycle": [0,1,2,3,4,0],
+  "imported_theorems": [
+    "42631811e7474f41",
+    "r30-paired-front-exact-renewal-law"
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "evidence": "C independently rebuilt finite specified cones and checked DRUP; U full-cover exclusion follows from forbidden finite sampled words",
+  "cases": [
+    {
+      "drive": "0011",
+      "stride": 4,
+      "missing_word": "010",
+      "initial_cells": 9,
+      "variables": 45,
+      "clauses": 259,
+      "cnf_sha256": "186d5fdd4eccbbdef7d4440c85ac9b1b5f8927bbabf3c591da75d285b008f828",
+      "drup_sha256": "ae1768d826c2b839a17a608f852f01cad5097eb1f67aa75fa9af7c91fe83bc6f",
+      "DRUP_independently_verified": true,
+      "preceding_SAT_words_independently_replayed": 8,
+      "rule90_same_word_verified": true
+    },
+    {
+      "drive": "0011",
+      "stride": 8,
+      "missing_word": "10101",
+      "initial_cells": 33,
+      "variables": 561,
+      "clauses": 4101,
+      "cnf_sha256": "98217d39b3dc72cb3428611e84dd520d391dd583f2e5ddf219bae20e3b2b3bac",
+      "drup_sha256": "961921fdf1bfd12feee80c4fae4a244bac4f6d1eb41e7ae97ffde93af8957da1",
+      "DRUP_independently_verified": true,
+      "preceding_SAT_words_independently_replayed": 51,
+      "rule90_same_word_verified": true
+    }
+  ],
+  "frozen_FWD_cell_checks": 17796,
+  "two_step_boundary_truth_rows": 32,
+  "unchanged_rule90_control": [
+    {
+      "T": 2,
+      "L90_bijective": true,
+      "max_col_m1_period": 2,
+      "V": "00",
+      "spatial_period": 6,
+      "torus_ok": true,
+      "msg": "ok",
+      "col_m1": "10"
+    },
+    {
+      "T": 4,
+      "L90_bijective": true,
+      "max_col_m1_period": 4,
+      "V": "1000",
+      "spatial_period": 12,
+      "torus_ok": true,
+      "msg": "ok",
+      "col_m1": "0010"
+    },
+    {
+      "T": 6,
+      "L90_bijective": true,
+      "max_col_m1_period": 6,
+      "V": "100000",
+      "spatial_period": 30,
+      "torus_ok": true,
+      "msg": "ok",
+      "col_m1": "001010"
+    }
+  ],
+  "scope": "Excludes these two drive0011 full-binary return covers; no R1 proof, no R1 kill, no exclusion of constrained aperiodic observation languages."
+}

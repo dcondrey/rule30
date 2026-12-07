@@ -1,0 +1,178 @@
+{
+  "status": "pass",
+  "cutoff_gate_cases": 32,
+  "five_cell_arrow_cases": 8,
+  "three_cell_persistence_cases": 2,
+  "reset_block_observations": 23,
+  "zero_origin_independent_steps": 23,
+  "entry_time": 23,
+  "entry_row": 5592405,
+  "neighbor_ones_per_23": 21,
+  "uncentered_charge_per_23": 1,
+  "twice_centered_charge_per_23": -21,
+  "negative_controls_rejected": [
+    "omitted_cutoff_boundary",
+    "omitted_centering",
+    "zero_centered_charge",
+    "Rule90_prefix_arrow"
+  ],
+  "all_length_scope": "Written induction and retained all-length reset theorem; finite checks alone do not prove return.",
+  "oriented_wall_controls": {
+    "local_boundary_gates": 16,
+    "isolated_wall_images": {
+      "010010": "1111",
+      "101101": "0100"
+    },
+    "finite_checkerboard_perturbations": [
+      {
+        "flipped_interval": [
+          1,
+          5
+        ],
+        "input_walls": [
+          [
+            0,
+            0
+          ],
+          [
+            5,
+            0
+          ]
+        ],
+        "output_walls": [
+          [
+            -1,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            6,
+            1
+          ]
+        ]
+      },
+      {
+        "flipped_interval": [
+          0,
+          4
+        ],
+        "input_walls": [
+          [
+            -1,
+            1
+          ],
+          [
+            4,
+            1
+          ]
+        ],
+        "output_walls": [
+          [
+            0,
+            0
+          ],
+          [
+            5,
+            0
+          ]
+        ]
+      }
+    ],
+    "independent_actual_singleton_windows": [
+      {
+        "time": 15,
+        "first_input_site": -4,
+        "wall_site": -2,
+        "input": "010010",
+        "image": "1111"
+      },
+      {
+        "time": 22,
+        "first_input_site": -2,
+        "wall_site": 0,
+        "input": "101101",
+        "image": "0100"
+      },
+      {
+        "time": 23,
+        "first_input_site": 9,
+        "wall_site": 11,
+        "input": "010010",
+        "image": "1111"
+      },
+      {
+        "time": 23,
+        "first_input_site": 13,
+        "wall_site": 15,
+        "input": "101101",
+        "image": "0100"
+      }
+    ],
+    "scope": "Positive parity-dependent additive oriented-wall charges cannot be locally nonincreasing. Actual windows retain singleton ancestry; global compensations and signed/history-dependent budgets remain open."
+  },
+  "finite_width_increment_controls": {
+    "uniform_block_and_ring_controls": [
+      {
+        "width": 2,
+        "steps": 1,
+        "cone_preimages_per_output": 4,
+        "ring_length": 6,
+        "density_period": 3,
+        "mean_increment_numerator": 0,
+        "minimum_increment": -6,
+        "maximum_increment": 8
+      },
+      {
+        "width": 1,
+        "steps": 2,
+        "cone_preimages_per_output": 16,
+        "ring_length": 6,
+        "density_period": 2,
+        "mean_increment_numerator": 0,
+        "minimum_increment": -9,
+        "maximum_increment": 3
+      }
+    ],
+    "ring_words_checked": 128,
+    "ring_bijection_assumption_rejected": true,
+    "independent_plateau_seam_controls": [
+      {
+        "steps": 1,
+        "seam_subtraction": 7,
+        "zero_background_increment": 7
+      },
+      {
+        "steps": 2,
+        "seam_subtraction": 2,
+        "zero_background_increment": 2
+      }
+    ],
+    "identity_nontrivial_conserved_energy": 3,
+    "nonsurjective_background_map_strict_increment": -3,
+    "nonperiodic_weight_total_budget": "3",
+    "scope": "Finite controls for the written all-width bounded-increment corollary; actual-singleton-only and nonperiodic-weight claims are not made."
+  },
+  "report_sha256": "034391eeb13f88029c19d7ac51807835546085134e926097b39c196a0b3d410f",
+  "verifier_sha256": "1a50e5101d2beb1ca7bd7408e9c17b9bb30a99809ec0520eb148ce61b9975046",
+  "dependencies": {
+    "docs/rule30/RESULTS-other/RESULTS-quarter-wave-current-target.md": "2a14b167daf8048da6b418a544857aa9d959481bbb9b3c182873e4a9d1be97ba",
+    "experiments/rule30/long-zero-basin-entry/RESULTS.md": "4d9531fb6ff84758c7f54d0c892ff79b45e69b96b5e2ca2e1a983c0f49856829",
+    "experiments/rule30/long-zero-basin-entry/verification.json": "e2d212e2d01b4ae8840445e4f400bd13f62472c83c72dfe2947a66274d866d73",
+    "experiments/rule30/additive-width-growth/RESULTS.md": "6ee7ffd3e9723c4593e92637ca25cfa04b03c3b667ab03250538729a38a39b24"
+  }
+}

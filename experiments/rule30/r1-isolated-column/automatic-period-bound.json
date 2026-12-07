@@ -1,0 +1,108 @@
+{
+  "evidence": "U lemma plus C finite products and M scalar regressions",
+  "exhaustive_labelled_machines": [
+    {
+      "states": 1,
+      "labelled_reachable_padded_machines": 2,
+      "eventually_periodic": 2,
+      "aperiodic": 0,
+      "product_states": 10,
+      "forward_value_checks": 508,
+      "largest_witness": 0
+    },
+    {
+      "states": 2,
+      "labelled_reachable_padded_machines": 28,
+      "eventually_periodic": 26,
+      "aperiodic": 2,
+      "product_states": 410,
+      "forward_value_checks": 6554,
+      "largest_witness": 4
+    },
+    {
+      "states": 3,
+      "labelled_reachable_padded_machines": 1128,
+      "eventually_periodic": 944,
+      "aperiodic": 184,
+      "product_states": 39268,
+      "forward_value_checks": 234296,
+      "largest_witness": 79
+    }
+  ],
+  "named_examples": [
+    {
+      "name": "thue_morse",
+      "formula_checks": 4096,
+      "eventually_periodic": false,
+      "H": 4,
+      "P": 8,
+      "witness": 4,
+      "product_states": 17,
+      "witness_digits": 4
+    },
+    {
+      "name": "valuation_parity",
+      "formula_checks": 4096,
+      "eventually_periodic": false,
+      "H": 16,
+      "P": 192,
+      "witness": 319,
+      "product_states": 44,
+      "witness_digits": 9
+    },
+    {
+      "name": "one_exception",
+      "formula_checks": 4096,
+      "eventually_periodic": true,
+      "H": 4,
+      "P": 8,
+      "witness": null,
+      "product_states": 13
+    },
+    {
+      "name": "rule90_lone_seed_neighbour",
+      "formula_checks": 4096,
+      "eventually_periodic": false,
+      "H": 16,
+      "P": 192,
+      "witness": 31,
+      "product_states": 38,
+      "witness_digits": 8
+    }
+  ],
+  "rule90_frozen_forward_cells": 66048,
+  "rule90_neighbour_samples": 256,
+  "unchanged_rule90_control": [
+    {
+      "T": 2,
+      "L90_bijective": true,
+      "max_col_m1_period": 2,
+      "V": "00",
+      "spatial_period": 6,
+      "torus_ok": true,
+      "msg": "ok",
+      "col_m1": "10"
+    },
+    {
+      "T": 4,
+      "L90_bijective": true,
+      "max_col_m1_period": 4,
+      "V": "1000",
+      "spatial_period": 12,
+      "torus_ok": true,
+      "msg": "ok",
+      "col_m1": "0010"
+    },
+    {
+      "T": 6,
+      "L90_bijective": true,
+      "max_col_m1_period": 6,
+      "V": "100000",
+      "spatial_period": 30,
+      "torus_ok": true,
+      "msg": "ok",
+      "col_m1": "001010"
+    }
+  ],
+  "rule30_claim": "None: this is an automaticity test, used to certify a candidate observable."
+}

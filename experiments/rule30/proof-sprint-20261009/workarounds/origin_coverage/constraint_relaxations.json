@@ -1,0 +1,285 @@
+{
+  "drive": [
+    0,
+    0,
+    1,
+    1
+  ],
+  "scope": "Exact local tables plus induction in constraint_relaxations.md; no fitting or horizon-based existence inference",
+  "unconditional_guard_table": [
+    [
+      0,
+      [
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        1
+      ]
+    ],
+    [
+      2,
+      [
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    [
+      9,
+      [
+        1,
+        1,
+        0,
+        1
+      ],
+      [
+        1,
+        0
+      ]
+    ],
+    [
+      15,
+      [
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        1
+      ]
+    ]
+  ],
+  "experiment_a": {
+    "fixed_left": 15,
+    "right_realizing_six_updates": 9,
+    "rows": [
+      {
+        "t": 0,
+        "left": 15,
+        "right": 9,
+        "left_head": 1,
+        "right_head": 1,
+        "actual_next_center": 0
+      },
+      {
+        "t": 1,
+        "left": 24,
+        "right": 31,
+        "left_head": 0,
+        "right_head": 1,
+        "actual_next_center": 1
+      },
+      {
+        "t": 2,
+        "left": 52,
+        "right": 33,
+        "left_head": 0,
+        "right_head": 1,
+        "actual_next_center": 1
+      },
+      {
+        "t": 3,
+        "left": 103,
+        "right": 114,
+        "left_head": 1,
+        "right_head": 0,
+        "actual_next_center": 0
+      },
+      {
+        "t": 4,
+        "left": 220,
+        "right": 158,
+        "left_head": 0,
+        "right_head": 0,
+        "actual_next_center": 0
+      },
+      {
+        "t": 5,
+        "left": 402,
+        "right": 483,
+        "left_head": 0,
+        "right_head": 1,
+        "actual_next_center": 1
+      },
+      {
+        "t": 6,
+        "left": 895,
+        "right": 565,
+        "left_head": 1,
+        "right_head": 1,
+        "actual_next_center": 0
+      }
+    ],
+    "first_impossible_update": 6
+  },
+  "experiment_b": {
+    "fixed_right": 522,
+    "left_spatial_period": 7,
+    "ones_at_left_distances_mod_7": [
+      5
+    ],
+    "time_columns_from_center_leftward": [
+      [
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        1,
+        0
+      ]
+    ],
+    "cap_closure": {
+      "522": [
+        674,
+        4770,
+        8866,
+        12962
+      ],
+      "674": [
+        2570,
+        6666,
+        10762,
+        14858
+      ],
+      "1546": [
+        4770,
+        8866,
+        12962
+      ],
+      "1698": [
+        6666,
+        10762,
+        14858
+      ],
+      "2570": [
+        674,
+        8866
+      ],
+      "4618": [
+        1698,
+        9890,
+        13986
+      ],
+      "4770": [
+        2570,
+        10762,
+        14858
+      ],
+      "6666": [
+        4770,
+        8866
+      ],
+      "8866": [
+        522
+      ],
+      "9738": [
+        674,
+        8866
+      ],
+      "9890": [
+        2570,
+        10762
+      ],
+      "10762": [
+        8866
+      ],
+      "12962": [
+        4618,
+        14858
+      ],
+      "13986": [
+        1546,
+        9738
+      ],
+      "14858": [
+        4770,
+        8866,
+        12962
+      ]
+    },
+    "exterior_cases_per_state": 16,
+    "truncation_cases": [
+      {
+        "cutoff": 4,
+        "first_mismatch": 5
+      },
+      {
+        "cutoff": 5,
+        "first_mismatch": 12
+      },
+      {
+        "cutoff": 6,
+        "first_mismatch": 12
+      },
+      {
+        "cutoff": 11,
+        "first_mismatch": 12
+      },
+      {
+        "cutoff": 12,
+        "first_mismatch": 19
+      },
+      {
+        "cutoff": 13,
+        "first_mismatch": 19
+      }
+    ]
+  },
+  "checks": {
+    "left_update_local_cases": 512,
+    "cap_cases": 240,
+    "inverse_period_cases": 28,
+    "independent_full_rule_steps": 24,
+    "exact_truncation_time_cases": 6
+  },
+  "source_sha256": {
+    "constraint_relaxations.py": "01fa2fec192f2267bf1b3bb13950885f87e05e1a0199cfb449f50d2708ea3215",
+    "constraint_relaxations.md": "61ab2f5f793e49d51d9ad2a3a31506fb5035b76aed0401534065dcf71628ad88",
+    "experiments/rule30/safe-invariant-multi/caps.json": "90313885ec5ddcf4513dce996fce93c655e06b7343e62cdb348c6ace1a30d38b"
+  }
+}

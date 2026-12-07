@@ -1,0 +1,159 @@
+{
+  "substance": "certified finite numbered inverse computation",
+  "target_core": 33674,
+  "finite_T_predecessor": null,
+  "cases": [
+    {
+      "output_layers": 0,
+      "reverse_steps": [
+        {
+          "forward_phase": 3,
+          "output": 33674,
+          "input": 32378,
+          "failure": null
+        },
+        {
+          "forward_phase": 2,
+          "output": 32378,
+          "input": 9254,
+          "failure": null
+        },
+        {
+          "forward_phase": 1,
+          "output": 9254,
+          "input": 7660,
+          "failure": null
+        },
+        {
+          "forward_phase": 0,
+          "output": 7660,
+          "input": 2200,
+          "failure": null
+        }
+      ],
+      "first_failure": {
+        "kind": "input_normalization",
+        "actual_layers": 0,
+        "required_layers": 1,
+        "input": 2200
+      }
+    },
+    {
+      "output_layers": 1,
+      "reverse_steps": [
+        {
+          "forward_phase": 3,
+          "output": 4310274,
+          "input": 4144510,
+          "failure": null
+        },
+        {
+          "forward_phase": 2,
+          "output": 4144510,
+          "input": 1184585,
+          "failure": null
+        },
+        {
+          "forward_phase": 1,
+          "output": 1184585,
+          "input": 980539,
+          "failure": null
+        },
+        {
+          "forward_phase": 0,
+          "output": 980539,
+          "input": 281617,
+          "failure": null
+        }
+      ],
+      "first_failure": {
+        "kind": "input_normalization",
+        "actual_layers": 0,
+        "required_layers": 1,
+        "input": 281617
+      }
+    },
+    {
+      "output_layers": 2,
+      "reverse_steps": [
+        {
+          "forward_phase": 3,
+          "output": 551715074,
+          "input": 530497406,
+          "failure": null
+        },
+        {
+          "forward_phase": 2,
+          "output": 530497406,
+          "input": 151626953,
+          "failure": null
+        },
+        {
+          "forward_phase": 1,
+          "output": 151626953,
+          "input": 125508999,
+          "failure": null
+        },
+        {
+          "forward_phase": 0,
+          "output": 125508999,
+          "input": null,
+          "failure": {
+            "kind": "left_wall",
+            "required_output_bit": 1,
+            "computed_output_bit": 0,
+            "reconstructed_input": 36047036
+          }
+        }
+      ],
+      "first_failure": {
+        "forward_phase": 0,
+        "kind": "left_wall",
+        "required_output_bit": 1,
+        "computed_output_bit": 0,
+        "reconstructed_input": 36047036
+      }
+    },
+    {
+      "output_layers": 3,
+      "reverse_steps": [
+        {
+          "forward_phase": 3,
+          "output": 70619529474,
+          "input": 67903668094,
+          "failure": null
+        },
+        {
+          "forward_phase": 2,
+          "output": 67903668094,
+          "input": 19408250057,
+          "failure": null
+        },
+        {
+          "forward_phase": 1,
+          "output": 19408250057,
+          "input": 16065151879,
+          "failure": null
+        },
+        {
+          "forward_phase": 0,
+          "output": 16065151879,
+          "input": null,
+          "failure": {
+            "kind": "left_wall",
+            "required_output_bit": 1,
+            "computed_output_bit": 0,
+            "reconstructed_input": 4614020732
+          }
+        }
+      ],
+      "first_failure": {
+        "forward_phase": 0,
+        "kind": "left_wall",
+        "required_output_bit": 1,
+        "computed_output_bit": 0,
+        "reconstructed_input": 4614020732
+      }
+    }
+  ]
+}

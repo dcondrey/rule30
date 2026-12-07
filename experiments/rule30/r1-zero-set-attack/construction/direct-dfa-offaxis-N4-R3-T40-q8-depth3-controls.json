@@ -1,0 +1,263 @@
+{
+  "evidence": "U axis/full-core separation; C bounded encoding controls only",
+  "naming": {
+    "all_labelled_axis_tables": 16384,
+    "exact_size_SAT_queries": 49152,
+    "canonical_acceptances_by_axis_size": {
+      "1": 4096,
+      "2": 1024,
+      "3": 720
+    },
+    "bounded_axis_renaming_checks": 11488,
+    "odd_transition_variables_absent": true
+  },
+  "controls": {
+    "N4_observation_only": {
+      "full_states": 4,
+      "maximum_axis_states": 3,
+      "period": 40,
+      "spatial": 8,
+      "axis_records": 50,
+      "phase_forest_edges": 1346,
+      "naming_clauses": 33,
+      "composition_clauses": 2400,
+      "variables": 1708,
+      "clauses": 5289,
+      "no_clock_variables": true,
+      "no_early_centre_equations": true,
+      "arbitrary_offaxis_transitions": true,
+      "arbitrary_offaxis_returns": true
+    },
+    "N4_depth3_prepared": {
+      "observation": {
+        "full_states": 4,
+        "maximum_axis_states": 3,
+        "period": 40,
+        "spatial": 8,
+        "axis_records": 50,
+        "phase_forest_edges": 1346,
+        "naming_clauses": 33,
+        "composition_clauses": 2400,
+        "variables": 1708,
+        "clauses": 5289,
+        "no_clock_variables": true,
+        "no_early_centre_equations": true,
+        "arbitrary_offaxis_transitions": true,
+        "arbitrary_offaxis_returns": true
+      },
+      "ordinary_seed": {
+        "gates": 640,
+        "variables": 5384,
+        "clauses": 44914
+      },
+      "prefix_depth": 3,
+      "prefix": {
+        "depth": 3,
+        "prefix_states": 20,
+        "symbolic_gates": 840,
+        "added_variables": 2552,
+        "added_clauses": 29176
+      },
+      "variables": 7956,
+      "clauses": 74395,
+      "complete_gate_bound": 655360
+    },
+    "thue_morse_observation_accepted": true,
+    "same_core_constant_labels_rejected": true,
+    "minimal_rule90_presentations": [
+      {
+        "full_states": 3,
+        "reached_full_states": 3,
+        "axis_states": 3,
+        "projection_to_minimal": [
+          0,
+          1,
+          2
+        ],
+        "entire_prepared_formula_accepts": true,
+        "prefix_check": {
+          "valid": true,
+          "gates": 630
+        },
+        "full_gate_states": 4660,
+        "specification": {
+          "observation": {
+            "full_states": 3,
+            "maximum_axis_states": 3,
+            "period": 40,
+            "spatial": 8,
+            "axis_records": 50,
+            "phase_forest_edges": 1346,
+            "naming_clauses": 21,
+            "composition_clauses": 1920,
+            "variables": 1360,
+            "clauses": 4733,
+            "no_clock_variables": true,
+            "no_early_centre_equations": true,
+            "arbitrary_offaxis_transitions": true,
+            "arbitrary_offaxis_returns": true
+          },
+          "ordinary_seed": {
+            "gates": 640,
+            "variables": 4301,
+            "clauses": 30412
+          },
+          "prefix_depth": 3,
+          "prefix": {
+            "depth": 3,
+            "prefix_states": 15,
+            "symbolic_gates": 630,
+            "added_variables": 1668,
+            "added_clauses": 15924
+          },
+          "variables": 5984,
+          "clauses": 46505,
+          "complete_gate_bound": 207360
+        }
+      },
+      {
+        "full_states": 4,
+        "reached_full_states": 4,
+        "axis_states": 3,
+        "projection_to_minimal": [
+          0,
+          1,
+          2,
+          2
+        ],
+        "entire_prepared_formula_accepts": true,
+        "prefix_check": {
+          "valid": true,
+          "gates": 840
+        },
+        "full_gate_states": 7740,
+        "specification": {
+          "observation": {
+            "full_states": 4,
+            "maximum_axis_states": 3,
+            "period": 40,
+            "spatial": 8,
+            "axis_records": 50,
+            "phase_forest_edges": 1346,
+            "naming_clauses": 33,
+            "composition_clauses": 2400,
+            "variables": 1708,
+            "clauses": 5289,
+            "no_clock_variables": true,
+            "no_early_centre_equations": true,
+            "arbitrary_offaxis_transitions": true,
+            "arbitrary_offaxis_returns": true
+          },
+          "ordinary_seed": {
+            "gates": 640,
+            "variables": 5384,
+            "clauses": 44914
+          },
+          "prefix_depth": 3,
+          "prefix": {
+            "depth": 3,
+            "prefix_states": 20,
+            "symbolic_gates": 840,
+            "added_variables": 2552,
+            "added_clauses": 29176
+          },
+          "variables": 7956,
+          "clauses": 74395,
+          "complete_gate_bound": 655360
+        }
+      }
+    ],
+    "rule90": {
+      "full_states": 5,
+      "axis_states": 3,
+      "permutation": [
+        0,
+        2,
+        3,
+        1,
+        4
+      ],
+      "entire_prepared_formula_accepts": true,
+      "prefix_check": {
+        "valid": true,
+        "gates": 1050
+      },
+      "specification": {
+        "observation": {
+          "full_states": 5,
+          "maximum_axis_states": 3,
+          "period": 40,
+          "spatial": 8,
+          "axis_records": 50,
+          "phase_forest_edges": 1346,
+          "naming_clauses": 45,
+          "composition_clauses": 2880,
+          "variables": 2064,
+          "clauses": 5889,
+          "no_clock_variables": true,
+          "no_early_centre_equations": true,
+          "arbitrary_offaxis_transitions": true,
+          "arbitrary_offaxis_returns": true
+        },
+        "ordinary_seed": {
+          "gates": 640,
+          "variables": 6475,
+          "clauses": 63129
+        },
+        "prefix_depth": 3,
+        "prefix": {
+          "depth": 3,
+          "prefix_states": 25,
+          "symbolic_gates": 1050,
+          "added_variables": 3600,
+          "added_clauses": 48410
+        },
+        "variables": 10100,
+        "clauses": 112020,
+        "complete_gate_bound": 1600000
+      }
+    },
+    "rule30_ether": {
+      "full_states": 4,
+      "ordinary_and_prefix_formula_accepts": true,
+      "prefix_check": {
+        "valid": true,
+        "gates": 210
+      },
+      "full_gate_check": true
+    },
+    "unchanged_rule90_control": [
+      {
+        "T": 2,
+        "L90_bijective": true,
+        "max_col_m1_period": 2,
+        "V": "00",
+        "spatial_period": 6,
+        "torus_ok": true,
+        "msg": "ok",
+        "col_m1": "10"
+      },
+      {
+        "T": 4,
+        "L90_bijective": true,
+        "max_col_m1_period": 4,
+        "V": "1000",
+        "spatial_period": 12,
+        "torus_ok": true,
+        "msg": "ok",
+        "col_m1": "0010"
+      },
+      {
+        "T": 6,
+        "L90_bijective": true,
+        "max_col_m1_period": 6,
+        "V": "100000",
+        "spatial_period": 30,
+        "torus_ok": true,
+        "msg": "ok",
+        "col_m1": "001010"
+      }
+    ]
+  },
+  "scope": "Prepares N4/R<=3/T40/q8 depth3; no enlarged Rule30 synthesis run."
+}

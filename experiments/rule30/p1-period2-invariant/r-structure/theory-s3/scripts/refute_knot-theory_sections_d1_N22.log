@@ -1,0 +1,53 @@
+n=1: L=2 candidates=2 distinct sections=2
+n=2: L=3 candidates=4 distinct signatures (lower bound)=4
+n=3: L=4 candidates=8 distinct signatures (lower bound)=7
+n=4: L=5 candidates=14 distinct signatures (lower bound)=12
+n=5: L=6 candidates=24 distinct signatures (lower bound)=21
+n=6: L=7 candidates=42 distinct signatures (lower bound)=35
+n=7: L=8 candidates=70 distinct signatures (lower bound)=60
+n=8: L=9 candidates=120 distinct signatures (lower bound)=100
+n=9: L=10 candidates=200 distinct signatures (lower bound)=168
+n=10: L=11 candidates=336 distinct signatures (lower bound)=279
+n=11: L=12 candidates=558 distinct signatures (lower bound)=465
+n=12: L=13 candidates=930 distinct signatures (lower bound)=775
+n=13: L=14 candidates=1550 distinct signatures (lower bound)=1291
+n=14: L=15 candidates=2582 distinct signatures (lower bound)=2157
+n=15: L=16 candidates=4314 distinct signatures (lower bound)=3605
+n=16: L=17 candidates=7210 distinct signatures (lower bound)=6016
+n=17: L=18 candidates=12032 distinct signatures (lower bound)=10017
+n=18: L=19 candidates=20034 distinct signatures (lower bound)=16641
+n=19: L=20 candidates=33282 distinct signatures (lower bound)=27659
+n=20: L=21 candidates=55318 distinct signatures (lower bound)=45818
+Traceback (most recent call last):
+  File "experiments/rule30/p1-period2-invariant/r-structure/theory-s3/scripts/refute_knot-theory_sections_driver.py", line 54, in <module>
+    main()
+  File "experiments/rule30/p1-period2-invariant/r-structure/theory-s3/scripts/refute_knot-theory_sections_driver.py", line 40, in main
+    results = [r for part in ex.map(lambda c: run_chunk(n, c, L), chunks) for r in part]
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "experiments/rule30/p1-period2-invariant/r-structure/theory-s3/scripts/refute_knot-theory_sections_driver.py", line 40, in <listcomp>
+    results = [r for part in ex.map(lambda c: run_chunk(n, c, L), chunks) for r in part]
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "~/.local/share/uv/python/cpython-3.11.14-macos-aarch64-none/lib/python3.11/concurrent/futures/_base.py", line 619, in result_iterator
+    yield _result_or_cancel(fs.pop())
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "~/.local/share/uv/python/cpython-3.11.14-macos-aarch64-none/lib/python3.11/concurrent/futures/_base.py", line 317, in _result_or_cancel
+    return fut.result(timeout)
+           ^^^^^^^^^^^^^^^^^^^
+  File "~/.local/share/uv/python/cpython-3.11.14-macos-aarch64-none/lib/python3.11/concurrent/futures/_base.py", line 456, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "~/.local/share/uv/python/cpython-3.11.14-macos-aarch64-none/lib/python3.11/concurrent/futures/_base.py", line 401, in __get_result
+    raise self._exception
+  File "~/.local/share/uv/python/cpython-3.11.14-macos-aarch64-none/lib/python3.11/concurrent/futures/thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "experiments/rule30/p1-period2-invariant/r-structure/theory-s3/scripts/refute_knot-theory_sections_driver.py", line 40, in <lambda>
+    results = [r for part in ex.map(lambda c: run_chunk(n, c, L), chunks) for r in part]
+                                              ^^^^^^^^^^^^^^^^^^
+  File "experiments/rule30/p1-period2-invariant/r-structure/theory-s3/scripts/refute_knot-theory_sections_driver.py", line 19, in run_chunk
+    out = subprocess.run([str(BIN), str(n), str(L)], input="\n".join(map(str, chunk)) + "\n",
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "~/.local/share/uv/python/cpython-3.11.14-macos-aarch64-none/lib/python3.11/subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['experiments/rule30/p1-period2-invariant/r-structure/theory-s3/scripts/sections_t', '21', '22']' returned non-zero exit status 2.
+rc=1

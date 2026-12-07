@@ -1,0 +1,129 @@
+{
+  "all_five_bit_factors": {
+    "distinct_factors": 32,
+    "factor_length": 5,
+    "first_start_by_factor": {
+      "00000": 86,
+      "00001": 43,
+      "00010": 10,
+      "00011": 44,
+      "00100": 17,
+      "00101": 11,
+      "00110": 6,
+      "00111": 20,
+      "01000": 115,
+      "01001": 18,
+      "01010": 36,
+      "01011": 12,
+      "01100": 7,
+      "01101": 54,
+      "01110": 2,
+      "01111": 61,
+      "10000": 42,
+      "10001": 9,
+      "10010": 16,
+      "10011": 5,
+      "10100": 114,
+      "10101": 24,
+      "10110": 13,
+      "10111": 1,
+      "11000": 8,
+      "11001": 4,
+      "11010": 23,
+      "11011": 0,
+      "11100": 3,
+      "11101": 22,
+      "11110": 64,
+      "11111": 62
+    },
+    "prefix_length": 120
+  },
+  "circle_coding_bounds": {
+    "argument": "At most 2*r*m distinct translated boundaries create at most that many open cells and that many singleton boundary cells. The word is constant on each open cell. No boundaries means constant coding. Consistently half-open endpoints add no separate words.",
+    "one_arc_arbitrary_endpoints": "p(m) <= 4*m",
+    "one_half_open_arc": "p(m) <= 2*m",
+    "r_arcs_arbitrary_endpoints": "p(m) <= 4*r*m",
+    "r_consistently_half_open_arcs": "p(m) <= 2*r*m"
+  },
+  "conservative_exclusion": {
+    "model_bound": 20,
+    "observed_factors": 21
+  },
+  "finite_union_extension": {
+    "distinct_factors": 248,
+    "factor_length": 8,
+    "minimum_arcs_arbitrary_endpoints": 8,
+    "minimum_arcs_consistently_half_open": 16,
+    "prefix_length": 1024,
+    "scope": "lower bounds for this fixed partition model from time zero only"
+  },
+  "first_prefix_lengths": {
+    "21_five_bit_factors": 29,
+    "all_32_five_bit_factors": 120,
+    "all_8_triples": 15
+  },
+  "five_bit_witness": {
+    "distinct_factors": 21,
+    "factor_length": 5,
+    "first_start_by_factor": {
+      "00010": 10,
+      "00100": 17,
+      "00101": 11,
+      "00110": 6,
+      "00111": 20,
+      "01001": 18,
+      "01011": 12,
+      "01100": 7,
+      "01110": 2,
+      "10001": 9,
+      "10010": 16,
+      "10011": 5,
+      "10101": 24,
+      "10110": 13,
+      "10111": 1,
+      "11000": 8,
+      "11001": 4,
+      "11010": 23,
+      "11011": 0,
+      "11100": 3,
+      "11101": 22
+    },
+    "prefix_length": 29
+  },
+  "indexing": "prefix of length N is c_0,...,c_(N-1); starts are zero-based",
+  "initial_condition": "one at spatial zero; zero at all other sites",
+  "limitations": [
+    "No exclusion of a representation beginning after an unknown transient.",
+    "No exclusion of more complicated observations, digit formulas, or all finite unions of arcs.",
+    "No proof of nonperiodicity, density one-half, or a computational lower bound."
+  ],
+  "model": "c_t = 1{cos(2*pi*alpha*t + phi) >= q}, for every t >= 0",
+  "parameter_scope": "all real alpha, phi, q; also sine and either endpoint convention",
+  "schema_version": 1,
+  "status": "exact restricted-model exclusion; P1, P2, P3 remain open",
+  "triple_witness": {
+    "distinct_factors": 8,
+    "factor_length": 3,
+    "first_start_by_factor": {
+      "000": 10,
+      "001": 6,
+      "010": 12,
+      "011": 2,
+      "100": 5,
+      "101": 1,
+      "110": 0,
+      "111": 3
+    },
+    "prefix_length": 15
+  },
+  "verification": {
+    "center_bytes_sha256": "e0dc805d9fe309afbe53beeb7765b64b261c4fadf8226a007352926bc403d5db",
+    "independent_generators": [
+      "scalar literal truth table",
+      "packed integer"
+    ],
+    "matching_center_bits": 1024,
+    "source_sha256": "72af065adca9558bd3c40ce77262f515415e1438201fb1b379e0558085c186f9"
+  },
+  "witness_prefix": "11011100110001011001001110101"
+}

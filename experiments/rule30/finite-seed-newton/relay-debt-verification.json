@@ -1,0 +1,108 @@
+{
+  "status": "passed",
+  "scope": "All-length lifting and deshielding; exact cap-or-unbounded-debt criterion with no zero-counter boundary. Every 01 seed whose initial complete normalized core has width at most eight rises or captures by block 66, for every initial relay count. General uncaptured-core debt remains unproved; entry to K union D remains unproved.",
+  "local_induction_cones": {
+    "complete_eight_cell_tail_cones": 64,
+    "cap_words_disjoint_from_relay_head": 15
+  },
+  "shields": {
+    "initial_core_width_limit": 8,
+    "shield_layers": 6,
+    "complete_normalized_cores": 254,
+    "maximum_first_cap_block": 66,
+    "maximum_initial_core_cone": 250,
+    "sharp_cores": [
+      125,
+      189
+    ],
+    "numbered_rule_cells": 2195328,
+    "zero_suffix_inverse_steps": 19204,
+    "complete_core_steps": 4801
+  },
+  "exact_core_inverse": {
+    "normalized_cores": 4064,
+    "roots_without_a_finite_core_predecessor": 3586,
+    "width_limit": 12,
+    "four_output_relay_cones": 30
+  },
+  "positive_counter_minima": [
+    {
+      "blocks": 0,
+      "minimum_positive_counter_width": 2,
+      "initial_counter": 1,
+      "initial_core": 0,
+      "witness_seed": 2,
+      "independent_initial_rows_through_width_13": 64
+    },
+    {
+      "blocks": 1,
+      "minimum_positive_counter_width": 9,
+      "initial_counter": 2,
+      "initial_core": 0,
+      "witness_seed": 258,
+      "independent_initial_rows_through_width_13": 64
+    },
+    {
+      "blocks": 2,
+      "minimum_positive_counter_width": 12,
+      "initial_counter": 1,
+      "initial_core": 18,
+      "witness_seed": 2306,
+      "independent_initial_rows_through_width_13": 64
+    },
+    {
+      "blocks": 3,
+      "minimum_positive_counter_width": 13,
+      "initial_counter": 1,
+      "initial_core": 38,
+      "witness_seed": 4866,
+      "independent_initial_rows_through_width_13": 64
+    }
+  ],
+  "quiet_minima_with_zero_counter": [
+    {
+      "blocks": 0,
+      "minimum_quiet_width": 2,
+      "initial_counter": 1,
+      "initial_core": 0,
+      "witness_seed": 2,
+      "independent_initial_01_rows_through_width_6": 16
+    },
+    {
+      "blocks": 1,
+      "minimum_quiet_width": 2,
+      "initial_counter": 1,
+      "initial_core": 0,
+      "witness_seed": 2,
+      "independent_initial_01_rows_through_width_6": 16
+    },
+    {
+      "blocks": 2,
+      "minimum_quiet_width": 6,
+      "initial_counter": 0,
+      "initial_core": 38,
+      "witness_seed": 38,
+      "independent_initial_01_rows_through_width_6": 16
+    },
+    {
+      "blocks": 3,
+      "minimum_quiet_width": 6,
+      "initial_counter": 0,
+      "initial_core": 38,
+      "witness_seed": 38,
+      "independent_initial_01_rows_through_width_6": 16
+    }
+  ],
+  "certificate": "relay-shield-certificate.json",
+  "certificate_sha256": "7151cd7255c68bed3ed66dc225fabd74a68a9eb4479f3ff5f37957b928ab6996",
+  "sha256": {
+    "RESULTS.md": "148208c4f33782b4610d9d14c4b22b8ccb2326b1cee467b1d09df6e2bb189c59",
+    "relay_debt.py": "90a075eaa2ac94e1684a6bb07ee585b5e89b4fb3a039b1ad37c38683acf0cc50",
+    "test_relay_debt.py": "8eda48362c91edb1de659df4751711fc1231621e1879e6ab19a7d682c97d035f",
+    "defect_rank.py": "a26a373a887adba1bbb0a01c9d689237c8143418aabd588f6e9a303c8c2d95db",
+    "zero_suffix.py": "b2c7d491665446c3302e9fa2185562f7b7468ff5d10a9047ba9ad79b74b0a165",
+    "survivors.py": "3a79e7f04f7f69a88b061d85187a227c6cc67a93b87c23f82c6f204561e9a075",
+    "verify.py": "c44b56f34239dd4dc3fa14ef0194be6fe440a8c405f1a2911f9c18304771eef4"
+  },
+  "cap_sha256": "90313885ec5ddcf4513dce996fce93c655e06b7343e62cdb348c6ace1a30d38b"
+}

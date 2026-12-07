@@ -1,0 +1,118 @@
+{
+  "empirical_labels": {
+    "T1_control": "all labels one",
+    "T_range": [
+      2,
+      32
+    ],
+    "conditional_fibers": 14260,
+    "exact_half_ties": 124,
+    "finite_window_law_checks": 310,
+    "label_formula": "L_i(row_t)=0 exactly when i=max(t,1), for T>=2",
+    "law_site_cases": 1364,
+    "rules": [
+      30,
+      90
+    ],
+    "selected_probability_checks": 28148,
+    "sites": "-2 through T+2",
+    "tie_witness": {
+      "T": 2,
+      "selected_probability": "1/2",
+      "site": 1,
+      "strict_label": 0,
+      "times": [
+        0,
+        1
+      ],
+      "wrong_nonstrict_label": 1
+    }
+  },
+  "fair_labels": {
+    "balanced_fibers": 127,
+    "fair_words": 128,
+    "scope": "Finite product controls; the full fair law has the same constant reverse kernel.",
+    "width": 7,
+    "zero_label_checks": 896
+  },
+  "scope": "Exact finite and rational controls. The ergodic invariant-law refinement is a separate written theorem, not certified by these computations.",
+  "single_reset_certificate_bound": {
+    "examples": [
+      {
+        "m": 1,
+        "p": "1/3",
+        "sum": "1/9841"
+      },
+      {
+        "m": 2,
+        "p": "1/3",
+        "sum": "9842/193700403"
+      },
+      {
+        "m": 7,
+        "p": "1/3",
+        "sum": "1/75043504849757067"
+      },
+      {
+        "m": 8,
+        "p": "1/3",
+        "sum": "9842/1477081305957768349761"
+      },
+      {
+        "m": 1,
+        "p": "1/2",
+        "sum": "2/511"
+      },
+      {
+        "m": 2,
+        "p": "1/2",
+        "sum": "513/261632"
+      },
+      {
+        "m": 7,
+        "p": "1/2",
+        "sum": "1/34292629504"
+      },
+      {
+        "m": 8,
+        "p": "1/2",
+        "sum": "513/35115652612096"
+      },
+      {
+        "m": 1,
+        "p": "2/3",
+        "sum": "1024/19171"
+      },
+      {
+        "m": 2,
+        "p": "2/3",
+        "sum": "10339840/377342793"
+      },
+      {
+        "m": 7,
+        "p": "2/3",
+        "sum": "137438953472/146190329384685777"
+      },
+      {
+        "m": 8,
+        "p": "2/3",
+        "sum": "1387789832683520/2877464253278770148691"
+      }
+    ],
+    "formula_even_m": "q^(m/2)*(1+q)/(1-q)",
+    "formula_odd_m": "2*q^((m+1)/2)/(1-q)",
+    "geometric_splits": 72,
+    "q": "p^9",
+    "rational_cases": 24,
+    "scope": "Only the union bound for the proposed one-reset capture-and-erosion certificate; no failure of actual coupling is asserted.",
+    "two_width_ratio": "S_(m+2)/S_m=p^9"
+  },
+  "source_sha256": {
+    "experiments/rule30/conditional-entropy-rigidity/RESULTS-BOUNDARY-COUPLING.md": "fd47d04679fda65d905fef0b83ff1fa7289ab8edd5be9b1d5963b016971f620f",
+    "experiments/rule30/conditional-entropy-rigidity/RESULTS.md": "757f3454fd8f682d2a6d26733782ffd9a77a904b0e2e0d4e68b66b84edc77482",
+    "experiments/rule30/conditional-entropy-rigidity/verify_boundary_scope.py": "9757bbb4b96d2f1aeb7d4a4d38c215155814d2c43c7232fc289b5425e8e016d5",
+    "experiments/rule30/nonstationary-entropy-rigidity/RESULTS.md": "0d90d10c9e6c4a949d9b31807255892f652753de879af7d064ee66bdf1926245",
+    "experiments/rule30/one-way-rise-wave/RESULTS-PERIODIC-DRIVE-INVASION.md": "df5771d2e930568d187b1687244434d6f480a870281ae32ce637e6294e55be9e"
+  },
+  "status": "PASS"
+}

@@ -1,0 +1,96 @@
+{
+  "status": "passed",
+  "scope": "No bounded-below signed additive rank using spatial patterns through eight cells plus arbitrary fixed head/right-edge corrections can strictly decrease at every uncaptured quiet clean return. Other rank classes remain open.",
+  "bulk_conservation": [
+    {
+      "order": 1,
+      "rank": 1,
+      "kernel_dimension": 1,
+      "independent_relations": 1,
+      "balanced_preimages_per_output": 256
+    },
+    {
+      "order": 2,
+      "rank": 2,
+      "kernel_dimension": 2,
+      "independent_relations": 2,
+      "balanced_preimages_per_output": 256
+    },
+    {
+      "order": 3,
+      "rank": 4,
+      "kernel_dimension": 4,
+      "independent_relations": 4,
+      "balanced_preimages_per_output": 256
+    },
+    {
+      "order": 4,
+      "rank": 8,
+      "kernel_dimension": 8,
+      "independent_relations": 8,
+      "balanced_preimages_per_output": 256
+    },
+    {
+      "order": 5,
+      "rank": 16,
+      "kernel_dimension": 16,
+      "independent_relations": 16,
+      "balanced_preimages_per_output": 256
+    },
+    {
+      "order": 6,
+      "rank": 32,
+      "kernel_dimension": 32,
+      "independent_relations": 32,
+      "balanced_preimages_per_output": 256
+    },
+    {
+      "order": 7,
+      "rank": 64,
+      "kernel_dimension": 64,
+      "independent_relations": 64,
+      "balanced_preimages_per_output": 256
+    },
+    {
+      "order": 8,
+      "rank": 128,
+      "kernel_dimension": 128,
+      "independent_relations": 128,
+      "balanced_preimages_per_output": 256
+    }
+  ],
+  "quiet_embeddings": {
+    "cases": 25,
+    "relay_commutation_cones": 64,
+    "first_return_blocks": 1,
+    "cap_block": 2,
+    "guard_bits_after_relays": 22,
+    "stable_head_bits": "7 * layers",
+    "scope": "Arbitrary remote finite words by the relay identity and radius-one locality."
+  },
+  "right_edge_permutation": {
+    "widths": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "numbered_rule_cases": 511,
+    "scope": "Finite checks of the triangular permutation proved for every width in RESULTS.md."
+  },
+  "certificate_sha256": "807f3f1cb835d06fd3821f621d4c6b8b5f40c3e5b254badb0ddedef5689e1f7e",
+  "sha256": {
+    "RESULTS.md": "070d7c754ca60e138008a29e1c1e1ac97927c1fa69bf999098e75c06ebfa1795",
+    "additive_rank.py": "d73776cbe85714fb25454c8ed1a206c059fb9f67528f860a4f7330d395dc4fc3",
+    "quiet_returns.py": "08ee0dc5a3d85636c757f1483283a16379a3499996883e8fbef3522775c032d4",
+    "survivors.py": "3a79e7f04f7f69a88b061d85187a227c6cc67a93b87c23f82c6f204561e9a075",
+    "verify.py": "c44b56f34239dd4dc3fa14ef0194be6fe440a8c405f1a2911f9c18304771eef4",
+    "test_additive_rank.py": "5a8c379cd4a49cd25e33abbb07b86dd911897121cffdc0b2a2b740bf6cb2d4d9"
+  },
+  "cap_sha256": "90313885ec5ddcf4513dce996fce93c655e06b7343e62cdb348c6ace1a30d38b"
+}

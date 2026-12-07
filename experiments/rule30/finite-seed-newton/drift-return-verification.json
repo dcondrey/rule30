@@ -1,0 +1,193 @@
+{
+  "status": "passed",
+  "scope": "Spatial induction excludes noncharacteristic quiet relative returns at every period and signed relay drift, with sharper independently checked finite graphs. One-block bounds 2,5,13,10 and the two-block +1 bound 9 are sharp. No global debt or entry theorem is asserted.",
+  "graphs": [
+    {
+      "periods": 1,
+      "relay_change": -1,
+      "spatial_window": 11,
+      "all_spatial_windows": 2048,
+      "relay_component_windows": 7,
+      "maximum_branch_depth": 0,
+      "depth_by_first_defect": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "excluded_common_core_prefix_width": 7
+    },
+    {
+      "periods": 1,
+      "relay_change": 0,
+      "spatial_window": 8,
+      "all_spatial_windows": 256,
+      "relay_component_windows": 42,
+      "maximum_branch_depth": 4,
+      "depth_by_first_defect": [
+        2,
+        2,
+        4,
+        4,
+        2,
+        2,
+        2
+      ],
+      "excluded_common_core_prefix_width": 5
+    },
+    {
+      "periods": 1,
+      "relay_change": 1,
+      "spatial_window": 11,
+      "all_spatial_windows": 2048,
+      "relay_component_windows": 398,
+      "maximum_branch_depth": 21,
+      "depth_by_first_defect": [
+        2,
+        2,
+        21,
+        17,
+        2,
+        2,
+        2
+      ],
+      "excluded_common_core_prefix_width": 13
+    },
+    {
+      "periods": 1,
+      "relay_change": 2,
+      "spatial_window": 18,
+      "all_spatial_windows": 262144,
+      "relay_component_windows": 374,
+      "maximum_branch_depth": 25,
+      "depth_by_first_defect": [
+        2,
+        2,
+        25,
+        17,
+        2,
+        2,
+        2
+      ],
+      "excluded_common_core_prefix_width": 10
+    },
+    {
+      "periods": 2,
+      "relay_change": -1,
+      "spatial_window": 16,
+      "all_spatial_windows": 65536,
+      "relay_component_windows": 14,
+      "maximum_branch_depth": 1,
+      "depth_by_first_defect": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "excluded_common_core_prefix_width": 7
+    },
+    {
+      "periods": 2,
+      "relay_change": 0,
+      "spatial_window": 16,
+      "all_spatial_windows": 65536,
+      "relay_component_windows": 12950,
+      "maximum_branch_depth": 39,
+      "depth_by_first_defect": [
+        4,
+        4,
+        15,
+        39,
+        13,
+        35,
+        4
+      ],
+      "excluded_common_core_prefix_width": 35
+    },
+    {
+      "periods": 2,
+      "relay_change": 1,
+      "spatial_window": 16,
+      "all_spatial_windows": 65536,
+      "relay_component_windows": 3080,
+      "maximum_branch_depth": 20,
+      "depth_by_first_defect": [
+        4,
+        4,
+        17,
+        20,
+        10,
+        15,
+        4
+      ],
+      "excluded_common_core_prefix_width": 9
+    }
+  ],
+  "negative_step": {
+    "complete_four_bit_core_cones": 16,
+    "minus_one_drift_excluded_common_core_prefix_width": 2
+  },
+  "sharp_witnesses": [
+    {
+      "initial_core": 0,
+      "initial_counter": 3,
+      "periods": 1,
+      "relay_change": -1,
+      "common_core_prefix_width": 1,
+      "excluded_width": 2,
+      "numbered_rule_cells": 90
+    },
+    {
+      "initial_core": 66,
+      "initial_counter": 3,
+      "periods": 1,
+      "relay_change": 0,
+      "common_core_prefix_width": 4,
+      "excluded_width": 5,
+      "numbered_rule_cells": 150
+    },
+    {
+      "initial_core": 562918,
+      "initial_counter": 3,
+      "periods": 1,
+      "relay_change": 1,
+      "common_core_prefix_width": 12,
+      "excluded_width": 13,
+      "numbered_rule_cells": 215
+    },
+    {
+      "initial_core": 2490342,
+      "initial_counter": 3,
+      "periods": 1,
+      "relay_change": 2,
+      "common_core_prefix_width": 9,
+      "excluded_width": 10,
+      "numbered_rule_cells": 225
+    },
+    {
+      "initial_core": 30602,
+      "initial_counter": 3,
+      "periods": 2,
+      "relay_change": 1,
+      "common_core_prefix_width": 8,
+      "excluded_width": 9,
+      "numbered_rule_cells": 360
+    }
+  ],
+  "certificate": "drift-return-certificate.json",
+  "certificate_sha256": "5ba1854cc5947e3e264e66e2ac9460a2746d7296f11a52288aaeeab0e6a7ef4f",
+  "sha256": {
+    "RESULTS.md": "148208c4f33782b4610d9d14c4b22b8ccb2326b1cee467b1d09df6e2bb189c59",
+    "drift_returns.py": "387973942ace70ea482735edc9e46472c6695ed1da964239123dca3bc155ff4e",
+    "test_drift_returns.py": "59aec5359941696acd1a7c1765ebf5a1892f38b4a4e5a1b1a69a8968ff717686",
+    "defect_rank.py": "a26a373a887adba1bbb0a01c9d689237c8143418aabd588f6e9a303c8c2d95db",
+    "verify.py": "c44b56f34239dd4dc3fa14ef0194be6fe440a8c405f1a2911f9c18304771eef4",
+    "zero_suffix.py": "b2c7d491665446c3302e9fa2185562f7b7468ff5d10a9047ba9ad79b74b0a165"
+  }
+}

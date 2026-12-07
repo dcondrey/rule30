@@ -1,0 +1,356 @@
+{
+  "evidence": "C specified finite-code cones only",
+  "codes": {
+    "A": "0010000101010101010",
+    "B": "1000100001010101010"
+  },
+  "records": [
+    {
+      "word": "0010000101010101010",
+      "samples": 19,
+      "initial_cells": 37,
+      "variables": 703,
+      "clauses": 5203,
+      "sat": true,
+      "seconds": 0.0026729590026661754,
+      "initial_right_row": "0110011110110100001110111110010010001",
+      "frozen_numeric_rho_verified": true,
+      "code": "A"
+    },
+    {
+      "word": "1000100001010101010",
+      "samples": 19,
+      "initial_cells": 37,
+      "variables": 703,
+      "clauses": 5203,
+      "sat": true,
+      "seconds": 0.002530750003643334,
+      "initial_right_row": "1100001101011101001011011111011111100",
+      "frozen_numeric_rho_verified": true,
+      "code": "B"
+    },
+    {
+      "word": "00100001010101010100010000101010101010",
+      "samples": 38,
+      "initial_cells": 75,
+      "variables": 2850,
+      "clauses": 21942,
+      "sat": true,
+      "seconds": 0.033171416958794,
+      "initial_right_row": "010100111011110011011100101111011100100010001000000101101101111100000011110",
+      "frozen_numeric_rho_verified": true,
+      "code": "AA"
+    },
+    {
+      "word": "00100001010101010101000100001010101010",
+      "samples": 38,
+      "initial_cells": 75,
+      "variables": 2850,
+      "clauses": 21942,
+      "sat": true,
+      "seconds": 0.04400733299553394,
+      "initial_right_row": "010000001101001100001100000100010100110010100100000001110111000110011010001",
+      "frozen_numeric_rho_verified": true,
+      "code": "AB"
+    },
+    {
+      "word": "10001000010101010100010000101010101010",
+      "samples": 38,
+      "initial_cells": 75,
+      "variables": 2850,
+      "clauses": 21942,
+      "sat": true,
+      "seconds": 0.026395083987154067,
+      "initial_right_row": "110000111000101000100010000111000000011010000101110110110111010010010000001",
+      "frozen_numeric_rho_verified": true,
+      "code": "BA"
+    },
+    {
+      "word": "10001000010101010101000100001010101010",
+      "samples": 38,
+      "initial_cells": 75,
+      "variables": 2850,
+      "clauses": 21942,
+      "sat": true,
+      "seconds": 0.041035791975446045,
+      "initial_right_row": "101000101110001010000100111110000111010110101110010010100010000000100111101",
+      "frozen_numeric_rho_verified": true,
+      "code": "BB"
+    },
+    {
+      "word": "001000010101010101000100001010101010100010000101010101010",
+      "samples": 57,
+      "initial_cells": 113,
+      "variables": 6441,
+      "clauses": 50233,
+      "sat": false,
+      "seconds": 0.04360720794647932,
+      "code": "AAA"
+    },
+    {
+      "word": "001000010101010101000100001010101010101000100001010101010",
+      "samples": 57,
+      "initial_cells": 113,
+      "variables": 6441,
+      "clauses": 50233,
+      "sat": true,
+      "seconds": 0.16242708393838257,
+      "initial_right_row": "01100101011010011110010010011101100010100100001110111110111001111010101101001100101101101001111101111000000001000",
+      "frozen_numeric_rho_verified": true,
+      "code": "AAB"
+    },
+    {
+      "word": "001000010101010101010001000010101010100010000101010101010",
+      "samples": 57,
+      "initial_cells": 113,
+      "variables": 6441,
+      "clauses": 50233,
+      "sat": false,
+      "seconds": 0.05055104196071625,
+      "code": "ABA"
+    },
+    {
+      "word": "001000010101010101010001000010101010101000100001010101010",
+      "samples": 57,
+      "initial_cells": 113,
+      "variables": 6441,
+      "clauses": 50233,
+      "sat": false,
+      "seconds": 0.03991549997590482,
+      "code": "ABB"
+    },
+    {
+      "word": "100010000101010101000100001010101010100010000101010101010",
+      "samples": 57,
+      "initial_cells": 113,
+      "variables": 6441,
+      "clauses": 50233,
+      "sat": false,
+      "seconds": 0.04699400009121746,
+      "code": "BAA"
+    },
+    {
+      "word": "100010000101010101000100001010101010101000100001010101010",
+      "samples": 57,
+      "initial_cells": 113,
+      "variables": 6441,
+      "clauses": 50233,
+      "sat": true,
+      "seconds": 0.2061410000314936,
+      "initial_right_row": "11000011011001100101101001001011111111000000010100011110111000011011000101110000110001111111001100000001100000000",
+      "frozen_numeric_rho_verified": true,
+      "code": "BAB"
+    },
+    {
+      "word": "100010000101010101010001000010101010100010000101010101010",
+      "samples": 57,
+      "initial_cells": 113,
+      "variables": 6441,
+      "clauses": 50233,
+      "sat": false,
+      "seconds": 0.03790012502577156,
+      "code": "BBA"
+    },
+    {
+      "word": "100010000101010101010001000010101010101000100001010101010",
+      "samples": 57,
+      "initial_cells": 113,
+      "variables": 6441,
+      "clauses": 50233,
+      "sat": false,
+      "seconds": 0.03868579200934619,
+      "code": "BBB"
+    }
+  ],
+  "certificates": [
+    {
+      "code": "AAA",
+      "shortest_prefix": 39,
+      "forbidden_prefix": "001000010101010101000100001010101010100",
+      "predecessor": {
+        "word": "00100001010101010100010000101010101010",
+        "samples": 38,
+        "initial_cells": 75,
+        "variables": 2850,
+        "clauses": 21942,
+        "sat": true,
+        "seconds": 0.034136416972614825,
+        "initial_right_row": "010100111011110011011100101111011100100010001000000101101101111100000011110",
+        "frozen_numeric_rho_verified": true
+      },
+      "queries": [
+        {
+          "word": "0010000101010101010001000010",
+          "samples": 28,
+          "initial_cells": 55,
+          "variables": 1540,
+          "clauses": 11692,
+          "sat": true,
+          "seconds": 0.00983950006775558,
+          "initial_right_row": "0110010100101000010011100100011110000000100000011110010",
+          "frozen_numeric_rho_verified": true
+        },
+        {
+          "word": "001000010101010101000100001010101010100010",
+          "samples": 42,
+          "initial_cells": 83,
+          "variables": 3486,
+          "clauses": 26938,
+          "sat": false,
+          "seconds": 0.017643292085267603
+        },
+        {
+          "word": "00100001010101010100010000101010101",
+          "samples": 35,
+          "initial_cells": 69,
+          "variables": 2415,
+          "clauses": 18531,
+          "sat": true,
+          "seconds": 0.0378185409354046,
+          "initial_right_row": "011001100100011011000011100000000101000101111001100110110010000001000",
+          "frozen_numeric_rho_verified": true
+        },
+        {
+          "word": "00100001010101010100010000101010101010",
+          "samples": 38,
+          "initial_cells": 75,
+          "variables": 2850,
+          "clauses": 21942,
+          "sat": true,
+          "seconds": 0.03278558305464685,
+          "initial_right_row": "010100111011110011011100101111011100100010001000000101101101111100000011110",
+          "frozen_numeric_rho_verified": true
+        },
+        {
+          "word": "0010000101010101010001000010101010101000",
+          "samples": 40,
+          "initial_cells": 79,
+          "variables": 3160,
+          "clauses": 24376,
+          "sat": false,
+          "seconds": 0.01578216697089374
+        },
+        {
+          "word": "001000010101010101000100001010101010100",
+          "samples": 39,
+          "initial_cells": 77,
+          "variables": 3003,
+          "clauses": 23143,
+          "sat": false,
+          "seconds": 0.017212542006745934
+        }
+      ],
+      "certificate": {
+        "word": "001000010101010101000100001010101010100",
+        "samples": 39,
+        "initial_cells": 77,
+        "variables": 3003,
+        "clauses": 23143,
+        "sat": false,
+        "seconds": 0.032906374894082546
+      },
+      "proof_verified": true,
+      "files": {
+        "experiments/rule30/r1-zero-set-attack/construction/coded19-AAA-n39.cnf": "bf7978958e2346ae42645c1dd1b0be78d0cd046582eefd4e541d4cc4dc3298f3",
+        "experiments/rule30/r1-zero-set-attack/construction/coded19-AAA-n39.drup": "9936f6271e01fa8bf66637bf9ba2f9893ef77be10512ab80d422acc840e6c10e",
+        "experiments/rule30/r1-zero-set-attack/construction/coded19-AAA-n39.log": "3f62cf6fe6e8c5c4262e5bab029ba065fb83f1958d696bc0efbcc9e52175e20a"
+      }
+    },
+    {
+      "code": "ABA",
+      "shortest_prefix": 48,
+      "forbidden_prefix": "001000010101010101010001000010101010100010000101",
+      "predecessor": {
+        "word": "00100001010101010101000100001010101010001000010",
+        "samples": 47,
+        "initial_cells": 93,
+        "variables": 4371,
+        "clauses": 33903,
+        "sat": true,
+        "seconds": 0.04854629095643759,
+        "initial_right_row": "010100111010110011101011010100001110001100100011100011101010010001011110001100001111110100010",
+        "frozen_numeric_rho_verified": true
+      },
+      "queries": [
+        {
+          "word": "0010000101010101010100010000",
+          "samples": 28,
+          "initial_cells": 55,
+          "variables": 1540,
+          "clauses": 11692,
+          "sat": true,
+          "seconds": 0.01001312502194196,
+          "initial_right_row": "0110010111101001011010110110000000001110000000010010100",
+          "frozen_numeric_rho_verified": true
+        },
+        {
+          "word": "001000010101010101010001000010101010100010",
+          "samples": 42,
+          "initial_cells": 83,
+          "variables": 3486,
+          "clauses": 26938,
+          "sat": true,
+          "seconds": 0.030141040915623307,
+          "initial_right_row": "01010011101100010101110011111100100001010011101111100110010000001110000000001001111",
+          "frozen_numeric_rho_verified": true
+        },
+        {
+          "word": "0010000101010101010100010000101010101000100001010",
+          "samples": 49,
+          "initial_cells": 97,
+          "variables": 4753,
+          "clauses": 36913,
+          "sat": false,
+          "seconds": 0.027807458071038127
+        },
+        {
+          "word": "001000010101010101010001000010101010100010000",
+          "samples": 45,
+          "initial_cells": 89,
+          "variables": 4005,
+          "clauses": 31021,
+          "sat": true,
+          "seconds": 0.04621162498369813,
+          "initial_right_row": "01010011101100010000011011101101111100000100010001100000000011110000001101000101000011000",
+          "frozen_numeric_rho_verified": true
+        },
+        {
+          "word": "00100001010101010101000100001010101010001000010",
+          "samples": 47,
+          "initial_cells": 93,
+          "variables": 4371,
+          "clauses": 33903,
+          "sat": true,
+          "seconds": 0.0470664999447763,
+          "initial_right_row": "010100111010110011101011010100001110001100100011100011101010010001011110001100001111110100010",
+          "frozen_numeric_rho_verified": true
+        },
+        {
+          "word": "001000010101010101010001000010101010100010000101",
+          "samples": 48,
+          "initial_cells": 95,
+          "variables": 4560,
+          "clauses": 35392,
+          "sat": false,
+          "seconds": 0.0253378750057891
+        }
+      ],
+      "certificate": {
+        "word": "001000010101010101010001000010101010100010000101",
+        "samples": 48,
+        "initial_cells": 95,
+        "variables": 4560,
+        "clauses": 35392,
+        "sat": false,
+        "seconds": 0.06344099994748831
+      },
+      "proof_verified": true,
+      "files": {
+        "experiments/rule30/r1-zero-set-attack/construction/coded19-ABA-n48.cnf": "c29e4981a59495c71c50e7cc9681981a263cfcb70f4b2a6d66df7c600d3cc41b",
+        "experiments/rule30/r1-zero-set-attack/construction/coded19-ABA-n48.drup": "b40c51fe18404372dcd07d614da58b45754284d70db64a6b894a49a4b2e9362b",
+        "experiments/rule30/r1-zero-set-attack/construction/coded19-ABA-n48.log": "586178e24ef4dc0370c5eda0e8d2b2ba3268db0b2bd8013f20bc07362e4a9dda"
+      }
+    }
+  ],
+  "scope": "Finite SAT is not an infinite lift; any refuted concatenation kills arbitrary concatenation of these two codes."
+}

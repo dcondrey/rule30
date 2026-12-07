@@ -1,0 +1,1380 @@
+{
+ "note": "65,536 random seeds per width with highest cell exactly W (splitmix64, rng seed = W), K = 8192 blocks; per-width summaries from summarize01.py",
+ "widths": {
+  "24": {
+   "records": 65536,
+   "K_blocks": 8192,
+   "time_steps": 16384,
+   "criterion": "least p <= 64 with rho_k = rho_(k+p) for all k in [K/2, K-p); undetermined if none",
+   "determined": 2415,
+   "undetermined": 63121,
+   "eventual_word_classes": {
+    "10": 1898,
+    "1010000": 514,
+    "10000": 3
+   },
+   "preperiod_quantiles_0_25_50_75_90_99_100": [
+    0,
+    0,
+    3,
+    8,
+    15,
+    41,
+    174
+   ],
+   "longest_transients": [
+    {
+     "seed": "0xdd8e90",
+     "preperiod_blocks": 174,
+     "period": 7,
+     "word": "1010000"
+    },
+    {
+     "seed": "0xefae7e",
+     "preperiod_blocks": 84,
+     "period": 2,
+     "word": "10"
+    },
+    {
+     "seed": "0xafdd99",
+     "preperiod_blocks": 74,
+     "period": 2,
+     "word": "10"
+    },
+    {
+     "seed": "0xd5bb0d",
+     "preperiod_blocks": 66,
+     "period": 2,
+     "word": "10"
+    },
+    {
+     "seed": "0x8a3269",
+     "preperiod_blocks": 59,
+     "period": 2,
+     "word": "10"
+    },
+    {
+     "seed": "0xfa2e75",
+     "preperiod_blocks": 57,
+     "period": 2,
+     "word": "10"
+    },
+    {
+     "seed": "0xb7da69",
+     "preperiod_blocks": 56,
+     "period": 7,
+     "word": "1010000"
+    },
+    {
+     "seed": "0xb70d76",
+     "preperiod_blocks": 52,
+     "period": 2,
+     "word": "10"
+    },
+    {
+     "seed": "0x834602",
+     "preperiod_blocks": 51,
+     "period": 2,
+     "word": "10"
+    },
+    {
+     "seed": "0xce2e20",
+     "preperiod_blocks": 49,
+     "period": 7,
+     "word": "1010000"
+    }
+   ],
+   "by_width": {
+    "24": {
+     "seeds": 65536,
+     "determined": 2415
+    }
+   },
+   "undetermined_slips5_quantiles_0_50_90_100": [
+    502,
+    593,
+    629,
+    947
+   ],
+   "undetermined_last_slip5_quantiles_0_1_50_100": [
+    7924,
+    8100,
+    8175,
+    8187
+   ],
+   "undetermined_last_slip5_in_final_quarter_fraction": 1.0,
+   "undetermined_ones_density_quantiles_0_50_100": [
+    0.2122802734375,
+    0.214599609375,
+    0.2286376953125
+   ],
+   "determined_ones_density_quantiles_0_50_100": [
+    0.199951171875,
+    0.499755859375,
+    0.5
+   ],
+   "safe_entry": {
+    "20": {
+     "entered_by_block_K-32": 1854,
+     "first_checkpoint_hit": {
+      "0": 231,
+      "32": 1545,
+      "128": 78,
+      "512": 0,
+      "K/2": 0,
+      "K-32": 0
+     },
+     "determined_but_not_entered": 561,
+     "entered_inconsistent_with_trace": 0,
+     "entered_patterns": {
+      "01": 1854
+     }
+    },
+    "22": {
+     "entered_by_block_K-32": 1854,
+     "first_checkpoint_hit": {
+      "0": 302,
+      "32": 1485,
+      "128": 67,
+      "512": 0,
+      "K/2": 0,
+      "K-32": 0
+     },
+     "determined_but_not_entered": 561,
+     "entered_inconsistent_with_trace": 0,
+     "entered_patterns": {
+      "01": 1854
+     }
+    }
+   },
+   "final_component": {
+    "20": {
+     "size 5221 pattern *": {
+      "seeds": 63121,
+      "determined": 0,
+      "first_checkpoint_inside": {
+       "0": 320,
+       "32": 46746,
+       "128": 11860,
+       "512": 3670,
+       "K/2": 525,
+       "K-32": 0
+      }
+     },
+     "size 3716 pattern *": {
+      "seeds": 514,
+      "determined": 514,
+      "first_checkpoint_inside": {
+       "0": 9,
+       "32": 492,
+       "128": 13,
+       "512": 0,
+       "K/2": 0,
+       "K-32": 0
+      }
+     },
+     "size 3106 pattern *": {
+      "seeds": 44,
+      "determined": 44,
+      "first_checkpoint_inside": {
+       "0": 4,
+       "32": 40,
+       "128": 0,
+       "512": 0,
+       "K/2": 0,
+       "K-32": 0
+      }
+     },
+     "size 88 pattern 1010": {
+      "seeds": 1854,
+      "determined": 1854,
+      "first_checkpoint_inside": {
+       "0": 3,
+       "32": 1749,
+       "128": 102,
+       "512": 0,
+       "K/2": 0,
+       "K-32": 0
+      }
+     },
+     "size 12 pattern 00001": {
+      "seeds": 3,
+      "determined": 3,
+      "first_checkpoint_inside": {
+       "0": 0,
+       "32": 3,
+       "128": 0,
+       "512": 0,
+       "K/2": 0,
+       "K-32": 0
+      }
+     },
+     "not_in_nontrivial_scc": 0
+    },
+    "22": {
+     "size 13276 pattern *": {
+      "seeds": 63121,
+      "determined": 0,
+      "first_checkpoint_inside": {
+       "0": 190,
+       "32": 46269,
+       "128": 12452,
+       "512": 3681,
+       "K/2": 529,
+       "K-32": 0
+      }
+     },
+     "size 8331 pattern *": {
+      "seeds": 514,
+      "determined": 514,
+      "first_checkpoint_inside": {
+       "0": 8,
+       "32": 492,
+       "128": 14,
+       "512": 0,
+       "K/2": 0,
+       "K-32": 0
+      }
+     },
+     "size 5927 pattern *": {
+      "seeds": 44,
+      "determined": 44,
+      "first_checkpoint_inside": {
+       "0": 0,
+       "32": 44,
+       "128": 0,
+       "512": 0,
+       "K/2": 0,
+       "K-32": 0
+      }
+     },
+     "size 261 pattern 1010": {
+      "seeds": 1854,
+      "determined": 1854,
+      "first_checkpoint_inside": {
+       "0": 2,
+       "32": 1746,
+       "128": 106,
+       "512": 0,
+       "K/2": 0,
+       "K-32": 0
+      }
+     },
+     "size 5 pattern 00010": {
+      "seeds": 3,
+      "determined": 3,
+      "first_checkpoint_inside": {
+       "0": 0,
+       "32": 3,
+       "128": 0,
+       "512": 0,
+       "K/2": 0,
+       "K-32": 0
+      }
+     },
+     "not_in_nontrivial_scc": 0
+    }
+   }
+  },
+  "28": {
+   "records": 65536,
+   "K_blocks": 8192,
+   "time_steps": 16384,
+   "criterion": "least p <= 64 with rho_k = rho_(k+p) for all k in [K/2, K-p); undetermined if none",
+   "determined": 2473,
+   "undetermined": 63063,
+   "eventual_word_classes": {
+    "10": 1963,
+    "1010000": 507,
+    "10000": 3
+   },
+   "preperiod_quantiles_0_25_50_75_90_99_100": [
+    0,
+    0,
+    3,
+    8,
+    16,
+    39,
+    173
+   ],
+   "longest_transients": [
+    {
+     "seed": "0xf5a03fb",
+     "preperiod_blocks": 173,
+     "period": 7,
+     "word": "1010000"
+    },
+    {
+     "seed": "0xd704935",
+     "preperiod_blocks": 109,
+     "period": 7,
+     "word": "1010000"
+    },
+    {
+     "seed": "0xa043629",
+     "preperiod_blocks": 64,
+     "period": 7,
+     "word": "1010000"
+    },
+    {
+     "seed": "0xd3c7d89",
+     "preperiod_blocks": 55,
+     "period": 7,
+     "word": "1010000"
+    },
+    {
+     "seed": "0x9d59a25",
+     "preperiod_blocks": 55,
+     "period": 2,
+     "word": "10"
+    },
+    {
+     "seed": "0xe245260",
+     "preperiod_blocks": 55,
+     "period": 7,
+     "word": "1010000"
+    },
+    {
+     "seed": "0x830de01",
+     "preperiod_blocks": 48,
+     "period": 2,
+     "word": "10"
+    },
+    {
+     "seed": "0xfcffee0",
+     "preperiod_blocks": 48,
+     "period": 7,
+     "word": "1010000"
+    },
+    {
+     "seed": "0xc810100",
+     "preperiod_blocks": 48,
+     "period": 2,
+     "word": "10"
+    },
+    {
+     "seed": "0xe2f82d0",
+     "preperiod_blocks": 48,
+     "period": 2,
+     "word": "10"
+    }
+   ],
+   "by_width": {
+    "28": {
+     "seeds": 65536,
+     "determined": 2473
+    }
+   },
+   "undetermined_slips5_quantiles_0_50_90_100": [
+    482,
+    593,
+    629,
+    951
+   ],
+   "undetermined_last_slip5_quantiles_0_1_50_100": [
+    7951,
+    8102,
+    8175,
+    8187
+   ],
+   "undetermined_last_slip5_in_final_quarter_fraction": 1.0,
+   "undetermined_ones_density_quantiles_0_50_100": [
+    0.211669921875,
+    0.2144775390625,
+    0.2293701171875
+   ],
+   "determined_ones_density_quantiles_0_50_100": [
+    0.199951171875,
+    0.499755859375,
+    0.5
+   ],
+   "safe_entry": {
+    "20": {
+     "entered_by_block_K-32": 1929,
+     "first_checkpoint_hit": {
+      "0": 235,
+      "32": 1614,
+      "128": 80,
+      "512": 0,
+      "K/2": 0,
+      "K-32": 0
+     },
+     "determined_but_not_entered": 544,
+     "entered_inconsistent_with_trace": 0,
+     "entered_patterns": {
+      "01": 1929
+     }
+    },
+    "22": {
+     "entered_by_block_K-32": 1929,
+     "first_checkpoint_hit": {
+      "0": 306,
+      "32": 1549,
+      "128": 74,
+      "512": 0,
+      "K/2": 0,
+      "K-32": 0
+     },
+     "determined_but_not_entered": 544,
+     "entered_inconsistent_with_trace": 0,
+     "entered_patterns": {
+      "01": 1929
+     }
+    }
+   },
+   "final_component": {
+    "20": {
+     "size 5221 pattern *": {
+      "seeds": 63063,
+      "determined": 0,
+      "first_checkpoint_inside": {
+       "0": 343,
+       "32": 46851,
+       "128": 11701,
+       "512": 3592,
+       "K/2": 576,
+       "K-32": 0
+      }
+     },
+     "size 3716 pattern *": {
+      "seeds": 507,
+      "determined": 507,
+      "first_checkpoint_inside": {
+       "0": 11,
+       "32": 477,
+       "128": 19,
+       "512": 0,
+       "K/2": 0,
+       "K-32": 0
+      }
+     },
+     "size 3106 pattern *": {
+      "seeds": 34,
+      "determined": 34,
+      "first_checkpoint_inside": {
+       "0": 1,
+       "32": 33,
+       "128": 0,
+       "512": 0,
+       "K/2": 0,
+       "K-32": 0
+      }
+     },
+     "size 88 pattern 1010": {
+      "seeds": 1929,
+      "determined": 1929,
+      "first_checkpoint_inside": {
+       "0": 4,
+       "32": 1821,
+       "128": 104,
+       "512": 0,
+       "K/2": 0,
+       "K-32": 0
+      }
+     },
+     "size 12 pattern 00001": {
+      "seeds": 3,
+      "determined": 3,
+      "first_checkpoint_inside": {
+       "0": 0,
+       "32": 3,
+       "128": 0,
+       "512": 0,
+       "K/2": 0,
+       "K-32": 0
+      }
+     },
+     "not_in_nontrivial_scc": 0
+    },
+    "22": {
+     "size 13276 pattern *": {
+      "seeds": 63063,
+      "determined": 0,
+      "first_checkpoint_inside": {
+       "0": 212,
+       "32": 46400,
+       "128": 12264,
+       "512": 3608,
+       "K/2": 579,
+       "K-32": 0
+      }
+     },
+     "size 8331 pattern *": {
+      "seeds": 507,
+      "determined": 507,
+      "first_checkpoint_inside": {
+       "0": 8,
+       "32": 478,
+       "128": 21,
+       "512": 0,
+       "K/2": 0,
+       "K-32": 0
+      }
+     },
+     "size 5927 pattern *": {
+      "seeds": 34,
+      "determined": 34,
+      "first_checkpoint_inside": {
+       "0": 1,
+       "32": 33,
+       "128": 0,
+       "512": 0,
+       "K/2": 0,
+       "K-32": 0
+      }
+     },
+     "size 261 pattern 1010": {
+      "seeds": 1929,
+      "determined": 1929,
+      "first_checkpoint_inside": {
+       "0": 2,
+       "32": 1818,
+       "128": 109,
+       "512": 0,
+       "K/2": 0,
+       "K-32": 0
+      }
+     },
+     "size 5 pattern 00010": {
+      "seeds": 3,
+      "determined": 3,
+      "first_checkpoint_inside": {
+       "0": 0,
+       "32": 3,
+       "128": 0,
+       "512": 0,
+       "K/2": 0,
+       "K-32": 0
+      }
+     },
+     "not_in_nontrivial_scc": 0
+    }
+   }
+  },
+  "32": {
+   "records": 65536,
+   "K_blocks": 8192,
+   "time_steps": 16384,
+   "criterion": "least p <= 64 with rho_k = rho_(k+p) for all k in [K/2, K-p); undetermined if none",
+   "determined": 2297,
+   "undetermined": 63239,
+   "eventual_word_classes": {
+    "10": 1800,
+    "1010000": 496,
+    "10000": 1
+   },
+   "preperiod_quantiles_0_25_50_75_90_99_100": [
+    0,
+    1,
+    3,
+    8,
+    16,
+    43,
+    276
+   ],
+   "longest_transients": [
+    {
+     "seed": "0xc97234d4",
+     "preperiod_blocks": 276,
+     "period": 7,
+     "word": "1010000"
+    },
+    {
+     "seed": "0xe4f44812",
+     "preperiod_blocks": 91,
+     "period": 2,
+     "word": "10"
+    },
+    {
+     "seed": "0xb68708d0",
+     "preperiod_blocks": 74,
+     "period": 2,
+     "word": "10"
+    },
+    {
+     "seed": "0x9c299aee",
+     "preperiod_blocks": 73,
+     "period": 7,
+     "word": "1010000"
+    },
+    {
+     "seed": "0x979672ef",
+     "preperiod_blocks": 72,
+     "period": 2,
+     "word": "10"
+    },
+    {
+     "seed": "0x911892ef",
+     "preperiod_blocks": 68,
+     "period": 2,
+     "word": "10"
+    },
+    {
+     "seed": "0x9ac357c8",
+     "preperiod_blocks": 63,
+     "period": 2,
+     "word": "10"
+    },
+    {
+     "seed": "0x8200dbc7",
+     "preperiod_blocks": 59,
+     "period": 2,
+     "word": "10"
+    },
+    {
+     "seed": "0xfb696110",
+     "preperiod_blocks": 54,
+     "period": 2,
+     "word": "10"
+    },
+    {
+     "seed": "0xd62b93f2",
+     "preperiod_blocks": 54,
+     "period": 2,
+     "word": "10"
+    }
+   ],
+   "by_width": {
+    "32": {
+     "seeds": 65536,
+     "determined": 2297
+    }
+   },
+   "undetermined_slips5_quantiles_0_50_90_100": [
+    487,
+    593,
+    628,
+    980
+   ],
+   "undetermined_last_slip5_quantiles_0_1_50_100": [
+    7954,
+    8100,
+    8175,
+    8187
+   ],
+   "undetermined_last_slip5_in_final_quarter_fraction": 1.0,
+   "undetermined_ones_density_quantiles_0_50_100": [
+    0.2119140625,
+    0.214599609375,
+    0.2301025390625
+   ],
+   "determined_ones_density_quantiles_0_50_100": [
+    0.199951171875,
+    0.499755859375,
+    0.5
+   ],
+   "safe_entry": {
+    "20": {
+     "entered_by_block_K-32": 1763,
+     "first_checkpoint_hit": {
+      "0": 202,
+      "32": 1485,
+      "128": 76,
+      "512": 0,
+      "K/2": 0,
+      "K-32": 0
+     },
+     "determined_but_not_entered": 534,
+     "entered_inconsistent_with_trace": 0,
+     "entered_patterns": {
+      "01": 1763
+     }
+    },
+    "22": {
+     "entered_by_block_K-32": 1763,
+     "first_checkpoint_hit": {
+      "0": 268,
+      "32": 1429,
+      "128": 66,
+      "512": 0,
+      "K/2": 0,
+      "K-32": 0
+     },
+     "determined_but_not_entered": 534,
+     "entered_inconsistent_with_trace": 0,
+     "entered_patterns": {
+      "01": 1763
+     }
+    }
+   },
+   "final_component": {
+    "20": {
+     "size 5221 pattern *": {
+      "seeds": 63239,
+      "determined": 0,
+      "first_checkpoint_inside": {
+       "0": 333,
+       "32": 47067,
+       "128": 11674,
+       "512": 3616,
+       "K/2": 549,
+       "K-32": 0
+      }
+     },
+     "size 3716 pattern *": {
+      "seeds": 496,
+      "determined": 496,
+      "first_checkpoint_inside": {
+       "0": 10,
+       "32": 466,
+       "128": 20,
+       "512": 0,
+       "K/2": 0,
+       "K-32": 0
+      }
+     },
+     "size 3106 pattern *": {
+      "seeds": 37,
+      "determined": 37,
+      "first_checkpoint_inside": {
+       "0": 2,
+       "32": 35,
+       "128": 0,
+       "512": 0,
+       "K/2": 0,
+       "K-32": 0
+      }
+     },
+     "size 88 pattern 1010": {
+      "seeds": 1763,
+      "determined": 1763,
+      "first_checkpoint_inside": {
+       "0": 4,
+       "32": 1643,
+       "128": 116,
+       "512": 0,
+       "K/2": 0,
+       "K-32": 0
+      }
+     },
+     "size 12 pattern 00001": {
+      "seeds": 1,
+      "determined": 1,
+      "first_checkpoint_inside": {
+       "0": 0,
+       "32": 1,
+       "128": 0,
+       "512": 0,
+       "K/2": 0,
+       "K-32": 0
+      }
+     },
+     "not_in_nontrivial_scc": 0
+    },
+    "22": {
+     "size 13276 pattern *": {
+      "seeds": 63239,
+      "determined": 0,
+      "first_checkpoint_inside": {
+       "0": 219,
+       "32": 46554,
+       "128": 12273,
+       "512": 3640,
+       "K/2": 553,
+       "K-32": 0
+      }
+     },
+     "size 8331 pattern *": {
+      "seeds": 496,
+      "determined": 496,
+      "first_checkpoint_inside": {
+       "0": 7,
+       "32": 469,
+       "128": 20,
+       "512": 0,
+       "K/2": 0,
+       "K-32": 0
+      }
+     },
+     "size 5927 pattern *": {
+      "seeds": 37,
+      "determined": 37,
+      "first_checkpoint_inside": {
+       "0": 1,
+       "32": 36,
+       "128": 0,
+       "512": 0,
+       "K/2": 0,
+       "K-32": 0
+      }
+     },
+     "size 261 pattern 1010": {
+      "seeds": 1763,
+      "determined": 1763,
+      "first_checkpoint_inside": {
+       "0": 3,
+       "32": 1642,
+       "128": 118,
+       "512": 0,
+       "K/2": 0,
+       "K-32": 0
+      }
+     },
+     "size 5 pattern 00010": {
+      "seeds": 1,
+      "determined": 1,
+      "first_checkpoint_inside": {
+       "0": 0,
+       "32": 1,
+       "128": 0,
+       "512": 0,
+       "K/2": 0,
+       "K-32": 0
+      }
+     },
+     "not_in_nontrivial_scc": 0
+    }
+   }
+  },
+  "48": {
+   "records": 65536,
+   "K_blocks": 8192,
+   "time_steps": 16384,
+   "criterion": "least p <= 64 with rho_k = rho_(k+p) for all k in [K/2, K-p); undetermined if none",
+   "determined": 2359,
+   "undetermined": 63177,
+   "eventual_word_classes": {
+    "10": 1884,
+    "1010000": 471,
+    "10000": 4
+   },
+   "preperiod_quantiles_0_25_50_75_90_99_100": [
+    0,
+    0,
+    3,
+    8,
+    16,
+    43,
+    131
+   ],
+   "longest_transients": [
+    {
+     "seed": "0xc3ab13d71000",
+     "preperiod_blocks": 131,
+     "period": 7,
+     "word": "1010000"
+    },
+    {
+     "seed": "0x84de76fe6ee9",
+     "preperiod_blocks": 90,
+     "period": 7,
+     "word": "1010000"
+    },
+    {
+     "seed": "0xe43cdc92b0ae",
+     "preperiod_blocks": 78,
+     "period": 2,
+     "word": "10"
+    },
+    {
+     "seed": "0xea5341bee8d9",
+     "preperiod_blocks": 76,
+     "period": 7,
+     "word": "1010000"
+    },
+    {
+     "seed": "0xe95bdf1030b2",
+     "preperiod_blocks": 71,
+     "period": 7,
+     "word": "1010000"
+    },
+    {
+     "seed": "0x98143fdd596b",
+     "preperiod_blocks": 68,
+     "period": 2,
+     "word": "10"
+    },
+    {
+     "seed": "0x86a5738bfda9",
+     "preperiod_blocks": 66,
+     "period": 2,
+     "word": "10"
+    },
+    {
+     "seed": "0x8a8db9e8cd3b",
+     "preperiod_blocks": 62,
+     "period": 2,
+     "word": "10"
+    },
+    {
+     "seed": "0xdcd343437613",
+     "preperiod_blocks": 60,
+     "period": 7,
+     "word": "1010000"
+    },
+    {
+     "seed": "0xcff72da8f02b",
+     "preperiod_blocks": 57,
+     "period": 2,
+     "word": "10"
+    }
+   ],
+   "by_width": {
+    "48": {
+     "seeds": 65536,
+     "determined": 2359
+    }
+   },
+   "undetermined_slips5_quantiles_0_50_90_100": [
+    495,
+    593,
+    629,
+    949
+   ],
+   "undetermined_last_slip5_quantiles_0_1_50_100": [
+    7924,
+    8101,
+    8176,
+    8187
+   ],
+   "undetermined_last_slip5_in_final_quarter_fraction": 1.0,
+   "undetermined_ones_density_quantiles_0_50_100": [
+    0.212158203125,
+    0.2144775390625,
+    0.2291259765625
+   ],
+   "determined_ones_density_quantiles_0_50_100": [
+    0.199951171875,
+    0.499755859375,
+    0.5
+   ],
+   "safe_entry": {
+    "20": {
+     "entered_by_block_K-32": 1850,
+     "first_checkpoint_hit": {
+      "0": 231,
+      "32": 1550,
+      "128": 69,
+      "512": 0,
+      "K/2": 0,
+      "K-32": 0
+     },
+     "determined_but_not_entered": 509,
+     "entered_inconsistent_with_trace": 0,
+     "entered_patterns": {
+      "01": 1850
+     }
+    },
+    "22": {
+     "entered_by_block_K-32": 1850,
+     "first_checkpoint_hit": {
+      "0": 315,
+      "32": 1474,
+      "128": 61,
+      "512": 0,
+      "K/2": 0,
+      "K-32": 0
+     },
+     "determined_but_not_entered": 509,
+     "entered_inconsistent_with_trace": 0,
+     "entered_patterns": {
+      "01": 1850
+     }
+    }
+   },
+   "final_component": {
+    "20": {
+     "size 5221 pattern *": {
+      "seeds": 63177,
+      "determined": 0,
+      "first_checkpoint_inside": {
+       "0": 310,
+       "32": 46916,
+       "128": 11743,
+       "512": 3713,
+       "K/2": 495,
+       "K-32": 0
+      }
+     },
+     "size 3716 pattern *": {
+      "seeds": 471,
+      "determined": 471,
+      "first_checkpoint_inside": {
+       "0": 5,
+       "32": 446,
+       "128": 20,
+       "512": 0,
+       "K/2": 0,
+       "K-32": 0
+      }
+     },
+     "size 3106 pattern *": {
+      "seeds": 34,
+      "determined": 34,
+      "first_checkpoint_inside": {
+       "0": 0,
+       "32": 34,
+       "128": 0,
+       "512": 0,
+       "K/2": 0,
+       "K-32": 0
+      }
+     },
+     "size 88 pattern 1010": {
+      "seeds": 1850,
+      "determined": 1850,
+      "first_checkpoint_inside": {
+       "0": 3,
+       "32": 1756,
+       "128": 91,
+       "512": 0,
+       "K/2": 0,
+       "K-32": 0
+      }
+     },
+     "size 12 pattern 00001": {
+      "seeds": 4,
+      "determined": 4,
+      "first_checkpoint_inside": {
+       "0": 0,
+       "32": 4,
+       "128": 0,
+       "512": 0,
+       "K/2": 0,
+       "K-32": 0
+      }
+     },
+     "not_in_nontrivial_scc": 0
+    },
+    "22": {
+     "size 13276 pattern *": {
+      "seeds": 63177,
+      "determined": 0,
+      "first_checkpoint_inside": {
+       "0": 196,
+       "32": 46385,
+       "128": 12356,
+       "512": 3742,
+       "K/2": 498,
+       "K-32": 0
+      }
+     },
+     "size 8331 pattern *": {
+      "seeds": 471,
+      "determined": 471,
+      "first_checkpoint_inside": {
+       "0": 4,
+       "32": 447,
+       "128": 20,
+       "512": 0,
+       "K/2": 0,
+       "K-32": 0
+      }
+     },
+     "size 5927 pattern *": {
+      "seeds": 34,
+      "determined": 34,
+      "first_checkpoint_inside": {
+       "0": 0,
+       "32": 34,
+       "128": 0,
+       "512": 0,
+       "K/2": 0,
+       "K-32": 0
+      }
+     },
+     "size 261 pattern 1010": {
+      "seeds": 1850,
+      "determined": 1850,
+      "first_checkpoint_inside": {
+       "0": 3,
+       "32": 1752,
+       "128": 95,
+       "512": 0,
+       "K/2": 0,
+       "K-32": 0
+      }
+     },
+     "size 5 pattern 00010": {
+      "seeds": 4,
+      "determined": 4,
+      "first_checkpoint_inside": {
+       "0": 0,
+       "32": 4,
+       "128": 0,
+       "512": 0,
+       "K/2": 0,
+       "K-32": 0
+      }
+     },
+     "not_in_nontrivial_scc": 0
+    }
+   }
+  },
+  "64": {
+   "records": 65536,
+   "K_blocks": 8192,
+   "time_steps": 16384,
+   "criterion": "least p <= 64 with rho_k = rho_(k+p) for all k in [K/2, K-p); undetermined if none",
+   "determined": 2359,
+   "undetermined": 63177,
+   "eventual_word_classes": {
+    "10": 1870,
+    "1010000": 483,
+    "10000": 6
+   },
+   "preperiod_quantiles_0_25_50_75_90_99_100": [
+    0,
+    0,
+    3,
+    8,
+    17,
+    44,
+    94
+   ],
+   "longest_transients": [
+    {
+     "seed": "0xd9477a7e552f7b8c",
+     "preperiod_blocks": 94,
+     "period": 7,
+     "word": "1010000"
+    },
+    {
+     "seed": "0xa19053c016edbe40",
+     "preperiod_blocks": 81,
+     "period": 2,
+     "word": "10"
+    },
+    {
+     "seed": "0x95e5a6fdf8c69584",
+     "preperiod_blocks": 67,
+     "period": 7,
+     "word": "1010000"
+    },
+    {
+     "seed": "0xa8ff57becb076376",
+     "preperiod_blocks": 67,
+     "period": 7,
+     "word": "1010000"
+    },
+    {
+     "seed": "0xb07978934843d9c7",
+     "preperiod_blocks": 64,
+     "period": 2,
+     "word": "10"
+    },
+    {
+     "seed": "0x94e0b8a9b16a5d3f",
+     "preperiod_blocks": 63,
+     "period": 2,
+     "word": "10"
+    },
+    {
+     "seed": "0xeae556db2e3ac66e",
+     "preperiod_blocks": 62,
+     "period": 7,
+     "word": "1010000"
+    },
+    {
+     "seed": "0xb69e49f0ef63502b",
+     "preperiod_blocks": 61,
+     "period": 2,
+     "word": "10"
+    },
+    {
+     "seed": "0xa4b5a4d2008a7775",
+     "preperiod_blocks": 59,
+     "period": 2,
+     "word": "10"
+    },
+    {
+     "seed": "0xceda11c3e287f60d",
+     "preperiod_blocks": 59,
+     "period": 2,
+     "word": "10"
+    }
+   ],
+   "by_width": {
+    "64": {
+     "seeds": 65536,
+     "determined": 2359
+    }
+   },
+   "undetermined_slips5_quantiles_0_50_90_100": [
+    489,
+    593,
+    628,
+    921
+   ],
+   "undetermined_last_slip5_quantiles_0_1_50_100": [
+    7928,
+    8100,
+    8175,
+    8187
+   ],
+   "undetermined_last_slip5_in_final_quarter_fraction": 1.0,
+   "undetermined_ones_density_quantiles_0_50_100": [
+    0.2120361328125,
+    0.2144775390625,
+    0.2283935546875
+   ],
+   "determined_ones_density_quantiles_0_50_100": [
+    0.199951171875,
+    0.499755859375,
+    0.5
+   ],
+   "safe_entry": {
+    "20": {
+     "entered_by_block_K-32": 1828,
+     "first_checkpoint_hit": {
+      "0": 209,
+      "32": 1526,
+      "128": 93,
+      "512": 0,
+      "K/2": 0,
+      "K-32": 0
+     },
+     "determined_but_not_entered": 531,
+     "entered_inconsistent_with_trace": 0,
+     "entered_patterns": {
+      "01": 1828
+     }
+    },
+    "22": {
+     "entered_by_block_K-32": 1828,
+     "first_checkpoint_hit": {
+      "0": 272,
+      "32": 1473,
+      "128": 83,
+      "512": 0,
+      "K/2": 0,
+      "K-32": 0
+     },
+     "determined_but_not_entered": 531,
+     "entered_inconsistent_with_trace": 0,
+     "entered_patterns": {
+      "01": 1828
+     }
+    }
+   },
+   "final_component": {
+    "20": {
+     "size 5221 pattern *": {
+      "seeds": 63177,
+      "determined": 0,
+      "first_checkpoint_inside": {
+       "0": 334,
+       "32": 47177,
+       "128": 11532,
+       "512": 3536,
+       "K/2": 598,
+       "K-32": 0
+      }
+     },
+     "size 3716 pattern *": {
+      "seeds": 483,
+      "determined": 483,
+      "first_checkpoint_inside": {
+       "0": 7,
+       "32": 465,
+       "128": 11,
+       "512": 0,
+       "K/2": 0,
+       "K-32": 0
+      }
+     },
+     "size 3106 pattern *": {
+      "seeds": 42,
+      "determined": 42,
+      "first_checkpoint_inside": {
+       "0": 1,
+       "32": 41,
+       "128": 0,
+       "512": 0,
+       "K/2": 0,
+       "K-32": 0
+      }
+     },
+     "size 88 pattern 1010": {
+      "seeds": 1828,
+      "determined": 1828,
+      "first_checkpoint_inside": {
+       "0": 9,
+       "32": 1694,
+       "128": 125,
+       "512": 0,
+       "K/2": 0,
+       "K-32": 0
+      }
+     },
+     "size 12 pattern 00001": {
+      "seeds": 6,
+      "determined": 6,
+      "first_checkpoint_inside": {
+       "0": 0,
+       "32": 6,
+       "128": 0,
+       "512": 0,
+       "K/2": 0,
+       "K-32": 0
+      }
+     },
+     "not_in_nontrivial_scc": 0
+    },
+    "22": {
+     "size 13276 pattern *": {
+      "seeds": 63177,
+      "determined": 0,
+      "first_checkpoint_inside": {
+       "0": 226,
+       "32": 46685,
+       "128": 12107,
+       "512": 3558,
+       "K/2": 601,
+       "K-32": 0
+      }
+     },
+     "size 8331 pattern *": {
+      "seeds": 483,
+      "determined": 483,
+      "first_checkpoint_inside": {
+       "0": 5,
+       "32": 466,
+       "128": 12,
+       "512": 0,
+       "K/2": 0,
+       "K-32": 0
+      }
+     },
+     "size 5927 pattern *": {
+      "seeds": 42,
+      "determined": 42,
+      "first_checkpoint_inside": {
+       "0": 0,
+       "32": 42,
+       "128": 0,
+       "512": 0,
+       "K/2": 0,
+       "K-32": 0
+      }
+     },
+     "size 261 pattern 1010": {
+      "seeds": 1828,
+      "determined": 1828,
+      "first_checkpoint_inside": {
+       "0": 7,
+       "32": 1693,
+       "128": 128,
+       "512": 0,
+       "K/2": 0,
+       "K-32": 0
+      }
+     },
+     "size 5 pattern 00010": {
+      "seeds": 6,
+      "determined": 6,
+      "first_checkpoint_inside": {
+       "0": 0,
+       "32": 6,
+       "128": 0,
+       "512": 0,
+       "K/2": 0,
+       "K-32": 0
+      }
+     },
+     "not_in_nontrivial_scc": 0
+    }
+   }
+  }
+ }
+}

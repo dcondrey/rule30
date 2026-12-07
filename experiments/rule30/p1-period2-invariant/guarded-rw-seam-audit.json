@@ -1,0 +1,102 @@
+{
+  "schema": "rule30.guarded-rw-seam-audit.v1",
+  "complete": true,
+  "scope": "Exact counterexamples to first-four-cut-guard seam completion, not RW counterexamples",
+  "local_kernel_truth_table_entries": 16,
+  "boundary_entries": 4,
+  "independent_diagonal_vs_inverse_feed_controls": 10,
+  "witnesses": [
+    {
+      "n": 3,
+      "r": 2,
+      "c": 3,
+      "W": "121",
+      "Q": "2122122",
+      "f": "1212122122",
+      "full_cut": "3333231",
+      "initial_constant_cut_cells": 4,
+      "all_endpoint_symbols_binary": true,
+      "full_endpoint_avoids_11_and_22222": true,
+      "terminal_pull_suffix": "122",
+      "nonfinal_pull_positions": [
+        0,
+        2,
+        4,
+        7
+      ],
+      "last_pull_gap": 3,
+      "descent_k": 1,
+      "descent_n": 2,
+      "descent_r": 2,
+      "all_prepend_candidates": [
+        {
+          "prepend": "1",
+          "grammar_admissible": false
+        },
+        {
+          "prepend": "2",
+          "grammar_admissible": true,
+          "seam": "31",
+          "required_seam": "33",
+          "seam_passes": false,
+          "shortened_endpoint": "21212122",
+          "shortened_cut": "313333",
+          "inherited_cut": "3333",
+          "exact_seam_plus_inherited_cut_identity": true
+        }
+      ],
+      "is_RW_counterexample": false
+    },
+    {
+      "n": 7,
+      "r": 0,
+      "c": 2,
+      "W": "1222121",
+      "Q": "222122122",
+      "f": "1222121222122122",
+      "full_cut": "222213000",
+      "initial_constant_cut_cells": 4,
+      "all_endpoint_symbols_binary": true,
+      "full_endpoint_avoids_11_and_22222": true,
+      "terminal_pull_suffix": "122",
+      "nonfinal_pull_positions": [
+        0,
+        4,
+        6,
+        10,
+        13
+      ],
+      "last_pull_gap": 3,
+      "descent_k": 1,
+      "descent_n": 6,
+      "descent_r": 0,
+      "all_prepend_candidates": [
+        {
+          "prepend": "1",
+          "grammar_admissible": false
+        },
+        {
+          "prepend": "2",
+          "grammar_admissible": true,
+          "seam": "33",
+          "required_seam": "22",
+          "seam_passes": false,
+          "shortened_endpoint": "21222121222122",
+          "shortened_cut": "33222213",
+          "inherited_cut": "222213",
+          "exact_seam_plus_inherited_cut_identity": true
+        }
+      ],
+      "is_RW_counterexample": false
+    }
+  ],
+  "uniform_identity": "P^(n-k) I(v f[:-d]) = P^(n-k) I(v W) concatenated with (P^n I(f))[:-d]",
+  "uniform_identity_hypotheses": "W=f[:n], |v|=k, 0<=k<n, and len(f)-d>=n",
+  "proof_scope": "Uniform identity follows from iterated rotated Peel and prefix causality; these two finite controls are not its proof",
+  "source_hashes": {
+    "experiments/rule30/p1-period2-invariant/guarded_rw_seam_audit.py": "4d382c2b56908c1ae18cc4f7770b7b6dbe71f75a69ba7ec65341a661b138cca0",
+    "experiments/rule30/p1-period2-invariant/dyadic_periodicity_analyzer.py": "09c28d575f8067ddea73bf3591b8669318df6159a1edb36259a91d4c5a73a1d9",
+    "experiments/rule30/p1-period2-invariant/RESULTS-ROTATED-PEEL-IDENTITY.md": "600b88fd62b456edff6b5d09658095d7b1295e587da5c1e930fa178ec8009bda"
+  },
+  "elapsed_seconds": 0.0005865840066689998
+}

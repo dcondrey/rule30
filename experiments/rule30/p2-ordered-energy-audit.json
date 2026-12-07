@@ -1,0 +1,525 @@
+{
+  "scope": "P2 remains open; no seed-specific ladder rung established.",
+  "frozen_ladder_sha256": "589ab8443e8e61a604561823335d1066eeac5d6b093800a70e8d4a1f943ff96e",
+  "exhaustive": {
+    "evidence": "C",
+    "domain": "all signed words of the listed lengths",
+    "records": [
+      {
+        "length": 1,
+        "words": 2,
+        "level_checks": 2
+      },
+      {
+        "length": 2,
+        "words": 4,
+        "level_checks": 8
+      },
+      {
+        "length": 4,
+        "words": 16,
+        "level_checks": 48
+      },
+      {
+        "length": 8,
+        "words": 256,
+        "level_checks": 1024
+      },
+      {
+        "length": 16,
+        "words": 65536,
+        "level_checks": 327680
+      }
+    ],
+    "words": 65814,
+    "level_checks": 328762
+  },
+  "seed": {
+    "evidence": "M+C",
+    "domain": "actual lone seed, 12 finite shells only",
+    "independently_generated_bits": 8192,
+    "frozen_scalar_rows": 256,
+    "records": [
+      {
+        "k": 1,
+        "N": 2,
+        "E": [
+          2,
+          0
+        ],
+        "D": [
+          4
+        ],
+        "M": 1,
+        "cutoff": 1,
+        "quarter_loss_steps_before_cutoff": 1,
+        "cutoff_normalized_energy": "0"
+      },
+      {
+        "k": 2,
+        "N": 4,
+        "E": [
+          4,
+          8,
+          0
+        ],
+        "D": [
+          0,
+          16
+        ],
+        "M": 2,
+        "cutoff": 1,
+        "quarter_loss_steps_before_cutoff": 0,
+        "cutoff_normalized_energy": "1"
+      },
+      {
+        "k": 3,
+        "N": 8,
+        "E": [
+          8,
+          8,
+          0,
+          0
+        ],
+        "D": [
+          8,
+          16,
+          0
+        ],
+        "M": 2,
+        "cutoff": 1,
+        "quarter_loss_steps_before_cutoff": 1,
+        "cutoff_normalized_energy": "1/2"
+      },
+      {
+        "k": 4,
+        "N": 16,
+        "E": [
+          16,
+          12,
+          4,
+          4,
+          4
+        ],
+        "D": [
+          20,
+          20,
+          4,
+          4
+        ],
+        "M": 3,
+        "cutoff": 2,
+        "quarter_loss_steps_before_cutoff": 2,
+        "cutoff_normalized_energy": "1/16"
+      },
+      {
+        "k": 5,
+        "N": 32,
+        "E": [
+          32,
+          12,
+          12,
+          12,
+          4,
+          4
+        ],
+        "D": [
+          52,
+          12,
+          12,
+          20,
+          4
+        ],
+        "M": 3,
+        "cutoff": 2,
+        "quarter_loss_steps_before_cutoff": 2,
+        "cutoff_normalized_energy": "3/32"
+      },
+      {
+        "k": 6,
+        "N": 64,
+        "E": [
+          64,
+          80,
+          96,
+          64,
+          88,
+          40,
+          64
+        ],
+        "D": [
+          48,
+          64,
+          128,
+          40,
+          136,
+          16
+        ],
+        "M": 8,
+        "cutoff": 3,
+        "quarter_loss_steps_before_cutoff": 3,
+        "cutoff_normalized_energy": "1/8"
+      },
+      {
+        "k": 7,
+        "N": 128,
+        "E": [
+          128,
+          120,
+          168,
+          144,
+          144,
+          88,
+          136,
+          256
+        ],
+        "D": [
+          136,
+          72,
+          192,
+          144,
+          200,
+          40,
+          16
+        ],
+        "M": 16,
+        "cutoff": 4,
+        "quarter_loss_steps_before_cutoff": 4,
+        "cutoff_normalized_energy": "9/128"
+      },
+      {
+        "k": 8,
+        "N": 256,
+        "E": [
+          256,
+          268,
+          292,
+          268,
+          276,
+          268,
+          68,
+          36,
+          36
+        ],
+        "D": [
+          244,
+          244,
+          316,
+          260,
+          284,
+          468,
+          100,
+          36
+        ],
+        "M": 12,
+        "cutoff": 5,
+        "quarter_loss_steps_before_cutoff": 5,
+        "cutoff_normalized_energy": "67/2048"
+      },
+      {
+        "k": 9,
+        "N": 512,
+        "E": [
+          512,
+          560,
+          600,
+          568,
+          560,
+          688,
+          472,
+          752,
+          1424,
+          2704
+        ],
+        "D": [
+          464,
+          520,
+          632,
+          576,
+          432,
+          904,
+          192,
+          80,
+          144
+        ],
+        "M": 52,
+        "cutoff": 5,
+        "quarter_loss_steps_before_cutoff": 5,
+        "cutoff_normalized_energy": "43/1024"
+      },
+      {
+        "k": 10,
+        "N": 1024,
+        "E": [
+          1024,
+          1080,
+          1048,
+          1144,
+          1224,
+          1280,
+          928,
+          1120,
+          608,
+          800,
+          0
+        ],
+        "D": [
+          968,
+          1112,
+          952,
+          1064,
+          1168,
+          1632,
+          736,
+          1632,
+          416,
+          1600
+        ],
+        "M": 36,
+        "cutoff": 6,
+        "quarter_loss_steps_before_cutoff": 6,
+        "cutoff_normalized_energy": "29/2048"
+      },
+      {
+        "k": 11,
+        "N": 2048,
+        "E": [
+          2048,
+          1960,
+          1872,
+          1672,
+          1704,
+          1816,
+          1744,
+          1656,
+          2024,
+          40,
+          8,
+          16
+        ],
+        "D": [
+          2136,
+          2048,
+          2072,
+          1640,
+          1592,
+          1888,
+          1832,
+          1288,
+          4008,
+          72,
+          0
+        ],
+        "M": 25,
+        "cutoff": 7,
+        "quarter_loss_steps_before_cutoff": 7,
+        "cutoff_normalized_energy": "207/32768"
+      },
+      {
+        "k": 12,
+        "N": 4096,
+        "E": [
+          4096,
+          3920,
+          4040,
+          3880,
+          4144,
+          4400,
+          5264,
+          5440,
+          4424,
+          3920,
+          3424,
+          4768,
+          3136
+        ],
+        "D": [
+          4272,
+          3800,
+          4200,
+          3616,
+          3888,
+          3536,
+          5088,
+          6456,
+          4928,
+          4416,
+          2080,
+          6400
+        ],
+        "M": 65,
+        "cutoff": 8,
+        "quarter_loss_steps_before_cutoff": 8,
+        "cutoff_normalized_energy": "553/131072"
+      }
+    ],
+    "zero_loss_steps": [
+      {
+        "k": 2,
+        "j": 0,
+        "E": 4,
+        "D": 0,
+        "block_sums": [
+          -1,
+          -1,
+          1,
+          1
+        ],
+        "shell_sha256": "a0454a24dd4bc418448ca19320519ea3fe544fa1a910868b62ca210614f119f8",
+        "bits": "1100"
+      },
+      {
+        "k": 11,
+        "j": 10,
+        "E": 8,
+        "D": 0,
+        "block_sums": [
+          -2,
+          -2
+        ],
+        "shell_sha256": "68ddf2ea02030779f3dc0ae023d02957dfbe0b423bd9432589a5e3090dae32de",
+        "bits": null
+      }
+    ]
+  },
+  "squared_mean_witness": {
+    "evidence": "U+C",
+    "domain": "explicit periodic rows, NOT lone seed",
+    "records": [
+      {
+        "initial_word": "01110010011000",
+        "four_step_sums": [
+          0,
+          0,
+          -2,
+          0,
+          0,
+          0,
+          0,
+          2,
+          2,
+          0,
+          0,
+          -2,
+          2,
+          2
+        ],
+        "eight_step_sums": [
+          2,
+          -2,
+          -4,
+          0,
+          2,
+          0,
+          -2,
+          2,
+          2,
+          -2,
+          -2,
+          0,
+          0,
+          2
+        ]
+      },
+      {
+        "initial_word": "11001000000100",
+        "four_step_sums": [
+          0,
+          0,
+          -2,
+          0,
+          0,
+          0,
+          0,
+          2,
+          2,
+          0,
+          0,
+          -2,
+          2,
+          2
+        ],
+        "eight_step_sums": [
+          -2,
+          2,
+          -4,
+          4,
+          -2,
+          -2,
+          0,
+          2,
+          6,
+          0,
+          0,
+          -2,
+          0,
+          4
+        ]
+      }
+    ],
+    "frozen_gate_checks": 224
+  },
+  "rule90": {
+    "evidence": "U+C",
+    "domain": "Rule90 lone seed; symbolic all-time proof in report",
+    "finite_steps": 8192,
+    "shells": 12,
+    "result": "Every normalized energy is 1; every contrast loss is 0.",
+    "unchanged_controls": {
+      "controls_sha256": "3e5da3ab9db71aaccc44cefda80cb5f08f780b3ae3fb11bff78f98d5efd3301a",
+      "function": "controls.rule90_control unchanged",
+      "records": [
+        {
+          "T": 2,
+          "L90_bijective": true,
+          "max_col_m1_period": 2,
+          "V": "00",
+          "spatial_period": 6,
+          "torus_ok": true,
+          "msg": "ok",
+          "col_m1": "10"
+        },
+        {
+          "T": 4,
+          "L90_bijective": true,
+          "max_col_m1_period": 4,
+          "V": "1000",
+          "spatial_period": 12,
+          "torus_ok": true,
+          "msg": "ok",
+          "col_m1": "0010"
+        },
+        {
+          "T": 6,
+          "L90_bijective": true,
+          "max_col_m1_period": 6,
+          "V": "100000",
+          "spatial_period": 30,
+          "torus_ok": true,
+          "msg": "ok",
+          "col_m1": "001010"
+        },
+        {
+          "T": 8,
+          "L90_bijective": true,
+          "max_col_m1_period": 8,
+          "V": "10000000",
+          "spatial_period": 24,
+          "torus_ok": true,
+          "msg": "ok",
+          "col_m1": "00101010"
+        },
+        {
+          "T": 10,
+          "L90_bijective": true,
+          "max_col_m1_period": 10,
+          "V": "1000000000",
+          "spatial_period": 102,
+          "torus_ok": true,
+          "msg": "ok",
+          "col_m1": "0010101010"
+        }
+      ]
+    }
+  }
+}

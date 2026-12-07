@@ -1,0 +1,69 @@
+{
+  "evidence": "C calibrations; uniform statements use the accompanying symbolic proof",
+  "source_rule": 150,
+  "direct_rows": 256,
+  "source_dyadic_checks": 131584,
+  "source_centre_and_neighbour_checks": 256,
+  "phase3_self_copy_checks": 64,
+  "source_neighbour_first32": "01000101010001000100010101000101",
+  "spatial_orbit_4_mod14": [
+    0,
+    2,
+    4,
+    6,
+    8,
+    10,
+    12
+  ],
+  "zero_parity_preserving_rows": {
+    "30": 1,
+    "90": 128
+  },
+  "rule90_local_counterexample": {
+    "triples": [
+      "010",
+      "011"
+    ],
+    "rule30": [
+      1,
+      1
+    ],
+    "rule90": [
+      0,
+      1
+    ]
+  },
+  "unchanged_rule90_control": [
+    {
+      "T": 2,
+      "L90_bijective": true,
+      "max_col_m1_period": 2,
+      "V": "00",
+      "spatial_period": 6,
+      "torus_ok": true,
+      "msg": "ok",
+      "col_m1": "10"
+    },
+    {
+      "T": 4,
+      "L90_bijective": true,
+      "max_col_m1_period": 4,
+      "V": "1000",
+      "spatial_period": 12,
+      "torus_ok": true,
+      "msg": "ok",
+      "col_m1": "0010"
+    },
+    {
+      "T": 6,
+      "L90_bijective": true,
+      "max_col_m1_period": 6,
+      "V": "100000",
+      "spatial_period": 30,
+      "torus_ok": true,
+      "msg": "ok",
+      "col_m1": "001010"
+    }
+  ],
+  "controls_sha256": "3e5da3ab9db71aaccc44cefda80cb5f08f780b3ae3fb11bff78f98d5efd3301a"
+}

@@ -1,0 +1,548 @@
+{
+  "scope": "finite invariant-cylinder census; no all-width inference",
+  "validation": {
+    "independent_graph_comparisons": 140,
+    "mismatches": 0,
+    "constant_boundary_positive_controls": 2,
+    "safe_suffix_local_assignments": 64,
+    "safe_suffix_quartets": 6
+  },
+  "rule": 30,
+  "max_input_bits": 25,
+  "rule30_correlation_regain_witness": {
+    "initial_prefix": "101010100",
+    "rows": [
+      {
+        "h": 1,
+        "tail_assignments": 4,
+        "outputs_with_one_initial_tail_each": {
+          "001010101": "00",
+          "001010100": "01"
+        }
+      },
+      {
+        "h": 2,
+        "tail_assignments": 16,
+        "outputs_with_one_initial_tail_each": {
+          "010010101": "0000",
+          "010010100": "0100"
+        }
+      },
+      {
+        "h": 3,
+        "tail_assignments": 64,
+        "outputs_with_one_initial_tail_each": {
+          "000000101": "000000",
+          "000000100": "110100"
+        }
+      },
+      {
+        "h": 4,
+        "tail_assignments": 256,
+        "outputs_with_one_initial_tail_each": {
+          "100011001": "00000000"
+        }
+      }
+    ],
+    "minimality_scope": "first found in the bounded h,width scan; no global minimality claim"
+  },
+  "results": [
+    {
+      "drive": "0101",
+      "width": 1,
+      "prefixes": 2,
+      "eligible_edges": 0,
+      "cycles": []
+    },
+    {
+      "drive": "0101",
+      "width": 2,
+      "prefixes": 4,
+      "eligible_edges": 0,
+      "cycles": []
+    },
+    {
+      "drive": "0101",
+      "width": 3,
+      "prefixes": 8,
+      "eligible_edges": 2,
+      "cycles": []
+    },
+    {
+      "drive": "0101",
+      "width": 4,
+      "prefixes": 16,
+      "eligible_edges": 2,
+      "cycles": []
+    },
+    {
+      "drive": "0101",
+      "width": 5,
+      "prefixes": 32,
+      "eligible_edges": 4,
+      "cycles": []
+    },
+    {
+      "drive": "0101",
+      "width": 6,
+      "prefixes": 64,
+      "eligible_edges": 8,
+      "cycles": []
+    },
+    {
+      "drive": "0101",
+      "width": 7,
+      "prefixes": 128,
+      "eligible_edges": 16,
+      "cycles": []
+    },
+    {
+      "drive": "0101",
+      "width": 8,
+      "prefixes": 256,
+      "eligible_edges": 32,
+      "cycles": []
+    },
+    {
+      "drive": "0101",
+      "width": 9,
+      "prefixes": 512,
+      "eligible_edges": 64,
+      "cycles": []
+    },
+    {
+      "drive": "0101",
+      "width": 10,
+      "prefixes": 1024,
+      "eligible_edges": 128,
+      "cycles": []
+    },
+    {
+      "drive": "0101",
+      "width": 11,
+      "prefixes": 2048,
+      "eligible_edges": 256,
+      "cycles": []
+    },
+    {
+      "drive": "0101",
+      "width": 12,
+      "prefixes": 4096,
+      "eligible_edges": 512,
+      "cycles": []
+    },
+    {
+      "drive": "010101",
+      "width": 1,
+      "prefixes": 2,
+      "eligible_edges": 0,
+      "cycles": []
+    },
+    {
+      "drive": "010101",
+      "width": 2,
+      "prefixes": 4,
+      "eligible_edges": 0,
+      "cycles": []
+    },
+    {
+      "drive": "010101",
+      "width": 3,
+      "prefixes": 8,
+      "eligible_edges": 1,
+      "cycles": []
+    },
+    {
+      "drive": "010101",
+      "width": 4,
+      "prefixes": 16,
+      "eligible_edges": 0,
+      "cycles": []
+    },
+    {
+      "drive": "010101",
+      "width": 5,
+      "prefixes": 32,
+      "eligible_edges": 1,
+      "cycles": []
+    },
+    {
+      "drive": "010101",
+      "width": 6,
+      "prefixes": 64,
+      "eligible_edges": 3,
+      "cycles": []
+    },
+    {
+      "drive": "010101",
+      "width": 7,
+      "prefixes": 128,
+      "eligible_edges": 5,
+      "cycles": []
+    },
+    {
+      "drive": "010101",
+      "width": 8,
+      "prefixes": 256,
+      "eligible_edges": 10,
+      "cycles": []
+    },
+    {
+      "drive": "010101",
+      "width": 9,
+      "prefixes": 512,
+      "eligible_edges": 20,
+      "cycles": []
+    },
+    {
+      "drive": "010101",
+      "width": 10,
+      "prefixes": 1024,
+      "eligible_edges": 40,
+      "cycles": []
+    },
+    {
+      "drive": "010101",
+      "width": 11,
+      "prefixes": 2048,
+      "eligible_edges": 80,
+      "cycles": []
+    },
+    {
+      "drive": "010101",
+      "width": 12,
+      "prefixes": 4096,
+      "eligible_edges": 160,
+      "cycles": []
+    },
+    {
+      "drive": "01010101",
+      "width": 1,
+      "prefixes": 2,
+      "eligible_edges": 0,
+      "cycles": []
+    },
+    {
+      "drive": "01010101",
+      "width": 2,
+      "prefixes": 4,
+      "eligible_edges": 0,
+      "cycles": []
+    },
+    {
+      "drive": "01010101",
+      "width": 3,
+      "prefixes": 8,
+      "eligible_edges": 0,
+      "cycles": []
+    },
+    {
+      "drive": "01010101",
+      "width": 4,
+      "prefixes": 16,
+      "eligible_edges": 0,
+      "cycles": []
+    },
+    {
+      "drive": "01010101",
+      "width": 5,
+      "prefixes": 32,
+      "eligible_edges": 0,
+      "cycles": []
+    },
+    {
+      "drive": "01010101",
+      "width": 6,
+      "prefixes": 64,
+      "eligible_edges": 0,
+      "cycles": []
+    },
+    {
+      "drive": "01010101",
+      "width": 7,
+      "prefixes": 128,
+      "eligible_edges": 1,
+      "cycles": []
+    },
+    {
+      "drive": "01010101",
+      "width": 8,
+      "prefixes": 256,
+      "eligible_edges": 4,
+      "cycles": []
+    },
+    {
+      "drive": "01010101",
+      "width": 9,
+      "prefixes": 512,
+      "eligible_edges": 7,
+      "cycles": []
+    },
+    {
+      "drive": "01010101",
+      "width": 10,
+      "prefixes": 1024,
+      "eligible_edges": 13,
+      "cycles": []
+    },
+    {
+      "drive": "01010101",
+      "width": 11,
+      "prefixes": 2048,
+      "eligible_edges": 26,
+      "cycles": []
+    },
+    {
+      "drive": "01010101",
+      "width": 12,
+      "prefixes": 4096,
+      "eligible_edges": 52,
+      "cycles": []
+    },
+    {
+      "drive": "0101010101",
+      "width": 1,
+      "prefixes": 2,
+      "eligible_edges": 0,
+      "cycles": []
+    },
+    {
+      "drive": "0101010101",
+      "width": 2,
+      "prefixes": 4,
+      "eligible_edges": 0,
+      "cycles": []
+    },
+    {
+      "drive": "0101010101",
+      "width": 3,
+      "prefixes": 8,
+      "eligible_edges": 0,
+      "cycles": []
+    },
+    {
+      "drive": "0101010101",
+      "width": 4,
+      "prefixes": 16,
+      "eligible_edges": 0,
+      "cycles": []
+    },
+    {
+      "drive": "0101010101",
+      "width": 5,
+      "prefixes": 32,
+      "eligible_edges": 0,
+      "cycles": []
+    },
+    {
+      "drive": "0101010101",
+      "width": 6,
+      "prefixes": 64,
+      "eligible_edges": 0,
+      "cycles": []
+    },
+    {
+      "drive": "0101010101",
+      "width": 7,
+      "prefixes": 128,
+      "eligible_edges": 1,
+      "cycles": []
+    },
+    {
+      "drive": "0101010101",
+      "width": 8,
+      "prefixes": 256,
+      "eligible_edges": 2,
+      "cycles": []
+    },
+    {
+      "drive": "0101010101",
+      "width": 9,
+      "prefixes": 512,
+      "eligible_edges": 5,
+      "cycles": []
+    },
+    {
+      "drive": "0101010101",
+      "width": 10,
+      "prefixes": 1024,
+      "eligible_edges": 10,
+      "cycles": []
+    },
+    {
+      "drive": "0101010101",
+      "width": 11,
+      "prefixes": 2048,
+      "eligible_edges": 28,
+      "cycles": []
+    },
+    {
+      "drive": "0101010101",
+      "width": 12,
+      "prefixes": 4096,
+      "eligible_edges": 51,
+      "cycles": []
+    },
+    {
+      "drive": "010101010101",
+      "width": 1,
+      "prefixes": 2,
+      "eligible_edges": 0,
+      "cycles": []
+    },
+    {
+      "drive": "010101010101",
+      "width": 2,
+      "prefixes": 4,
+      "eligible_edges": 0,
+      "cycles": []
+    },
+    {
+      "drive": "010101010101",
+      "width": 3,
+      "prefixes": 8,
+      "eligible_edges": 0,
+      "cycles": []
+    },
+    {
+      "drive": "010101010101",
+      "width": 4,
+      "prefixes": 16,
+      "eligible_edges": 0,
+      "cycles": []
+    },
+    {
+      "drive": "010101010101",
+      "width": 5,
+      "prefixes": 32,
+      "eligible_edges": 0,
+      "cycles": []
+    },
+    {
+      "drive": "010101010101",
+      "width": 6,
+      "prefixes": 64,
+      "eligible_edges": 0,
+      "cycles": []
+    },
+    {
+      "drive": "010101010101",
+      "width": 7,
+      "prefixes": 128,
+      "eligible_edges": 0,
+      "cycles": []
+    },
+    {
+      "drive": "010101010101",
+      "width": 8,
+      "prefixes": 256,
+      "eligible_edges": 1,
+      "cycles": []
+    },
+    {
+      "drive": "010101010101",
+      "width": 9,
+      "prefixes": 512,
+      "eligible_edges": 1,
+      "cycles": []
+    },
+    {
+      "drive": "010101010101",
+      "width": 10,
+      "prefixes": 1024,
+      "eligible_edges": 8,
+      "cycles": []
+    },
+    {
+      "drive": "010101010101",
+      "width": 11,
+      "prefixes": 2048,
+      "eligible_edges": 23,
+      "cycles": []
+    },
+    {
+      "drive": "010101010101",
+      "width": 12,
+      "prefixes": 4096,
+      "eligible_edges": 49,
+      "cycles": []
+    },
+    {
+      "drive": "01010101010101",
+      "width": 1,
+      "prefixes": 2,
+      "eligible_edges": 0,
+      "cycles": []
+    },
+    {
+      "drive": "01010101010101",
+      "width": 2,
+      "prefixes": 4,
+      "eligible_edges": 0,
+      "cycles": []
+    },
+    {
+      "drive": "01010101010101",
+      "width": 3,
+      "prefixes": 8,
+      "eligible_edges": 0,
+      "cycles": []
+    },
+    {
+      "drive": "01010101010101",
+      "width": 4,
+      "prefixes": 16,
+      "eligible_edges": 0,
+      "cycles": []
+    },
+    {
+      "drive": "01010101010101",
+      "width": 5,
+      "prefixes": 32,
+      "eligible_edges": 0,
+      "cycles": []
+    },
+    {
+      "drive": "01010101010101",
+      "width": 6,
+      "prefixes": 64,
+      "eligible_edges": 0,
+      "cycles": []
+    },
+    {
+      "drive": "01010101010101",
+      "width": 7,
+      "prefixes": 128,
+      "eligible_edges": 0,
+      "cycles": []
+    },
+    {
+      "drive": "01010101010101",
+      "width": 8,
+      "prefixes": 256,
+      "eligible_edges": 0,
+      "cycles": []
+    },
+    {
+      "drive": "01010101010101",
+      "width": 9,
+      "prefixes": 512,
+      "eligible_edges": 1,
+      "cycles": []
+    },
+    {
+      "drive": "01010101010101",
+      "width": 10,
+      "prefixes": 1024,
+      "eligible_edges": 9,
+      "cycles": []
+    },
+    {
+      "drive": "01010101010101",
+      "width": 11,
+      "prefixes": 2048,
+      "eligible_edges": 19,
+      "cycles": []
+    }
+  ]
+}

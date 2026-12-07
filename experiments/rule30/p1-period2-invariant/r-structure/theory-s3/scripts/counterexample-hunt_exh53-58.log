@@ -1,0 +1,31 @@
+hunt_s3: zero-wall (L1) counterexample hunt; W_EXH=58 W_SAMPLE=84 FCAP=64 quick=False only_exh=True
+
+(A) gates
+  archive argmax w=10 1101111010: K=8 (M+1=8), trace_single K=8: PASS
+  archive argmax w=12 110100010101: K=14 (M+1=14), trace_single K=14: PASS
+  archive argmax w=20 11010001010101000001: K=18 (M+1=18), trace_single K=18: PASS
+  archive argmax w=40 1101110100000110100000000000101001000001: K=36 (M+1=36), trace_single K=36: PASS
+  reconstruct/simulate round trip w=9 on 1000 random rho prefixes: PASS
+  reconstruct/simulate round trip w=16 on 1000 random rho prefixes: PASS
+  reconstruct/simulate round trip w=25 on 1000 random rho prefixes: PASS
+  reconstruct/simulate round trip w=40 on 1000 random rho prefixes: PASS
+  gates done 0.0s
+w= 53 | seeds=  67108864 N_w= 33558718 | M(w)= 44 free= 18 K-w=  -8 | coin E[max free]=25.33 P(>=obs)=1 P(<=obs)=0 | plateau=68 distinct tails=1 | free_hc=8 free_hc5=7 | argmax=11001010000110010001100000110010101010101010101010101 | 26.0s
+      profile [33558718, 16755693, 8397465, 4209598, 2100594, 1054604, 521531, 260426, 126559, 62924, 30034, 14759, 8384, 4610, 2778, 980, 624, 136, 68, 0]
+      deep levels j: n_j / distinct forced tails: 12:8384/271 13:4610/141 14:2778/74 15:980/27 16:624/14 17:136/3 18:68/1
+w= 54 | seeds=  67067991 N_w= 67067991 | M(w)= 47 free= 21 K-w=  -6 | coin E[max free]=26.33 P(>=obs)=1 P(<=obs)=1.14e-07 | plateau=24 distinct tails=1 | free_hc=12 free_hc5=10 | argmax=100111101111101000110110001111000010101000001000010101 | 54.6s
+      profile [67067991, 33576732, 16787859, 8398649, 4208245, 2101721, 1050938, 529172, 264383, 129100, 62502, 30716, 14519, 7818, 4240, 2484, 1380, 636, 434, 418, 106, 24, 0]
+      deep levels j: n_j / distinct forced tails: 12:14519/452 13:7818/249 14:4240/121 15:2484/62 16:1380/31 17:636/15 18:434/8 19:418/7 20:106/3 21:24/1
+w= 55 | seeds= 134217728 N_w= 67118860 | M(w)= 46 free= 19 K-w=  -8 | coin E[max free]=26.33 P(>=obs)=1 P(<=obs)=0 | plateau=8 distinct tails=1 | free_hc=10 free_hc5=8 | argmax=1010001110111101011110000111001001110100011110100010101 | 105.1s
+      profile [67118860, 33585106, 16772199, 8406873, 4193292, 2088092, 1040828, 515556, 255892, 125218, 63065, 32816, 17612, 8598, 4814, 2094, 870, 340, 174, 8, 0]
+      deep levels j: n_j / distinct forced tails: 13:8598/253 14:4814/127 15:2094/64 16:870/29 17:340/14 18:174/6 19:8/1
+w= 56 | seeds= 134175169 N_w=134175169 | M(w)= 49 free= 22 K-w=  -6 | coin E[max free]=27.33 P(>=obs)=1 P(<=obs)=1.13e-07 | plateau=20 distinct tails=1 | free_hc=10 free_hc5=8 | argmax=10110100101110011010100110110100001110010111110011100101 | 160.1s
+      profile [134175169, 67160660, 33542202, 16767828, 8367840, 4210444, 2109995, 1048536, 517723, 261971, 132368, 66703, 36283, 18617, 9121, 4780, 2328, 1512, 630, 160, 114, 44, 20, 0]
+      deep levels j: n_j / distinct forced tails: 13:18617/493 14:9121/258 15:4780/125 16:2328/60 17:1512/38 18:630/17 19:160/9 20:114/5 21:44/2 22:20/1
+w= 57 | seeds= 268435456 N_w=134165617 | M(w)= 50 free= 22 K-w=  -6 | coin E[max free]=27.33 P(>=obs)=1 P(<=obs)=1.13e-07 | plateau=54 distinct tails=2 | free_hc=8 free_hc5=7 | argmax=100000010100101001011111011011111101010001000110111100101 | 267.1s
+      profile [134165617, 67066133, 33567140, 16770933, 8399313, 4189450, 2100462, 1051347, 526643, 267437, 138275, 68555, 33410, 15914, 7986, 3104, 1560, 712, 412, 276, 128, 98, 54, 0]
+      deep levels j: n_j / distinct forced tails: 14:7986/243 15:3104/115 16:1560/58 17:712/32 18:412/17 19:276/10 20:128/6 21:98/4 22:54/2
+w= 58 | seeds= 268367811 N_w=268367811 | M(w)= 53 free= 25 K-w=  -4 | coin E[max free]=28.33 P(>=obs)=1 P(<=obs)=0.0183 | plateau=96 distinct tails=1 | free_hc=10 free_hc5=9 | argmax=1111100100011010101011011000111101001001010101010101010101 | 381.0s
+      profile [268367811, 134213417, 67139579, 33645844, 16818665, 8418922, 4196722, 2093620, 1043620, 520977, 262461, 131080, 66951, 34383, 16071, 9922, 5126, 2542, 1088, 488, 308, 96, 96, 96, 96, 96, 0]
+      deep levels j: n_j / distinct forced tails: 14:16071/402 15:9922/240 16:5126/128 17:2542/65 18:1088/32 19:488/15 20:308/6 21:96/1 22:96/1 23:96/1 24:96/1 25:96/1
+done in 381.0s; record experiments/rule30/p1-period2-invariant/r-structure/theory-s3/scripts/counterexample-hunt_record_exh53-58.json

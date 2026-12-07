@@ -1,0 +1,5165 @@
+{
+  "schema": "rule30.average-forced-history-hypothesis.v1",
+  "complete": true,
+  "hypothesis": "2 * sum_{w in C_r(alpha)} forced(w; r, alpha) >= D(alpha) * |C_r(alpha)|",
+  "scope": {
+    "uniform_hypothesis_proved": false,
+    "uniform_hypothesis_refuted": false,
+    "mortality_proved": false,
+    "period_two_excluded": false,
+    "seed_reachability_claimed": false
+  },
+  "all_length_bounded_tape_certificates": [
+    {
+      "tape_length": 1,
+      "reverse_states": 8,
+      "tail_cutoff_original_length": 3,
+      "finite_tape_length_checks": 6,
+      "minimum_tail_surplus": 24,
+      "all_original_lengths_certified": true
+    },
+    {
+      "tape_length": 2,
+      "reverse_states": 32,
+      "tail_cutoff_original_length": 6,
+      "finite_tape_length_checks": 24,
+      "minimum_tail_surplus": 372,
+      "all_original_lengths_certified": true
+    },
+    {
+      "tape_length": 3,
+      "reverse_states": 128,
+      "tail_cutoff_original_length": 8,
+      "finite_tape_length_checks": 64,
+      "minimum_tail_surplus": 1104,
+      "all_original_lengths_certified": true
+    },
+    {
+      "tape_length": 4,
+      "reverse_states": 512,
+      "tail_cutoff_original_length": 11,
+      "finite_tape_length_checks": 176,
+      "minimum_tail_surplus": 26100,
+      "all_original_lengths_certified": true
+    },
+    {
+      "tape_length": 5,
+      "reverse_states": 2048,
+      "tail_cutoff_original_length": 13,
+      "finite_tape_length_checks": 416,
+      "minimum_tail_surplus": 9288,
+      "all_original_lengths_certified": true
+    },
+    {
+      "tape_length": 6,
+      "reverse_states": 8192,
+      "tail_cutoff_original_length": 16,
+      "finite_tape_length_checks": 1024,
+      "minimum_tail_surplus": 144072,
+      "all_original_lengths_certified": true
+    },
+    {
+      "tape_length": 7,
+      "reverse_states": 32768,
+      "tail_cutoff_original_length": 19,
+      "finite_tape_length_checks": 2432,
+      "minimum_tail_surplus": 4161888,
+      "all_original_lengths_certified": true
+    },
+    {
+      "tape_length": 8,
+      "reverse_states": 131072,
+      "tail_cutoff_original_length": 22,
+      "finite_tape_length_checks": 5632,
+      "minimum_tail_surplus": 55680696,
+      "all_original_lengths_certified": true
+    },
+    {
+      "tape_length": 9,
+      "reverse_states": 524288,
+      "tail_cutoff_original_length": 25,
+      "finite_tape_length_checks": 12800,
+      "minimum_tail_surplus": 403808976,
+      "all_original_lengths_certified": true
+    }
+  ],
+  "existing_cohort_preflight": {
+    "previous_count_artifact_sha256": "bfa3f7b78f5a879e43f24c582ff40d3c35f3cfd8e65d773d16e7c87ed99042e7",
+    "complete_existing_cohorts": 7,
+    "records": [
+      {
+        "r": 22,
+        "kind": "prefix",
+        "tape": "0",
+        "count": "2199023255552",
+        "forced_sum": "3985729126400",
+        "forced_minimum": 1,
+        "D": 0,
+        "half_rate_passes": true
+      },
+      {
+        "r": 22,
+        "kind": "prefix",
+        "tape": "00",
+        "count": "548318871360",
+        "forced_sum": "1943245641936",
+        "forced_minimum": 1,
+        "D": 1,
+        "half_rate_passes": true
+      },
+      {
+        "r": 22,
+        "kind": "prefix",
+        "tape": "000",
+        "count": "137674990188",
+        "forced_sum": "724555041006",
+        "forced_minimum": 3,
+        "D": 2,
+        "half_rate_passes": true
+      },
+      {
+        "r": 22,
+        "kind": "prefix",
+        "tape": "0001",
+        "count": "34260538392",
+        "forced_sum": "241183730076",
+        "forced_minimum": 3,
+        "D": 2,
+        "half_rate_passes": true
+      },
+      {
+        "r": 22,
+        "kind": "prefix",
+        "tape": "00011",
+        "count": "7853848434",
+        "forced_sum": "67725876984",
+        "forced_minimum": 3,
+        "D": 3,
+        "half_rate_passes": true
+      },
+      {
+        "r": 22,
+        "kind": "prefix",
+        "tape": "000111",
+        "count": "1972431594",
+        "forced_sum": "20109108996",
+        "forced_minimum": 3,
+        "D": 4,
+        "half_rate_passes": true
+      },
+      {
+        "r": 22,
+        "kind": "prefix",
+        "tape": "0001111",
+        "count": "517531572",
+        "forced_sum": "6323421528",
+        "forced_minimum": 5,
+        "D": 5,
+        "half_rate_passes": true
+      },
+      {
+        "r": 22,
+        "kind": "prefix",
+        "tape": "00011111",
+        "count": "32368572",
+        "forced_sum": "517794498",
+        "forced_minimum": 7,
+        "D": 6,
+        "half_rate_passes": true
+      },
+      {
+        "r": 22,
+        "kind": "prefix",
+        "tape": "000111111",
+        "count": "14955516",
+        "forced_sum": "258179454",
+        "forced_minimum": 10,
+        "D": 7,
+        "half_rate_passes": true
+      },
+      {
+        "r": 22,
+        "kind": "node",
+        "tape": "000111111",
+        "count": "14955516",
+        "forced_sum": "258179454",
+        "forced_minimum": 10,
+        "D": 7,
+        "half_rate_passes": true
+      },
+      {
+        "r": 22,
+        "kind": "node",
+        "tape": "0001111110",
+        "count": "250776",
+        "forced_sum": "5727024",
+        "forced_minimum": 19,
+        "D": 7,
+        "half_rate_passes": true
+      },
+      {
+        "r": 22,
+        "kind": "node",
+        "tape": "0001111111",
+        "count": "8164152",
+        "forced_sum": "147263940",
+        "forced_minimum": 10,
+        "D": 8,
+        "half_rate_passes": true
+      },
+      {
+        "r": 22,
+        "kind": "node",
+        "tape": "00011111111",
+        "count": "8164152",
+        "forced_sum": "147263940",
+        "forced_minimum": 10,
+        "D": 9,
+        "half_rate_passes": true
+      },
+      {
+        "r": 22,
+        "kind": "node",
+        "tape": "000111111111",
+        "count": "4919292",
+        "forced_sum": "93890340",
+        "forced_minimum": 15,
+        "D": 10,
+        "half_rate_passes": true
+      },
+      {
+        "r": 22,
+        "kind": "node",
+        "tape": "0001111111111",
+        "count": "4919292",
+        "forced_sum": "93890340",
+        "forced_minimum": 15,
+        "D": 11,
+        "half_rate_passes": true
+      },
+      {
+        "r": 22,
+        "kind": "node",
+        "tape": "00011111111111",
+        "count": "4919292",
+        "forced_sum": "93890340",
+        "forced_minimum": 15,
+        "D": 12,
+        "half_rate_passes": true
+      },
+      {
+        "r": 22,
+        "kind": "node",
+        "tape": "000111111111110",
+        "count": "4919292",
+        "forced_sum": "93890340",
+        "forced_minimum": 15,
+        "D": 12,
+        "half_rate_passes": true
+      },
+      {
+        "r": 22,
+        "kind": "node",
+        "tape": "0001111111111100",
+        "count": "4919292",
+        "forced_sum": "93890340",
+        "forced_minimum": 15,
+        "D": 13,
+        "half_rate_passes": true
+      },
+      {
+        "r": 22,
+        "kind": "node",
+        "tape": "00011111111111000",
+        "count": "4919292",
+        "forced_sum": "93890340",
+        "forced_minimum": 15,
+        "D": 14,
+        "half_rate_passes": true
+      },
+      {
+        "r": 24,
+        "kind": "prefix",
+        "tape": "0",
+        "count": "35184372088832",
+        "forced_sum": "63771672313856",
+        "forced_minimum": 1,
+        "D": 0,
+        "half_rate_passes": true
+      },
+      {
+        "r": 24,
+        "kind": "prefix",
+        "tape": "00",
+        "count": "8783396721792",
+        "forced_sum": "31114907697792",
+        "forced_minimum": 1,
+        "D": 1,
+        "half_rate_passes": true
+      },
+      {
+        "r": 24,
+        "kind": "prefix",
+        "tape": "000",
+        "count": "2199483509796",
+        "forced_sum": "11582888284932",
+        "forced_minimum": 3,
+        "D": 2,
+        "half_rate_passes": true
+      },
+      {
+        "r": 24,
+        "kind": "prefix",
+        "tape": "0001",
+        "count": "548644277070",
+        "forced_sum": "3863546847336",
+        "forced_minimum": 3,
+        "D": 2,
+        "half_rate_passes": true
+      },
+      {
+        "r": 24,
+        "kind": "prefix",
+        "tape": "00011",
+        "count": "148508455698",
+        "forced_sum": "1236597763764",
+        "forced_minimum": 3,
+        "D": 3,
+        "half_rate_passes": true
+      },
+      {
+        "r": 24,
+        "kind": "prefix",
+        "tape": "000111",
+        "count": "34505731980",
+        "forced_sum": "346028732796",
+        "forced_minimum": 3,
+        "D": 4,
+        "half_rate_passes": true
+      },
+      {
+        "r": 24,
+        "kind": "prefix",
+        "tape": "0001110",
+        "count": "6995131956",
+        "forced_sum": "82073152596",
+        "forced_minimum": 4,
+        "D": 4,
+        "half_rate_passes": true
+      },
+      {
+        "r": 24,
+        "kind": "prefix",
+        "tape": "00011100",
+        "count": "1128932316",
+        "forced_sum": "15707542356",
+        "forced_minimum": 7,
+        "D": 5,
+        "half_rate_passes": true
+      },
+      {
+        "r": 24,
+        "kind": "prefix",
+        "tape": "000111000",
+        "count": "380628720",
+        "forced_sum": "6218643888",
+        "forced_minimum": 10,
+        "D": 6,
+        "half_rate_passes": true
+      },
+      {
+        "r": 24,
+        "kind": "node",
+        "tape": "000111000",
+        "count": "380628720",
+        "forced_sum": "6218643888",
+        "forced_minimum": 10,
+        "D": 6,
+        "half_rate_passes": true
+      },
+      {
+        "r": 24,
+        "kind": "node",
+        "tape": "0001110000",
+        "count": "62426052",
+        "forced_sum": "1200241908",
+        "forced_minimum": 12,
+        "D": 7,
+        "half_rate_passes": true
+      },
+      {
+        "r": 24,
+        "kind": "node",
+        "tape": "00011100001",
+        "count": "55885140",
+        "forced_sum": "1102039992",
+        "forced_minimum": 12,
+        "D": 7,
+        "half_rate_passes": true
+      },
+      {
+        "r": 24,
+        "kind": "node",
+        "tape": "000111000011",
+        "count": "55885140",
+        "forced_sum": "1102039992",
+        "forced_minimum": 12,
+        "D": 8,
+        "half_rate_passes": true
+      },
+      {
+        "r": 24,
+        "kind": "node",
+        "tape": "0001110000111",
+        "count": "55885140",
+        "forced_sum": "1102039992",
+        "forced_minimum": 12,
+        "D": 9,
+        "half_rate_passes": true
+      },
+      {
+        "r": 24,
+        "kind": "node",
+        "tape": "00011100001111",
+        "count": "55885140",
+        "forced_sum": "1102039992",
+        "forced_minimum": 12,
+        "D": 10,
+        "half_rate_passes": true
+      },
+      {
+        "r": 24,
+        "kind": "node",
+        "tape": "000111000011111",
+        "count": "55885140",
+        "forced_sum": "1102039992",
+        "forced_minimum": 12,
+        "D": 11,
+        "half_rate_passes": true
+      },
+      {
+        "r": 24,
+        "kind": "node",
+        "tape": "0001110000111111",
+        "count": "55885140",
+        "forced_sum": "1102039992",
+        "forced_minimum": 12,
+        "D": 12,
+        "half_rate_passes": true
+      },
+      {
+        "r": 24,
+        "kind": "node",
+        "tape": "00011100001111111",
+        "count": "55885140",
+        "forced_sum": "1102039992",
+        "forced_minimum": 12,
+        "D": 13,
+        "half_rate_passes": true
+      },
+      {
+        "r": 24,
+        "kind": "node",
+        "tape": "000111000011111111",
+        "count": "55885140",
+        "forced_sum": "1102039992",
+        "forced_minimum": 12,
+        "D": 14,
+        "half_rate_passes": true
+      },
+      {
+        "r": 24,
+        "kind": "node",
+        "tape": "0001110000111111110",
+        "count": "55885140",
+        "forced_sum": "1102039992",
+        "forced_minimum": 12,
+        "D": 14,
+        "half_rate_passes": true
+      },
+      {
+        "r": 24,
+        "kind": "node",
+        "tape": "00011100001111111100",
+        "count": "55885140",
+        "forced_sum": "1102039992",
+        "forced_minimum": 12,
+        "D": 15,
+        "half_rate_passes": true
+      },
+      {
+        "r": 24,
+        "kind": "node",
+        "tape": "0001110001",
+        "count": "85740768",
+        "forced_sum": "1643524992",
+        "forced_minimum": 14,
+        "D": 6,
+        "half_rate_passes": true
+      },
+      {
+        "r": 24,
+        "kind": "node",
+        "tape": "00011100010",
+        "count": "79372224",
+        "forced_sum": "1540353024",
+        "forced_minimum": 14,
+        "D": 6,
+        "half_rate_passes": true
+      },
+      {
+        "r": 24,
+        "kind": "node",
+        "tape": "000111000100",
+        "count": "22622976",
+        "forced_sum": "482177664",
+        "forced_minimum": 16,
+        "D": 7,
+        "half_rate_passes": true
+      },
+      {
+        "r": 29,
+        "kind": "prefix",
+        "tape": "0",
+        "count": "36028797018963968",
+        "forced_sum": "65302194663981056",
+        "forced_minimum": 1,
+        "D": 0,
+        "half_rate_passes": true
+      },
+      {
+        "r": 29,
+        "kind": "prefix",
+        "tape": "00",
+        "count": "9010275256722944",
+        "forced_sum": "31896883045767680",
+        "forced_minimum": 1,
+        "D": 1,
+        "half_rate_passes": true
+      },
+      {
+        "r": 29,
+        "kind": "prefix",
+        "tape": "000",
+        "count": "2247107285185128",
+        "forced_sum": "11840848650240188",
+        "forced_minimum": 3,
+        "D": 2,
+        "half_rate_passes": true
+      },
+      {
+        "r": 29,
+        "kind": "prefix",
+        "tape": "0001",
+        "count": "560864480396748",
+        "forced_sum": "3955546233997020",
+        "forced_minimum": 3,
+        "D": 2,
+        "half_rate_passes": true
+      },
+      {
+        "r": 29,
+        "kind": "prefix",
+        "tape": "00011",
+        "count": "140505284508792",
+        "forced_sum": "1193124596120136",
+        "forced_minimum": 3,
+        "D": 3,
+        "half_rate_passes": true
+      },
+      {
+        "r": 29,
+        "kind": "prefix",
+        "tape": "000111",
+        "count": "33448290794532",
+        "forced_sum": "341664057212604",
+        "forced_minimum": 3,
+        "D": 4,
+        "half_rate_passes": true
+      },
+      {
+        "r": 29,
+        "kind": "prefix",
+        "tape": "0001110",
+        "count": "8232290583426",
+        "forced_sum": "96367507507782",
+        "forced_minimum": 3,
+        "D": 4,
+        "half_rate_passes": true
+      },
+      {
+        "r": 29,
+        "kind": "prefix",
+        "tape": "00011100",
+        "count": "2458395440514",
+        "forced_sum": "31355478488538",
+        "forced_minimum": 3,
+        "D": 5,
+        "half_rate_passes": true
+      },
+      {
+        "r": 29,
+        "kind": "prefix",
+        "tape": "000111000",
+        "count": "667110554910",
+        "forced_sum": "9526480732242",
+        "forced_minimum": 5,
+        "D": 6,
+        "half_rate_passes": true
+      },
+      {
+        "r": 29,
+        "kind": "node",
+        "tape": "000111000",
+        "count": "667110554910",
+        "forced_sum": "9526480732242",
+        "forced_minimum": 5,
+        "D": 6,
+        "half_rate_passes": true
+      },
+      {
+        "r": 29,
+        "kind": "node",
+        "tape": "0001110000",
+        "count": "144459609840",
+        "forced_sum": "2275868456964",
+        "forced_minimum": 5,
+        "D": 7,
+        "half_rate_passes": true
+      },
+      {
+        "r": 29,
+        "kind": "node",
+        "tape": "00011100000",
+        "count": "61186469580",
+        "forced_sum": "966232146582",
+        "forced_minimum": 6,
+        "D": 8,
+        "half_rate_passes": true
+      },
+      {
+        "r": 29,
+        "kind": "node",
+        "tape": "000111000001",
+        "count": "56685646908",
+        "forced_sum": "946810751850",
+        "forced_minimum": 7,
+        "D": 8,
+        "half_rate_passes": true
+      },
+      {
+        "r": 29,
+        "kind": "node",
+        "tape": "0001110000011",
+        "count": "48242936232",
+        "forced_sum": "830617848432",
+        "forced_minimum": 8,
+        "D": 9,
+        "half_rate_passes": true
+      },
+      {
+        "r": 29,
+        "kind": "node",
+        "tape": "00011100001",
+        "count": "29766366000",
+        "forced_sum": "569256414300",
+        "forced_minimum": 11,
+        "D": 7,
+        "half_rate_passes": true
+      },
+      {
+        "r": 29,
+        "kind": "node",
+        "tape": "000111000010",
+        "count": "6386951412",
+        "forced_sum": "127782688536",
+        "forced_minimum": 13,
+        "D": 7,
+        "half_rate_passes": true
+      },
+      {
+        "r": 29,
+        "kind": "node",
+        "tape": "0001110000100",
+        "count": "1898805888",
+        "forced_sum": "44715961872",
+        "forced_minimum": 17,
+        "D": 8,
+        "half_rate_passes": true
+      },
+      {
+        "r": 29,
+        "kind": "node",
+        "tape": "00011100001000",
+        "count": "1898805888",
+        "forced_sum": "44715961872",
+        "forced_minimum": 17,
+        "D": 9,
+        "half_rate_passes": true
+      },
+      {
+        "r": 29,
+        "kind": "node",
+        "tape": "000111000010001",
+        "count": "1898805888",
+        "forced_sum": "44715961872",
+        "forced_minimum": 17,
+        "D": 9,
+        "half_rate_passes": true
+      },
+      {
+        "r": 29,
+        "kind": "node",
+        "tape": "0001110000100011",
+        "count": "1898805888",
+        "forced_sum": "44715961872",
+        "forced_minimum": 17,
+        "D": 10,
+        "half_rate_passes": true
+      },
+      {
+        "r": 29,
+        "kind": "node",
+        "tape": "00011100001000111",
+        "count": "1898805888",
+        "forced_sum": "44715961872",
+        "forced_minimum": 17,
+        "D": 11,
+        "half_rate_passes": true
+      },
+      {
+        "r": 29,
+        "kind": "node",
+        "tape": "000111000011",
+        "count": "4419512928",
+        "forced_sum": "97854795576",
+        "forced_minimum": 13,
+        "D": 8,
+        "half_rate_passes": true
+      },
+      {
+        "r": 29,
+        "kind": "node",
+        "tape": "0001110000110",
+        "count": "3102624",
+        "forced_sum": "107504172",
+        "forced_minimum": 31,
+        "D": 8,
+        "half_rate_passes": true
+      },
+      {
+        "r": 29,
+        "kind": "node",
+        "tape": "00011100001100",
+        "count": "1102248",
+        "forced_sum": "39838392",
+        "forced_minimum": 33,
+        "D": 9,
+        "half_rate_passes": true
+      },
+      {
+        "r": 29,
+        "kind": "node",
+        "tape": "00011100001101",
+        "count": "2000376",
+        "forced_sum": "70870464",
+        "forced_minimum": 33,
+        "D": 8,
+        "half_rate_passes": true
+      },
+      {
+        "r": 29,
+        "kind": "node",
+        "tape": "0001110001",
+        "count": "171991033290",
+        "forced_sum": "2839381940430",
+        "forced_minimum": 7,
+        "D": 6,
+        "half_rate_passes": true
+      },
+      {
+        "r": 29,
+        "kind": "node",
+        "tape": "00011100010",
+        "count": "39424183920",
+        "forced_sum": "682641389070",
+        "forced_minimum": 7,
+        "D": 6,
+        "half_rate_passes": true
+      },
+      {
+        "r": 29,
+        "kind": "node",
+        "tape": "000111000100",
+        "count": "640586880",
+        "forced_sum": "16461799776",
+        "forced_minimum": 19,
+        "D": 7,
+        "half_rate_passes": true
+      },
+      {
+        "r": 29,
+        "kind": "node",
+        "tape": "0001110001001",
+        "count": "640586880",
+        "forced_sum": "16461799776",
+        "forced_minimum": 19,
+        "D": 7,
+        "half_rate_passes": true
+      },
+      {
+        "r": 29,
+        "kind": "node",
+        "tape": "00011100010010",
+        "count": "141740928",
+        "forced_sum": "4057252416",
+        "forced_minimum": 23,
+        "D": 7,
+        "half_rate_passes": true
+      },
+      {
+        "r": 29,
+        "kind": "node",
+        "tape": "000111000101",
+        "count": "29970648",
+        "forced_sum": "917210304",
+        "forced_minimum": 26,
+        "D": 6,
+        "half_rate_passes": true
+      },
+      {
+        "r": 29,
+        "kind": "node",
+        "tape": "0001110001010",
+        "count": "29970648",
+        "forced_sum": "917210304",
+        "forced_minimum": 26,
+        "D": 6,
+        "half_rate_passes": true
+      },
+      {
+        "r": 29,
+        "kind": "node",
+        "tape": "00011100011",
+        "count": "88740029844",
+        "forced_sum": "1610296822080",
+        "forced_minimum": 10,
+        "D": 7,
+        "half_rate_passes": true
+      },
+      {
+        "r": 29,
+        "kind": "node",
+        "tape": "000111000110",
+        "count": "499843224",
+        "forced_sum": "12815573598",
+        "forced_minimum": 18,
+        "D": 7,
+        "half_rate_passes": true
+      },
+      {
+        "r": 29,
+        "kind": "node",
+        "tape": "0001110001100",
+        "count": "499843224",
+        "forced_sum": "12815573598",
+        "forced_minimum": 18,
+        "D": 8,
+        "half_rate_passes": true
+      },
+      {
+        "r": 29,
+        "kind": "node",
+        "tape": "00011100011000",
+        "count": "499843224",
+        "forced_sum": "12815573598",
+        "forced_minimum": 18,
+        "D": 9,
+        "half_rate_passes": true
+      },
+      {
+        "r": 29,
+        "kind": "node",
+        "tape": "000111000110001",
+        "count": "499843224",
+        "forced_sum": "12815573598",
+        "forced_minimum": 18,
+        "D": 9,
+        "half_rate_passes": true
+      },
+      {
+        "r": 29,
+        "kind": "node",
+        "tape": "0001110001100010",
+        "count": "499843224",
+        "forced_sum": "12815573598",
+        "forced_minimum": 18,
+        "D": 9,
+        "half_rate_passes": true
+      },
+      {
+        "r": 29,
+        "kind": "node",
+        "tape": "000111000111",
+        "count": "55275523956",
+        "forced_sum": "1075023971280",
+        "forced_minimum": 14,
+        "D": 8,
+        "half_rate_passes": true
+      },
+      {
+        "r": 29,
+        "kind": "node",
+        "tape": "0001110001110",
+        "count": "55085937300",
+        "forced_sum": "1078014821760",
+        "forced_minimum": 14,
+        "D": 8,
+        "half_rate_passes": true
+      },
+      {
+        "r": 29,
+        "kind": "node",
+        "tape": "00011100011101",
+        "count": "55085937300",
+        "forced_sum": "1078014821760",
+        "forced_minimum": 14,
+        "D": 8,
+        "half_rate_passes": true
+      },
+      {
+        "r": 29,
+        "kind": "node",
+        "tape": "000111000111010",
+        "count": "55085937300",
+        "forced_sum": "1078014821760",
+        "forced_minimum": 14,
+        "D": 8,
+        "half_rate_passes": true
+      },
+      {
+        "r": 29,
+        "kind": "node",
+        "tape": "0001110001110101",
+        "count": "55085937300",
+        "forced_sum": "1078014821760",
+        "forced_minimum": 14,
+        "D": 8,
+        "half_rate_passes": true
+      },
+      {
+        "r": 32,
+        "kind": "prefix",
+        "tape": "0",
+        "count": "2305843009213693952",
+        "forced_sum": "4179340453662949376",
+        "forced_minimum": 1,
+        "D": 0,
+        "half_rate_passes": true
+      },
+      {
+        "r": 32,
+        "kind": "prefix",
+        "tape": "00",
+        "count": "576376397360501760",
+        "forced_sum": "2040792145131124992",
+        "forced_minimum": 1,
+        "D": 1,
+        "half_rate_passes": true
+      },
+      {
+        "r": 32,
+        "kind": "prefix",
+        "tape": "000",
+        "count": "144179300921339448",
+        "forced_sum": "759211044923699052",
+        "forced_minimum": 3,
+        "D": 2,
+        "half_rate_passes": true
+      },
+      {
+        "r": 32,
+        "kind": "prefix",
+        "tape": "0001",
+        "count": "36048739417531524",
+        "forced_sum": "253989128574453168",
+        "forced_minimum": 3,
+        "D": 2,
+        "half_rate_passes": true
+      },
+      {
+        "r": 32,
+        "kind": "prefix",
+        "tape": "00011",
+        "count": "9119488263030108",
+        "forced_sum": "77066488317838644",
+        "forced_minimum": 3,
+        "D": 3,
+        "half_rate_passes": true
+      },
+      {
+        "r": 32,
+        "kind": "prefix",
+        "tape": "000111",
+        "count": "2290137378307038",
+        "forced_sum": "23102964066748878",
+        "forced_minimum": 3,
+        "D": 4,
+        "half_rate_passes": true
+      },
+      {
+        "r": 32,
+        "kind": "prefix",
+        "tape": "0001110",
+        "count": "546963800030118",
+        "forced_sum": "6485574814044750",
+        "forced_minimum": 3,
+        "D": 4,
+        "half_rate_passes": true
+      },
+      {
+        "r": 32,
+        "kind": "prefix",
+        "tape": "00011100",
+        "count": "126345892890204",
+        "forced_sum": "1709066008247724",
+        "forced_minimum": 3,
+        "D": 5,
+        "half_rate_passes": true
+      },
+      {
+        "r": 32,
+        "kind": "prefix",
+        "tape": "000111000",
+        "count": "36977226550344",
+        "forced_sum": "552660936110154",
+        "forced_minimum": 5,
+        "D": 6,
+        "half_rate_passes": true
+      },
+      {
+        "r": 32,
+        "kind": "node",
+        "tape": "000111000",
+        "count": "36977226550344",
+        "forced_sum": "552660936110154",
+        "forced_minimum": 5,
+        "D": 6,
+        "half_rate_passes": true
+      },
+      {
+        "r": 32,
+        "kind": "node",
+        "tape": "0001110000",
+        "count": "7920132963300",
+        "forced_sum": "127334408881680",
+        "forced_minimum": 7,
+        "D": 7,
+        "half_rate_passes": true
+      },
+      {
+        "r": 32,
+        "kind": "node",
+        "tape": "00011100000",
+        "count": "2236286197008",
+        "forced_sum": "39615422252238",
+        "forced_minimum": 8,
+        "D": 8,
+        "half_rate_passes": true
+      },
+      {
+        "r": 32,
+        "kind": "node",
+        "tape": "000111000000",
+        "count": "525721078404",
+        "forced_sum": "10790348213556",
+        "forced_minimum": 8,
+        "D": 9,
+        "half_rate_passes": true
+      },
+      {
+        "r": 32,
+        "kind": "node",
+        "tape": "0001110000000",
+        "count": "131513501232",
+        "forced_sum": "2842005430800",
+        "forced_minimum": 11,
+        "D": 10,
+        "half_rate_passes": true
+      },
+      {
+        "r": 32,
+        "kind": "node",
+        "tape": "00011100000000",
+        "count": "274617216",
+        "forced_sum": "9250905024",
+        "forced_minimum": 27,
+        "D": 11,
+        "half_rate_passes": true
+      },
+      {
+        "r": 32,
+        "kind": "node",
+        "tape": "00011100000001",
+        "count": "131238884016",
+        "forced_sum": "2873339647056",
+        "forced_minimum": 11,
+        "D": 10,
+        "half_rate_passes": true
+      },
+      {
+        "r": 32,
+        "kind": "node",
+        "tape": "000111000000010",
+        "count": "110962501344",
+        "forced_sum": "2545707307680",
+        "forced_minimum": 13,
+        "D": 10,
+        "half_rate_passes": true
+      },
+      {
+        "r": 32,
+        "kind": "node",
+        "tape": "000111000000011",
+        "count": "20276382672",
+        "forced_sum": "522383278032",
+        "forced_minimum": 18,
+        "D": 11,
+        "half_rate_passes": true
+      },
+      {
+        "r": 32,
+        "kind": "node",
+        "tape": "0001110000000111",
+        "count": "1146501216",
+        "forced_sum": "35638562736",
+        "forced_minimum": 25,
+        "D": 12,
+        "half_rate_passes": true
+      },
+      {
+        "r": 32,
+        "kind": "node",
+        "tape": "00011100000001110",
+        "count": "1146501216",
+        "forced_sum": "35638562736",
+        "forced_minimum": 25,
+        "D": 12,
+        "half_rate_passes": true
+      },
+      {
+        "r": 32,
+        "kind": "node",
+        "tape": "0001110000001",
+        "count": "16104578112",
+        "forced_sum": "409140600768",
+        "forced_minimum": 19,
+        "D": 9,
+        "half_rate_passes": true
+      },
+      {
+        "r": 32,
+        "kind": "node",
+        "tape": "00011100000010",
+        "count": "11217735360",
+        "forced_sum": "311091337152",
+        "forced_minimum": 22,
+        "D": 9,
+        "half_rate_passes": true
+      },
+      {
+        "r": 32,
+        "kind": "node",
+        "tape": "000111000001",
+        "count": "659516463036",
+        "forced_sum": "13023461137716",
+        "forced_minimum": 9,
+        "D": 8,
+        "half_rate_passes": true
+      },
+      {
+        "r": 32,
+        "kind": "node",
+        "tape": "0001110000010",
+        "count": "12375673128",
+        "forced_sum": "335588396544",
+        "forced_minimum": 19,
+        "D": 8,
+        "half_rate_passes": true
+      },
+      {
+        "r": 32,
+        "kind": "node",
+        "tape": "00011100000101",
+        "count": "62093304",
+        "forced_sum": "2209884768",
+        "forced_minimum": 29,
+        "D": 8,
+        "half_rate_passes": true
+      },
+      {
+        "r": 32,
+        "kind": "node",
+        "tape": "000111000001011",
+        "count": "62093304",
+        "forced_sum": "2209884768",
+        "forced_minimum": 29,
+        "D": 9,
+        "half_rate_passes": true
+      },
+      {
+        "r": 32,
+        "kind": "node",
+        "tape": "0001110000010111",
+        "count": "62093304",
+        "forced_sum": "2209884768",
+        "forced_minimum": 29,
+        "D": 10,
+        "half_rate_passes": true
+      },
+      {
+        "r": 32,
+        "kind": "node",
+        "tape": "00011100000101111",
+        "count": "62093304",
+        "forced_sum": "2209884768",
+        "forced_minimum": 29,
+        "D": 11,
+        "half_rate_passes": true
+      },
+      {
+        "r": 32,
+        "kind": "node",
+        "tape": "000111000001011111",
+        "count": "62093304",
+        "forced_sum": "2209884768",
+        "forced_minimum": 29,
+        "D": 12,
+        "half_rate_passes": true
+      },
+      {
+        "r": 32,
+        "kind": "node",
+        "tape": "0001110000011",
+        "count": "72018564156",
+        "forced_sum": "1648850009436",
+        "forced_minimum": 13,
+        "D": 9,
+        "half_rate_passes": true
+      },
+      {
+        "r": 32,
+        "kind": "node",
+        "tape": "00011100000111",
+        "count": "3060575280",
+        "forced_sum": "91163992752",
+        "forced_minimum": 24,
+        "D": 10,
+        "half_rate_passes": true
+      },
+      {
+        "r": 32,
+        "kind": "node",
+        "tape": "000111000001110",
+        "count": "3060575280",
+        "forced_sum": "91163992752",
+        "forced_minimum": 24,
+        "D": 10,
+        "half_rate_passes": true
+      },
+      {
+        "r": 32,
+        "kind": "node",
+        "tape": "0001110000011101",
+        "count": "3060575280",
+        "forced_sum": "91163992752",
+        "forced_minimum": 24,
+        "D": 10,
+        "half_rate_passes": true
+      },
+      {
+        "r": 32,
+        "kind": "node",
+        "tape": "00011100000111011",
+        "count": "3060575280",
+        "forced_sum": "91163992752",
+        "forced_minimum": 24,
+        "D": 11,
+        "half_rate_passes": true
+      },
+      {
+        "r": 32,
+        "kind": "node",
+        "tape": "00011100001",
+        "count": "975683972988",
+        "forced_sum": "19430063217162",
+        "forced_minimum": 12,
+        "D": 7,
+        "half_rate_passes": true
+      },
+      {
+        "r": 32,
+        "kind": "node",
+        "tape": "000111000010",
+        "count": "89239741848",
+        "forced_sum": "2138466547008",
+        "forced_minimum": 13,
+        "D": 7,
+        "half_rate_passes": true
+      },
+      {
+        "r": 32,
+        "kind": "node",
+        "tape": "0001110000100",
+        "count": "42183582084",
+        "forced_sum": "1058343922512",
+        "forced_minimum": 16,
+        "D": 8,
+        "half_rate_passes": true
+      },
+      {
+        "r": 32,
+        "kind": "node",
+        "tape": "00011100001001",
+        "count": "40975701984",
+        "forced_sum": "1033891967808",
+        "forced_minimum": 16,
+        "D": 8,
+        "half_rate_passes": true
+      },
+      {
+        "r": 32,
+        "kind": "node",
+        "tape": "0001110000101",
+        "count": "14470792884",
+        "forced_sum": "361379582568",
+        "forced_minimum": 15,
+        "D": 7,
+        "half_rate_passes": true
+      },
+      {
+        "r": 32,
+        "kind": "node",
+        "tape": "00011100001010",
+        "count": "311778720",
+        "forced_sum": "10404906192",
+        "forced_minimum": 27,
+        "D": 7,
+        "half_rate_passes": true
+      },
+      {
+        "r": 32,
+        "kind": "node",
+        "tape": "000111000010100",
+        "count": "311778720",
+        "forced_sum": "10404906192",
+        "forced_minimum": 27,
+        "D": 8,
+        "half_rate_passes": true
+      },
+      {
+        "r": 32,
+        "kind": "node",
+        "tape": "00011100001011",
+        "count": "8707129344",
+        "forced_sum": "248515983360",
+        "forced_minimum": 23,
+        "D": 8,
+        "half_rate_passes": true
+      },
+      {
+        "r": 32,
+        "kind": "node",
+        "tape": "000111000011",
+        "count": "334093643928",
+        "forced_sum": "6814173119724",
+        "forced_minimum": 12,
+        "D": 8,
+        "half_rate_passes": true
+      },
+      {
+        "r": 32,
+        "kind": "node",
+        "tape": "0001110000110",
+        "count": "214900638624",
+        "forced_sum": "4515596398080",
+        "forced_minimum": 12,
+        "D": 8,
+        "half_rate_passes": true
+      },
+      {
+        "r": 32,
+        "kind": "node",
+        "tape": "00011100001100",
+        "count": "66458118600",
+        "forced_sum": "1511155790244",
+        "forced_minimum": 13,
+        "D": 9,
+        "half_rate_passes": true
+      },
+      {
+        "r": 32,
+        "kind": "node",
+        "tape": "000111000011000",
+        "count": "6401856384",
+        "forced_sum": "182700597816",
+        "forced_minimum": 23,
+        "D": 10,
+        "half_rate_passes": true
+      },
+      {
+        "r": 32,
+        "kind": "node",
+        "tape": "000111000011001",
+        "count": "38398891104",
+        "forced_sum": "940426189632",
+        "forced_minimum": 16,
+        "D": 9,
+        "half_rate_passes": true
+      },
+      {
+        "r": 32,
+        "kind": "node",
+        "tape": "0001110000110011",
+        "count": "38398891104",
+        "forced_sum": "940426189632",
+        "forced_minimum": 16,
+        "D": 10,
+        "half_rate_passes": true
+      },
+      {
+        "r": 32,
+        "kind": "node",
+        "tape": "00011100001101",
+        "count": "148442520024",
+        "forced_sum": "3258961518744",
+        "forced_minimum": 12,
+        "D": 8,
+        "half_rate_passes": true
+      },
+      {
+        "r": 32,
+        "kind": "node",
+        "tape": "000111000011010",
+        "count": "1301142528",
+        "forced_sum": "40516070400",
+        "forced_minimum": 26,
+        "D": 8,
+        "half_rate_passes": true
+      },
+      {
+        "r": 32,
+        "kind": "node",
+        "tape": "0001110000110101",
+        "count": "1301142528",
+        "forced_sum": "40516070400",
+        "forced_minimum": 26,
+        "D": 8,
+        "half_rate_passes": true
+      },
+      {
+        "r": 32,
+        "kind": "node",
+        "tape": "00011100001101011",
+        "count": "1301142528",
+        "forced_sum": "40516070400",
+        "forced_minimum": 26,
+        "D": 9,
+        "half_rate_passes": true
+      },
+      {
+        "r": 32,
+        "kind": "node",
+        "tape": "000111000011010111",
+        "count": "1301142528",
+        "forced_sum": "40516070400",
+        "forced_minimum": 26,
+        "D": 10,
+        "half_rate_passes": true
+      },
+      {
+        "r": 32,
+        "kind": "node",
+        "tape": "0001110000111",
+        "count": "109754928072",
+        "forced_sum": "2410590387420",
+        "forced_minimum": 12,
+        "D": 9,
+        "half_rate_passes": true
+      },
+      {
+        "r": 32,
+        "kind": "node",
+        "tape": "00011100001110",
+        "count": "8839609056",
+        "forced_sum": "245900471328",
+        "forced_minimum": 19,
+        "D": 9,
+        "half_rate_passes": true
+      },
+      {
+        "r": 32,
+        "kind": "node",
+        "tape": "000111000011100",
+        "count": "8839609056",
+        "forced_sum": "245900471328",
+        "forced_minimum": 19,
+        "D": 10,
+        "half_rate_passes": true
+      },
+      {
+        "r": 32,
+        "kind": "node",
+        "tape": "0001110000111000",
+        "count": "8839609056",
+        "forced_sum": "245900471328",
+        "forced_minimum": 19,
+        "D": 11,
+        "half_rate_passes": true
+      },
+      {
+        "r": 32,
+        "kind": "node",
+        "tape": "00011100001110000",
+        "count": "8839609056",
+        "forced_sum": "245900471328",
+        "forced_minimum": 19,
+        "D": 12,
+        "half_rate_passes": true
+      },
+      {
+        "r": 32,
+        "kind": "node",
+        "tape": "000111000011100000",
+        "count": "8839609056",
+        "forced_sum": "245900471328",
+        "forced_minimum": 19,
+        "D": 13,
+        "half_rate_passes": true
+      },
+      {
+        "r": 32,
+        "kind": "node",
+        "tape": "0001110001",
+        "count": "8916426990036",
+        "forced_sum": "147509756835318",
+        "forced_minimum": 8,
+        "D": 6,
+        "half_rate_passes": true
+      },
+      {
+        "r": 32,
+        "kind": "node",
+        "tape": "00011100010",
+        "count": "3068666783586",
+        "forced_sum": "53851510961622",
+        "forced_minimum": 8,
+        "D": 6,
+        "half_rate_passes": true
+      },
+      {
+        "r": 32,
+        "kind": "node",
+        "tape": "000111000100",
+        "count": "155854471518",
+        "forced_sum": "3454259995530",
+        "forced_minimum": 13,
+        "D": 7,
+        "half_rate_passes": true
+      },
+      {
+        "r": 32,
+        "kind": "node",
+        "tape": "0001110001000",
+        "count": "27348504984",
+        "forced_sum": "688401107424",
+        "forced_minimum": 17,
+        "D": 8,
+        "half_rate_passes": true
+      },
+      {
+        "r": 32,
+        "kind": "node",
+        "tape": "00011100010001",
+        "count": "26836064640",
+        "forced_sum": "691652913984",
+        "forced_minimum": 18,
+        "D": 8,
+        "half_rate_passes": true
+      },
+      {
+        "r": 32,
+        "kind": "node",
+        "tape": "0001110001001",
+        "count": "28238129928",
+        "forced_sum": "660165869196",
+        "forced_minimum": 13,
+        "D": 7,
+        "half_rate_passes": true
+      },
+      {
+        "r": 32,
+        "kind": "node",
+        "tape": "00011100010010",
+        "count": "20092114800",
+        "forced_sum": "504498424572",
+        "forced_minimum": 15,
+        "D": 7,
+        "half_rate_passes": true
+      },
+      {
+        "r": 32,
+        "kind": "node",
+        "tape": "00011100010011",
+        "count": "3155683536",
+        "forced_sum": "95820098256",
+        "forced_minimum": 25,
+        "D": 8,
+        "half_rate_passes": true
+      },
+      {
+        "r": 32,
+        "kind": "node",
+        "tape": "000111000100110",
+        "count": "3155683536",
+        "forced_sum": "95820098256",
+        "forced_minimum": 25,
+        "D": 8,
+        "half_rate_passes": true
+      },
+      {
+        "r": 32,
+        "kind": "node",
+        "tape": "0001110001001101",
+        "count": "3155683536",
+        "forced_sum": "95820098256",
+        "forced_minimum": 25,
+        "D": 8,
+        "half_rate_passes": true
+      },
+      {
+        "r": 32,
+        "kind": "node",
+        "tape": "00011100010011010",
+        "count": "3155683536",
+        "forced_sum": "95820098256",
+        "forced_minimum": 25,
+        "D": 8,
+        "half_rate_passes": true
+      },
+      {
+        "r": 32,
+        "kind": "node",
+        "tape": "000111000100110100",
+        "count": "3155683536",
+        "forced_sum": "95820098256",
+        "forced_minimum": 25,
+        "D": 9,
+        "half_rate_passes": true
+      },
+      {
+        "r": 32,
+        "kind": "node",
+        "tape": "000111000101",
+        "count": "113580786492",
+        "forced_sum": "2635645638078",
+        "forced_minimum": 16,
+        "D": 6,
+        "half_rate_passes": true
+      },
+      {
+        "r": 32,
+        "kind": "node",
+        "tape": "0001110001010",
+        "count": "6683358276",
+        "forced_sum": "188910468648",
+        "forced_minimum": 19,
+        "D": 6,
+        "half_rate_passes": true
+      },
+      {
+        "r": 32,
+        "kind": "node",
+        "tape": "00011100010101",
+        "count": "6358746240",
+        "forced_sum": "179772068736",
+        "forced_minimum": 19,
+        "D": 6,
+        "half_rate_passes": true
+      },
+      {
+        "r": 32,
+        "kind": "node",
+        "tape": "000111000101010",
+        "count": "6358746240",
+        "forced_sum": "179772068736",
+        "forced_minimum": 19,
+        "D": 6,
+        "half_rate_passes": true
+      },
+      {
+        "r": 32,
+        "kind": "node",
+        "tape": "0001110001011",
+        "count": "81408820932",
+        "forced_sum": "1923247842768",
+        "forced_minimum": 17,
+        "D": 7,
+        "half_rate_passes": true
+      },
+      {
+        "r": 32,
+        "kind": "node",
+        "tape": "00011100010110",
+        "count": "171950688",
+        "forced_sum": "5914347840",
+        "forced_minimum": 30,
+        "D": 7,
+        "half_rate_passes": true
+      },
+      {
+        "r": 32,
+        "kind": "node",
+        "tape": "000111000101100",
+        "count": "171950688",
+        "forced_sum": "5914347840",
+        "forced_minimum": 30,
+        "D": 8,
+        "half_rate_passes": true
+      },
+      {
+        "r": 32,
+        "kind": "node",
+        "tape": "0001110001011001",
+        "count": "171950688",
+        "forced_sum": "5914347840",
+        "forced_minimum": 30,
+        "D": 8,
+        "half_rate_passes": true
+      },
+      {
+        "r": 32,
+        "kind": "node",
+        "tape": "00011100010110010",
+        "count": "171950688",
+        "forced_sum": "5914347840",
+        "forced_minimum": 30,
+        "D": 8,
+        "half_rate_passes": true
+      },
+      {
+        "r": 32,
+        "kind": "node",
+        "tape": "00011100011",
+        "count": "1716563596446",
+        "forced_sum": "33374367539604",
+        "forced_minimum": 10,
+        "D": 7,
+        "half_rate_passes": true
+      },
+      {
+        "r": 32,
+        "kind": "node",
+        "tape": "000111000110",
+        "count": "336096334584",
+        "forced_sum": "7383039443586",
+        "forced_minimum": 11,
+        "D": 7,
+        "half_rate_passes": true
+      },
+      {
+        "r": 32,
+        "kind": "node",
+        "tape": "0001110001100",
+        "count": "21407554476",
+        "forced_sum": "555712188948",
+        "forced_minimum": 19,
+        "D": 8,
+        "half_rate_passes": true
+      },
+      {
+        "r": 32,
+        "kind": "node",
+        "tape": "00011100011000",
+        "count": "1116209808",
+        "forced_sum": "35295205680",
+        "forced_minimum": 27,
+        "D": 9,
+        "half_rate_passes": true
+      },
+      {
+        "r": 32,
+        "kind": "node",
+        "tape": "000111000110000",
+        "count": "1116209808",
+        "forced_sum": "35295205680",
+        "forced_minimum": 27,
+        "D": 10,
+        "half_rate_passes": true
+      },
+      {
+        "r": 32,
+        "kind": "node",
+        "tape": "0001110001101",
+        "count": "67479132672",
+        "forced_sum": "1701888734592",
+        "forced_minimum": 18,
+        "D": 7,
+        "half_rate_passes": true
+      },
+      {
+        "r": 32,
+        "kind": "node",
+        "tape": "00011100011011",
+        "count": "13983363072",
+        "forced_sum": "383029243776",
+        "forced_minimum": 19,
+        "D": 8,
+        "half_rate_passes": true
+      },
+      {
+        "r": 32,
+        "kind": "node",
+        "tape": "000111000110110",
+        "count": "13983363072",
+        "forced_sum": "383029243776",
+        "forced_minimum": 19,
+        "D": 8,
+        "half_rate_passes": true
+      },
+      {
+        "r": 32,
+        "kind": "node",
+        "tape": "000111000111",
+        "count": "437769715266",
+        "forced_sum": "9450531339102",
+        "forced_minimum": 10,
+        "D": 8,
+        "half_rate_passes": true
+      },
+      {
+        "r": 32,
+        "kind": "node",
+        "tape": "0001110001110",
+        "count": "96302591280",
+        "forced_sum": "2255634166104",
+        "forced_minimum": 14,
+        "D": 8,
+        "half_rate_passes": true
+      },
+      {
+        "r": 32,
+        "kind": "node",
+        "tape": "00011100011101",
+        "count": "94850458272",
+        "forced_sum": "2251140685920",
+        "forced_minimum": 14,
+        "D": 8,
+        "half_rate_passes": true
+      },
+      {
+        "r": 32,
+        "kind": "node",
+        "tape": "0001110001111",
+        "count": "60253160742",
+        "forced_sum": "1447450592886",
+        "forced_minimum": 15,
+        "D": 9,
+        "half_rate_passes": true
+      },
+      {
+        "r": 35,
+        "kind": "prefix",
+        "tape": "0",
+        "count": "147573952589676412928",
+        "forced_sum": "267477789073083465728",
+        "forced_minimum": 1,
+        "D": 0,
+        "half_rate_passes": true
+      },
+      {
+        "r": 35,
+        "kind": "prefix",
+        "tape": "00",
+        "count": "36895834956755419136",
+        "forced_sum": "130627468837351628288",
+        "forced_minimum": 1,
+        "D": 1,
+        "half_rate_passes": true
+      },
+      {
+        "r": 35,
+        "kind": "prefix",
+        "tape": "000",
+        "count": "9219094469027551824",
+        "forced_sum": "48557510711626679120",
+        "forced_minimum": 3,
+        "D": 2,
+        "half_rate_passes": true
+      },
+      {
+        "r": 35,
+        "kind": "prefix",
+        "tape": "0001",
+        "count": "2308728685800264870",
+        "forced_sum": "16266905726194663442",
+        "forced_minimum": 3,
+        "D": 2,
+        "half_rate_passes": true
+      },
+      {
+        "r": 35,
+        "kind": "prefix",
+        "tape": "00011",
+        "count": "576074575051690968",
+        "forced_sum": "4883433791450984640",
+        "forced_minimum": 3,
+        "D": 3,
+        "half_rate_passes": true
+      },
+      {
+        "r": 35,
+        "kind": "prefix",
+        "tape": "000111",
+        "count": "145452961965210894",
+        "forced_sum": "1471508965365326274",
+        "forced_minimum": 3,
+        "D": 4,
+        "half_rate_passes": true
+      },
+      {
+        "r": 35,
+        "kind": "prefix",
+        "tape": "0001110",
+        "count": "36345252236364756",
+        "forced_sum": "427768760811778314",
+        "forced_minimum": 3,
+        "D": 4,
+        "half_rate_passes": true
+      },
+      {
+        "r": 35,
+        "kind": "prefix",
+        "tape": "00011100",
+        "count": "9158275556649792",
+        "forced_sum": "121880944405880574",
+        "forced_minimum": 3,
+        "D": 5,
+        "half_rate_passes": true
+      },
+      {
+        "r": 35,
+        "kind": "prefix",
+        "tape": "000111000",
+        "count": "2248825019423562",
+        "forced_sum": "33206176130366736",
+        "forced_minimum": 3,
+        "D": 6,
+        "half_rate_passes": true
+      },
+      {
+        "r": 35,
+        "kind": "node",
+        "tape": "000111000",
+        "count": "2248825019423562",
+        "forced_sum": "33206176130366736",
+        "forced_minimum": 3,
+        "D": 6,
+        "half_rate_passes": true
+      },
+      {
+        "r": 35,
+        "kind": "node",
+        "tape": "0001110000",
+        "count": "480589644032658",
+        "forced_sum": "7882048362942792",
+        "forced_minimum": 4,
+        "D": 7,
+        "half_rate_passes": true
+      },
+      {
+        "r": 35,
+        "kind": "node",
+        "tape": "00011100000",
+        "count": "164186984181834",
+        "forced_sum": "2855972530920420",
+        "forced_minimum": 7,
+        "D": 8,
+        "half_rate_passes": true
+      },
+      {
+        "r": 35,
+        "kind": "node",
+        "tape": "000111000000",
+        "count": "22409165708532",
+        "forced_sum": "460647865058454",
+        "forced_minimum": 9,
+        "D": 9,
+        "half_rate_passes": true
+      },
+      {
+        "r": 35,
+        "kind": "node",
+        "tape": "0001110000000",
+        "count": "3046170799872",
+        "forced_sum": "73049061403116",
+        "forced_minimum": 12,
+        "D": 10,
+        "half_rate_passes": true
+      },
+      {
+        "r": 35,
+        "kind": "node",
+        "tape": "00011100000000",
+        "count": "1500050303388",
+        "forced_sum": "36729002258892",
+        "forced_minimum": 13,
+        "D": 11,
+        "half_rate_passes": true
+      },
+      {
+        "r": 35,
+        "kind": "node",
+        "tape": "000111000000001",
+        "count": "327567553632",
+        "forced_sum": "8405435113308",
+        "forced_minimum": 17,
+        "D": 11,
+        "half_rate_passes": true
+      },
+      {
+        "r": 35,
+        "kind": "node",
+        "tape": "0001110000000010",
+        "count": "324532365048",
+        "forced_sum": "8733301593876",
+        "forced_minimum": 18,
+        "D": 11,
+        "half_rate_passes": true
+      },
+      {
+        "r": 35,
+        "kind": "node",
+        "tape": "00011100000001",
+        "count": "421420990680",
+        "forced_sum": "11699394836652",
+        "forced_minimum": 19,
+        "D": 10,
+        "half_rate_passes": true
+      },
+      {
+        "r": 35,
+        "kind": "node",
+        "tape": "0001110000001",
+        "count": "2141327254788",
+        "forced_sum": "49706250895746",
+        "forced_minimum": 12,
+        "D": 9,
+        "half_rate_passes": true
+      },
+      {
+        "r": 35,
+        "kind": "node",
+        "tape": "00011100000010",
+        "count": "1316635399296",
+        "forced_sum": "34913128899024",
+        "forced_minimum": 17,
+        "D": 9,
+        "half_rate_passes": true
+      },
+      {
+        "r": 35,
+        "kind": "node",
+        "tape": "000111000000101",
+        "count": "1316635399296",
+        "forced_sum": "34913128899024",
+        "forced_minimum": 17,
+        "D": 9,
+        "half_rate_passes": true
+      },
+      {
+        "r": 35,
+        "kind": "node",
+        "tape": "0001110000001011",
+        "count": "1316635399296",
+        "forced_sum": "34913128899024",
+        "forced_minimum": 17,
+        "D": 10,
+        "half_rate_passes": true
+      },
+      {
+        "r": 35,
+        "kind": "node",
+        "tape": "00011100000010111",
+        "count": "1316635399296",
+        "forced_sum": "34913128899024",
+        "forced_minimum": 17,
+        "D": 11,
+        "half_rate_passes": true
+      },
+      {
+        "r": 35,
+        "kind": "node",
+        "tape": "00011100000011",
+        "count": "200953760544",
+        "forced_sum": "5548718815830",
+        "forced_minimum": 16,
+        "D": 10,
+        "half_rate_passes": true
+      },
+      {
+        "r": 35,
+        "kind": "node",
+        "tape": "000111000000110",
+        "count": "153279260064",
+        "forced_sum": "4212076483926",
+        "forced_minimum": 16,
+        "D": 10,
+        "half_rate_passes": true
+      },
+      {
+        "r": 35,
+        "kind": "node",
+        "tape": "0001110000001101",
+        "count": "133568231472",
+        "forced_sum": "3810648344976",
+        "forced_minimum": 18,
+        "D": 10,
+        "half_rate_passes": true
+      },
+      {
+        "r": 35,
+        "kind": "node",
+        "tape": "00011100000011011",
+        "count": "133568231472",
+        "forced_sum": "3810648344976",
+        "forced_minimum": 18,
+        "D": 11,
+        "half_rate_passes": true
+      },
+      {
+        "r": 35,
+        "kind": "node",
+        "tape": "000111000001",
+        "count": "46510155592236",
+        "forced_sum": "889968552487614",
+        "forced_minimum": 7,
+        "D": 8,
+        "half_rate_passes": true
+      },
+      {
+        "r": 35,
+        "kind": "node",
+        "tape": "0001110000010",
+        "count": "23407456079250",
+        "forced_sum": "438120454473918",
+        "forced_minimum": 7,
+        "D": 8,
+        "half_rate_passes": true
+      },
+      {
+        "r": 35,
+        "kind": "node",
+        "tape": "00011100000100",
+        "count": "3316129715592",
+        "forced_sum": "74396001184344",
+        "forced_minimum": 13,
+        "D": 9,
+        "half_rate_passes": true
+      },
+      {
+        "r": 35,
+        "kind": "node",
+        "tape": "000111000001000",
+        "count": "2781199175328",
+        "forced_sum": "62109147444480",
+        "forced_minimum": 13,
+        "D": 10,
+        "half_rate_passes": true
+      },
+      {
+        "r": 35,
+        "kind": "node",
+        "tape": "0001110000010000",
+        "count": "2751835288608",
+        "forced_sum": "61581250615032",
+        "forced_minimum": 13,
+        "D": 11,
+        "half_rate_passes": true
+      },
+      {
+        "r": 35,
+        "kind": "node",
+        "tape": "000111000001001",
+        "count": "467739251784",
+        "forced_sum": "12721723790076",
+        "forced_minimum": 20,
+        "D": 9,
+        "half_rate_passes": true
+      },
+      {
+        "r": 35,
+        "kind": "node",
+        "tape": "00011100000101",
+        "count": "2011347140904",
+        "forced_sum": "50346864148050",
+        "forced_minimum": 14,
+        "D": 8,
+        "half_rate_passes": true
+      },
+      {
+        "r": 35,
+        "kind": "node",
+        "tape": "000111000001011",
+        "count": "135630724104",
+        "forced_sum": "3491894562210",
+        "forced_minimum": 16,
+        "D": 9,
+        "half_rate_passes": true
+      },
+      {
+        "r": 35,
+        "kind": "node",
+        "tape": "0001110000011",
+        "count": "6779322256986",
+        "forced_sum": "149241779276904",
+        "forced_minimum": 9,
+        "D": 9,
+        "half_rate_passes": true
+      },
+      {
+        "r": 35,
+        "kind": "node",
+        "tape": "00011100000110",
+        "count": "189851562936",
+        "forced_sum": "5518243325124",
+        "forced_minimum": 20,
+        "D": 9,
+        "half_rate_passes": true
+      },
+      {
+        "r": 35,
+        "kind": "node",
+        "tape": "000111000001100",
+        "count": "129583581624",
+        "forced_sum": "3857343093756",
+        "forced_minimum": 21,
+        "D": 10,
+        "half_rate_passes": true
+      },
+      {
+        "r": 35,
+        "kind": "node",
+        "tape": "000111000001101",
+        "count": "22011787584",
+        "forced_sum": "701905682736",
+        "forced_minimum": 25,
+        "D": 9,
+        "half_rate_passes": true
+      },
+      {
+        "r": 35,
+        "kind": "node",
+        "tape": "00011100000111",
+        "count": "4561872103404",
+        "forced_sum": "97999053944148",
+        "forced_minimum": 9,
+        "D": 10,
+        "half_rate_passes": true
+      },
+      {
+        "r": 35,
+        "kind": "node",
+        "tape": "000111000001111",
+        "count": "4551566434524",
+        "forced_sum": "97802505759996",
+        "forced_minimum": 9,
+        "D": 11,
+        "half_rate_passes": true
+      },
+      {
+        "r": 35,
+        "kind": "node",
+        "tape": "0001110000011110",
+        "count": "4306228232148",
+        "forced_sum": "97646581881360",
+        "forced_minimum": 12,
+        "D": 11,
+        "half_rate_passes": true
+      },
+      {
+        "r": 35,
+        "kind": "node",
+        "tape": "00011100000111100",
+        "count": "15719631120",
+        "forced_sum": "518274490176",
+        "forced_minimum": 26,
+        "D": 12,
+        "half_rate_passes": true
+      },
+      {
+        "r": 35,
+        "kind": "node",
+        "tape": "000111000001111001",
+        "count": "15719631120",
+        "forced_sum": "518274490176",
+        "forced_minimum": 26,
+        "D": 12,
+        "half_rate_passes": true
+      },
+      {
+        "r": 35,
+        "kind": "node",
+        "tape": "0001110000011110010",
+        "count": "15719631120",
+        "forced_sum": "518274490176",
+        "forced_minimum": 26,
+        "D": 12,
+        "half_rate_passes": true
+      },
+      {
+        "r": 35,
+        "kind": "node",
+        "tape": "00011100001",
+        "count": "140272602081012",
+        "forced_sum": "2551903864660224",
+        "forced_minimum": 7,
+        "D": 7,
+        "half_rate_passes": true
+      },
+      {
+        "r": 35,
+        "kind": "node",
+        "tape": "000111000010",
+        "count": "52471086833124",
+        "forced_sum": "1009193200264404",
+        "forced_minimum": 10,
+        "D": 7,
+        "half_rate_passes": true
+      },
+      {
+        "r": 35,
+        "kind": "node",
+        "tape": "0001110000100",
+        "count": "29630505901122",
+        "forced_sum": "588228299137224",
+        "forced_minimum": 10,
+        "D": 8,
+        "half_rate_passes": true
+      },
+      {
+        "r": 35,
+        "kind": "node",
+        "tape": "00011100001000",
+        "count": "1283771894130",
+        "forced_sum": "31695497188344",
+        "forced_minimum": 13,
+        "D": 9,
+        "half_rate_passes": true
+      },
+      {
+        "r": 35,
+        "kind": "node",
+        "tape": "000111000010000",
+        "count": "589719925224",
+        "forced_sum": "15247688289948",
+        "forced_minimum": 15,
+        "D": 10,
+        "half_rate_passes": true
+      },
+      {
+        "r": 35,
+        "kind": "node",
+        "tape": "0001110000100000",
+        "count": "585147065688",
+        "forced_sum": "15289805137428",
+        "forced_minimum": 15,
+        "D": 11,
+        "half_rate_passes": true
+      },
+      {
+        "r": 35,
+        "kind": "node",
+        "tape": "00011100001000001",
+        "count": "585147065688",
+        "forced_sum": "15289805137428",
+        "forced_minimum": 15,
+        "D": 11,
+        "half_rate_passes": true
+      },
+      {
+        "r": 35,
+        "kind": "node",
+        "tape": "000111000010000010",
+        "count": "585147065688",
+        "forced_sum": "15289805137428",
+        "forced_minimum": 15,
+        "D": 11,
+        "half_rate_passes": true
+      },
+      {
+        "r": 35,
+        "kind": "node",
+        "tape": "0001110000100001",
+        "count": "4572859536",
+        "forced_sum": "162077893488",
+        "forced_minimum": 30,
+        "D": 10,
+        "half_rate_passes": true
+      },
+      {
+        "r": 35,
+        "kind": "node",
+        "tape": "00011100001000011",
+        "count": "4572859536",
+        "forced_sum": "162077893488",
+        "forced_minimum": 30,
+        "D": 11,
+        "half_rate_passes": true
+      },
+      {
+        "r": 35,
+        "kind": "node",
+        "tape": "000111000010000111",
+        "count": "4572859536",
+        "forced_sum": "162077893488",
+        "forced_minimum": 30,
+        "D": 12,
+        "half_rate_passes": true
+      },
+      {
+        "r": 35,
+        "kind": "node",
+        "tape": "000111000010001",
+        "count": "229590621396",
+        "forced_sum": "6605809753554",
+        "forced_minimum": 20,
+        "D": 9,
+        "half_rate_passes": true
+      },
+      {
+        "r": 35,
+        "kind": "node",
+        "tape": "00011100001001",
+        "count": "23994106540308",
+        "forced_sum": "483216595477812",
+        "forced_minimum": 11,
+        "D": 8,
+        "half_rate_passes": true
+      },
+      {
+        "r": 35,
+        "kind": "node",
+        "tape": "000111000010010",
+        "count": "251349137856",
+        "forced_sum": "7091209675908",
+        "forced_minimum": 18,
+        "D": 8,
+        "half_rate_passes": true
+      },
+      {
+        "r": 35,
+        "kind": "node",
+        "tape": "0001110000100100",
+        "count": "148346686656",
+        "forced_sum": "4426754571648",
+        "forced_minimum": 22,
+        "D": 9,
+        "half_rate_passes": true
+      },
+      {
+        "r": 35,
+        "kind": "node",
+        "tape": "000111000010011",
+        "count": "1918919858220",
+        "forced_sum": "45118739270880",
+        "forced_minimum": 15,
+        "D": 9,
+        "half_rate_passes": true
+      },
+      {
+        "r": 35,
+        "kind": "node",
+        "tape": "0001110000100110",
+        "count": "4384742544",
+        "forced_sum": "154056479040",
+        "forced_minimum": 28,
+        "D": 9,
+        "half_rate_passes": true
+      },
+      {
+        "r": 35,
+        "kind": "node",
+        "tape": "00011100001001100",
+        "count": "4384742544",
+        "forced_sum": "154056479040",
+        "forced_minimum": 28,
+        "D": 10,
+        "half_rate_passes": true
+      },
+      {
+        "r": 35,
+        "kind": "node",
+        "tape": "0001110000101",
+        "count": "1097289088308",
+        "forced_sum": "26766898605702",
+        "forced_minimum": 14,
+        "D": 7,
+        "half_rate_passes": true
+      },
+      {
+        "r": 35,
+        "kind": "node",
+        "tape": "00011100001010",
+        "count": "489643405920",
+        "forced_sum": "13078089810576",
+        "forced_minimum": 18,
+        "D": 7,
+        "half_rate_passes": true
+      },
+      {
+        "r": 35,
+        "kind": "node",
+        "tape": "000111000010100",
+        "count": "354772970496",
+        "forced_sum": "9897081852672",
+        "forced_minimum": 19,
+        "D": 8,
+        "half_rate_passes": true
+      },
+      {
+        "r": 35,
+        "kind": "node",
+        "tape": "00011100001011",
+        "count": "98257536",
+        "forced_sum": "4031078400",
+        "forced_minimum": 36,
+        "D": 8,
+        "half_rate_passes": true
+      },
+      {
+        "r": 35,
+        "kind": "node",
+        "tape": "000111000010111",
+        "count": "98257536",
+        "forced_sum": "4031078400",
+        "forced_minimum": 36,
+        "D": 9,
+        "half_rate_passes": true
+      },
+      {
+        "r": 35,
+        "kind": "node",
+        "tape": "0001110000101110",
+        "count": "98257536",
+        "forced_sum": "4031078400",
+        "forced_minimum": 36,
+        "D": 9,
+        "half_rate_passes": true
+      },
+      {
+        "r": 35,
+        "kind": "node",
+        "tape": "00011100001011100",
+        "count": "98257536",
+        "forced_sum": "4031078400",
+        "forced_minimum": 36,
+        "D": 10,
+        "half_rate_passes": true
+      },
+      {
+        "r": 35,
+        "kind": "node",
+        "tape": "000111000011",
+        "count": "37330157033658",
+        "forced_sum": "751778964950634",
+        "forced_minimum": 9,
+        "D": 8,
+        "half_rate_passes": true
+      },
+      {
+        "r": 35,
+        "kind": "node",
+        "tape": "0001110000110",
+        "count": "8933328266166",
+        "forced_sum": "191119534295562",
+        "forced_minimum": 12,
+        "D": 8,
+        "half_rate_passes": true
+      },
+      {
+        "r": 35,
+        "kind": "node",
+        "tape": "00011100001100",
+        "count": "6645827724498",
+        "forced_sum": "148684863705786",
+        "forced_minimum": 13,
+        "D": 9,
+        "half_rate_passes": true
+      },
+      {
+        "r": 35,
+        "kind": "node",
+        "tape": "000111000011000",
+        "count": "6277398566130",
+        "forced_sum": "141775896960684",
+        "forced_minimum": 13,
+        "D": 10,
+        "half_rate_passes": true
+      },
+      {
+        "r": 35,
+        "kind": "node",
+        "tape": "0001110000110000",
+        "count": "6116088245490",
+        "forced_sum": "138704696517348",
+        "forced_minimum": 13,
+        "D": 11,
+        "half_rate_passes": true
+      },
+      {
+        "r": 35,
+        "kind": "node",
+        "tape": "00011100001100000",
+        "count": "1239750743616",
+        "forced_sum": "32317830508068",
+        "forced_minimum": 17,
+        "D": 12,
+        "half_rate_passes": true
+      },
+      {
+        "r": 35,
+        "kind": "node",
+        "tape": "000111000011000000",
+        "count": "1239750743616",
+        "forced_sum": "32317830508068",
+        "forced_minimum": 17,
+        "D": 13,
+        "half_rate_passes": true
+      },
+      {
+        "r": 35,
+        "kind": "node",
+        "tape": "00011100001101",
+        "count": "541886290848",
+        "forced_sum": "14118697715832",
+        "forced_minimum": 16,
+        "D": 8,
+        "half_rate_passes": true
+      },
+      {
+        "r": 35,
+        "kind": "node",
+        "tape": "000111000011010",
+        "count": "10266652800",
+        "forced_sum": "347092646400",
+        "forced_minimum": 26,
+        "D": 8,
+        "half_rate_passes": true
+      },
+      {
+        "r": 35,
+        "kind": "node",
+        "tape": "0001110000110100",
+        "count": "4931772480",
+        "forced_sum": "171700005312",
+        "forced_minimum": 28,
+        "D": 9,
+        "half_rate_passes": true
+      },
+      {
+        "r": 35,
+        "kind": "node",
+        "tape": "00011100001101001",
+        "count": "4931772480",
+        "forced_sum": "171700005312",
+        "forced_minimum": 28,
+        "D": 9,
+        "half_rate_passes": true
+      },
+      {
+        "r": 35,
+        "kind": "node",
+        "tape": "000111000011010011",
+        "count": "4931772480",
+        "forced_sum": "171700005312",
+        "forced_minimum": 28,
+        "D": 10,
+        "half_rate_passes": true
+      },
+      {
+        "r": 35,
+        "kind": "node",
+        "tape": "0001110000110100110",
+        "count": "4931772480",
+        "forced_sum": "171700005312",
+        "forced_minimum": 28,
+        "D": 10,
+        "half_rate_passes": true
+      },
+      {
+        "r": 35,
+        "kind": "node",
+        "tape": "0001110000111",
+        "count": "9266017676112",
+        "forced_sum": "195015882435012",
+        "forced_minimum": 10,
+        "D": 9,
+        "half_rate_passes": true
+      },
+      {
+        "r": 35,
+        "kind": "node",
+        "tape": "00011100001110",
+        "count": "5972948155080",
+        "forced_sum": "129074092601508",
+        "forced_minimum": 10,
+        "D": 9,
+        "half_rate_passes": true
+      },
+      {
+        "r": 35,
+        "kind": "node",
+        "tape": "000111000011101",
+        "count": "5652940786344",
+        "forced_sum": "126306752788296",
+        "forced_minimum": 11,
+        "D": 9,
+        "half_rate_passes": true
+      },
+      {
+        "r": 35,
+        "kind": "node",
+        "tape": "0001110000111010",
+        "count": "2036954304",
+        "forced_sum": "74817654912",
+        "forced_minimum": 31,
+        "D": 9,
+        "half_rate_passes": true
+      },
+      {
+        "r": 35,
+        "kind": "node",
+        "tape": "00011100001110100",
+        "count": "2036954304",
+        "forced_sum": "74817654912",
+        "forced_minimum": 31,
+        "D": 10,
+        "half_rate_passes": true
+      },
+      {
+        "r": 35,
+        "kind": "node",
+        "tape": "0001110000111011",
+        "count": "6007986432",
+        "forced_sum": "212623639200",
+        "forced_minimum": 31,
+        "D": 10,
+        "half_rate_passes": true
+      },
+      {
+        "r": 35,
+        "kind": "node",
+        "tape": "00011100001110111",
+        "count": "6007986432",
+        "forced_sum": "212623639200",
+        "forced_minimum": 31,
+        "D": 11,
+        "half_rate_passes": true
+      },
+      {
+        "r": 35,
+        "kind": "node",
+        "tape": "00011100001111",
+        "count": "904800120984",
+        "forced_sum": "22190359123872",
+        "forced_minimum": 16,
+        "D": 10,
+        "half_rate_passes": true
+      },
+      {
+        "r": 35,
+        "kind": "node",
+        "tape": "000111000011110",
+        "count": "895180645224",
+        "forced_sum": "21925082409912",
+        "forced_minimum": 16,
+        "D": 10,
+        "half_rate_passes": true
+      },
+      {
+        "r": 35,
+        "kind": "node",
+        "tape": "0001110000111101",
+        "count": "775275776928",
+        "forced_sum": "19357671257856",
+        "forced_minimum": 16,
+        "D": 10,
+        "half_rate_passes": true
+      },
+      {
+        "r": 35,
+        "kind": "node",
+        "tape": "00011100001111010",
+        "count": "775275776928",
+        "forced_sum": "19357671257856",
+        "forced_minimum": 16,
+        "D": 10,
+        "half_rate_passes": true
+      },
+      {
+        "r": 35,
+        "kind": "node",
+        "tape": "000111000011110101",
+        "count": "775275776928",
+        "forced_sum": "19357671257856",
+        "forced_minimum": 16,
+        "D": 10,
+        "half_rate_passes": true
+      },
+      {
+        "r": 35,
+        "kind": "node",
+        "tape": "0001110000111101010",
+        "count": "775275776928",
+        "forced_sum": "19357671257856",
+        "forced_minimum": 16,
+        "D": 10,
+        "half_rate_passes": true
+      },
+      {
+        "r": 35,
+        "kind": "node",
+        "tape": "00011100001111010101",
+        "count": "775275776928",
+        "forced_sum": "19357671257856",
+        "forced_minimum": 16,
+        "D": 10,
+        "half_rate_passes": true
+      },
+      {
+        "r": 35,
+        "kind": "node",
+        "tape": "000111000011111",
+        "count": "9619475760",
+        "forced_sum": "310836980304",
+        "forced_minimum": 23,
+        "D": 11,
+        "half_rate_passes": true
+      },
+      {
+        "r": 35,
+        "kind": "node",
+        "tape": "0001110000111111",
+        "count": "5104667952",
+        "forced_sum": "166101530256",
+        "forced_minimum": 24,
+        "D": 12,
+        "half_rate_passes": true
+      },
+      {
+        "r": 35,
+        "kind": "node",
+        "tape": "00011100001111111",
+        "count": "17006112",
+        "forced_sum": "748268928",
+        "forced_minimum": 40,
+        "D": 13,
+        "half_rate_passes": true
+      },
+      {
+        "r": 35,
+        "kind": "node",
+        "tape": "0001110001",
+        "count": "680217045278562",
+        "forced_sum": "10922473464325164",
+        "forced_minimum": 4,
+        "D": 6,
+        "half_rate_passes": true
+      },
+      {
+        "r": 35,
+        "kind": "node",
+        "tape": "00011100010",
+        "count": "221682222153774",
+        "forced_sum": "3724979724223992",
+        "forced_minimum": 7,
+        "D": 6,
+        "half_rate_passes": true
+      },
+      {
+        "r": 35,
+        "kind": "node",
+        "tape": "000111000100",
+        "count": "33886495040868",
+        "forced_sum": "655934808328326",
+        "forced_minimum": 9,
+        "D": 7,
+        "half_rate_passes": true
+      },
+      {
+        "r": 35,
+        "kind": "node",
+        "tape": "0001110001000",
+        "count": "419302216332",
+        "forced_sum": "10668639738348",
+        "forced_minimum": 14,
+        "D": 8,
+        "half_rate_passes": true
+      },
+      {
+        "r": 35,
+        "kind": "node",
+        "tape": "00011100010000",
+        "count": "98032467456",
+        "forced_sum": "2979207402624",
+        "forced_minimum": 22,
+        "D": 9,
+        "half_rate_passes": true
+      },
+      {
+        "r": 35,
+        "kind": "node",
+        "tape": "00011100010001",
+        "count": "179906679072",
+        "forced_sum": "4533705435888",
+        "forced_minimum": 15,
+        "D": 8,
+        "half_rate_passes": true
+      },
+      {
+        "r": 35,
+        "kind": "node",
+        "tape": "000111000100010",
+        "count": "21057345792",
+        "forced_sum": "670993155072",
+        "forced_minimum": 22,
+        "D": 8,
+        "half_rate_passes": true
+      },
+      {
+        "r": 35,
+        "kind": "node",
+        "tape": "0001110001001",
+        "count": "20770553821104",
+        "forced_sum": "402161286625632",
+        "forced_minimum": 10,
+        "D": 7,
+        "half_rate_passes": true
+      },
+      {
+        "r": 35,
+        "kind": "node",
+        "tape": "00011100010010",
+        "count": "19526847780096",
+        "forced_sum": "392521873135536",
+        "forced_minimum": 10,
+        "D": 7,
+        "half_rate_passes": true
+      },
+      {
+        "r": 35,
+        "kind": "node",
+        "tape": "000111000100100",
+        "count": "1587237120",
+        "forced_sum": "58994202528",
+        "forced_minimum": 33,
+        "D": 8,
+        "half_rate_passes": true
+      },
+      {
+        "r": 35,
+        "kind": "node",
+        "tape": "000111000100101",
+        "count": "100142438400",
+        "forced_sum": "2906653854528",
+        "forced_minimum": 21,
+        "D": 7,
+        "half_rate_passes": true
+      },
+      {
+        "r": 35,
+        "kind": "node",
+        "tape": "0001110001001011",
+        "count": "100142438400",
+        "forced_sum": "2906653854528",
+        "forced_minimum": 21,
+        "D": 8,
+        "half_rate_passes": true
+      },
+      {
+        "r": 35,
+        "kind": "node",
+        "tape": "00011100010010111",
+        "count": "100142438400",
+        "forced_sum": "2906653854528",
+        "forced_minimum": 21,
+        "D": 9,
+        "half_rate_passes": true
+      },
+      {
+        "r": 35,
+        "kind": "node",
+        "tape": "00011100010011",
+        "count": "313366254552",
+        "forced_sum": "9011807195760",
+        "forced_minimum": 18,
+        "D": 8,
+        "half_rate_passes": true
+      },
+      {
+        "r": 35,
+        "kind": "node",
+        "tape": "000111000100111",
+        "count": "312854811480",
+        "forced_sum": "8994636061488",
+        "forced_minimum": 18,
+        "D": 9,
+        "half_rate_passes": true
+      },
+      {
+        "r": 35,
+        "kind": "node",
+        "tape": "0001110001001110",
+        "count": "243746748720",
+        "forced_sum": "7152175254168",
+        "forced_minimum": 21,
+        "D": 9,
+        "half_rate_passes": true
+      },
+      {
+        "r": 35,
+        "kind": "node",
+        "tape": "00011100010011100",
+        "count": "243746748720",
+        "forced_sum": "7152175254168",
+        "forced_minimum": 21,
+        "D": 10,
+        "half_rate_passes": true
+      },
+      {
+        "r": 35,
+        "kind": "node",
+        "tape": "000111000100111000",
+        "count": "243746748720",
+        "forced_sum": "7152175254168",
+        "forced_minimum": 21,
+        "D": 11,
+        "half_rate_passes": true
+      },
+      {
+        "r": 35,
+        "kind": "node",
+        "tape": "000111000101",
+        "count": "14242775868882",
+        "forced_sum": "289098052190640",
+        "forced_minimum": 9,
+        "D": 6,
+        "half_rate_passes": true
+      },
+      {
+        "r": 35,
+        "kind": "node",
+        "tape": "0001110001010",
+        "count": "7658268763788",
+        "forced_sum": "160254804074490",
+        "forced_minimum": 10,
+        "D": 6,
+        "half_rate_passes": true
+      },
+      {
+        "r": 35,
+        "kind": "node",
+        "tape": "00011100010100",
+        "count": "748349176320",
+        "forced_sum": "19910396559816",
+        "forced_minimum": 14,
+        "D": 7,
+        "half_rate_passes": true
+      },
+      {
+        "r": 35,
+        "kind": "node",
+        "tape": "000111000101000",
+        "count": "511471683792",
+        "forced_sum": "13817681731512",
+        "forced_minimum": 15,
+        "D": 8,
+        "half_rate_passes": true
+      },
+      {
+        "r": 35,
+        "kind": "node",
+        "tape": "000111000101001",
+        "count": "195671158272",
+        "forced_sum": "5825668874112",
+        "forced_minimum": 21,
+        "D": 7,
+        "half_rate_passes": true
+      },
+      {
+        "r": 35,
+        "kind": "node",
+        "tape": "0001110001010011",
+        "count": "195671158272",
+        "forced_sum": "5825668874112",
+        "forced_minimum": 21,
+        "D": 8,
+        "half_rate_passes": true
+      },
+      {
+        "r": 35,
+        "kind": "node",
+        "tape": "00011100010101",
+        "count": "793985060376",
+        "forced_sum": "19639918003176",
+        "forced_minimum": 15,
+        "D": 6,
+        "half_rate_passes": true
+      },
+      {
+        "r": 35,
+        "kind": "node",
+        "tape": "000111000101010",
+        "count": "5389835256",
+        "forced_sum": "184866620112",
+        "forced_minimum": 25,
+        "D": 6,
+        "half_rate_passes": true
+      },
+      {
+        "r": 35,
+        "kind": "node",
+        "tape": "000111000101011",
+        "count": "12286391040",
+        "forced_sum": "417871664640",
+        "forced_minimum": 28,
+        "D": 7,
+        "half_rate_passes": true
+      },
+      {
+        "r": 35,
+        "kind": "node",
+        "tape": "0001110001011",
+        "count": "1628798367906",
+        "forced_sum": "38764841009184",
+        "forced_minimum": 12,
+        "D": 7,
+        "half_rate_passes": true
+      },
+      {
+        "r": 35,
+        "kind": "node",
+        "tape": "00011100010110",
+        "count": "740692111698",
+        "forced_sum": "18434059800714",
+        "forced_minimum": 17,
+        "D": 7,
+        "half_rate_passes": true
+      },
+      {
+        "r": 35,
+        "kind": "node",
+        "tape": "000111000101100",
+        "count": "132895301778",
+        "forced_sum": "3885570260010",
+        "forced_minimum": 17,
+        "D": 8,
+        "half_rate_passes": true
+      },
+      {
+        "r": 35,
+        "kind": "node",
+        "tape": "00011100010111",
+        "count": "56615918760",
+        "forced_sum": "1626353816580",
+        "forced_minimum": 18,
+        "D": 8,
+        "half_rate_passes": true
+      },
+      {
+        "r": 35,
+        "kind": "node",
+        "tape": "000111000101110",
+        "count": "56615918760",
+        "forced_sum": "1626353816580",
+        "forced_minimum": 18,
+        "D": 8,
+        "half_rate_passes": true
+      },
+      {
+        "r": 35,
+        "kind": "node",
+        "tape": "00011100011",
+        "count": "107695904049378",
+        "forced_sum": "1993236266526138",
+        "forced_minimum": 6,
+        "D": 7,
+        "half_rate_passes": true
+      },
+      {
+        "r": 35,
+        "kind": "node",
+        "tape": "000111000110",
+        "count": "31181938566120",
+        "forced_sum": "616256245026126",
+        "forced_minimum": 8,
+        "D": 7,
+        "half_rate_passes": true
+      },
+      {
+        "r": 35,
+        "kind": "node",
+        "tape": "0001110001100",
+        "count": "14845432230072",
+        "forced_sum": "299792533984632",
+        "forced_minimum": 9,
+        "D": 8,
+        "half_rate_passes": true
+      },
+      {
+        "r": 35,
+        "kind": "node",
+        "tape": "00011100011000",
+        "count": "2151463961880",
+        "forced_sum": "48430390494528",
+        "forced_minimum": 13,
+        "D": 9,
+        "half_rate_passes": true
+      },
+      {
+        "r": 35,
+        "kind": "node",
+        "tape": "000111000110000",
+        "count": "2059804429920",
+        "forced_sum": "51911981116560",
+        "forced_minimum": 16,
+        "D": 10,
+        "half_rate_passes": true
+      },
+      {
+        "r": 35,
+        "kind": "node",
+        "tape": "00011100011001",
+        "count": "6737156312328",
+        "forced_sum": "138942419563368",
+        "forced_minimum": 12,
+        "D": 8,
+        "half_rate_passes": true
+      },
+      {
+        "r": 35,
+        "kind": "node",
+        "tape": "000111000110010",
+        "count": "5738995008144",
+        "forced_sum": "115753147814304",
+        "forced_minimum": 13,
+        "D": 8,
+        "half_rate_passes": true
+      },
+      {
+        "r": 35,
+        "kind": "node",
+        "tape": "0001110001100101",
+        "count": "5463664690176",
+        "forced_sum": "136395696346560",
+        "forced_minimum": 18,
+        "D": 8,
+        "half_rate_passes": true
+      },
+      {
+        "r": 35,
+        "kind": "node",
+        "tape": "000111000110011",
+        "count": "88197475968",
+        "forced_sum": "2682945325152",
+        "forced_minimum": 21,
+        "D": 9,
+        "half_rate_passes": true
+      },
+      {
+        "r": 35,
+        "kind": "node",
+        "tape": "0001110001100111",
+        "count": "88197475968",
+        "forced_sum": "2682945325152",
+        "forced_minimum": 21,
+        "D": 10,
+        "half_rate_passes": true
+      },
+      {
+        "r": 35,
+        "kind": "node",
+        "tape": "00011100011001111",
+        "count": "88197475968",
+        "forced_sum": "2682945325152",
+        "forced_minimum": 21,
+        "D": 11,
+        "half_rate_passes": true
+      },
+      {
+        "r": 35,
+        "kind": "node",
+        "tape": "000111000110011110",
+        "count": "88197475968",
+        "forced_sum": "2682945325152",
+        "forced_minimum": 21,
+        "D": 11,
+        "half_rate_passes": true
+      },
+      {
+        "r": 35,
+        "kind": "node",
+        "tape": "0001110001101",
+        "count": "3186155811816",
+        "forced_sum": "72606766514148",
+        "forced_minimum": 11,
+        "D": 7,
+        "half_rate_passes": true
+      },
+      {
+        "r": 35,
+        "kind": "node",
+        "tape": "00011100011010",
+        "count": "2481754377168",
+        "forced_sum": "60072448895064",
+        "forced_minimum": 13,
+        "D": 7,
+        "half_rate_passes": true
+      },
+      {
+        "r": 35,
+        "kind": "node",
+        "tape": "000111000110101",
+        "count": "2332861084368",
+        "forced_sum": "57179071450512",
+        "forced_minimum": 13,
+        "D": 7,
+        "half_rate_passes": true
+      },
+      {
+        "r": 35,
+        "kind": "node",
+        "tape": "0001110001101011",
+        "count": "2332861084368",
+        "forced_sum": "57179071450512",
+        "forced_minimum": 13,
+        "D": 8,
+        "half_rate_passes": true
+      },
+      {
+        "r": 35,
+        "kind": "node",
+        "tape": "00011100011011",
+        "count": "35676933408",
+        "forced_sum": "1087523243928",
+        "forced_minimum": 22,
+        "D": 8,
+        "half_rate_passes": true
+      },
+      {
+        "r": 35,
+        "kind": "node",
+        "tape": "000111000110110",
+        "count": "6481218240",
+        "forced_sum": "226811775456",
+        "forced_minimum": 30,
+        "D": 8,
+        "half_rate_passes": true
+      },
+      {
+        "r": 35,
+        "kind": "node",
+        "tape": "000111000111",
+        "count": "18357637294260",
+        "forced_sum": "378932662260198",
+        "forced_minimum": 9,
+        "D": 8,
+        "half_rate_passes": true
+      },
+      {
+        "r": 35,
+        "kind": "node",
+        "tape": "0001110001110",
+        "count": "10241613790344",
+        "forced_sum": "217625907992364",
+        "forced_minimum": 9,
+        "D": 8,
+        "half_rate_passes": true
+      },
+      {
+        "r": 35,
+        "kind": "node",
+        "tape": "00011100011100",
+        "count": "4957085593656",
+        "forced_sum": "107346869812728",
+        "forced_minimum": 9,
+        "D": 9,
+        "half_rate_passes": true
+      },
+      {
+        "r": 35,
+        "kind": "node",
+        "tape": "000111000111000",
+        "count": "762390456984",
+        "forced_sum": "19888158690864",
+        "forced_minimum": 18,
+        "D": 10,
+        "half_rate_passes": true
+      },
+      {
+        "r": 35,
+        "kind": "node",
+        "tape": "0001110001110001",
+        "count": "762390456984",
+        "forced_sum": "19888158690864",
+        "forced_minimum": 18,
+        "D": 10,
+        "half_rate_passes": true
+      },
+      {
+        "r": 35,
+        "kind": "node",
+        "tape": "000111000111001",
+        "count": "777697943580",
+        "forced_sum": "20223588941064",
+        "forced_minimum": 16,
+        "D": 9,
+        "half_rate_passes": true
+      },
+      {
+        "r": 35,
+        "kind": "node",
+        "tape": "0001110001110010",
+        "count": "176359680",
+        "forced_sum": "7167761280",
+        "forced_minimum": 37,
+        "D": 9,
+        "half_rate_passes": true
+      },
+      {
+        "r": 35,
+        "kind": "node",
+        "tape": "00011100011101",
+        "count": "2355362395452",
+        "forced_sum": "53798666091660",
+        "forced_minimum": 11,
+        "D": 8,
+        "half_rate_passes": true
+      },
+      {
+        "r": 35,
+        "kind": "node",
+        "tape": "000111000111010",
+        "count": "50208621120",
+        "forced_sum": "1496404011600",
+        "forced_minimum": 20,
+        "D": 8,
+        "half_rate_passes": true
+      },
+      {
+        "r": 35,
+        "kind": "node",
+        "tape": "0001110001110100",
+        "count": "925888320",
+        "forced_sum": "34846468272",
+        "forced_minimum": 32,
+        "D": 9,
+        "half_rate_passes": true
+      },
+      {
+        "r": 35,
+        "kind": "node",
+        "tape": "00011100011101000",
+        "count": "925888320",
+        "forced_sum": "34846468272",
+        "forced_minimum": 32,
+        "D": 10,
+        "half_rate_passes": true
+      },
+      {
+        "r": 35,
+        "kind": "node",
+        "tape": "000111000111010000",
+        "count": "925888320",
+        "forced_sum": "34846468272",
+        "forced_minimum": 32,
+        "D": 11,
+        "half_rate_passes": true
+      },
+      {
+        "r": 35,
+        "kind": "node",
+        "tape": "0001110001110101",
+        "count": "3135283200",
+        "forced_sum": "108250691328",
+        "forced_minimum": 29,
+        "D": 8,
+        "half_rate_passes": true
+      },
+      {
+        "r": 35,
+        "kind": "node",
+        "tape": "000111000111011",
+        "count": "306981130176",
+        "forced_sum": "8855593665012",
+        "forced_minimum": 21,
+        "D": 9,
+        "half_rate_passes": true
+      },
+      {
+        "r": 35,
+        "kind": "node",
+        "tape": "0001110001111",
+        "count": "1727177843412",
+        "forced_sum": "42169783242816",
+        "forced_minimum": 15,
+        "D": 9,
+        "half_rate_passes": true
+      },
+      {
+        "r": 35,
+        "kind": "node",
+        "tape": "00011100011110",
+        "count": "108653939136",
+        "forced_sum": "3270160336392",
+        "forced_minimum": 24,
+        "D": 9,
+        "half_rate_passes": true
+      },
+      {
+        "r": 35,
+        "kind": "node",
+        "tape": "000111000111101",
+        "count": "986354496",
+        "forced_sum": "37242597960",
+        "forced_minimum": 32,
+        "D": 9,
+        "half_rate_passes": true
+      },
+      {
+        "r": 35,
+        "kind": "node",
+        "tape": "0001110001111010",
+        "count": "986354496",
+        "forced_sum": "37242597960",
+        "forced_minimum": 32,
+        "D": 9,
+        "half_rate_passes": true
+      },
+      {
+        "r": 35,
+        "kind": "node",
+        "tape": "00011100011111",
+        "count": "284012568",
+        "forced_sum": "11185000344",
+        "forced_minimum": 34,
+        "D": 10,
+        "half_rate_passes": true
+      },
+      {
+        "r": 35,
+        "kind": "node",
+        "tape": "000111000111110",
+        "count": "36006768",
+        "forced_sum": "1551720240",
+        "forced_minimum": 40,
+        "D": 10,
+        "half_rate_passes": true
+      },
+      {
+        "r": 29,
+        "kind": "prefix",
+        "tape": "0",
+        "count": "36028797018963968",
+        "forced_sum": "65302194663981056",
+        "forced_minimum": 1,
+        "D": 0,
+        "half_rate_passes": true
+      },
+      {
+        "r": 29,
+        "kind": "prefix",
+        "tape": "00",
+        "count": "9010275256722944",
+        "forced_sum": "31896883045767680",
+        "forced_minimum": 1,
+        "D": 1,
+        "half_rate_passes": true
+      },
+      {
+        "r": 29,
+        "kind": "prefix",
+        "tape": "000",
+        "count": "2247107285185128",
+        "forced_sum": "11840848650240188",
+        "forced_minimum": 3,
+        "D": 2,
+        "half_rate_passes": true
+      },
+      {
+        "r": 29,
+        "kind": "prefix",
+        "tape": "0001",
+        "count": "560864480396748",
+        "forced_sum": "3955546233997020",
+        "forced_minimum": 3,
+        "D": 2,
+        "half_rate_passes": true
+      },
+      {
+        "r": 29,
+        "kind": "prefix",
+        "tape": "00011",
+        "count": "140505284508792",
+        "forced_sum": "1193124596120136",
+        "forced_minimum": 3,
+        "D": 3,
+        "half_rate_passes": true
+      },
+      {
+        "r": 29,
+        "kind": "prefix",
+        "tape": "000111",
+        "count": "33448290794532",
+        "forced_sum": "341664057212604",
+        "forced_minimum": 3,
+        "D": 4,
+        "half_rate_passes": true
+      },
+      {
+        "r": 29,
+        "kind": "prefix",
+        "tape": "0001111",
+        "count": "8357657755248",
+        "forced_sum": "99740641042872",
+        "forced_minimum": 3,
+        "D": 5,
+        "half_rate_passes": true
+      },
+      {
+        "r": 29,
+        "kind": "prefix",
+        "tape": "00011111",
+        "count": "2349358712442",
+        "forced_sum": "30771598615614",
+        "forced_minimum": 4,
+        "D": 6,
+        "half_rate_passes": true
+      },
+      {
+        "r": 29,
+        "kind": "prefix",
+        "tape": "000111111",
+        "count": "792254285262",
+        "forced_sum": "10513985951412",
+        "forced_minimum": 4,
+        "D": 7,
+        "half_rate_passes": true
+      },
+      {
+        "r": 29,
+        "kind": "node",
+        "tape": "000111111",
+        "count": "792254285262",
+        "forced_sum": "10513985951412",
+        "forced_minimum": 4,
+        "D": 7,
+        "half_rate_passes": true
+      },
+      {
+        "r": 29,
+        "kind": "node",
+        "tape": "0001111110",
+        "count": "87003258786",
+        "forced_sum": "1520458805970",
+        "forced_minimum": 8,
+        "D": 7,
+        "half_rate_passes": true
+      },
+      {
+        "r": 29,
+        "kind": "node",
+        "tape": "00011111100",
+        "count": "17042311710",
+        "forced_sum": "331187702184",
+        "forced_minimum": 10,
+        "D": 8,
+        "half_rate_passes": true
+      },
+      {
+        "r": 29,
+        "kind": "node",
+        "tape": "000111111001",
+        "count": "5163976476",
+        "forced_sum": "116492549544",
+        "forced_minimum": 16,
+        "D": 8,
+        "half_rate_passes": true
+      },
+      {
+        "r": 29,
+        "kind": "node",
+        "tape": "00011111101",
+        "count": "39290514480",
+        "forced_sum": "746108458740",
+        "forced_minimum": 11,
+        "D": 7,
+        "half_rate_passes": true
+      },
+      {
+        "r": 29,
+        "kind": "node",
+        "tape": "000111111010",
+        "count": "572454540",
+        "forced_sum": "15277899888",
+        "forced_minimum": 20,
+        "D": 7,
+        "half_rate_passes": true
+      },
+      {
+        "r": 29,
+        "kind": "node",
+        "tape": "0001111110100",
+        "count": "85179276",
+        "forced_sum": "2459634336",
+        "forced_minimum": 24,
+        "D": 8,
+        "half_rate_passes": true
+      },
+      {
+        "r": 29,
+        "kind": "node",
+        "tape": "0001111110101",
+        "count": "487275264",
+        "forced_sum": "13213850112",
+        "forced_minimum": 22,
+        "D": 7,
+        "half_rate_passes": true
+      },
+      {
+        "r": 29,
+        "kind": "node",
+        "tape": "000111111011",
+        "count": "11143479420",
+        "forced_sum": "221871338568",
+        "forced_minimum": 12,
+        "D": 8,
+        "half_rate_passes": true
+      },
+      {
+        "r": 29,
+        "kind": "node",
+        "tape": "0001111110110",
+        "count": "2638221840",
+        "forced_sum": "62061362136",
+        "forced_minimum": 16,
+        "D": 8,
+        "half_rate_passes": true
+      },
+      {
+        "r": 29,
+        "kind": "node",
+        "tape": "00011111101101",
+        "count": "1533874320",
+        "forced_sum": "36730110960",
+        "forced_minimum": 17,
+        "D": 8,
+        "half_rate_passes": true
+      },
+      {
+        "r": 29,
+        "kind": "node",
+        "tape": "0001111110111",
+        "count": "5516905788",
+        "forced_sum": "123178668300",
+        "forced_minimum": 16,
+        "D": 9,
+        "half_rate_passes": true
+      },
+      {
+        "r": 29,
+        "kind": "node",
+        "tape": "00011111101110",
+        "count": "5326797168",
+        "forced_sum": "120250941120",
+        "forced_minimum": 16,
+        "D": 9,
+        "half_rate_passes": true
+      },
+      {
+        "r": 29,
+        "kind": "node",
+        "tape": "00011111101111",
+        "count": "190108620",
+        "forced_sum": "5083543476",
+        "forced_minimum": 19,
+        "D": 10,
+        "half_rate_passes": true
+      },
+      {
+        "r": 29,
+        "kind": "node",
+        "tape": "000111111011111",
+        "count": "190108620",
+        "forced_sum": "5083543476",
+        "forced_minimum": 19,
+        "D": 11,
+        "half_rate_passes": true
+      },
+      {
+        "r": 29,
+        "kind": "node",
+        "tape": "0001111110111110",
+        "count": "190108620",
+        "forced_sum": "5083543476",
+        "forced_minimum": 19,
+        "D": 11,
+        "half_rate_passes": true
+      },
+      {
+        "r": 29,
+        "kind": "node",
+        "tape": "00011111101111100",
+        "count": "190108620",
+        "forced_sum": "5083543476",
+        "forced_minimum": 19,
+        "D": 12,
+        "half_rate_passes": true
+      },
+      {
+        "r": 29,
+        "kind": "node",
+        "tape": "000111111011111001",
+        "count": "190108620",
+        "forced_sum": "5083543476",
+        "forced_minimum": 19,
+        "D": 12,
+        "half_rate_passes": true
+      },
+      {
+        "r": 29,
+        "kind": "node",
+        "tape": "0001111110111110011",
+        "count": "190108620",
+        "forced_sum": "5083543476",
+        "forced_minimum": 19,
+        "D": 13,
+        "half_rate_passes": true
+      },
+      {
+        "r": 29,
+        "kind": "node",
+        "tape": "0001111111",
+        "count": "438162285492",
+        "forced_sum": "5485341989826",
+        "forced_minimum": 4,
+        "D": 8,
+        "half_rate_passes": true
+      },
+      {
+        "r": 29,
+        "kind": "node",
+        "tape": "00011111110",
+        "count": "9939245616",
+        "forced_sum": "183055717368",
+        "forced_minimum": 10,
+        "D": 8,
+        "half_rate_passes": true
+      },
+      {
+        "r": 29,
+        "kind": "node",
+        "tape": "000111111100",
+        "count": "8398835244",
+        "forced_sum": "164338640100",
+        "forced_minimum": 12,
+        "D": 9,
+        "half_rate_passes": true
+      },
+      {
+        "r": 29,
+        "kind": "node",
+        "tape": "0001111111000",
+        "count": "167629176",
+        "forced_sum": "4759361064",
+        "forced_minimum": 24,
+        "D": 10,
+        "half_rate_passes": true
+      },
+      {
+        "r": 29,
+        "kind": "node",
+        "tape": "000111111101",
+        "count": "848373588",
+        "forced_sum": "20837268792",
+        "forced_minimum": 17,
+        "D": 8,
+        "half_rate_passes": true
+      },
+      {
+        "r": 29,
+        "kind": "node",
+        "tape": "0001111111010",
+        "count": "21502584",
+        "forced_sum": "674791560",
+        "forced_minimum": 25,
+        "D": 8,
+        "half_rate_passes": true
+      },
+      {
+        "r": 29,
+        "kind": "node",
+        "tape": "00011111110100",
+        "count": "21502584",
+        "forced_sum": "674791560",
+        "forced_minimum": 25,
+        "D": 9,
+        "half_rate_passes": true
+      },
+      {
+        "r": 29,
+        "kind": "node",
+        "tape": "000111111101001",
+        "count": "21502584",
+        "forced_sum": "674791560",
+        "forced_minimum": 25,
+        "D": 9,
+        "half_rate_passes": true
+      },
+      {
+        "r": 29,
+        "kind": "node",
+        "tape": "0001111111011",
+        "count": "826871004",
+        "forced_sum": "20625709104",
+        "forced_minimum": 17,
+        "D": 9,
+        "half_rate_passes": true
+      },
+      {
+        "r": 29,
+        "kind": "node",
+        "tape": "00011111110111",
+        "count": "826871004",
+        "forced_sum": "20625709104",
+        "forced_minimum": 17,
+        "D": 10,
+        "half_rate_passes": true
+      },
+      {
+        "r": 29,
+        "kind": "node",
+        "tape": "00011111111",
+        "count": "49655496744",
+        "forced_sum": "902407658652",
+        "forced_minimum": 6,
+        "D": 9,
+        "half_rate_passes": true
+      },
+      {
+        "r": 29,
+        "kind": "node",
+        "tape": "000111111110",
+        "count": "21266613504",
+        "forced_sum": "424782343908",
+        "forced_minimum": 12,
+        "D": 9,
+        "half_rate_passes": true
+      },
+      {
+        "r": 29,
+        "kind": "node",
+        "tape": "0001111111100",
+        "count": "239123664",
+        "forced_sum": "6551044776",
+        "forced_minimum": 22,
+        "D": 10,
+        "half_rate_passes": true
+      },
+      {
+        "r": 29,
+        "kind": "node",
+        "tape": "00011111111000",
+        "count": "164030832",
+        "forced_sum": "4715172000",
+        "forced_minimum": 25,
+        "D": 11,
+        "half_rate_passes": true
+      },
+      {
+        "r": 29,
+        "kind": "node",
+        "tape": "000111111110000",
+        "count": "164030832",
+        "forced_sum": "4715172000",
+        "forced_minimum": 25,
+        "D": 12,
+        "half_rate_passes": true
+      },
+      {
+        "r": 29,
+        "kind": "node",
+        "tape": "0001111111101",
+        "count": "168573960",
+        "forced_sum": "4704656904",
+        "forced_minimum": 22,
+        "D": 9,
+        "half_rate_passes": true
+      },
+      {
+        "r": 29,
+        "kind": "node",
+        "tape": "000111111111",
+        "count": "15336116856",
+        "forced_sum": "301795029360",
+        "forced_minimum": 13,
+        "D": 10,
+        "half_rate_passes": true
+      },
+      {
+        "r": 32,
+        "kind": "prefix",
+        "tape": "0",
+        "count": "2305843009213693952",
+        "forced_sum": "4179340453662949376",
+        "forced_minimum": 1,
+        "D": 0,
+        "half_rate_passes": true
+      },
+      {
+        "r": 32,
+        "kind": "prefix",
+        "tape": "00",
+        "count": "576376397360501760",
+        "forced_sum": "2040792145131124992",
+        "forced_minimum": 1,
+        "D": 1,
+        "half_rate_passes": true
+      },
+      {
+        "r": 32,
+        "kind": "prefix",
+        "tape": "001",
+        "count": "144097192669899960",
+        "forced_sum": "758906636467455084",
+        "forced_minimum": 3,
+        "D": 1,
+        "half_rate_passes": true
+      },
+      {
+        "r": 32,
+        "kind": "prefix",
+        "tape": "0011",
+        "count": "36024517847568852",
+        "forced_sum": "253864648136188776",
+        "forced_minimum": 3,
+        "D": 2,
+        "half_rate_passes": true
+      },
+      {
+        "r": 32,
+        "kind": "prefix",
+        "tape": "00111",
+        "count": "9034380172011870",
+        "forced_sum": "76573929127402800",
+        "forced_minimum": 3,
+        "D": 3,
+        "half_rate_passes": true
+      },
+      {
+        "r": 32,
+        "kind": "prefix",
+        "tape": "001110",
+        "count": "2227230446611500",
+        "forced_sum": "22561920123857952",
+        "forced_minimum": 3,
+        "D": 3,
+        "half_rate_passes": true
+      },
+      {
+        "r": 32,
+        "kind": "prefix",
+        "tape": "0011100",
+        "count": "551481232136670",
+        "forced_sum": "6527659471880802",
+        "forced_minimum": 3,
+        "D": 4,
+        "half_rate_passes": true
+      },
+      {
+        "r": 32,
+        "kind": "prefix",
+        "tape": "00111000",
+        "count": "143881287283260",
+        "forced_sum": "1928354548758522",
+        "forced_minimum": 4,
+        "D": 5,
+        "half_rate_passes": true
+      },
+      {
+        "r": 32,
+        "kind": "prefix",
+        "tape": "001110000",
+        "count": "38168795487780",
+        "forced_sum": "569059665084972",
+        "forced_minimum": 5,
+        "D": 6,
+        "half_rate_passes": true
+      },
+      {
+        "r": 32,
+        "kind": "node",
+        "tape": "001110000",
+        "count": "38168795487780",
+        "forced_sum": "569059665084972",
+        "forced_minimum": 5,
+        "D": 6,
+        "half_rate_passes": true
+      },
+      {
+        "r": 32,
+        "kind": "node",
+        "tape": "0011100000",
+        "count": "8828143963812",
+        "forced_sum": "146438554627206",
+        "forced_minimum": 6,
+        "D": 7,
+        "half_rate_passes": true
+      },
+      {
+        "r": 32,
+        "kind": "node",
+        "tape": "00111000000",
+        "count": "1591608201084",
+        "forced_sum": "30145975525836",
+        "forced_minimum": 7,
+        "D": 8,
+        "half_rate_passes": true
+      },
+      {
+        "r": 32,
+        "kind": "node",
+        "tape": "001110000000",
+        "count": "172218459906",
+        "forced_sum": "3726089288568",
+        "forced_minimum": 11,
+        "D": 9,
+        "half_rate_passes": true
+      },
+      {
+        "r": 32,
+        "kind": "node",
+        "tape": "0011100000000",
+        "count": "7699954608",
+        "forced_sum": "213766411824",
+        "forced_minimum": 20,
+        "D": 10,
+        "half_rate_passes": true
+      },
+      {
+        "r": 32,
+        "kind": "node",
+        "tape": "00111000000000",
+        "count": "7699954608",
+        "forced_sum": "213766411824",
+        "forced_minimum": 20,
+        "D": 11,
+        "half_rate_passes": true
+      },
+      {
+        "r": 32,
+        "kind": "node",
+        "tape": "001110000000000",
+        "count": "555532992",
+        "forced_sum": "18282550176",
+        "forced_minimum": 27,
+        "D": 12,
+        "half_rate_passes": true
+      },
+      {
+        "r": 32,
+        "kind": "node",
+        "tape": "001110000000001",
+        "count": "4907173104",
+        "forced_sum": "142330298256",
+        "forced_minimum": 21,
+        "D": 11,
+        "half_rate_passes": true
+      },
+      {
+        "r": 32,
+        "kind": "node",
+        "tape": "0011100000001",
+        "count": "111125817756",
+        "forced_sum": "2605678482960",
+        "forced_minimum": 15,
+        "D": 9,
+        "half_rate_passes": true
+      },
+      {
+        "r": 32,
+        "kind": "node",
+        "tape": "001110000001",
+        "count": "311553580500",
+        "forced_sum": "6270717355812",
+        "forced_minimum": 9,
+        "D": 8,
+        "half_rate_passes": true
+      },
+      {
+        "r": 32,
+        "kind": "node",
+        "tape": "0011100000010",
+        "count": "60444362376",
+        "forced_sum": "1332828772200",
+        "forced_minimum": 11,
+        "D": 8,
+        "half_rate_passes": true
+      },
+      {
+        "r": 32,
+        "kind": "node",
+        "tape": "00111000000101",
+        "count": "59987314368",
+        "forced_sum": "1323610281432",
+        "forced_minimum": 11,
+        "D": 8,
+        "half_rate_passes": true
+      },
+      {
+        "r": 32,
+        "kind": "node",
+        "tape": "001110000001010",
+        "count": "228427776",
+        "forced_sum": "7814693376",
+        "forced_minimum": 30,
+        "D": 8,
+        "half_rate_passes": true
+      },
+      {
+        "r": 32,
+        "kind": "node",
+        "tape": "001110000001011",
+        "count": "2215308528",
+        "forced_sum": "67960517616",
+        "forced_minimum": 25,
+        "D": 9,
+        "half_rate_passes": true
+      },
+      {
+        "r": 32,
+        "kind": "node",
+        "tape": "0011100000010110",
+        "count": "2215308528",
+        "forced_sum": "67960517616",
+        "forced_minimum": 25,
+        "D": 9,
+        "half_rate_passes": true
+      },
+      {
+        "r": 32,
+        "kind": "node",
+        "tape": "0011100000011",
+        "count": "248277543012",
+        "forced_sum": "5084197254540",
+        "forced_minimum": 9,
+        "D": 9,
+        "half_rate_passes": true
+      },
+      {
+        "r": 32,
+        "kind": "node",
+        "tape": "00111000000110",
+        "count": "4336644096",
+        "forced_sum": "124781850432",
+        "forced_minimum": 22,
+        "D": 9,
+        "half_rate_passes": true
+      },
+      {
+        "r": 32,
+        "kind": "node",
+        "tape": "00111000000111",
+        "count": "149592978252",
+        "forced_sum": "3280072753512",
+        "forced_minimum": 11,
+        "D": 10,
+        "half_rate_passes": true
+      },
+      {
+        "r": 32,
+        "kind": "node",
+        "tape": "001110000001111",
+        "count": "149592978252",
+        "forced_sum": "3280072753512",
+        "forced_minimum": 11,
+        "D": 11,
+        "half_rate_passes": true
+      },
+      {
+        "r": 32,
+        "kind": "node",
+        "tape": "00111000001",
+        "count": "1458073108656",
+        "forced_sum": "26543805812298",
+        "forced_minimum": 6,
+        "D": 7,
+        "half_rate_passes": true
+      },
+      {
+        "r": 32,
+        "kind": "node",
+        "tape": "001110000010",
+        "count": "87963344496",
+        "forced_sum": "1973941277076",
+        "forced_minimum": 11,
+        "D": 7,
+        "half_rate_passes": true
+      },
+      {
+        "r": 32,
+        "kind": "node",
+        "tape": "0011100000100",
+        "count": "16441866000",
+        "forced_sum": "434810312064",
+        "forced_minimum": 19,
+        "D": 8,
+        "half_rate_passes": true
+      },
+      {
+        "r": 32,
+        "kind": "node",
+        "tape": "00111000001000",
+        "count": "8036568900",
+        "forced_sum": "226240207380",
+        "forced_minimum": 21,
+        "D": 9,
+        "half_rate_passes": true
+      },
+      {
+        "r": 32,
+        "kind": "node",
+        "tape": "001110000010000",
+        "count": "8036568900",
+        "forced_sum": "226240207380",
+        "forced_minimum": 21,
+        "D": 10,
+        "half_rate_passes": true
+      },
+      {
+        "r": 32,
+        "kind": "node",
+        "tape": "00111000001001",
+        "count": "571069440",
+        "forced_sum": "18480254976",
+        "forced_minimum": 27,
+        "D": 8,
+        "half_rate_passes": true
+      },
+      {
+        "r": 32,
+        "kind": "node",
+        "tape": "001110000010011",
+        "count": "571069440",
+        "forced_sum": "18480254976",
+        "forced_minimum": 27,
+        "D": 9,
+        "half_rate_passes": true
+      },
+      {
+        "r": 32,
+        "kind": "node",
+        "tape": "0011100000101",
+        "count": "58193305632",
+        "forced_sum": "1352096540928",
+        "forced_minimum": 13,
+        "D": 7,
+        "half_rate_passes": true
+      },
+      {
+        "r": 32,
+        "kind": "node",
+        "tape": "00111000001010",
+        "count": "897894720",
+        "forced_sum": "27270050976",
+        "forced_minimum": 22,
+        "D": 7,
+        "half_rate_passes": true
+      },
+      {
+        "r": 32,
+        "kind": "node",
+        "tape": "001110000011",
+        "count": "283753184940",
+        "forced_sum": "6060588265998",
+        "forced_minimum": 11,
+        "D": 8,
+        "half_rate_passes": true
+      },
+      {
+        "r": 32,
+        "kind": "node",
+        "tape": "0011100000110",
+        "count": "1127862144",
+        "forced_sum": "35648869824",
+        "forced_minimum": 26,
+        "D": 8,
+        "half_rate_passes": true
+      },
+      {
+        "r": 32,
+        "kind": "node",
+        "tape": "00111000001100",
+        "count": "1127862144",
+        "forced_sum": "35648869824",
+        "forced_minimum": 26,
+        "D": 9,
+        "half_rate_passes": true
+      },
+      {
+        "r": 32,
+        "kind": "node",
+        "tape": "001110000011000",
+        "count": "1127862144",
+        "forced_sum": "35648869824",
+        "forced_minimum": 26,
+        "D": 10,
+        "half_rate_passes": true
+      },
+      {
+        "r": 32,
+        "kind": "node",
+        "tape": "0011100000110000",
+        "count": "757506816",
+        "forced_sum": "24365629440",
+        "forced_minimum": 27,
+        "D": 11,
+        "half_rate_passes": true
+      },
+      {
+        "r": 32,
+        "kind": "node",
+        "tape": "00111000001100000",
+        "count": "757506816",
+        "forced_sum": "24365629440",
+        "forced_minimum": 27,
+        "D": 12,
+        "half_rate_passes": true
+      },
+      {
+        "r": 32,
+        "kind": "node",
+        "tape": "0011100000110001",
+        "count": "370355328",
+        "forced_sum": "12345177600",
+        "forced_minimum": 29,
+        "D": 10,
+        "half_rate_passes": true
+      },
+      {
+        "r": 32,
+        "kind": "node",
+        "tape": "0011100000111",
+        "count": "190093232268",
+        "forced_sum": "4297012603434",
+        "forced_minimum": 14,
+        "D": 9,
+        "half_rate_passes": true
+      },
+      {
+        "r": 32,
+        "kind": "node",
+        "tape": "00111000001110",
+        "count": "189549036684",
+        "forced_sum": "4297032758826",
+        "forced_minimum": 14,
+        "D": 9,
+        "half_rate_passes": true
+      },
+      {
+        "r": 32,
+        "kind": "node",
+        "tape": "001110000011101",
+        "count": "99410134572",
+        "forced_sum": "2392933453110",
+        "forced_minimum": 15,
+        "D": 9,
+        "half_rate_passes": true
+      },
+      {
+        "r": 32,
+        "kind": "node",
+        "tape": "0011100001",
+        "count": "11565481350294",
+        "forced_sum": "189193045127256",
+        "forced_minimum": 6,
+        "D": 6,
+        "half_rate_passes": true
+      },
+      {
+        "r": 32,
+        "kind": "node",
+        "tape": "00111000010",
+        "count": "4197488767866",
+        "forced_sum": "70662839970564",
+        "forced_minimum": 7,
+        "D": 6,
+        "half_rate_passes": true
+      },
+      {
+        "r": 32,
+        "kind": "node",
+        "tape": "001110000100",
+        "count": "513427763808",
+        "forced_sum": "9744603299316",
+        "forced_minimum": 10,
+        "D": 7,
+        "half_rate_passes": true
+      },
+      {
+        "r": 32,
+        "kind": "node",
+        "tape": "0011100001000",
+        "count": "1225227384",
+        "forced_sum": "36712854072",
+        "forced_minimum": 24,
+        "D": 8,
+        "half_rate_passes": true
+      },
+      {
+        "r": 32,
+        "kind": "node",
+        "tape": "00111000010000",
+        "count": "1130748984",
+        "forced_sum": "33655218120",
+        "forced_minimum": 24,
+        "D": 9,
+        "half_rate_passes": true
+      },
+      {
+        "r": 32,
+        "kind": "node",
+        "tape": "0011100001001",
+        "count": "491669574912",
+        "forced_sum": "9950829125976",
+        "forced_minimum": 11,
+        "D": 7,
+        "half_rate_passes": true
+      },
+      {
+        "r": 32,
+        "kind": "node",
+        "tape": "00111000010010",
+        "count": "5432158080",
+        "forced_sum": "152219958912",
+        "forced_minimum": 21,
+        "D": 7,
+        "half_rate_passes": true
+      },
+      {
+        "r": 32,
+        "kind": "node",
+        "tape": "001110000101",
+        "count": "632995447734",
+        "forced_sum": "11368921504734",
+        "forced_minimum": 9,
+        "D": 6,
+        "half_rate_passes": true
+      },
+      {
+        "r": 32,
+        "kind": "node",
+        "tape": "0011100001010",
+        "count": "56779144776",
+        "forced_sum": "1281031709976",
+        "forced_minimum": 14,
+        "D": 6,
+        "half_rate_passes": true
+      },
+      {
+        "r": 32,
+        "kind": "node",
+        "tape": "00111000010101",
+        "count": "16408308672",
+        "forced_sum": "428015357496",
+        "forced_minimum": 17,
+        "D": 6,
+        "half_rate_passes": true
+      },
+      {
+        "r": 32,
+        "kind": "node",
+        "tape": "001110000101010",
+        "count": "11453336496",
+        "forced_sum": "314773308144",
+        "forced_minimum": 20,
+        "D": 6,
+        "half_rate_passes": true
+      },
+      {
+        "r": 32,
+        "kind": "node",
+        "tape": "0011100001010100",
+        "count": "11453336496",
+        "forced_sum": "314773308144",
+        "forced_minimum": 20,
+        "D": 7,
+        "half_rate_passes": true
+      },
+      {
+        "r": 32,
+        "kind": "node",
+        "tape": "001110000101011",
+        "count": "543775680",
+        "forced_sum": "17512796160",
+        "forced_minimum": 26,
+        "D": 7,
+        "half_rate_passes": true
+      },
+      {
+        "r": 32,
+        "kind": "node",
+        "tape": "0011100001011",
+        "count": "13882485510",
+        "forced_sum": "382413752964",
+        "forced_minimum": 20,
+        "D": 7,
+        "half_rate_passes": true
+      },
+      {
+        "r": 32,
+        "kind": "node",
+        "tape": "00111000010110",
+        "count": "1497207078",
+        "forced_sum": "45586107936",
+        "forced_minimum": 23,
+        "D": 7,
+        "half_rate_passes": true
+      },
+      {
+        "r": 32,
+        "kind": "node",
+        "tape": "00111000010111",
+        "count": "3092103072",
+        "forced_sum": "90663653808",
+        "forced_minimum": 22,
+        "D": 8,
+        "half_rate_passes": true
+      },
+      {
+        "r": 32,
+        "kind": "node",
+        "tape": "001110000101110",
+        "count": "2571212160",
+        "forced_sum": "77870963520",
+        "forced_minimum": 24,
+        "D": 8,
+        "half_rate_passes": true
+      },
+      {
+        "r": 32,
+        "kind": "node",
+        "tape": "0011100001011100",
+        "count": "2571212160",
+        "forced_sum": "77870963520",
+        "forced_minimum": 24,
+        "D": 9,
+        "half_rate_passes": true
+      },
+      {
+        "r": 32,
+        "kind": "node",
+        "tape": "00111000010111001",
+        "count": "2571212160",
+        "forced_sum": "77870963520",
+        "forced_minimum": 24,
+        "D": 9,
+        "half_rate_passes": true
+      },
+      {
+        "r": 32,
+        "kind": "node",
+        "tape": "001110000101111",
+        "count": "366576192",
+        "forced_sum": "12176376192",
+        "forced_minimum": 28,
+        "D": 9,
+        "half_rate_passes": true
+      },
+      {
+        "r": 32,
+        "kind": "node",
+        "tape": "00111000011",
+        "count": "1641487965768",
+        "forced_sum": "30813680545524",
+        "forced_minimum": 9,
+        "D": 7,
+        "half_rate_passes": true
+      },
+      {
+        "r": 32,
+        "kind": "node",
+        "tape": "001110000110",
+        "count": "127306309068",
+        "forced_sum": "3005820425016",
+        "forced_minimum": 14,
+        "D": 7,
+        "half_rate_passes": true
+      },
+      {
+        "r": 32,
+        "kind": "node",
+        "tape": "0011100001100",
+        "count": "7563870720",
+        "forced_sum": "211238900784",
+        "forced_minimum": 23,
+        "D": 8,
+        "half_rate_passes": true
+      },
+      {
+        "r": 32,
+        "kind": "node",
+        "tape": "00111000011001",
+        "count": "252782208",
+        "forced_sum": "8464704768",
+        "forced_minimum": 29,
+        "D": 8,
+        "half_rate_passes": true
+      },
+      {
+        "r": 32,
+        "kind": "node",
+        "tape": "001110000110011",
+        "count": "252782208",
+        "forced_sum": "8464704768",
+        "forced_minimum": 29,
+        "D": 9,
+        "half_rate_passes": true
+      },
+      {
+        "r": 32,
+        "kind": "node",
+        "tape": "0011100001101",
+        "count": "9601804800",
+        "forced_sum": "257743154736",
+        "forced_minimum": 21,
+        "D": 7,
+        "half_rate_passes": true
+      },
+      {
+        "r": 32,
+        "kind": "node",
+        "tape": "00111000011010",
+        "count": "8896366080",
+        "forced_sum": "243491426352",
+        "forced_minimum": 21,
+        "D": 7,
+        "half_rate_passes": true
+      },
+      {
+        "r": 32,
+        "kind": "node",
+        "tape": "001110000110101",
+        "count": "1025183952",
+        "forced_sum": "32549954976",
+        "forced_minimum": 26,
+        "D": 7,
+        "half_rate_passes": true
+      },
+      {
+        "r": 32,
+        "kind": "node",
+        "tape": "0011100001101010",
+        "count": "1025183952",
+        "forced_sum": "32549954976",
+        "forced_minimum": 26,
+        "D": 7,
+        "half_rate_passes": true
+      },
+      {
+        "r": 32,
+        "kind": "node",
+        "tape": "001110000111",
+        "count": "721638339624",
+        "forced_sum": "13381639841664",
+        "forced_minimum": 11,
+        "D": 8,
+        "half_rate_passes": true
+      },
+      {
+        "r": 32,
+        "kind": "node",
+        "tape": "0011100001110",
+        "count": "496337971680",
+        "forced_sum": "9548563128156",
+        "forced_minimum": 12,
+        "D": 8,
+        "half_rate_passes": true
+      },
+      {
+        "r": 32,
+        "kind": "node",
+        "tape": "00111000011100",
+        "count": "456996209472",
+        "forced_sum": "9251703612504",
+        "forced_minimum": 13,
+        "D": 9,
+        "half_rate_passes": true
+      },
+      {
+        "r": 32,
+        "kind": "node",
+        "tape": "001110000111000",
+        "count": "456996209472",
+        "forced_sum": "9251703612504",
+        "forced_minimum": 13,
+        "D": 10,
+        "half_rate_passes": true
+      },
+      {
+        "r": 32,
+        "kind": "node",
+        "tape": "00111000011101",
+        "count": "36488082960",
+        "forced_sum": "903405085200",
+        "forced_minimum": 18,
+        "D": 8,
+        "half_rate_passes": true
+      },
+      {
+        "r": 32,
+        "kind": "node",
+        "tape": "001110000111011",
+        "count": "36488082960",
+        "forced_sum": "903405085200",
+        "forced_minimum": 18,
+        "D": 9,
+        "half_rate_passes": true
+      },
+      {
+        "r": 32,
+        "kind": "node",
+        "tape": "0011100001111",
+        "count": "85385013408",
+        "forced_sum": "2036922488496",
+        "forced_minimum": 15,
+        "D": 9,
+        "half_rate_passes": true
+      },
+      {
+        "r": 32,
+        "kind": "node",
+        "tape": "00111000011110",
+        "count": "10258534656",
+        "forced_sum": "287672917824",
+        "forced_minimum": 20,
+        "D": 9,
+        "half_rate_passes": true
+      }
+    ],
+    "explicit_original_trie_controls": [
+      {
+        "tape": "101",
+        "count": 36,
+        "forced_sum": 204,
+        "minimum": 5
+      },
+      {
+        "tape": "1011",
+        "count": 36,
+        "forced_sum": 204,
+        "minimum": 5
+      },
+      {
+        "tape": "10111",
+        "count": 36,
+        "forced_sum": 204,
+        "minimum": 5
+      },
+      {
+        "tape": "101110",
+        "count": 36,
+        "forced_sum": 204,
+        "minimum": 5
+      },
+      {
+        "tape": "1011100",
+        "count": 36,
+        "forced_sum": 204,
+        "minimum": 5
+      }
+    ],
+    "independent_reverse_graph_root_checks": 7,
+    "smallest_mean_per_repeat": "1133786/862425",
+    "minimizing_record": {
+      "r": 24,
+      "kind": "node",
+      "tape": "00011100001111111100",
+      "count": "55885140",
+      "forced_sum": "1102039992",
+      "forced_minimum": 12,
+      "D": 15,
+      "half_rate_passes": true
+    }
+  },
+  "worst_path_version_refuted": {
+    "r": 31,
+    "tape": "00000000",
+    "D": 7,
+    "minimum_forced_bits": 3,
+    "original": "2030120000000201112030300010020",
+    "alternative_originals": [
+      {
+        "reading_index": 0,
+        "original": "3030303000002200100000000000001"
+      },
+      {
+        "reading_index": 1,
+        "original": "3032203003022020002000000000002"
+      },
+      {
+        "reading_index": 2,
+        "original": "2200202003000220022200000000010"
+      },
+      {
+        "reading_index": 3,
+        "original": "3003003000030020020000000000000"
+      },
+      {
+        "reading_index": 4,
+        "original": "3030120220002000020000000000120"
+      },
+      {
+        "reading_index": 5,
+        "original": "3003220100200200200000000000220"
+      },
+      {
+        "reading_index": 6,
+        "original": "3030303000002200300000000001020"
+      },
+      {
+        "reading_index": 7,
+        "original": "3030303000002200300000000002020"
+      },
+      {
+        "reading_index": 8,
+        "original": "3030303000002200100000000000020"
+      },
+      {
+        "reading_index": 9,
+        "original": "3032200200202000000000000030020"
+      },
+      {
+        "reading_index": 10,
+        "original": "2222222200012200000000000110020"
+      },
+      {
+        "reading_index": 11,
+        "original": "3030303000002200300000000210020"
+      },
+      {
+        "reading_index": 12,
+        "original": "3003012202030102020000001010020"
+      },
+      {
+        "reading_index": 13,
+        "original": "2222222200012200000000002010020"
+      },
+      {
+        "reading_index": 14,
+        "original": "2222222200012200000000010010020"
+      },
+      {
+        "reading_index": 15,
+        "original": "3003012202030102020000020010020"
+      },
+      {
+        "reading_index": 16,
+        "original": "3202000022001200000000000010020"
+      },
+      {
+        "reading_index": 17,
+        "original": "3030002201202000000000100010020"
+      },
+      {
+        "reading_index": 18,
+        "original": "2020003000020020002001300010020"
+      },
+      {
+        "reading_index": 19,
+        "original": "2222222200012000000002300010020"
+      },
+      {
+        "reading_index": 20,
+        "original": "2222220120202000000000300010020"
+      },
+      {
+        "reading_index": 21,
+        "original": "2222222200012200000010300010020"
+      },
+      {
+        "reading_index": 22,
+        "original": "3030300032220000000130300010020"
+      },
+      {
+        "reading_index": 23,
+        "original": "2222220300000200200230300010020"
+      },
+      {
+        "reading_index": 24,
+        "original": "3202003030200000001030300010020"
+      },
+      {
+        "reading_index": 25,
+        "original": "2000020030003000000030300010020"
+      },
+      {
+        "reading_index": 26,
+        "original": "3030300032220000002030300010020"
+      },
+      {
+        "reading_index": 27,
+        "original": "2201000000000000032030300010020"
+      },
+      {
+        "reading_index": 28,
+        "original": "2222000000000000012030300010020"
+      },
+      {
+        "reading_index": 29,
+        "original": "3030300032220000312030300010020"
+      },
+      {
+        "reading_index": 30,
+        "original": "2200000000000020112030300010020"
+      },
+      {
+        "reading_index": 31,
+        "original": "2203000000000003112030300010020"
+      },
+      {
+        "reading_index": 32,
+        "original": "2201000000000011112030300010020"
+      },
+      {
+        "reading_index": 33,
+        "original": "2200000000000021112030300010020"
+      },
+      {
+        "reading_index": 34,
+        "original": "2200000000000301112030300010020"
+      },
+      {
+        "reading_index": 35,
+        "original": "2203000000000001112030300010020"
+      },
+      {
+        "reading_index": 36,
+        "original": "2203000000001201112030300010020"
+      },
+      {
+        "reading_index": 37,
+        "original": "2203000000002201112030300010020"
+      },
+      {
+        "reading_index": 38,
+        "original": "2200000000010201112030300010020"
+      },
+      {
+        "reading_index": 39,
+        "original": "2222000000020201112030300010020"
+      },
+      {
+        "reading_index": 40,
+        "original": "2203000000100201112030300010020"
+      },
+      {
+        "reading_index": 41,
+        "original": "2203000000200201112030300010020"
+      },
+      {
+        "reading_index": 42,
+        "original": "2200000001000201112030300010020"
+      },
+      {
+        "reading_index": 43,
+        "original": "2222000002000201112030300010020"
+      },
+      {
+        "reading_index": 44,
+        "original": "2203000010000201112030300010020"
+      },
+      {
+        "reading_index": 45,
+        "original": "2203000020000201112030300010020"
+      },
+      {
+        "reading_index": 46,
+        "original": "2200000100000201112030300010020"
+      },
+      {
+        "reading_index": 47,
+        "original": "2222000200000201112030300010020"
+      },
+      {
+        "reading_index": 48,
+        "original": "2203001000000201112030300010020"
+      },
+      {
+        "reading_index": 49,
+        "original": "2203002000000201112030300010020"
+      },
+      {
+        "reading_index": 50,
+        "original": "2200010000000201112030300010020"
+      },
+      {
+        "reading_index": 51,
+        "original": "2201000000000201112030300010020"
+      },
+      {
+        "reading_index": 52,
+        "original": "2222020000000201112030300010020"
+      },
+      {
+        "reading_index": 54,
+        "original": "2221120000000201112030300010020"
+      },
+      {
+        "reading_index": 55,
+        "original": "2222120000000201112030300010020"
+      },
+      {
+        "reading_index": 56,
+        "original": "2220120000000201112030300010020"
+      },
+      {
+        "reading_index": 58,
+        "original": "2130120000000201112030300010020"
+      },
+      {
+        "reading_index": 59,
+        "original": "2230120000000201112030300010020"
+      }
+    ],
+    "count": 44752455928548,
+    "forced_sum": 572448024289926,
+    "mean_forced_bits": "31802668016107/2486247551586",
+    "independent_replay": {
+      "originals": 59,
+      "actual_successful_updates": 472,
+      "frozen_bit_plane_calls": 8,
+      "all_intermediate_guards_checked": true
+    },
+    "average_hypothesis_refuted": false
+  },
+  "source_sha256": {
+    "average_forced_history_probe.py": "39cbd02223d7df6aae2672e76d305bf82ab1eafbd2c30625b93f2ca2e8b1f8dc",
+    "average_forced_history_probe.cpp": "54850255d61467552354a45865ad1b68eb803d56e84772620632dafbd1fc2c47",
+    "guarded_history_bdd.cpp": "73483c762b3695d7307cb91371864a3e54092affac6737be73469acef0bde4c5",
+    "cumulative_history_transfer.py": "63fbc2090b863a47feca1f8e995ea2d2e88ebfd0b4029434f8b8cf1199edb1c2",
+    "history_locality_certificate.py": "d195d9b570ec63f64e7c115319bb4b32ec35379f8d05b15aeadba92b5235caf2",
+    "panel/cert33.py": "fc723bdceb17641934264d158c49952d89400e207312a11d9ab4007e63e4637f"
+  }
+}

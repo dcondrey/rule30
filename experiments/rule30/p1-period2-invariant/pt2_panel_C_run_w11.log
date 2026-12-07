@@ -1,0 +1,138 @@
+C1 fixture n=4 d=2 S={x1x2+x3x4+x2, x1x3+x3x4+x4}
+  {'target_in_Cl2': True, 'target_in_span_S': False, 'target_in_basis_only_closure': False, 'dim_Cl2': 5} -> PASS
+C2 induction principle IND_m, m=2..12
+  IND_ 2: axiom_floor=2 pc=2 ns_mult=1 ns_full=2 ns_std=2 (0.0s)
+  IND_ 3: axiom_floor=2 pc=2 ns_mult=1 ns_full=2 ns_std=2 (0.0s)
+  IND_ 4: axiom_floor=2 pc=2 ns_mult=1 ns_full=3 ns_std=3 (0.0s)
+  IND_ 5: axiom_floor=2 pc=2 ns_mult=1 ns_full=3 ns_std=3 (0.0s)
+  IND_ 6: axiom_floor=2 pc=2 ns_mult=2 ns_full=3 ns_std=3 (0.0s)
+  IND_ 7: axiom_floor=2 pc=2 ns_mult=2 ns_full=3 ns_std=3 (0.001s)
+  IND_ 8: axiom_floor=2 pc=2 ns_mult=2 ns_full=4 ns_std=4 (0.002s)
+  IND_ 9: axiom_floor=2 pc=2 ns_mult=2 ns_full=4 ns_std=4 (0.003s)
+  IND_10: axiom_floor=2 pc=2 ns_mult=2 ns_full=4 ns_std=4 (0.007s)
+  IND_11: axiom_floor=2 pc=2 ns_mult=2 ns_full=4 ns_std=4 (0.017s)
+  IND_12: axiom_floor=2 pc=2 ns_mult=2 ns_full=4 ns_std=4 (0.047s)
+  -> PASS
+  controls elapsed 0.1s
+
+placements (support [a, a+w-1], tight, column at 0)
+  w= 1 a= -1 n= 0 h*= 7 |S|=8 degmax=0/0 | S_g: floor=0 pc=0 ns_mult=0 ns_full=0 ns_std=0 | S_D: floor=0 pc=0 ns_mult=0 ns_full=0 ns_std=0 | 0.0s
+  w= 1 a=  0 n= 0 h*= 0 |S|=1 degmax=0/0 | S_g: floor=0 pc=0 ns_mult=0 ns_full=0 ns_std=0 | S_D: floor=0 pc=0 ns_mult=0 ns_full=0 ns_std=0 | 0.0s
+  w= 1 a=  1 n= 0 h*= 2 |S|=3 degmax=0/0 | S_g: floor=0 pc=0 ns_mult=0 ns_full=0 ns_std=0 | S_D: floor=0 pc=0 ns_mult=0 ns_full=0 ns_std=0 | 0.0s
+  width 1 done in 0.001s, cumulative 0.1s
+  w= 2 a= -2 n= 0 h*= 2 |S|=3 degmax=0/0 | S_g: floor=0 pc=0 ns_mult=0 ns_full=0 ns_std=0 | S_D: floor=0 pc=0 ns_mult=0 ns_full=0 ns_std=0 | 0.0s
+  w= 2 a= -1 n= 0 h*= 0 |S|=1 degmax=0/0 | S_g: floor=0 pc=0 ns_mult=0 ns_full=0 ns_std=0 | S_D: floor=0 pc=0 ns_mult=0 ns_full=0 ns_std=0 | 0.0s
+  w= 2 a=  0 n= 0 h*= 0 |S|=1 degmax=0/0 | S_g: floor=0 pc=0 ns_mult=0 ns_full=0 ns_std=0 | S_D: floor=0 pc=0 ns_mult=0 ns_full=0 ns_std=0 | 0.0s
+  w= 2 a=  1 n= 0 h*= 2 |S|=3 degmax=0/0 | S_g: floor=0 pc=0 ns_mult=0 ns_full=0 ns_std=0 | S_D: floor=0 pc=0 ns_mult=0 ns_full=0 ns_std=0 | 0.0s
+  width 2 done in 0.001s, cumulative 0.1s
+  w= 3 a= -3 n= 1 h*= 3 |S|=4 degmax=1/1 | S_g: floor=0 pc=0 ns_mult=0 ns_full=0 ns_std=0 | S_D: floor=0 pc=0 ns_mult=0 ns_full=0 ns_std=0 | 0.0s
+  w= 3 a= -2 n= 1 h*= 0 |S|=1 degmax=0/1 | S_g: floor=0 pc=0 ns_mult=0 ns_full=0 ns_std=0 | S_D: floor=0 pc=0 ns_mult=0 ns_full=0 ns_std=0 | 0.0s
+  w= 3 a= -1 n= 1 h*= 1 |S|=2 degmax=1/1 | S_g: floor=0 pc=0 ns_mult=0 ns_full=0 ns_std=0 | S_D: floor=0 pc=0 ns_mult=0 ns_full=0 ns_std=0 | 0.0s
+  w= 3 a=  0 n= 1 h*= 0 |S|=1 degmax=0/0 | S_g: floor=0 pc=0 ns_mult=0 ns_full=0 ns_std=0 | S_D: floor=0 pc=0 ns_mult=0 ns_full=0 ns_std=0 | 0.0s
+  w= 3 a=  1 n= 1 h*= 2 |S|=3 degmax=0/0 | S_g: floor=0 pc=0 ns_mult=0 ns_full=0 ns_std=0 | S_D: floor=0 pc=0 ns_mult=0 ns_full=0 ns_std=0 | 0.0s
+  width 3 done in 0.001s, cumulative 0.1s
+  w= 4 a= -4 n= 2 h*= 4 |S|=5 degmax=1/1 | S_g: floor=0 pc=0 ns_mult=0 ns_full=0 ns_std=0 | S_D: floor=1 pc=1 ns_mult=0 ns_full=1 ns_std=1 | 0.0s
+  w= 4 a= -3 n= 2 h*= 0 |S|=1 degmax=0/1 | S_g: floor=0 pc=0 ns_mult=0 ns_full=0 ns_std=0 | S_D: floor=0 pc=0 ns_mult=0 ns_full=0 ns_std=0 | 0.0s
+  w= 4 a= -2 n= 2 h*= 3 |S|=4 degmax=2/2 | S_g: floor=2 pc=2 ns_mult=1 ns_full=2 ns_std=2 | S_D: floor=2 pc=2 ns_mult=1 ns_full=2 ns_std=2 | 0.0s
+  w= 4 a= -1 n= 2 h*= 3 |S|=4 degmax=2/2 | S_g: floor=2 pc=2 ns_mult=0 ns_full=2 ns_std=2 | S_D: floor=0 pc=0 ns_mult=0 ns_full=0 ns_std=0 | 0.001s
+  w= 4 a=  0 n= 2 h*= 0 |S|=1 degmax=0/0 | S_g: floor=0 pc=0 ns_mult=0 ns_full=0 ns_std=0 | S_D: floor=0 pc=0 ns_mult=0 ns_full=0 ns_std=0 | 0.0s
+  w= 4 a=  1 n= 2 h*= 2 |S|=3 degmax=0/0 | S_g: floor=0 pc=0 ns_mult=0 ns_full=0 ns_std=0 | S_D: floor=0 pc=0 ns_mult=0 ns_full=0 ns_std=0 | 0.0s
+  width 4 done in 0.002s, cumulative 0.1s
+  w= 5 a= -5 n= 3 h*= 5 |S|=6 degmax=2/2 | S_g: floor=2 pc=2 ns_mult=1 ns_full=2 ns_std=2 | S_D: floor=2 pc=2 ns_mult=1 ns_full=2 ns_std=2 | 0.0s
+  w= 5 a= -4 n= 3 h*= 0 |S|=1 degmax=0/1 | S_g: floor=0 pc=0 ns_mult=0 ns_full=0 ns_std=0 | S_D: floor=0 pc=0 ns_mult=0 ns_full=0 ns_std=0 | 0.0s
+  w= 5 a= -3 n= 3 h*= 5 |S|=6 degmax=3/3 | S_g: floor=3 pc=3 ns_mult=1 ns_full=3 ns_std=3 | S_D: floor=3 pc=3 ns_mult=1 ns_full=2 ns_std=3 | 0.0s
+  w= 5 a= -2 n= 3 h*= 3 |S|=4 degmax=3/3 | S_g: floor=3 pc=3 ns_mult=1 ns_full=2 ns_std=3 | S_D: floor=3 pc=3 ns_mult=1 ns_full=2 ns_std=3 | 0.0s
+  w= 5 a= -1 n= 3 h*= 3 |S|=4 degmax=3/3 | S_g: floor=2 pc=2 ns_mult=0 ns_full=2 ns_std=2 | S_D: floor=0 pc=0 ns_mult=0 ns_full=0 ns_std=0 | 0.0s
+  w= 5 a=  0 n= 3 h*= 0 |S|=1 degmax=0/0 | S_g: floor=0 pc=0 ns_mult=0 ns_full=0 ns_std=0 | S_D: floor=0 pc=0 ns_mult=0 ns_full=0 ns_std=0 | 0.0s
+  w= 5 a=  1 n= 3 h*= 2 |S|=3 degmax=0/0 | S_g: floor=0 pc=0 ns_mult=0 ns_full=0 ns_std=0 | S_D: floor=0 pc=0 ns_mult=0 ns_full=0 ns_std=0 | 0.001s
+  width 5 done in 0.003s, cumulative 0.1s
+  w= 6 a= -6 n= 4 h*= 6 |S|=7 degmax=3/3 | S_g: floor=3 pc=3 ns_mult=1 ns_full=3 ns_std=3 | S_D: floor=3 pc=3 ns_mult=1 ns_full=3 ns_std=3 | 0.001s
+  w= 6 a= -5 n= 4 h*= 0 |S|=1 degmax=0/1 | S_g: floor=0 pc=0 ns_mult=0 ns_full=0 ns_std=0 | S_D: floor=0 pc=0 ns_mult=0 ns_full=0 ns_std=0 | 0.0s
+  w= 6 a= -4 n= 4 h*= 4 |S|=5 degmax=3/3 | S_g: floor=3 pc=3 ns_mult=1 ns_full=3 ns_std=3 | S_D: floor=3 pc=3 ns_mult=1 ns_full=3 ns_std=3 | 0.001s
+  w= 6 a= -3 n= 4 h*= 6 |S|=7 degmax=4/4 | S_g: floor=3 pc=3 ns_mult=1 ns_full=3 ns_std=3 | S_D: floor=4 pc=4 ns_mult=1 ns_full=4 ns_std=4 | 0.001s
+  w= 6 a= -2 n= 4 h*= 3 |S|=4 degmax=3/3 | S_g: floor=3 pc=3 ns_mult=1 ns_full=3 ns_std=4 | S_D: floor=3 pc=3 ns_mult=1 ns_full=3 ns_std=4 | 0.001s
+  w= 6 a= -1 n= 4 h*= 7 |S|=8 degmax=4/4 | S_g: floor=4 pc=4 ns_mult=1 ns_full=3 ns_std=4 | S_D: floor=4 pc=4 ns_mult=1 ns_full=4 ns_std=4 | 0.001s
+  w= 6 a=  0 n= 4 h*= 0 |S|=1 degmax=0/0 | S_g: floor=0 pc=0 ns_mult=0 ns_full=0 ns_std=0 | S_D: floor=0 pc=0 ns_mult=0 ns_full=0 ns_std=0 | 0.0s
+  w= 6 a=  1 n= 4 h*= 2 |S|=3 degmax=0/0 | S_g: floor=0 pc=0 ns_mult=0 ns_full=0 ns_std=0 | S_D: floor=0 pc=0 ns_mult=0 ns_full=0 ns_std=0 | 0.0s
+  width 6 done in 0.005s, cumulative 0.1s
+  w= 7 a= -7 n= 5 h*= 9 |S|=10 degmax=4/4 | S_g: floor=4 pc=4 ns_mult=1 ns_full=4 ns_std=4 | S_D: floor=4 pc=4 ns_mult=1 ns_full=4 ns_std=4 | 0.002s
+  w= 7 a= -6 n= 5 h*= 0 |S|=1 degmax=0/1 | S_g: floor=0 pc=0 ns_mult=0 ns_full=0 ns_std=0 | S_D: floor=0 pc=0 ns_mult=0 ns_full=0 ns_std=0 | 0.001s
+  w= 7 a= -5 n= 5 h*= 7 |S|=8 degmax=5/5 | S_g: floor=5 pc=5 ns_mult=1 ns_full=4 ns_std=5 | S_D: floor=5 pc=5 ns_mult=1 ns_full=4 ns_std=5 | 0.002s
+  w= 7 a= -4 n= 5 h*= 4 |S|=5 degmax=4/4 | S_g: floor=4 pc=4 ns_mult=2 ns_full=4 ns_std=4 | S_D: floor=4 pc=4 ns_mult=2 ns_full=4 ns_std=4 | 0.001s
+  w= 7 a= -3 n= 5 h*= 6 |S|=7 degmax=5/5 | S_g: floor=5 pc=5 ns_mult=1 ns_full=4 ns_std=6 | S_D: floor=5 pc=5 ns_mult=1 ns_full=4 ns_std=5 | 0.002s
+  w= 7 a= -2 n= 5 h*= 3 |S|=4 degmax=5/5 | S_g: floor=5 pc=5 ns_mult=1 ns_full=5 ns_std=5 | S_D: floor=5 pc=5 ns_mult=1 ns_full=5 ns_std=5 | 0.001s
+  w= 7 a= -1 n= 5 h*= 7 |S|=8 degmax=5/5 | S_g: floor=5 pc=5 ns_mult=1 ns_full=5 ns_std=5 | S_D: floor=5 pc=5 ns_mult=1 ns_full=5 ns_std=5 | 0.001s
+  w= 7 a=  0 n= 5 h*= 0 |S|=1 degmax=0/0 | S_g: floor=0 pc=0 ns_mult=0 ns_full=0 ns_std=0 | S_D: floor=0 pc=0 ns_mult=0 ns_full=0 ns_std=0 | 0.001s
+  w= 7 a=  1 n= 5 h*= 2 |S|=3 degmax=0/0 | S_g: floor=0 pc=0 ns_mult=0 ns_full=0 ns_std=0 | S_D: floor=0 pc=0 ns_mult=0 ns_full=0 ns_std=0 | 0.001s
+  width 7 done in 0.011s, cumulative 0.1s
+  w= 8 a= -8 n= 6 h*= 8 |S|=9 degmax=4/4 | S_g: floor=4 pc=4 ns_mult=2 ns_full=4 ns_std=4 | S_D: floor=4 pc=4 ns_mult=2 ns_full=4 ns_std=4 | 0.003s
+  w= 8 a= -7 n= 6 h*= 0 |S|=1 degmax=0/1 | S_g: floor=0 pc=0 ns_mult=0 ns_full=0 ns_std=0 | S_D: floor=0 pc=0 ns_mult=0 ns_full=0 ns_std=0 | 0.001s
+  w= 8 a= -6 n= 6 h*= 6 |S|=7 degmax=4/4 | S_g: floor=4 pc=4 ns_mult=2 ns_full=4 ns_std=4 | S_D: floor=4 pc=4 ns_mult=2 ns_full=4 ns_std=4 | 0.003s
+  w= 8 a= -5 n= 6 h*= 7 |S|=8 degmax=6/6 | S_g: floor=6 pc=6 ns_mult=2 ns_full=5 ns_std=6 | S_D: floor=6 pc=6 ns_mult=2 ns_full=5 ns_std=6 | 0.005s
+  w= 8 a= -4 n= 6 h*= 4 |S|=5 degmax=5/5 | S_g: floor=5 pc=5 ns_mult=2 ns_full=5 ns_std=5 | S_D: floor=5 pc=5 ns_mult=2 ns_full=5 ns_std=5 | 0.003s
+  w= 8 a= -3 n= 6 h*= 6 |S|=7 degmax=6/6 | S_g: floor=6 pc=6 ns_mult=2 ns_full=5 ns_std=6 | S_D: floor=6 pc=6 ns_mult=2 ns_full=5 ns_std=6 | 0.004s
+  w= 8 a= -2 n= 6 h*= 3 |S|=4 degmax=5/5 | S_g: floor=5 pc=5 ns_mult=1 ns_full=5 ns_std=5 | S_D: floor=5 pc=5 ns_mult=1 ns_full=5 ns_std=5 | 0.001s
+  w= 8 a= -1 n= 6 h*= 8 |S|=9 degmax=6/6 | S_g: floor=6 pc=6 ns_mult=2 ns_full=5 ns_std=6 | S_D: floor=6 pc=6 ns_mult=2 ns_full=5 ns_std=6 | 0.003s
+  w= 8 a=  0 n= 6 h*= 0 |S|=1 degmax=0/0 | S_g: floor=0 pc=0 ns_mult=0 ns_full=0 ns_std=0 | S_D: floor=0 pc=0 ns_mult=0 ns_full=0 ns_std=0 | 0.001s
+  w= 8 a=  1 n= 6 h*= 2 |S|=3 degmax=0/0 | S_g: floor=0 pc=0 ns_mult=0 ns_full=0 ns_std=0 | S_D: floor=0 pc=0 ns_mult=0 ns_full=0 ns_std=0 | 0.001s
+  width 8 done in 0.024s, cumulative 0.1s
+  w= 9 a= -9 n= 7 h*=15 |S|=16 degmax=7/7 | S_g: floor=7 pc=7 ns_mult=2 ns_full=7 ns_std=7 | S_D: floor=6 pc=6 ns_mult=2 ns_full=6 ns_std=6 | 0.019s
+  w= 9 a= -8 n= 7 h*= 0 |S|=1 degmax=0/1 | S_g: floor=0 pc=0 ns_mult=0 ns_full=0 ns_std=0 | S_D: floor=0 pc=0 ns_mult=0 ns_full=0 ns_std=0 | 0.001s
+  w= 9 a= -7 n= 7 h*=10 |S|=11 degmax=7/7 | S_g: floor=7 pc=7 ns_mult=2 ns_full=6 ns_std=7 | S_D: floor=6 pc=6 ns_mult=2 ns_full=6 ns_std=6 | 0.018s
+  w= 9 a= -6 n= 7 h*=10 |S|=11 degmax=7/7 | S_g: floor=6 pc=6 ns_mult=2 ns_full=6 ns_std=6 | S_D: floor=7 pc=7 ns_mult=2 ns_full=7 ns_std=7 | 0.016s
+  w= 9 a= -5 n= 7 h*= 9 |S|=10 degmax=7/7 | S_g: floor=7 pc=7 ns_mult=2 ns_full=6 ns_std=7 | S_D: floor=7 pc=7 ns_mult=2 ns_full=6 ns_std=7 | 0.016s
+  w= 9 a= -4 n= 7 h*= 4 |S|=5 degmax=5/5 | S_g: floor=5 pc=5 ns_mult=2 ns_full=5 ns_std=6 | S_D: floor=5 pc=5 ns_mult=2 ns_full=5 ns_std=6 | 0.005s
+  w= 9 a= -3 n= 7 h*= 6 |S|=7 degmax=7/7 | S_g: floor=7 pc=7 ns_mult=2 ns_full=6 ns_std=7 | S_D: floor=6 pc=6 ns_mult=2 ns_full=6 ns_std=7 | 0.008s
+  w= 9 a= -2 n= 7 h*= 3 |S|=4 degmax=5/5 | S_g: floor=5 pc=5 ns_mult=1 ns_full=5 ns_std=5 | S_D: floor=5 pc=5 ns_mult=1 ns_full=5 ns_std=5 | 0.003s
+  w= 9 a= -1 n= 7 h*= 8 |S|=9 degmax=6/6 | S_g: floor=6 pc=6 ns_mult=2 ns_full=6 ns_std=7 | S_D: floor=6 pc=6 ns_mult=2 ns_full=6 ns_std=7 | 0.006s
+  w= 9 a=  0 n= 7 h*= 0 |S|=1 degmax=0/0 | S_g: floor=0 pc=0 ns_mult=0 ns_full=0 ns_std=0 | S_D: floor=0 pc=0 ns_mult=0 ns_full=0 ns_std=0 | 0.001s
+  w= 9 a=  1 n= 7 h*= 2 |S|=3 degmax=0/0 | S_g: floor=0 pc=0 ns_mult=0 ns_full=0 ns_std=0 | S_D: floor=0 pc=0 ns_mult=0 ns_full=0 ns_std=0 | 0.001s
+  width 9 done in 0.094s, cumulative 0.2s
+  w=10 a=-10 n= 8 h*=10 |S|=11 degmax=7/7 | S_g: floor=7 pc=7 ns_mult=3 ns_full=6 ns_std=7 | S_D: floor=7 pc=7 ns_mult=3 ns_full=6 ns_std=7 | 0.023s
+  w=10 a= -9 n= 8 h*= 0 |S|=1 degmax=0/1 | S_g: floor=0 pc=0 ns_mult=0 ns_full=0 ns_std=0 | S_D: floor=0 pc=0 ns_mult=0 ns_full=0 ns_std=0 | 0.001s
+  w=10 a= -8 n= 8 h*= 8 |S|=9 degmax=7/7 | S_g: floor=7 pc=7 ns_mult=2 ns_full=6 ns_std=7 | S_D: floor=7 pc=7 ns_mult=2 ns_full=6 ns_std=7 | 0.023s
+  w=10 a= -7 n= 8 h*=10 |S|=11 degmax=8/8 | S_g: floor=8 pc=8 ns_mult=2 ns_full=7 ns_std=8 | S_D: floor=7 pc=7 ns_mult=2 ns_full=7 ns_std=7 | 0.035s
+  w=10 a= -6 n= 8 h*=10 |S|=11 degmax=8/8 | S_g: floor=8 pc=8 ns_mult=2 ns_full=7 ns_std=8 | S_D: floor=7 pc=7 ns_mult=2 ns_full=7 ns_std=7 | 0.032s
+  w=10 a= -5 n= 8 h*= 9 |S|=10 degmax=8/8 | S_g: floor=8 pc=8 ns_mult=2 ns_full=7 ns_std=8 | S_D: floor=8 pc=8 ns_mult=2 ns_full=7 ns_std=8 | 0.032s
+  w=10 a= -4 n= 8 h*= 4 |S|=5 degmax=7/7 | S_g: floor=7 pc=7 ns_mult=3 ns_full=7 ns_std=8 | S_D: floor=7 pc=7 ns_mult=3 ns_full=7 ns_std=8 | 0.01s
+  w=10 a= -3 n= 8 h*= 6 |S|=7 degmax=8/8 | S_g: floor=8 pc=8 ns_mult=2 ns_full=7 ns_std=9 | S_D: floor=8 pc=8 ns_mult=2 ns_full=7 ns_std=9 | 0.014s
+  w=10 a= -2 n= 8 h*= 3 |S|=4 degmax=5/5 | S_g: floor=5 pc=5 ns_mult=1 ns_full=5 ns_std=5 | S_D: floor=5 pc=5 ns_mult=1 ns_full=5 ns_std=5 | 0.003s
+  w=10 a= -1 n= 8 h*= 8 |S|=9 degmax=8/8 | S_g: floor=8 pc=8 ns_mult=2 ns_full=7 ns_std=9 | S_D: floor=8 pc=8 ns_mult=2 ns_full=7 ns_std=9 | 0.012s
+  w=10 a=  0 n= 8 h*= 0 |S|=1 degmax=0/0 | S_g: floor=0 pc=0 ns_mult=0 ns_full=0 ns_std=0 | S_D: floor=0 pc=0 ns_mult=0 ns_full=0 ns_std=0 | 0.001s
+  w=10 a=  1 n= 8 h*= 2 |S|=3 degmax=0/0 | S_g: floor=0 pc=0 ns_mult=0 ns_full=0 ns_std=0 | S_D: floor=0 pc=0 ns_mult=0 ns_full=0 ns_std=0 | 0.001s
+  width 10 done in 0.185s, cumulative 0.4s
+  w=11 a=-11 n= 9 h*=11 |S|=12 degmax=7/7 | S_g: floor=7 pc=7 ns_mult=3 ns_full=7 ns_std=7 | S_D: floor=7 pc=7 ns_mult=3 ns_full=7 ns_std=7 | 0.048s
+  w=11 a=-10 n= 9 h*= 0 |S|=1 degmax=0/1 | S_g: floor=0 pc=0 ns_mult=0 ns_full=0 ns_std=0 | S_D: floor=0 pc=0 ns_mult=0 ns_full=0 ns_std=0 | 0.001s
+  w=11 a= -9 n= 9 h*= 9 |S|=10 degmax=7/7 | S_g: floor=7 pc=7 ns_mult=3 ns_full=7 ns_std=7 | S_D: floor=7 pc=7 ns_mult=3 ns_full=7 ns_std=7 | 0.064s
+  w=11 a= -8 n= 9 h*= 8 |S|=9 degmax=8/8 | S_g: floor=8 pc=8 ns_mult=3 ns_full=7 ns_std=8 | S_D: floor=8 pc=8 ns_mult=3 ns_full=7 ns_std=8 | 0.102s
+  w=11 a= -7 n= 9 h*=10 |S|=11 degmax=9/9 | S_g: floor=9 pc=9 ns_mult=3 ns_full=8 ns_std=9 | S_D: floor=9 pc=9 ns_mult=3 ns_full=8 ns_std=9 | 0.196s
+  w=11 a= -6 n= 9 h*=10 |S|=11 degmax=9/9 | S_g: floor=9 pc=9 ns_mult=3 ns_full=8 ns_std=10 | S_D: floor=9 pc=9 ns_mult=3 ns_full=8 ns_std=10 | 0.171s
+  w=11 a= -5 n= 9 h*= 9 |S|=10 degmax=9/9 | S_g: floor=9 pc=9 ns_mult=3 ns_full=8 ns_std=9 | S_D: floor=8 pc=8 ns_mult=3 ns_full=8 ns_std=9 | 0.086s
+  w=11 a= -4 n= 9 h*= 4 |S|=5 degmax=7/7 | S_g: floor=7 pc=7 ns_mult=3 ns_full=7 ns_std=8 | S_D: floor=7 pc=7 ns_mult=3 ns_full=7 ns_std=8 | 0.018s
+  w=11 a= -3 n= 9 h*= 6 |S|=7 degmax=8/8 | S_g: floor=8 pc=8 ns_mult=2 ns_full=8 ns_std=9 | S_D: floor=8 pc=8 ns_mult=2 ns_full=8 ns_std=9 | 0.025s
+  w=11 a= -2 n= 9 h*= 3 |S|=4 degmax=5/5 | S_g: floor=5 pc=5 ns_mult=1 ns_full=5 ns_std=5 | S_D: floor=5 pc=5 ns_mult=1 ns_full=5 ns_std=5 | 0.006s
+  w=11 a= -1 n= 9 h*= 8 |S|=9 degmax=8/8 | S_g: floor=8 pc=8 ns_mult=2 ns_full=7 ns_std=9 | S_D: floor=8 pc=8 ns_mult=2 ns_full=7 ns_std=9 | 0.023s
+  w=11 a=  0 n= 9 h*= 0 |S|=1 degmax=0/0 | S_g: floor=0 pc=0 ns_mult=0 ns_full=0 ns_std=0 | S_D: floor=0 pc=0 ns_mult=0 ns_full=0 ns_std=0 | 0.001s
+  w=11 a=  1 n= 9 h*= 2 |S|=3 degmax=0/0 | S_g: floor=0 pc=0 ns_mult=0 ns_full=0 ns_std=0 | S_D: floor=0 pc=0 ns_mult=0 ns_full=0 ns_std=0 | 0.001s
+  width 11 done in 0.742s, cumulative 1.1s
+
+per-width maxima
+   w  n  #pl h*max | pc_g pc_D | nsF_g nsF_D | nsM_g nsM_D | floor_g floor_D | nsStd_g nsStd_D | seconds
+   1  0   3    7  |    0    0 |     0     0 |     0     0 |       0       0 |       0       0 | 0.001
+   2  0   4    2  |    0    0 |     0     0 |     0     0 |       0       0 |       0       0 | 0.001
+   3  1   5    3  |    0    0 |     0     0 |     0     0 |       0       0 |       0       0 | 0.001
+   4  2   6    4  |    2    2 |     2     2 |     1     1 |       2       2 |       2       2 | 0.002
+   5  3   7    5  |    3    3 |     3     2 |     1     1 |       3       3 |       3       3 | 0.003
+   6  4   8    7  |    4    4 |     3     4 |     1     1 |       4       4 |       4       4 | 0.005
+   7  5   9    9  |    5    5 |     5     5 |     2     2 |       5       5 |       6       5 | 0.011
+   8  6  10    8  |    6    6 |     5     5 |     2     2 |       6       6 |       6       6 | 0.024
+   9  7  11   15  |    7    7 |     7     7 |     2     2 |       7       7 |       7       7 | 0.094
+  10  8  12   10  |    8    8 |     7     7 |     3     3 |       8       8 |       9       9 | 0.185
+  11  9  13   11  |    9    9 |     8     8 |     3     3 |       9       9 |      10      10 | 0.742
+
+C3 checked-in panel reproduction (w <= 11)
+  {'placements': 88, 'hstar_max': 15, 'hstar_max_at': [(9, -9)], 'ns_mult_g_max_per_width': [0, 0, 0, 1, 1, 1, 2, 2, 2, 3, 3], 'expected': [0, 0, 0, 1, 1, 1, 2, 2, 2, 3, 3]} -> PASS
+
+invariants: PASS
+
+elapsed 1.146s wmax_done=11 rc=0

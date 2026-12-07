@@ -1,0 +1,27 @@
+name: Standard
+
+# Pull requests and main: compile every Lean file with the pinned toolchain and reject sorry.
+on:
+  pull_request:
+  push:
+    branches: [main]
+    paths: ["**/*.lean", "lean-toolchain", "scripts/ci_lean.py", ".github/workflows/ci-standard.yml"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  lean:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - name: Install the pinned Lean toolchain
+        run: |
+          curl -sSfL https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh | sh -s -- -y --default-toolchain "$(cat lean-toolchain)"
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+      - name: Compile Lean files
+        run: python3 scripts/ci_lean.py

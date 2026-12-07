@@ -1,0 +1,28 @@
+T1 triangle partition == exact-criterion partition, all prefixes, n = 1..10: PASS
+T4 equal signatures have equal children signatures, all prefixes, n = 1..16: PASS
+T2 all-prefix counts n=0..19: [1, 2, 4, 7, 12, 21, 35, 60, 100, 168, 279, 465, 775, 1291, 2157, 3605, 6016, 10017, 16641, 27659]
+T3 n=1: 2
+T3 n=2: 4
+T3 n=3: 7
+T3 n=4: 12
+T3 n=5: 21
+T3 n=6: 35
+T3 n=7: 60
+T3 n=8: 100
+T3 n=9: 168
+T3 n=10: 279
+T3 n=11: 465
+T3 n=12: 775
+T3 n=13: 1291
+T3 n=14: 2157
+T3 n=15: 3605
+T3 n=16: 6016
+T3 n=17: 10017
+T3 n=18: 16641
+T3 n=19: 27659
+T3 n=20: 45818
+T3 n=21: 75742
+T3 n=22: 125039
+T3 recursion counts n=0..22: [1, 2, 4, 7, 12, 21, 35, 60, 100, 168, 279, 465, 775, 1291, 2157, 3605, 6016, 10017, 16641, 27659, 45818, 75742, 125039]
+T3 ratios: 2.0000 2.0000 1.7500 1.7143 1.7500 1.6667 1.7143 1.6667 1.6800 1.6607 1.6667 1.6667 1.6658 1.6708 1.6713 1.6688 1.6651 1.6613 1.6621 1.6565 1.6531 1.6509
+T2 == T3 on n <= 19, and both match the exact oracle counts through n = 14: PASS

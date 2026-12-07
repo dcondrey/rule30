@@ -1,0 +1,61 @@
+{
+  "essential_cycle_lengths": [
+    1,
+    1,
+    5
+  ],
+  "essential_edges": [
+    "00000000000",
+    "00111001110",
+    "01110011100",
+    "10011100111",
+    "11001110011",
+    "11100111001",
+    "11111111111"
+  ],
+  "input_words_checked": 2048,
+  "periodic_center_controls": {
+    "30": {
+      "deterministic_cutoff_fibers": 1344,
+      "finite_cones": 672,
+      "off_by_one_cutoff_rejections": 112
+    },
+    "90": {
+      "deterministic_cutoff_fibers": 1344,
+      "finite_cones": 672,
+      "off_by_one_cutoff_rejections": 112
+    }
+  },
+  "pruning_edge_counts": [
+    48,
+    23,
+    16,
+    12,
+    10,
+    8,
+    7
+  ],
+  "scope": "Complete finite graph certificate and finite-cone index controls; written proofs cover all right tails, invariant avoidance decomposition, and the all-period finite entropy interface. Finite cone ensembles are not asserted invariant.",
+  "sha256": {
+    "RESULTS.md": "61daecd62fbb35cdf0d7d11630182e3406f7b84aeda0e99dae00b35de6693c25",
+    "verify.py": "f66622528da078ce96825a43b754b73533976521e09563cb985ed368533430d0"
+  },
+  "status": "PASS",
+  "two_phase_bounded_recovery_control": {
+    "center_conditional_fibers": [
+      32,
+      32
+    ],
+    "clock_conditioned_e0": "1/2",
+    "fixed_primitive_center_word": "01, up to phase",
+    "good_inverse_step_gap": 2,
+    "input_blocks": 64,
+    "negative_site_controls": 384,
+    "output_blocks_per_phase": [
+      64,
+      64
+    ],
+    "scope": "Two distinct data rules with a known alternating clock; not Rule30.",
+    "width": 6
+  }
+}

@@ -1,0 +1,141 @@
+N=20 rho words: all=1048576 hc=17711 hc5=7301 MMAX=20
+gate identities (cols -2..-5 vs rho): PASS
+gate wall lemma (11 in column -m <=> saturation of -m fails): PASS
+
+== class: all rho (1048576 words) ==
+column - 1: 11 at 20447232 (word,t) pairs, 1048575 words; earliest t=0, rho[0..0]=0
+column - 2: 11 at 14942208 (word,t) pairs, 1048574 words; earliest t=0, rho[0..1]=11
+column - 3: 11 at 14680064 (word,t) pairs, 1048574 words; earliest t=0, rho[0..1]=00
+column - 4: 11 at 7077888 (word,t) pairs, 1026684 words; earliest t=0, rho[0..2]=111
+column - 5: 11 at 9175040 (word,t) pairs, 1048536 words; earliest t=0, rho[0..2]=000
+column - 6: 11 at 10027008 (word,t) pairs, 1048567 words; earliest t=0, rho[0..3]=1100
+column - 7: 11 at 11927552 (word,t) pairs, 1048563 words; earliest t=0, rho[0..3]=0000
+column - 8: 11 at 4718592 (word,t) pairs, 1014310 words; earliest t=0, rho[0..4]=01010
+column - 9: 11 at 11141120 (word,t) pairs, 1048522 words; earliest t=0, rho[0..4]=00000
+column -10: 11 at 10567680 (word,t) pairs, 1048544 words; earliest t=0, rho[0..5]=011000
+column -11: 11 at 8355840 (word,t) pairs, 1048450 words; earliest t=0, rho[0..5]=000000
+column -12: 11 at 6078464 (word,t) pairs, 1024608 words; earliest t=0, rho[0..6]=0011000
+column -13: 11 at 5292032 (word,t) pairs, 1034222 words; earliest t=0, rho[0..6]=0000000
+column -14: 11 at 7507968 (word,t) pairs, 1048227 words; earliest t=0, rho[0..7]=01100000
+column -15: 11 at 7217152 (word,t) pairs, 1047786 words; earliest t=0, rho[0..7]=00000000
+column -16: 11 at 5529600 (word,t) pairs, 1035395 words; earliest t=0, rho[0..8]=011100000
+column -17: 11 at 6856704 (word,t) pairs, 1046222 words; earliest t=0, rho[0..8]=000000000
+column -18: 11 at 5463040 (word,t) pairs, 1040167 words; earliest t=0, rho[0..9]=0011000000
+column -19: 11 at 5646336 (word,t) pairs, 1042232 words; earliest t=0, rho[0..9]=0000000000
+column -20: 11 at 4541440 (word,t) pairs, 1014704 words; earliest t=0, rho[0..10]=01110100000
+zero-wall columns in class 'all rho': []
+
+== class: hard-core (17711 words) ==
+column - 1: 11 at 496274 (word,t) pairs, 17711 words; earliest t=0, rho[0..0]=0
+column - 2: 11 at 93845 (word,t) pairs, 17709 words; earliest t=1, rho[1..1]=1
+column - 3: 11 at 384718 (word,t) pairs, 17711 words; earliest t=0, rho[0..1]=00
+column - 4: no 11 in time over 37 steps for every word  <-- zero wall
+column - 5: 11 at 224953 (word,t) pairs, 17708 words; earliest t=0, rho[0..2]=000
+column - 6: 11 at 135289 (word,t) pairs, 17708 words; earliest t=0, rho[0..3]=0010
+column - 7: 11 at 259632 (word,t) pairs, 17706 words; earliest t=0, rho[0..3]=0000
+column - 8: 11 at 60031 (word,t) pairs, 14560 words; earliest t=0, rho[0..4]=01010
+column - 9: 11 at 272430 (word,t) pairs, 17711 words; earliest t=0, rho[0..4]=00000
+column -10: 11 at 136875 (word,t) pairs, 17706 words; earliest t=0, rho[0..5]=001010
+column -11: 11 at 192592 (word,t) pairs, 17706 words; earliest t=0, rho[0..5]=000000
+column -12: 11 at 22735 (word,t) pairs, 11004 words; earliest t=0, rho[0..6]=0101001
+column -13: 11 at 85871 (word,t) pairs, 17211 words; earliest t=0, rho[0..6]=0000000
+column -14: 11 at 126107 (word,t) pairs, 17667 words; earliest t=0, rho[0..7]=01010000
+column -15: 11 at 130042 (word,t) pairs, 17667 words; earliest t=0, rho[0..7]=00000000
+column -16: 11 at 112500 (word,t) pairs, 17615 words; earliest t=0, rho[0..8]=001010000
+column -17: 11 at 139747 (word,t) pairs, 17711 words; earliest t=0, rho[0..8]=000000000
+column -18: 11 at 71941 (word,t) pairs, 17547 words; earliest t=0, rho[0..9]=0010010000
+column -19: 11 at 115042 (word,t) pairs, 17649 words; earliest t=0, rho[0..9]=0000000000
+column -20: 11 at 54380 (word,t) pairs, 15771 words; earliest t=0, rho[0..10]=00001001000
+zero-wall columns in class 'hard-core': [4]
+
+== class: hard-core no 00000 (7301 words) ==
+column - 1: 11 at 190272 (word,t) pairs, 7301 words; earliest t=0, rho[0..0]=0
+column - 2: 11 at 45793 (word,t) pairs, 7301 words; earliest t=1, rho[1..1]=1
+column - 3: 11 at 137517 (word,t) pairs, 7301 words; earliest t=0, rho[0..1]=10
+column - 4: no 11 in time over 37 steps for every word  <-- zero wall
+column - 5: 11 at 62555 (word,t) pairs, 7298 words; earliest t=0, rho[0..2]=100
+column - 6: 11 at 65119 (word,t) pairs, 7301 words; earliest t=0, rho[0..3]=0010
+column - 7: 11 at 80773 (word,t) pairs, 7296 words; earliest t=0, rho[0..3]=1000
+column - 8: 11 at 32742 (word,t) pairs, 6685 words; earliest t=0, rho[0..4]=01010
+column - 9: 11 at 91075 (word,t) pairs, 7301 words; earliest t=0, rho[0..4]=10000
+column -10: 11 at 67587 (word,t) pairs, 7301 words; earliest t=0, rho[0..5]=001001
+column -11: 11 at 57528 (word,t) pairs, 7296 words; earliest t=0, rho[0..5]=010000
+column -12: 11 at 13408 (word,t) pairs, 5633 words; earliest t=0, rho[0..6]=0101001
+column -13: 11 at 15478 (word,t) pairs, 6859 words; earliest t=0, rho[0..6]=0010101
+column -14: 11 at 54495 (word,t) pairs, 7265 words; earliest t=0, rho[0..7]=01000010
+column -15: 11 at 41589 (word,t) pairs, 7265 words; earliest t=0, rho[0..7]=00100100
+column -16: 11 at 54737 (word,t) pairs, 7301 words; earliest t=0, rho[0..8]=100001000
+column -17: 11 at 48707 (word,t) pairs, 7301 words; earliest t=0, rho[0..8]=000100100
+column -18: 11 at 27195 (word,t) pairs, 7178 words; earliest t=0, rho[0..9]=0010010000
+column -19: 11 at 42127 (word,t) pairs, 7252 words; earliest t=0, rho[0..9]=0010100100
+column -20: 11 at 25871 (word,t) pairs, 7083 words; earliest t=0, rho[0..10]=10000100001
+zero-wall columns in class 'hard-core no 00000': [4]
+
+== class: gap>=2 (no 11, no 101) (2745 words) ==
+column - 1: 11 at 85355 (word,t) pairs, 2745 words; earliest t=0, rho[0..0]=0
+column - 2: 11 at 10414 (word,t) pairs, 2743 words; earliest t=1, rho[1..1]=1
+column - 3: 11 at 71790 (word,t) pairs, 2745 words; earliest t=0, rho[0..1]=00
+column - 4: no 11 in time over 37 steps for every word  <-- zero wall
+column - 5: 11 at 49407 (word,t) pairs, 2745 words; earliest t=0, rho[0..2]=000
+column - 6: 11 at 18360 (word,t) pairs, 2742 words; earliest t=0, rho[0..3]=0010
+column - 7: 11 at 54825 (word,t) pairs, 2745 words; earliest t=0, rho[0..3]=0000
+column - 8: no 11 in time over 33 steps for every word  <-- zero wall
+column - 9: 11 at 51646 (word,t) pairs, 2745 words; earliest t=0, rho[0..4]=00000
+column -10: 11 at 18849 (word,t) pairs, 2741 words; earliest t=0, rho[0..5]=001001
+column -11: 11 at 35721 (word,t) pairs, 2745 words; earliest t=0, rho[0..5]=000000
+column -12: 11 at 2482 (word,t) pairs, 1624 words; earliest t=1, rho[1..6]=001001
+column -13: 11 at 19915 (word,t) pairs, 2730 words; earliest t=0, rho[0..6]=0000000
+column -14: 11 at 12743 (word,t) pairs, 2730 words; earliest t=0, rho[0..7]=00001000
+column -15: 11 at 27774 (word,t) pairs, 2729 words; earliest t=0, rho[0..7]=00000000
+column -16: 11 at 12114 (word,t) pairs, 2709 words; earliest t=0, rho[0..8]=000001000
+column -17: 11 at 27525 (word,t) pairs, 2745 words; earliest t=0, rho[0..8]=000000000
+column -18: 11 at 12526 (word,t) pairs, 2711 words; earliest t=0, rho[0..9]=0010010000
+column -19: 11 at 19233 (word,t) pairs, 2717 words; earliest t=0, rho[0..9]=0000000000
+column -20: 11 at 5495 (word,t) pairs, 1862 words; earliest t=0, rho[0..10]=00001001000
+zero-wall columns in class 'gap>=2 (no 11, no 101)': [4, 8]
+
+== class: gap>=3 (also no 1001) (907 words) ==
+column - 1: 11 at 29655 (word,t) pairs, 907 words; earliest t=0, rho[0..0]=0
+column - 2: 11 at 2734 (word,t) pairs, 905 words; earliest t=1, rho[1..1]=1
+column - 3: 11 at 25788 (word,t) pairs, 907 words; earliest t=0, rho[0..1]=00
+column - 4: no 11 in time over 37 steps for every word  <-- zero wall
+column - 5: 11 at 19680 (word,t) pairs, 907 words; earliest t=0, rho[0..2]=000
+column - 6: 11 at 4725 (word,t) pairs, 904 words; earliest t=0, rho[0..3]=0010
+column - 7: 11 at 20707 (word,t) pairs, 907 words; earliest t=0, rho[0..3]=0000
+column - 8: no 11 in time over 33 steps for every word  <-- zero wall
+column - 9: 11 at 19488 (word,t) pairs, 907 words; earliest t=0, rho[0..4]=00000
+column -10: 11 at 4180 (word,t) pairs, 903 words; earliest t=1, rho[1..5]=00100
+column -11: 11 at 14389 (word,t) pairs, 907 words; earliest t=0, rho[0..5]=000000
+column -12: no 11 in time over 29 steps for every word  <-- zero wall
+column -13: 11 at 8300 (word,t) pairs, 897 words; earliest t=0, rho[0..6]=0000000
+column -14: 11 at 4932 (word,t) pairs, 902 words; earliest t=0, rho[0..7]=00001000
+column -15: 11 at 8823 (word,t) pairs, 893 words; earliest t=0, rho[0..7]=00000000
+column -16: 11 at 4174 (word,t) pairs, 886 words; earliest t=0, rho[0..8]=000001000
+column -17: 11 at 10077 (word,t) pairs, 907 words; earliest t=0, rho[0..8]=000000000
+column -18: 11 at 4485 (word,t) pairs, 900 words; earliest t=0, rho[0..9]=0000001000
+column -19: 11 at 7684 (word,t) pairs, 893 words; earliest t=0, rho[0..9]=0000000000
+column -20: 11 at 600 (word,t) pairs, 265 words; earliest t=0, rho[0..10]=00000100001
+zero-wall columns in class 'gap>=3 (also no 1001)': [4, 8, 12]
+
+== class: gap>=4 (also no 10001) (431 words) ==
+column - 1: 11 at 14515 (word,t) pairs, 431 words; earliest t=0, rho[0..0]=0
+column - 2: 11 at 1094 (word,t) pairs, 429 words; earliest t=1, rho[1..1]=1
+column - 3: 11 at 12851 (word,t) pairs, 431 words; earliest t=0, rho[0..1]=00
+column - 4: no 11 in time over 37 steps for every word  <-- zero wall
+column - 5: 11 at 10313 (word,t) pairs, 431 words; earliest t=0, rho[0..2]=000
+column - 6: 11 at 1862 (word,t) pairs, 428 words; earliest t=0, rho[0..3]=0010
+column - 7: 11 at 10604 (word,t) pairs, 431 words; earliest t=0, rho[0..3]=0000
+column - 8: no 11 in time over 33 steps for every word  <-- zero wall
+column - 9: 11 at 9981 (word,t) pairs, 431 words; earliest t=0, rho[0..4]=00000
+column -10: 11 at 1643 (word,t) pairs, 427 words; earliest t=1, rho[1..5]=00100
+column -11: 11 at 7833 (word,t) pairs, 431 words; earliest t=0, rho[0..5]=000000
+column -12: no 11 in time over 29 steps for every word  <-- zero wall
+column -13: 11 at 5119 (word,t) pairs, 431 words; earliest t=0, rho[0..6]=0000000
+column -14: 11 at 2143 (word,t) pairs, 426 words; earliest t=0, rho[0..7]=00001000
+column -15: 11 at 5317 (word,t) pairs, 431 words; earliest t=0, rho[0..7]=00000000
+column -16: 11 at 1266 (word,t) pairs, 413 words; earliest t=0, rho[0..8]=000001000
+column -17: 11 at 5517 (word,t) pairs, 431 words; earliest t=0, rho[0..8]=000000000
+column -18: 11 at 1967 (word,t) pairs, 425 words; earliest t=0, rho[0..9]=0000001000
+column -19: 11 at 4606 (word,t) pairs, 431 words; earliest t=0, rho[0..9]=0000000000
+column -20: 11 at 300 (word,t) pairs, 130 words; earliest t=0, rho[0..10]=00000100001
+zero-wall columns in class 'gap>=4 (also no 10001)': [4, 8, 12]

@@ -1,0 +1,35 @@
+d=1 minimal DFA states=2 start=0
+  q0: e=0->1 e=1->0
+  q1: e=0->-1 e=1->0
+minimal forbidden e-words to length 16 : ['00']
+d=2 minimal DFA states=2 start=0
+  q0: e=0->1 e=1->0
+  q1: e=0->-1 e=1->0
+minimal forbidden e-words to length 16 : ['00']
+d=3 minimal DFA states=2 start=0
+  q0: e=0->1 e=1->0
+  q1: e=0->-1 e=1->0
+minimal forbidden e-words to length 16 : ['00']
+d=4 minimal DFA states=6 start=0
+  q0: e=0->1 e=1->2
+  q1: e=0->-1 e=1->2
+  q2: e=0->1 e=1->3
+  q3: e=0->1 e=1->4
+  q4: e=0->1 e=1->5
+  q5: e=0->1 e=1->-1
+minimal forbidden e-words to length 16 : ['00', '11111']
+d=5 minimal DFA states=13 start=0
+  q0: e=0->1 e=1->2
+  q1: e=0->-1 e=1->2
+  q2: e=0->3 e=1->4
+  q3: e=0->-1 e=1->5
+  q4: e=0->3 e=1->6
+  q5: e=0->3 e=1->7
+  q6: e=0->3 e=1->8
+  q7: e=0->9 e=1->6
+  q8: e=0->3 e=1->-1
+  q9: e=0->-1 e=1->10
+  q10: e=0->-1 e=1->11
+  q11: e=0->9 e=1->12
+  q12: e=0->-1 e=1->8
+minimal forbidden e-words to length 16 : ['00', '11111', '1011010', '101101110']

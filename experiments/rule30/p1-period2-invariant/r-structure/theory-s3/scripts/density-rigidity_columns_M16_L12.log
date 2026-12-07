@@ -1,0 +1,115 @@
+# zero-wall (L1) columns, M=16, L=12, windows=4096
+# E_m = even-time column -m as function of rho_0..rho_{(m-1)//2}; O_m = odd-time, rho_1..rho_{m//2}
+
+E_1  vars rho_0..rho_0  | L1: nonconst deps=[0] perm_last=True(4096) ones=2048/4096  | HC: nonconst deps=[0] perm_last=True(4096) ones=2048/4096  | HC5: nonconst deps=[0] perm_last=True(4096) ones=2048/4096
+O_1  vars rho_1..rho_0  | L1: const=1  | HC: const=1  | HC5: const=1
+E_2  vars rho_0..rho_0  | L1: nonconst deps=[0] perm_last=True(4096) ones=2048/4096  | HC: nonconst deps=[0] perm_last=True(4096) ones=2048/4096  | HC5: nonconst deps=[0] perm_last=True(4096) ones=2048/4096
+O_2  vars rho_1..rho_1  | L1: nonconst deps=[1] perm_last=True(4096) ones=2048/4096  | HC: nonconst deps=[1] perm_last=True(4096) ones=2048/4096  | HC5: nonconst deps=[1] perm_last=True(4096) ones=2048/4096
+E_3  vars rho_0..rho_1  | L1: nonconst deps=[1] perm_last=True(4096) ones=2048/4096  | HC: nonconst deps=[1] perm_last=True(2048) ones=2048/3072  | HC5: nonconst deps=[1] perm_last=True(2048) ones=2048/3072
+O_3  vars rho_1..rho_1  | L1: nonconst deps=[1] perm_last=True(4096) ones=2048/4096  | HC: nonconst deps=[1] perm_last=True(4096) ones=2048/4096  | HC5: nonconst deps=[1] perm_last=True(4096) ones=2048/4096
+E_4  vars rho_0..rho_1  | L1: nonconst deps=[0, 1] perm_last=False(4096) ones=1024/4096  | HC: const=0 deps=[] perm_last=False(2048) ones=0/3072  | HC5: const=0 deps=[] perm_last=False(2048) ones=0/3072
+O_4  vars rho_1..rho_2  | L1: nonconst deps=[2] perm_last=True(4096) ones=2048/4096  | HC: nonconst deps=[2] perm_last=True(2048) ones=1024/3072  | HC5: nonconst deps=[2] perm_last=True(2048) ones=1024/3072
+E_5  vars rho_0..rho_2  | L1: nonconst deps=[0, 1, 2] perm_last=True(4096) ones=2048/4096  | HC: nonconst deps=[1, 2] perm_last=True(2048) ones=1024/2560  | HC5: nonconst deps=[1, 2] perm_last=True(2048) ones=1024/2560
+O_5  vars rho_1..rho_2  | L1: nonconst deps=[1] perm_last=False(4096) ones=2048/4096  | HC: nonconst deps=[1] perm_last=False(2048) ones=2048/3072  | HC5: nonconst deps=[1] perm_last=False(2048) ones=2048/3072
+E_6  vars rho_0..rho_2  | L1: nonconst deps=[0, 1, 2] perm_last=False(4096) ones=2560/4096  | HC: nonconst deps=[2] perm_last=True(2048) ones=1024/2560  | HC5: nonconst deps=[2] perm_last=True(2048) ones=1024/2560
+O_6  vars rho_1..rho_3  | L1: nonconst deps=[1, 2, 3] perm_last=True(4096) ones=2048/4096  | HC: nonconst deps=[1, 2, 3] perm_last=True(2048) ones=1536/2560  | HC5: nonconst deps=[1, 2, 3] perm_last=True(2048) ones=1536/2560
+E_7  vars rho_0..rho_3  | L1: nonconst deps=[0, 1, 2, 3] perm_last=True(4096) ones=2048/4096  | HC: nonconst deps=[2, 3] perm_last=True(1536) ones=768/2048  | HC5: nonconst deps=[2, 3] perm_last=True(1536) ones=768/2048
+O_7  vars rho_1..rho_3  | L1: nonconst deps=[1, 2, 3] perm_last=False(4096) ones=2560/4096  | HC: nonconst deps=[1, 3] perm_last=False(2048) ones=2048/2560  | HC5: nonconst deps=[1, 3] perm_last=False(2048) ones=2048/2560
+E_8  vars rho_0..rho_3  | L1: nonconst deps=[0, 1, 2, 3] perm_last=False(4096) ones=1280/4096  | HC: nonconst deps=[1, 3] perm_last=False(1536) ones=256/2048  | HC5: nonconst deps=[1, 3] perm_last=False(1536) ones=256/2048
+O_8  vars rho_1..rho_4  | L1: nonconst deps=[1, 2, 3, 4] perm_last=True(4096) ones=2048/4096  | HC: nonconst deps=[3, 4] perm_last=True(1536) ones=1280/2048  | HC5: nonconst deps=[3, 4] perm_last=True(1536) ones=1280/2048
+E_9  vars rho_0..rho_4  | L1: nonconst deps=[0, 1, 2, 3, 4] perm_last=True(4096) ones=2048/4096  | HC: nonconst deps=[1, 2, 3, 4] perm_last=True(1280) ones=896/1664  | HC5: nonconst deps=[1, 2, 3, 4] perm_last=True(1024) ones=768/1536
+O_9  vars rho_1..rho_4  | L1: nonconst deps=[1, 2, 3, 4] perm_last=False(4096) ones=3072/4096  | HC: nonconst deps=[2, 4] perm_last=False(1536) ones=1792/2048  | HC5: nonconst deps=[2, 4] perm_last=False(1536) ones=1792/2048
+E_10 vars rho_0..rho_4  | L1: nonconst deps=[0, 1, 2, 3, 4] perm_last=False(4096) ones=2432/4096  | HC: nonconst deps=[2, 4] perm_last=False(1280) ones=896/1664  | HC5: nonconst deps=[2, 4] perm_last=False(1024) ones=896/1536
+O_10 vars rho_1..rho_5  | L1: nonconst deps=[1, 2, 3, 4, 5] perm_last=True(4096) ones=2048/4096  | HC: nonconst deps=[2, 3, 4, 5] perm_last=True(1280) ones=768/1664  | HC5: nonconst deps=[2, 3, 4, 5] perm_last=True(1024) ones=768/1536
+E_11 vars rho_0..rho_5  | L1: nonconst deps=[0, 1, 2, 3, 4, 5] perm_last=True(4096) ones=2048/4096  | HC: nonconst deps=[1, 2, 3, 4, 5] perm_last=True(1024) ones=704/1344  | HC5: nonconst deps=[1, 2, 3, 4, 5] perm_last=True(768) ones=576/1152
+O_11 vars rho_1..rho_5  | L1: nonconst deps=[1, 2, 3, 4, 5] perm_last=False(4096) ones=1920/4096  | HC: nonconst deps=[3, 5] perm_last=False(1280) ones=768/1664  | HC5: nonconst deps=[3, 5] perm_last=False(1024) ones=640/1536
+E_12 vars rho_0..rho_5  | L1: nonconst deps=[0, 1, 2, 3, 4, 5] perm_last=False(4096) ones=1600/4096  | HC: nonconst deps=[1, 2, 3, 5] perm_last=False(1024) ones=320/1344  | HC5: nonconst deps=[1, 2, 3, 5] perm_last=False(768) ones=320/1152
+O_12 vars rho_1..rho_6  | L1: nonconst deps=[1, 2, 3, 4, 5, 6] perm_last=True(4096) ones=2048/4096  | HC: nonconst deps=[2, 4, 6] perm_last=True(1024) ones=512/1344  | HC5: nonconst deps=[2, 4, 6] perm_last=True(768) ones=448/1152
+E_13 vars rho_0..rho_6  | L1: nonconst deps=[0, 1, 2, 3, 4, 5, 6] perm_last=True(4096) ones=2048/4096  | HC: nonconst deps=[1, 2, 3, 4, 5, 6] perm_last=True(832) ones=544/1088  | HC5: nonconst deps=[1, 2, 3, 4, 5, 6] perm_last=True(640) ones=448/896
+O_13 vars rho_1..rho_6  | L1: nonconst deps=[1, 2, 3, 4, 5, 6] perm_last=False(4096) ones=1664/4096  | HC: nonconst deps=[2, 3, 4, 5, 6] perm_last=False(1024) ones=576/1344  | HC5: nonconst deps=[2, 3, 4, 5, 6] perm_last=False(768) ones=384/1152
+E_14 vars rho_0..rho_6  | L1: nonconst deps=[0, 1, 2, 3, 4, 5, 6] perm_last=False(4096) ones=2464/4096  | HC: nonconst deps=[1, 2, 3, 4, 5, 6] perm_last=False(832) ones=608/1088  | HC5: nonconst deps=[1, 2, 3, 4, 5, 6] perm_last=False(640) ones=544/896
+O_14 vars rho_1..rho_7  | L1: nonconst deps=[1, 2, 3, 4, 5, 6, 7] perm_last=True(4096) ones=2048/4096  | HC: nonconst deps=[3, 4, 5, 6, 7] perm_last=True(832) ones=608/1088  | HC5: nonconst deps=[3, 4, 5, 6, 7] perm_last=True(640) ones=512/896
+E_15 vars rho_0..rho_7  | L1: nonconst deps=[0, 1, 2, 3, 4, 5, 6, 7] perm_last=True(4096) ones=2048/4096  | HC: nonconst deps=[1, 2, 3, 4, 5, 6, 7] perm_last=True(672) ones=384/880  | HC5: nonconst deps=[1, 2, 3, 6, 7] perm_last=True(480) ones=288/688
+O_15 vars rho_1..rho_7  | L1: nonconst deps=[1, 2, 3, 4, 5, 6, 7] perm_last=False(4096) ones=2272/4096  | HC: nonconst deps=[2, 3, 4, 5, 6, 7] perm_last=False(832) ones=672/1088  | HC5: nonconst deps=[2, 3, 4, 5, 6, 7] perm_last=False(640) ones=544/896
+E_16 vars rho_0..rho_7  | L1: nonconst deps=[0, 1, 2, 3, 4, 5, 6, 7] perm_last=False(4096) ones=1872/4096  | HC: nonconst deps=[1, 2, 3, 4, 5, 6, 7] perm_last=False(672) ones=384/880  | HC5: nonconst deps=[1, 2, 3, 4, 5, 6, 7] perm_last=False(480) ones=352/688
+O_16 vars rho_1..rho_8  | L1: nonconst deps=[1, 2, 3, 4, 5, 6, 7, 8] perm_last=True(4096) ones=2048/4096  | HC: nonconst deps=[2, 3, 4, 5, 6, 7, 8] perm_last=True(672) ones=528/880  | HC5: nonconst deps=[2, 3, 4, 5, 7, 8] perm_last=True(480) ones=432/688
+
+# truth tables (allowed windows only) for m <= 10 under HC; format rho_lo..rho_hi -> value
+E_1 (rho_0..rho_0) HC: ones=['0'] zeros=['1']
+E_2 (rho_0..rho_0) HC: ones=['1'] zeros=['0']
+O_2 (rho_1..rho_1) HC: ones=['1'] zeros=['0']
+E_3 (rho_0..rho_1) HC: ones=['00', '10'] zeros=['01']
+O_3 (rho_1..rho_1) HC: ones=['0'] zeros=['1']
+E_4 (rho_0..rho_1) HC: ones=[] zeros=['00', '01', '10']
+O_4 (rho_1..rho_2) HC: ones=['01'] zeros=['00', '10']
+E_5 (rho_0..rho_2) HC: ones=['000', '100'] zeros=['001', '010', '101']
+O_5 (rho_1..rho_2) HC: ones=['00', '01'] zeros=['10']
+E_6 (rho_0..rho_2) HC: ones=['001', '101'] zeros=['000', '010', '100']
+O_6 (rho_1..rho_3) HC: ones=['001', '010', '100'] zeros=['000', '101']
+E_7 (rho_0..rho_3) HC: ones=['0000', '0100', '1000'] zeros=['0001', '0010', '0101', '1001', '1010']
+O_7 (rho_1..rho_3) HC: ones=['000', '010', '100', '101'] zeros=['001']
+E_8 (rho_0..rho_3) HC: ones=['0101'] zeros=['0000', '0001', '0010', '0100', '1000', '1001', '1010']
+O_8 (rho_1..rho_4) HC: ones=['0001', '0010', '0101', '1001', '1010'] zeros=['0000', '0100', '1000']
+E_9 (rho_0..rho_4) HC: ones=['00000', '00010', '00101', '01000', '10000', '10010', '10101'] zeros=['00001', '00100', '01001', '01010', '10001', '10100']
+O_9 (rho_1..rho_4) HC: ones=['0000', '0001', '0010', '0100', '1000', '1001', '1010'] zeros=['0101']
+E_10 (rho_0..rho_4) HC: ones=['00001', '00100', '00101', '01001', '10001', '10100', '10101'] zeros=['00000', '00010', '01000', '01010', '10000', '10010']
+O_10 (rho_1..rho_5) HC: ones=['00001', '00100', '01001', '01010', '10001', '10100'] zeros=['00000', '00010', '00101', '01000', '10000', '10010', '10101']
+
+[PASS] L1  O_4 = rho_2 (L1 alone)
+[PASS] L1  O_5 = 1 - rho_1 (L1 alone)
+[PASS] L1  E_6 = rho_2 OR rho_0 rho_1 (L1 alone)
+[PASS] L1  E_5 = rho_2 XOR (rho_0 rho_1 OR (1-rho_1)) (L1 alone)
+[PASS] HC  E_5 = (1-rho_1)(1-rho_2)
+[PASS] HC  E_6 = (1-rho_1) rho_2
+[PASS] HC  O_6 = (1-rho_2)(1-rho_3) XOR (1-rho_1)
+[PASS] HC  O_7 = 1 - [rho_1 rho_2 rho_3 = 001]
+[PASS] L1  E_3 + E_4 <= 1 (L1 alone)
+
+# pocket: even rows E_1..E_M on HC windows with rho_1 = 1 (reading from the wall outward)
+  rho=01000000  E_1..E_M=1000001010101010
+  rho=01000001  E_1..E_M=1000001010101000
+  rho=01000010  E_1..E_M=1000001010100100
+  rho=01000100  E_1..E_M=1000001010000001
+  rho=01000101  E_1..E_M=1000001010000011
+  rho=01001000  E_1..E_M=1000001001100100
+  rho=01001001  E_1..E_M=1000001001100111
+  rho=01001010  E_1..E_M=1000001001101101
+  rho=01010000  E_1..E_M=1000000100111100
+  rho=01010001  E_1..E_M=1000000100111110
+  rho=01010010  E_1..E_M=1000000100110110
+  rho=01010100  E_1..E_M=1000000100000000
+  rho=01010101  E_1..E_M=1000000100000010
+
+# aligned pairs at even times: max over allowed windows of E_{2j-1} + E_{2j}
+  L1 : P_1=1  P_2=1  P_3=2(e.g. rho=011)  P_4=2(e.g. rho=0011)  P_5=2(e.g. rho=00101)  P_6=2(e.g. rho=000101)  P_7=2(e.g. rho=0000011)  P_8=2(e.g. rho=00000011)
+  HC : P_1=1  P_2=1  P_3=1  P_4=1  P_5=2(e.g. rho=00101)  P_6=2(e.g. rho=000101)  P_7=2(e.g. rho=0000101)  P_8=2(e.g. rho=00000101)
+  HC5: P_1=1  P_2=1  P_3=1  P_4=1  P_5=2(e.g. rho=00101)  P_6=2(e.g. rho=000101)  P_7=2(e.g. rho=0000101)  P_8=2(e.g. rho=00001001)
+# aligned pairs at odd times: max of O_{2j-1} + O_{2j} and of O_{2j} + O_{2j+1}
+  HC5: Q_1=2  Q_2=2  Q_3=2  Q_4=2  Q_5=2  Q_6=2  Q_7=2  Q_8=2
+  HC5: Q'_1=1  Q'_2=2  Q'_3=2  Q'_4=2  Q'_5=2  Q'_6=2  Q'_7=2
+
+# even-row mass: max and min over HC5 windows of sum_{m=1}^{n} E_m, n = 1..M
+  n   :  1  2  3  4  5  6  7  8  9 10 11 12 13 14 15 16
+  max :  1  1  2  2  3  3  4  4  5  5  6  6  7  8  9 10
+  min :  0  1  1  1  1  1  1  2  2  2  2  2  2  2  2  2
+
+# left-frame test: even-row windows (E_{e}, E_{e-1}, ..., E_{e-8}) = (D_0..D_8) = (1,1,0,c,1,c,c,0,d)
+#   realizable at edge position e under HC5, with E_{e+1..e+z} = 0 for the largest z inside the window
+  e= 9 c=0: frame (1,1,0,0,1,0,0,0,*) NOT realizable
+  e= 9 c=1: frame (1,1,0,1,1,1,1,0,*) NOT realizable
+  e=10 c=0: frame (1,1,0,0,1,0,0,0,*) NOT realizable
+  e=10 c=1: frame (1,1,0,1,1,1,1,0,*) NOT realizable
+  e=11 c=0: realizable, windows=48, max zeros beyond edge inside window=2 (window allows 5)
+  e=11 c=1: frame (1,1,0,1,1,1,1,0,*) NOT realizable
+  e=12 c=0: realizable, windows=48, max zeros beyond edge inside window=1 (window allows 4)
+  e=12 c=1: frame (1,1,0,1,1,1,1,0,*) NOT realizable
+  e=13 c=0: frame (1,1,0,0,1,0,0,0,*) NOT realizable
+  e=13 c=1: frame (1,1,0,1,1,1,1,0,*) NOT realizable
+  e=14 c=0: frame (1,1,0,0,1,0,0,0,*) NOT realizable
+  e=14 c=1: frame (1,1,0,1,1,1,1,0,*) NOT realizable
+  e=15 c=0: frame (1,1,0,0,1,0,0,0,*) NOT realizable
+  e=15 c=1: frame (1,1,0,1,1,1,1,0,*) NOT realizable
+  e=16 c=0: frame (1,1,0,0,1,0,0,0,*) NOT realizable
+  e=16 c=1: frame (1,1,0,1,1,1,1,0,*) NOT realizable
+
+ALL_CHECKS_PASS

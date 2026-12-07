@@ -1,0 +1,13 @@
+Extremal rows of the sustain time: results, 2026-10-16
+
+Protocol: PREREGISTRATION.txt. Enumerator enum_rows.py (all rows of half-width W whose centre column equals c(t+f) through T*(W,f), by SAT with blocking clauses on the row variables, cap 20000). Control control.py: 80 cases (primitive words of period 2 to 4, all phases, W = 0..3) compared with exhaustive simulation of all 2^(2W+1) rows (simulate_centre of finite-row-sustain/sustain_sat.py): 0 mismatches, and no row sustains the word one step beyond T*.
+Runs: extremal_p6_W16.jsonl (periods 2 to 6, W = 0..16, 1768 cases, 9 of 104 word-phase pairs hit the cap at some W); det_p5.jsonl (periods 2 to 5, W = 4..18, 750 cases, 735 uncapped).
+
+Findings (measurements).
+ - The number of extremal rows N*(W,f) is large and erratic, not a short list: up to the 20000 cap, with runs of exact doubling or quadrupling in W (001, phase 0: T* = 23 and N* = 1136, 4544, 18176 at W = 14, 16, 18). T* is a staircase in W with plateaus, not a straight line.
+ - The cells of an extremal family split into cells fixed across all extremal rows and free cells. Where a case has a long free tail, the free cells are at the far end of the row (right side for 001 phase 0 and 0111 phase 0; a fixed left block of 16 to 22 cells). Across the 735 uncapped cases of periods 2 to 5, the first free cell lies between 18 cells left of the centre and 3 cells right of it: there is no common position, so no universal "left block determines the sustain, right half free" law.
+ - T* - first_free ranges from -6 to 26: the length of the determined block does not track T*.
+ - T*(W,f) - W (maximum over nothing; per phase) over these cases lies between 0 and 14, mostly 2 to 6 (counts 11, 48, 81, 117, 131, 127, 86, 59, 33, 21, 10, 6, 3, 1, 1 for 0 to 14). That is consistent with a bounded overhang over this range and does not show one.
+
+Readings against the preregistered list: (c) holds in part (N* grows by large factors); (a) not observed (no short list of persistent cores found); (b) in the sense that the fixed/free pattern changes from case to case.
+Scope. Finite enumeration on periods up to 6 and widths up to 18; no word is excluded and no lemma is proved or suggested beyond the observation that the extremal sets are not described by a small skeleton in this range.

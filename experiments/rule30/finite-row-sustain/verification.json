@@ -1,0 +1,70 @@
+{
+ "date": "2026-10-01",
+ "status": "pass",
+ "ok": true,
+ "results_sha256": "d399789c1bf57d2467cb3851d1079fce5203eb15f12d5ee73f0805ca9e3171c5",
+ "inputs": {
+  "generated/sustain_state.json": "f7e188ed1674a27884c1963ae7514d06c5b260b00736503eb08a182a7412a247",
+  "generated/controls_rules_90_210.json": "1fddbc652245f5f78e88bcddd8bee5ca0a0e92798920e0e87e39fc84cf8e4b23",
+  "generated/extremal/0001-f0.json": "12758effe9443dbdc21dc0918cb4526ca8098ddbf54f0ae33f94127013039188",
+  "generated/extremal/0001-f1.json": "28ea3ecd0e01836db48c2135441be6bba36aed0a196a5a6b98d76ff2f529806b",
+  "generated/extremal/0001-f2.json": "9118f53b5b5bbb8e0f032371b8bba40d0d518923f0255e67be7800a492bc9cb8",
+  "generated/extremal/0001-f3.json": "63e4f535b9631b4bd68790909080f2ead8887436322449e8ca7d584f82e505d6",
+  "generated/extremal/0011-f0.json": "9e9817b2df246d53b9daf9870560f59ec1587cd938def2f33eafbc30b96a6599",
+  "generated/extremal/0011-f1.json": "0f77294373a78032d505562b19f4ecde9663adfcbe86f1c6b82959237505940e",
+  "generated/extremal/0011-f2.json": "014c6a8d0f806795ede2308707193ec6846f381f7ab0416796ea5f21577787c5",
+  "generated/extremal/0011-f3.json": "626a6c7b39dc804f107fdbf228775660d5347fd239b7dcf8d252d61fc471d992",
+  "generated/extremal/0111-f0.json": "af80e40cf9380b227c316c777c60acc6f8a732bc7d56e7e159639581ec55f670",
+  "generated/extremal/0111-f1.json": "e037432a70e3761d5fb21353f2544d37b7d090597c2494f07a60c827cfc65e6c",
+  "generated/extremal/0111-f2.json": "991f15dd22dea97856e92af38a5fbfba254b5e79c312b3f716f09ada3abc10a7",
+  "generated/extremal/0111-f3.json": "9760bbb9d72c6f920a0d8c5de5a2c5f635526cdf96ee5d5c537e6c516e28b8b0",
+  "generated/tail_count_0001.json": "07f2a210d907259520bfd0941f5d07de25b8925d47d413d3b82f165dc014ab5e",
+  "generated/tail_count_0011.json": "e5d6264fcd085e3202956da1c22fa0e3bf8a88cda887c42f2a0c14abe057a527",
+  "generated/tail_count_0111.json": "c515c6787540593107d8373ef66878f69600482c6adaa0af1354726d9ad89127"
+ },
+ "checks": [
+  {
+   "check": "witness replay",
+   "ok": true,
+   "detail": "1459 witnesses replayed, failures []"
+  },
+  {
+   "check": "upper bounds against enumeration",
+   "ok": true,
+   "detail": "312 maxima agree, failures []"
+  },
+  {
+   "check": "distinct-tail counts",
+   "ok": true,
+   "detail": "distinct tails recomputed at W = 8, 10 for 0111, failures []"
+  },
+  {
+   "check": "rule 90/210 controls",
+   "ok": true,
+   "detail": "rule 90/210 W = 4 maxima by brute force, failures []"
+  }
+ ],
+ "controls": [
+  {
+   "control": "a witness credited one step more",
+   "rejected": true,
+   "detail": "1459 witnesses replayed, failures [('0111', 0, 21, 25)]"
+  },
+  {
+   "control": "SAT maxima raised at W = 12",
+   "rejected": true,
+   "detail": "308 maxima agree, failures [(('0111', 0, 12), 15, 14), (('0111', 1, 12), 17, 16), (('0111', 2, 12), 16, 15)]"
+  },
+  {
+   "control": "a distinct-tail count lowered",
+   "rejected": true,
+   "detail": "distinct tails recomputed at W = 8, 10 for 0111, failures [('0111', 0, 10, 86, 87), ('0111', 1, 10, 66, 67), ('0111', 2, 10, 79, 80)]"
+  },
+  {
+   "control": "rule 90/210 overhang inflated",
+   "rejected": true,
+   "detail": "rule 90/210 W = 4 maxima by brute force, failures [(90, '0001', 7, 4), (90, '0011', 7, 4), (90, '0111', 7, 4)]"
+  }
+ ],
+ "failures": []
+}

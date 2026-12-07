@@ -1,0 +1,88 @@
+{
+  "scope": "Exact six-state quiet-source graph and ten-state graph also forbidding center 000, with complete recurrent-component classification. No trajectory or previous rank/period experiment rerun.",
+  "script_sha256": "7718503fa1fab283eddf3a3e89c43edbeb46049d2a5c84528e37ae120bbad62f",
+  "quiet_graph": {
+    "A": "AB",
+    "B": "DF",
+    "C": "CDEF",
+    "D": "CE",
+    "E": "AB",
+    "F": "A"
+  },
+  "augmented_states": 10,
+  "augmented_edges": 17,
+  "recurrent_components": [
+    [
+      [
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        2
+      ],
+      [
+        1,
+        1,
+        1,
+        0
+      ]
+    ],
+    [
+      [
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        1,
+        2
+      ],
+      [
+        1,
+        1,
+        0,
+        0
+      ]
+    ]
+  ],
+  "each_recurrent_component_is_a_three_cycle": true,
+  "coefficient_five_sharp_for_relaxation": {
+    "cycle": [
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        1
+      ]
+    ],
+    "weight": 5,
+    "source_count": 1
+  },
+  "negative_controls_rejected": [
+    "coefficient_four",
+    "omit_000_prohibition"
+  ],
+  "passed": true
+}

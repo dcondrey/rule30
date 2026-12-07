@@ -1,0 +1,427 @@
+{
+  "counterexample": [
+    {
+      "endpoint": "30322100032",
+      "original_length": 9,
+      "original_tape": "01",
+      "original_fiber": [
+        "300111010",
+        "300111200",
+        "300111210",
+        "300301010",
+        "300301200",
+        "300301210",
+        "300311010",
+        "300311200",
+        "300311210",
+        "310111010",
+        "310111200",
+        "310111210",
+        "310301010",
+        "310301200",
+        "310301210",
+        "310311010",
+        "310311200",
+        "310311210"
+      ],
+      "history": {
+        "steps": [
+          {
+            "input": "30322100032",
+            "bulk": "32121000030",
+            "terminal_pair": [
+              0,
+              0
+            ],
+            "guard_passed": true,
+            "candidate_scalar": 0,
+            "next_endpoint": "321210000303"
+          },
+          {
+            "input": "321210000303",
+            "bulk": "303100000321",
+            "terminal_pair": [
+              0,
+              1
+            ],
+            "guard_passed": false,
+            "candidate_scalar": 1,
+            "next_endpoint": null
+          }
+        ],
+        "successful_tape": "0"
+      },
+      "unguarded_column_depth_one": 1
+    },
+    {
+      "endpoint": "30322210032",
+      "original_length": 9,
+      "original_tape": "01",
+      "original_fiber": [
+        "300110101",
+        "300110120",
+        "300110121",
+        "300300101",
+        "300300120",
+        "300300121",
+        "300310101",
+        "300310120",
+        "300310121",
+        "310110101",
+        "310110120",
+        "310110121",
+        "310300101",
+        "310300120",
+        "310300121",
+        "310310101",
+        "310310120",
+        "310310121"
+      ],
+      "history": {
+        "steps": [
+          {
+            "input": "30322210032",
+            "bulk": "32121213121",
+            "terminal_pair": [
+              0,
+              1
+            ],
+            "guard_passed": false,
+            "candidate_scalar": 1,
+            "next_endpoint": null
+          }
+        ],
+        "successful_tape": ""
+      },
+      "unguarded_column_depth_one": 3
+    }
+  ],
+  "positive_control": [
+    {
+      "endpoint": "212130313131303",
+      "history": {
+        "steps": [
+          {
+            "input": "212130313131303",
+            "bulk": "213210321032103",
+            "terminal_pair": [
+              1,
+              1
+            ],
+            "guard_passed": true,
+            "candidate_scalar": 1,
+            "next_endpoint": "2132103210321032"
+          },
+          {
+            "input": "2132103210321032",
+            "bulk": "2121003031210030",
+            "terminal_pair": [
+              0,
+              0
+            ],
+            "guard_passed": true,
+            "candidate_scalar": 0,
+            "next_endpoint": "21210030312100303"
+          },
+          {
+            "input": "21210030312100303",
+            "bulk": "21322210320313030",
+            "terminal_pair": [
+              0,
+              0
+            ],
+            "guard_passed": true,
+            "candidate_scalar": 0,
+            "next_endpoint": "213222103203130303"
+          },
+          {
+            "input": "213222103203130303",
+            "bulk": "212121003030303030",
+            "terminal_pair": [
+              0,
+              0
+            ],
+            "guard_passed": true,
+            "candidate_scalar": 0,
+            "next_endpoint": "2121210030303030303"
+          },
+          {
+            "input": "2121210030303030303",
+            "bulk": "2132031303030303030",
+            "terminal_pair": [
+              0,
+              0
+            ],
+            "guard_passed": true,
+            "candidate_scalar": 0,
+            "next_endpoint": "21320313030303030303"
+          },
+          {
+            "input": "21320313030303030303",
+            "bulk": "21210321032103210321",
+            "terminal_pair": [
+              0,
+              1
+            ],
+            "guard_passed": false,
+            "candidate_scalar": 1,
+            "next_endpoint": null
+          }
+        ],
+        "successful_tape": "10000"
+      }
+    },
+    {
+      "endpoint": "212131313031303",
+      "history": {
+        "steps": [
+          {
+            "input": "212131313031303",
+            "bulk": "213210321032103",
+            "terminal_pair": [
+              1,
+              1
+            ],
+            "guard_passed": true,
+            "candidate_scalar": 1,
+            "next_endpoint": "2132103210321032"
+          },
+          {
+            "input": "2132103210321032",
+            "bulk": "2121003031210030",
+            "terminal_pair": [
+              0,
+              0
+            ],
+            "guard_passed": true,
+            "candidate_scalar": 0,
+            "next_endpoint": "21210030312100303"
+          },
+          {
+            "input": "21210030312100303",
+            "bulk": "21322210320313030",
+            "terminal_pair": [
+              0,
+              0
+            ],
+            "guard_passed": true,
+            "candidate_scalar": 0,
+            "next_endpoint": "213222103203130303"
+          },
+          {
+            "input": "213222103203130303",
+            "bulk": "212121003030303030",
+            "terminal_pair": [
+              0,
+              0
+            ],
+            "guard_passed": true,
+            "candidate_scalar": 0,
+            "next_endpoint": "2121210030303030303"
+          },
+          {
+            "input": "2121210030303030303",
+            "bulk": "2132031303030303030",
+            "terminal_pair": [
+              0,
+              0
+            ],
+            "guard_passed": true,
+            "candidate_scalar": 0,
+            "next_endpoint": "21320313030303030303"
+          },
+          {
+            "input": "21320313030303030303",
+            "bulk": "21210321032103210321",
+            "terminal_pair": [
+              0,
+              1
+            ],
+            "guard_passed": false,
+            "candidate_scalar": 1,
+            "next_endpoint": null
+          }
+        ],
+        "successful_tape": "10000"
+      }
+    }
+  ],
+  "inverse_memory_two": [
+    {
+      "output_pair": [
+        0,
+        0
+      ],
+      "common_state": [
+        0,
+        0
+      ]
+    },
+    {
+      "output_pair": [
+        0,
+        1
+      ],
+      "common_state": [
+        0,
+        1
+      ]
+    },
+    {
+      "output_pair": [
+        0,
+        2
+      ],
+      "common_state": [
+        1,
+        1
+      ]
+    },
+    {
+      "output_pair": [
+        0,
+        3
+      ],
+      "common_state": [
+        1,
+        1
+      ]
+    },
+    {
+      "output_pair": [
+        1,
+        0
+      ],
+      "common_state": [
+        0,
+        0
+      ]
+    },
+    {
+      "output_pair": [
+        1,
+        1
+      ],
+      "common_state": [
+        0,
+        1
+      ]
+    },
+    {
+      "output_pair": [
+        1,
+        2
+      ],
+      "common_state": [
+        1,
+        1
+      ]
+    },
+    {
+      "output_pair": [
+        1,
+        3
+      ],
+      "common_state": [
+        1,
+        1
+      ]
+    },
+    {
+      "output_pair": [
+        2,
+        0
+      ],
+      "common_state": [
+        0,
+        1
+      ]
+    },
+    {
+      "output_pair": [
+        2,
+        1
+      ],
+      "common_state": [
+        0,
+        1
+      ]
+    },
+    {
+      "output_pair": [
+        2,
+        2
+      ],
+      "common_state": [
+        1,
+        0
+      ]
+    },
+    {
+      "output_pair": [
+        2,
+        3
+      ],
+      "common_state": [
+        1,
+        1
+      ]
+    },
+    {
+      "output_pair": [
+        3,
+        0
+      ],
+      "common_state": [
+        0,
+        1
+      ]
+    },
+    {
+      "output_pair": [
+        3,
+        1
+      ],
+      "common_state": [
+        0,
+        1
+      ]
+    },
+    {
+      "output_pair": [
+        3,
+        2
+      ],
+      "common_state": [
+        1,
+        0
+      ]
+    },
+    {
+      "output_pair": [
+        3,
+        3
+      ],
+      "common_state": [
+        1,
+        1
+      ]
+    }
+  ],
+  "negative_global_control": {
+    "left": "1000",
+    "right": "2100",
+    "entering_column": 1,
+    "outputs": [
+      2,
+      4
+    ]
+  },
+  "scope": "Exact finite guarded counterexample; no mortality theorem.",
+  "source_sha256": {
+    "experiments/rule30/cap18-prefix-relations/build_counterexample.py": "9ca5fdfd2f49c922132292f744e006dc5cdcf18b96cb9dd99e4513b9a6ede8ed",
+    "experiments/rule30/canonical_ancestry_certificate.py": "11485ffe3dcf9cb9b9a31839e9ad539e1d3d883f89e7bf7b2c1a31a9da1f9563",
+    "experiments/rule30/column_seam_intertwining.py": "c99b3ec15b522ce9b5361f9ae62f7c2ad1ec7c0df4753ea7480143256adfdfa8",
+    "experiments/rule30/constant_high_history_certificate.py": "20d69e1d0ca7c4ece9f52cc9af5c85a3fb09610c0d1e6f86b50ab977cc01d567"
+  }
+}

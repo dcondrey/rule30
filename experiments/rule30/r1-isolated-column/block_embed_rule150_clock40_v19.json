@@ -1,0 +1,29 @@
+{
+  "scope": "binary width-b/time-b direct Rule150 embedding only; bounded synthesis",
+  "macro_rule": 150,
+  "frozen_ladder_sha256": "589ab8443e8e61a604561823335d1066eeac5d6b093800a70e8d4a1f943ff96e",
+  "stop_condition": "first timeout or SAT instance",
+  "fixed_E0": "1100100011001000110010001100100011001000",
+  "critical_zero_normalization": false,
+  "per_case_timeout_seconds": 60.0,
+  "results": [
+    {
+      "width": 40,
+      "solver": "cadical195",
+      "macro_rule": 150,
+      "variables": 7440,
+      "clauses": 59401,
+      "status": "UNSAT",
+      "proof_checked": false,
+      "seconds": 0.07677829102613032,
+      "fixed_E0": "1100100011001000110010001100100011001000",
+      "critical_zero_normalization": false,
+      "solver_statistics": {
+        "restarts": 73,
+        "conflicts": 528,
+        "decisions": 1383,
+        "propagations": 89569
+      }
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "status": "passed",
+  "scope": "Every finite a-guard seed with at most six initial ones exits by return nine; every finite c-guard seed with at most four initial ones exits by return fifteen. All widths and exact zero suffixes are included. The universal statements (60) and (71), and unrestricted finite entry termination, remain unproved.",
+  "branches": {
+    "a": [
+      {
+        "initial_ones": 4,
+        "nodes": 2,
+        "maximum_first_exit_return": 2,
+        "maximum_initial_cone_width": 18,
+        "sharp_seed": 15,
+        "numbered_rule_cells": 425,
+        "zero_suffix_inverse_steps": 32
+      },
+      {
+        "initial_ones": 5,
+        "nodes": 27,
+        "maximum_first_exit_return": 6,
+        "maximum_initial_cone_width": 50,
+        "sharp_seed": 527,
+        "numbered_rule_cells": 13749,
+        "zero_suffix_inverse_steps": 544
+      },
+      {
+        "initial_ones": 6,
+        "nodes": 281,
+        "maximum_first_exit_return": 9,
+        "maximum_initial_cone_width": 74,
+        "sharp_seed": 262671,
+        "numbered_rule_cells": 375856,
+        "zero_suffix_inverse_steps": 8496
+      }
+    ],
+    "c": [
+      {
+        "initial_ones": 1,
+        "nodes": 1,
+        "maximum_first_exit_return": 4,
+        "maximum_initial_cone_width": 49,
+        "sharp_seed": 2,
+        "numbered_rule_cells": 1274,
+        "zero_suffix_inverse_steps": 48
+      },
+      {
+        "initial_ones": 2,
+        "nodes": 46,
+        "maximum_first_exit_return": 5,
+        "maximum_initial_cone_width": 61,
+        "sharp_seed": 130,
+        "numbered_rule_cells": 98107,
+        "zero_suffix_inverse_steps": 1872
+      },
+      {
+        "initial_ones": 3,
+        "nodes": 703,
+        "maximum_first_exit_return": 7,
+        "maximum_initial_cone_width": 85,
+        "sharp_seed": 4114,
+        "numbered_rule_cells": 1829743,
+        "zero_suffix_inverse_steps": 30540
+      },
+      {
+        "initial_ones": 4,
+        "nodes": 7530,
+        "maximum_first_exit_return": 15,
+        "maximum_initial_cone_width": 181,
+        "sharp_seed": 562949953425426,
+        "numbered_rule_cells": 23031551,
+        "zero_suffix_inverse_steps": 350472
+      }
+    ]
+  },
+  "certificate": "branch-induction-certificate.json",
+  "certificate_sha256": "2e57766db4534c4d0a92ae237989c691332eb317a8b2fe6221cddb2b341b0512",
+  "sha256": {
+    "RESULTS.md": "148208c4f33782b4610d9d14c4b22b8ccb2326b1cee467b1d09df6e2bb189c59",
+    "branch_induction.py": "4b4867dc8b5631bc1116a782fcc4a383bdb728f8cc932f1d3b3373759a625510",
+    "test_branch_induction.py": "2077830ca10cb7b80a84318e54d013d603b872290c887df93c85295dc402db95",
+    "entry_returns.py": "1ce6eec7ea1fa4b9be3c969b315c4c8811cf61fb961dd7f484438cd941c9115e",
+    "survivors.py": "3a79e7f04f7f69a88b061d85187a227c6cc67a93b87c23f82c6f204561e9a075",
+    "verify.py": "c44b56f34239dd4dc3fa14ef0194be6fe440a8c405f1a2911f9c18304771eef4",
+    "zero_suffix.py": "b2c7d491665446c3302e9fa2185562f7b7468ff5d10a9047ba9ad79b74b0a165"
+  }
+}

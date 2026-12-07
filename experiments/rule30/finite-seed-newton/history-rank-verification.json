@@ -1,0 +1,157 @@
+{
+  "status": "passed",
+  "scope": "Unique globally periodic quiet half-line for every fixed period, with exact spatial history ranks for periods one through four and finite uncaptured return exclusions; no global time rank or total capture theorem.",
+  "periods": [
+    {
+      "period_blocks": 1,
+      "states": 14,
+      "edges": 14,
+      "numbered_candidate_columns": 39,
+      "capture_exits": 0,
+      "relay_cycle_states": 7,
+      "maximum_spatial_history_rank": 1,
+      "excluded_normalized_return_window": 8,
+      "certificate": "history-rank-p01.json",
+      "certificate_sha256": "b059251d81ce546fe87bf53cba2f280857f506b582cd86cdd832bf4d0acda20a"
+    },
+    {
+      "period_blocks": 2,
+      "states": 686,
+      "edges": 686,
+      "numbered_candidate_columns": 6405,
+      "capture_exits": 36,
+      "relay_cycle_states": 7,
+      "maximum_spatial_history_rank": 19,
+      "excluded_normalized_return_window": 26,
+      "certificate": "history-rank-p02.json",
+      "certificate_sha256": "493a045464963498801a62f9cea50e45d5c0732293e5d5c94ca5cd45121a7eb8"
+    },
+    {
+      "period_blocks": 3,
+      "states": 482,
+      "edges": 482,
+      "numbered_candidate_columns": 14007,
+      "capture_exits": 0,
+      "relay_cycle_states": 7,
+      "maximum_spatial_history_rank": 13,
+      "excluded_normalized_return_window": 20,
+      "certificate": "history-rank-p03.json",
+      "certificate_sha256": "8382e846b263cd29815dc9f67b29fd06e69b66243b1ac955fa5924c148785fa6"
+    },
+    {
+      "period_blocks": 4,
+      "states": 17226,
+      "edges": 17226,
+      "numbered_candidate_columns": 1428985,
+      "capture_exits": 1200,
+      "relay_cycle_states": 7,
+      "maximum_spatial_history_rank": 29,
+      "excluded_normalized_return_window": 36,
+      "certificate": "history-rank-p04.json",
+      "certificate_sha256": "aeba8699f20ec9c6cb11e3f83956ff187ce04286322ec9c1f2ebd648c16dbf30"
+    }
+  ],
+  "finite_strip_fixtures": [
+    {
+      "seed": 29393154,
+      "period_blocks": 1,
+      "repeated_prefix_bits": 14,
+      "history_path": [
+        0,
+        1,
+        2,
+        7,
+        8,
+        11,
+        13,
+        0,
+        1,
+        2,
+        7,
+        8,
+        11,
+        13
+      ]
+    },
+    {
+      "seed": 29393154,
+      "period_blocks": 2,
+      "repeated_prefix_bits": 14,
+      "history_path": [
+        0,
+        1,
+        2,
+        27,
+        36,
+        61,
+        91,
+        0,
+        1,
+        2,
+        27,
+        36,
+        61,
+        91
+      ]
+    },
+    {
+      "seed": 17087050,
+      "period_blocks": 2,
+      "repeated_prefix_bits": 6,
+      "history_path": [
+        0,
+        1,
+        14,
+        35,
+        56,
+        84
+      ],
+      "spatial_ranks": [
+        0,
+        0,
+        19,
+        18,
+        14,
+        5
+      ]
+    },
+    {
+      "seed": 29393154,
+      "period_blocks": 3,
+      "repeated_prefix_bits": 7,
+      "history_path": [
+        0,
+        1,
+        2,
+        127,
+        140,
+        242,
+        316
+      ]
+    },
+    {
+      "seed": 29393154,
+      "period_blocks": 4,
+      "repeated_prefix_bits": 7,
+      "history_path": [
+        0,
+        1,
+        2,
+        627,
+        676,
+        1185,
+        1547
+      ]
+    }
+  ],
+  "sha256": {
+    "RESULTS.md": "070d7c754ca60e138008a29e1c1e1ac97927c1fa69bf999098e75c06ebfa1795",
+    "history_rank.py": "87cb3dd3943df9f63e96509bbff8b55bddcd31a40740c2529772c738821a6276",
+    "survivors.py": "3a79e7f04f7f69a88b061d85187a227c6cc67a93b87c23f82c6f204561e9a075",
+    "supports.py": "ed50d839eb9c1cdc61318dbb5cc4080a0e83445992d4daf2c096ab2c41bdd73d",
+    "defect_rank.py": "a26a373a887adba1bbb0a01c9d689237c8143418aabd588f6e9a303c8c2d95db",
+    "verify.py": "c44b56f34239dd4dc3fa14ef0194be6fe440a8c405f1a2911f9c18304771eef4",
+    "test_history_rank.py": "82611438a8d84f808c16e5b35811d22b967491030744ec610ae8deac40737418"
+  },
+  "cap_sha256": "90313885ec5ddcf4513dce996fce93c655e06b7343e62cdb348c6ace1a30d38b"
+}

@@ -1,0 +1,169 @@
+{
+  "schema": "rule30.capacity18-mortality-coverage.v1",
+  "capacity": 18,
+  "new_patterns": 19,
+  "proved_new_patterns": [
+    {
+      "cap32_pattern_index": 1,
+      "kind": "one_star",
+      "N_max": 2,
+      "D_max": 0
+    },
+    {
+      "cap32_pattern_index": 4,
+      "kind": "one_star",
+      "N_max": 24,
+      "D_max": 14
+    },
+    {
+      "cap32_pattern_index": 5,
+      "kind": "joint_two_star",
+      "N_max": 24,
+      "D_max": 14,
+      "certificate": "capacity18-joint-05.json",
+      "independent_checker": "verify_two_block_family.py"
+    },
+    {
+      "cap32_pattern_index": 7,
+      "kind": "one_star",
+      "N_max": 22,
+      "D_max": 10
+    },
+    {
+      "cap32_pattern_index": 11,
+      "kind": "one_star",
+      "N_max": 2,
+      "D_max": 1
+    },
+    {
+      "cap32_pattern_index": 12,
+      "kind": "joint_two_star",
+      "N_max": 2,
+      "D_max": 1,
+      "certificate": "capacity18-joint-12.json",
+      "independent_checker": "verify_two_block_family.py"
+    },
+    {
+      "cap32_pattern_index": 14,
+      "kind": "one_star",
+      "N_max": 2,
+      "D_max": 0
+    },
+    {
+      "cap32_pattern_index": 22,
+      "kind": "one_star",
+      "N_max": 11,
+      "D_max": 6
+    },
+    {
+      "cap32_pattern_index": 26,
+      "kind": "one_star",
+      "N_max": 17,
+      "D_max": 9
+    },
+    {
+      "cap32_pattern_index": 27,
+      "kind": "joint_two_star",
+      "N_max": 17,
+      "D_max": 9,
+      "certificate": "capacity18-joint-27.json",
+      "independent_checker": "verify_two_block_family.py"
+    },
+    {
+      "cap32_pattern_index": 29,
+      "kind": "finite",
+      "N_max": 3,
+      "D_max": 1
+    },
+    {
+      "cap32_pattern_index": 30,
+      "kind": "one_star",
+      "N_max": 4,
+      "D_max": 1
+    },
+    {
+      "cap32_pattern_index": 31,
+      "kind": "finite",
+      "N_max": 2,
+      "D_max": 0
+    },
+    {
+      "cap32_pattern_index": 33,
+      "kind": "one_star",
+      "N_max": 12,
+      "D_max": 4
+    },
+    {
+      "cap32_pattern_index": 35,
+      "kind": "one_star",
+      "N_max": 25,
+      "D_max": 14
+    }
+  ],
+  "unresolved_new_patterns": [
+    {
+      "cap32_pattern_index": 8,
+      "last_closed_depth": 8,
+      "last_closed_survivors": 63,
+      "final_stop_reason": "joint_state_cap",
+      "uniform_mortality_proved": false
+    },
+    {
+      "cap32_pattern_index": 15,
+      "last_closed_depth": 12,
+      "last_closed_survivors": 125,
+      "final_stop_reason": "joint_state_cap",
+      "uniform_mortality_proved": false,
+      "guarded_lift": {
+        "certificate": "capacity18-guarded-15.json",
+        "independent": "capacity18-guarded-15-independent.json",
+        "last_verified_depth": 15,
+        "remaining_surviving_columns": 545,
+        "uniform_mortality_proved": false
+      }
+    },
+    {
+      "cap32_pattern_index": 23,
+      "last_closed_depth": 12,
+      "last_closed_survivors": 74,
+      "final_stop_reason": "joint_state_cap",
+      "uniform_mortality_proved": false
+    },
+    {
+      "cap32_pattern_index": 34,
+      "last_closed_depth": 8,
+      "last_closed_survivors": 161,
+      "final_stop_reason": "joint_state_cap",
+      "uniform_mortality_proved": false
+    }
+  ],
+  "new_patterns_proved": 15,
+  "uniform_capacity18_mortality_proved": false,
+  "max_N_over_completed_patterns_only": 25,
+  "max_D_over_completed_patterns_only": 14,
+  "source_sha256": {
+    "capacity18_mortality_audit.py": "bec89fb4f5033bbafd29ca1c4f876a6ac9e9ff8bc4fa369cd3800cc4767a67c1",
+    "capacity18-language-audit.json": "1dc5e754e7707f3532f0f4cf1d28bed0cf826485e6d9af15fc89b59a82a174d8",
+    "capacity18-simple-families.json": "3d97e21d895cbff2f3cb2fddf24649f320180e96eb2b9fe473bb43d8b5e0b1c7",
+    "capacity18-simple-family-01.json": "cc257f862672692eb95bd51377dbf22c5d5da6751830c77f335ce3020f7a4080",
+    "capacity18-simple-family-04.json": "9e8431e3732551a2a334be8749bd3588579493d2d9f99a6d304ca3fa6985102b",
+    "capacity18-simple-family-07.json": "2cb8dc4b1a82b873be39003a9d118581cda64f2c573d22081d03840f8b54ae62",
+    "capacity18-simple-family-11.json": "f3aeecccbd0351b746ee61db26bac496a6844bb35a93f0098d98554793f84b1c",
+    "capacity18-simple-family-14.json": "0587a7aba06e6e49ca8ba64cc851c291127a5341681e5f2994b3a261cc08996a",
+    "capacity18-simple-family-22.json": "64d011fd413c83d61970bf0978596bec4a5a75e860cb0671fd19e7820e90b4f6",
+    "capacity18-simple-family-26.json": "fa882ff9aa95b1c913e81c23092e1b186ec43da6dfca3bf35b5406b32bd872ff",
+    "capacity18-simple-family-30.json": "a8c28f0ef1a03e4eb910d1d9142a0db67c36ca8a1e5c29e1a53a005c93e30f79",
+    "capacity18-simple-family-33.json": "8df9ad6532588aaf1f74caf9cd162dfc5dbaf9c0e175e6061077151259715a17",
+    "capacity18-simple-family-35.json": "0faa6c90e956b015598ea62a04af87e32b8befbbca84267664932c6d4aae3c2f",
+    "capacity18-joint-05.json": "d1f9f4664a2645a74733acc75515c115851e51351f3077aaf1f8e68f0465d57d",
+    "capacity18-joint-08.json": "87c70ee46558c41cb9c6ca8d9006cdd742f788fe8282797c72f2c2f4ea72c997",
+    "capacity18-joint-12.json": "0533f1d8f41d53c4b9755a3f884db437781d1192d84cb6f9fb53409e6552d206",
+    "capacity18-joint-15.json": "6e3805809b18a4b82a5e783d202df265aa5f6d0fe1f6d2aa0a3acc2d2d087c65",
+    "capacity18-joint-23.json": "e5cc4727b7c3d501d2ff2eb22bdca77b79a189c91082ef13b650822908bb89cd",
+    "capacity18-joint-27.json": "903b6b99a0d319677a0b64c868dba8db4e304396e13e1569c3c73cc04b0f5ce5",
+    "capacity18-joint-34.json": "a99b00f1900708dc56bce360a4fb3eed8e376a8b107870a4d38affac3b4a3c5c",
+    "capacity18-guarded-15.json": "b5b2c631880031c42c8663223deb4791deb9f959dc377fde4527a58e8c1d1c84",
+    "capacity18-guarded-15-independent.json": "66a58f6d3d69d483c91be06ceb6322e80c661fe7bef5ced109276f018ae360c6"
+  },
+  "scope": "Coverage and current provenance of the linked exact certificates. No bound is asserted for any unresolved family or for all capacity18 when this artifact lists unresolved patterns."
+}

@@ -1,0 +1,212 @@
+{
+  "artifacts": {
+    "RESULTS.md": "39acc271bb76ddd187df14a99b4d53072265cc26761384935c3e66676276f372",
+    "verify_return_growth.py": "d35d9c874590200f1152c54c907b7c9e724cb54109926e028f4a61f3ba5c8df2"
+  },
+  "exact_infinite_ray_controls": {
+    "01": {
+      "A^2_fixes": {
+        "cycle_length": 2,
+        "equal": true,
+        "preperiod": 3,
+        "reachable_product_states": 5
+      },
+      "C_swaps": {
+        "cycle_length": 2,
+        "equal": true,
+        "preperiod": 0,
+        "reachable_product_states": 2
+      }
+    },
+    "10": {
+      "A^2_fixes": {
+        "cycle_length": 2,
+        "equal": true,
+        "preperiod": 2,
+        "reachable_product_states": 4
+      },
+      "C_swaps": {
+        "cycle_length": 2,
+        "equal": true,
+        "preperiod": 1,
+        "reachable_product_states": 3
+      }
+    }
+  },
+  "exact_partial_transport_controls": {
+    "B_r0_is_111_r0": {
+      "cycle_length": 2,
+      "equal": true,
+      "preperiod": 3,
+      "reachable_product_states": 5
+    },
+    "B_r1_is_r0": {
+      "cycle_length": 2,
+      "equal": true,
+      "preperiod": 0,
+      "reachable_product_states": 2
+    }
+  },
+  "finite_level_controls": [
+    {
+      "full_K_zero_orbit": 2,
+      "odd_return_power_controls": [
+        3,
+        5
+      ],
+      "root_stabilizer_zero_orbit": 1,
+      "stabilizer_generators": [
+        "A",
+        "C^2",
+        "C A C^-1"
+      ],
+      "width": 1
+    },
+    {
+      "full_K_zero_orbit": 4,
+      "odd_return_power_controls": [
+        3,
+        5
+      ],
+      "root_stabilizer_zero_orbit": 2,
+      "stabilizer_generators": [
+        "A",
+        "C^2",
+        "C A C^-1"
+      ],
+      "width": 2
+    },
+    {
+      "full_K_zero_orbit": 8,
+      "odd_return_power_controls": [
+        3,
+        5
+      ],
+      "root_stabilizer_zero_orbit": 4,
+      "stabilizer_generators": [
+        "A",
+        "C^2",
+        "C A C^-1"
+      ],
+      "width": 3
+    },
+    {
+      "full_K_zero_orbit": 16,
+      "odd_return_power_controls": [
+        3,
+        5
+      ],
+      "root_stabilizer_zero_orbit": 8,
+      "stabilizer_generators": [
+        "A",
+        "C^2",
+        "C A C^-1"
+      ],
+      "width": 4
+    },
+    {
+      "full_K_zero_orbit": 32,
+      "odd_return_power_controls": [
+        3,
+        5
+      ],
+      "root_stabilizer_zero_orbit": 16,
+      "stabilizer_generators": [
+        "A",
+        "C^2",
+        "C A C^-1"
+      ],
+      "width": 5
+    },
+    {
+      "full_K_zero_orbit": 64,
+      "odd_return_power_controls": [
+        3,
+        5
+      ],
+      "root_stabilizer_zero_orbit": 32,
+      "stabilizer_generators": [
+        "A",
+        "C^2",
+        "C A C^-1"
+      ],
+      "width": 6
+    },
+    {
+      "full_K_zero_orbit": 128,
+      "odd_return_power_controls": [
+        3,
+        5
+      ],
+      "root_stabilizer_zero_orbit": 64,
+      "stabilizer_generators": [
+        "A",
+        "C^2",
+        "C A C^-1"
+      ],
+      "width": 7
+    },
+    {
+      "full_K_zero_orbit": 256,
+      "odd_return_power_controls": [
+        3,
+        5
+      ],
+      "root_stabilizer_zero_orbit": 128,
+      "stabilizer_generators": [
+        "A",
+        "C^2",
+        "C A C^-1"
+      ],
+      "width": 8
+    },
+    {
+      "full_K_zero_orbit": 512,
+      "odd_return_power_controls": [
+        3,
+        5
+      ],
+      "root_stabilizer_zero_orbit": 256,
+      "stabilizer_generators": [
+        "A",
+        "C^2",
+        "C A C^-1"
+      ],
+      "width": 9
+    }
+  ],
+  "negative_controls": {
+    "A_squared_C_preserves_alternating_two_ray_set": true,
+    "B_does_not_preserve_the_two_ray_set": [
+      {
+        "equal": false,
+        "first_mismatch": 0
+      },
+      {
+        "equal": false,
+        "first_mismatch": 1
+      }
+    ],
+    "root_stabilizer_is_not_level_transitive": true
+  },
+  "numbered_rule_mealy_comparisons": 4088,
+  "proof_scope": {
+    "finite_levels": "Controls through level nine, not a certificate for all-level growth.",
+    "normal_subgroup_and_power_subgroup": "Written locally-finite-by-cyclic argument, not inferred from finite groups.",
+    "open": "Realization of sufficient return-orbit growth in one hidden vertex of an arbitrary invariant sofic support; actual singleton hypotheses; P1, P2, P3.",
+    "ray_controls": "Finite product-state closure proves the stated entire infinite-ray identities.",
+    "root_stabilizer_growth": "Written proof uses its index two and the retained all-level transitivity of K."
+  },
+  "root_parity": {
+    "composition_table_checks": 4,
+    "even_exponents_checked": [
+      2,
+      4,
+      6
+    ],
+    "identity": "The root permutation is a homomorphism to C2; every even power fixes the root.",
+    "positive_words_checked": 121,
+    "signed_inverse_root_checks": 121
+  },
+  "status": "passed"
+}

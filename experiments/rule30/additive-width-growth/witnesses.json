@@ -1,0 +1,396 @@
+{
+  "examples": {
+    "spatial_coboundary": {
+      "trivial_after_spatial_cancellation": true
+    },
+    "canceled_leading_pair": {
+      "trivial_after_spatial_cancellation": false,
+      "canonical_width": 1,
+      "branch": "width_one_non_torsion",
+      "period": 1,
+      "modulus": 0,
+      "eigenvalue": 1,
+      "expected_mixed_defect": -2,
+      "actual_mixed_defect": -2,
+      "violating_case": 1,
+      "cases": [
+        {
+          "outer_bits": [
+            0,
+            0
+          ],
+          "input": [],
+          "image": [],
+          "initial_value": 0,
+          "final_value": 0,
+          "defect": 0
+        },
+        {
+          "outer_bits": [
+            0,
+            1
+          ],
+          "input": [
+            1
+          ],
+          "image": [
+            0,
+            1,
+            2
+          ],
+          "initial_value": 1,
+          "final_value": 3,
+          "defect": 2
+        },
+        {
+          "outer_bits": [
+            1,
+            0
+          ],
+          "input": [
+            -1
+          ],
+          "image": [
+            -2,
+            -1,
+            0
+          ],
+          "initial_value": 1,
+          "final_value": 3,
+          "defect": 2
+        },
+        {
+          "outer_bits": [
+            1,
+            1
+          ],
+          "input": [
+            -1,
+            1
+          ],
+          "image": [
+            -2,
+            -1,
+            1,
+            2
+          ],
+          "initial_value": 2,
+          "final_value": 4,
+          "defect": 2
+        }
+      ]
+    },
+    "order_two_mass": {
+      "trivial_after_spatial_cancellation": false,
+      "canonical_width": 1,
+      "branch": "width_one_order_two",
+      "period": 1,
+      "modulus": 2,
+      "eigenvalue": 1,
+      "expected_mixed_defect": 1,
+      "actual_mixed_defect": 1,
+      "violating_case": 3,
+      "cases": [
+        {
+          "outer_bits": [
+            0,
+            0
+          ],
+          "input": [],
+          "image": [],
+          "initial_value": 0,
+          "final_value": 0,
+          "defect": 0
+        },
+        {
+          "outer_bits": [
+            0,
+            1
+          ],
+          "input": [
+            1
+          ],
+          "image": [
+            0,
+            1,
+            2
+          ],
+          "initial_value": 1,
+          "final_value": 1,
+          "defect": 0
+        },
+        {
+          "outer_bits": [
+            1,
+            0
+          ],
+          "input": [
+            0
+          ],
+          "image": [
+            -1,
+            0,
+            1
+          ],
+          "initial_value": 1,
+          "final_value": 1,
+          "defect": 0
+        },
+        {
+          "outer_bits": [
+            1,
+            1
+          ],
+          "input": [
+            0,
+            1
+          ],
+          "image": [
+            -1,
+            0,
+            2
+          ],
+          "initial_value": 0,
+          "final_value": 1,
+          "defect": 1
+        }
+      ]
+    },
+    "order_two_in_z4": {
+      "trivial_after_spatial_cancellation": false,
+      "canonical_width": 1,
+      "branch": "width_one_order_two",
+      "period": 1,
+      "modulus": 4,
+      "eigenvalue": 1,
+      "expected_mixed_defect": 2,
+      "actual_mixed_defect": 2,
+      "violating_case": 3,
+      "cases": [
+        {
+          "outer_bits": [
+            0,
+            0
+          ],
+          "input": [],
+          "image": [],
+          "initial_value": 0,
+          "final_value": 0,
+          "defect": 0
+        },
+        {
+          "outer_bits": [
+            0,
+            1
+          ],
+          "input": [
+            1
+          ],
+          "image": [
+            0,
+            1,
+            2
+          ],
+          "initial_value": 2,
+          "final_value": 2,
+          "defect": 0
+        },
+        {
+          "outer_bits": [
+            1,
+            0
+          ],
+          "input": [
+            0
+          ],
+          "image": [
+            -1,
+            0,
+            1
+          ],
+          "initial_value": 2,
+          "final_value": 2,
+          "defect": 0
+        },
+        {
+          "outer_bits": [
+            1,
+            1
+          ],
+          "input": [
+            0,
+            1
+          ],
+          "image": [
+            -1,
+            0,
+            2
+          ],
+          "initial_value": 0,
+          "final_value": 2,
+          "defect": 2
+        }
+      ]
+    },
+    "phase_dependent_pair_z5": {
+      "trivial_after_spatial_cancellation": false,
+      "canonical_width": 5,
+      "branch": "two_outer_sites",
+      "period": 3,
+      "modulus": 5,
+      "eigenvalue": 2,
+      "expected_mixed_defect": 2,
+      "actual_mixed_defect": 2,
+      "violating_case": 3,
+      "cases": [
+        {
+          "outer_bits": [
+            0,
+            0
+          ],
+          "input": [],
+          "image": [],
+          "initial_value": 0,
+          "final_value": 0,
+          "defect": 0
+        },
+        {
+          "outer_bits": [
+            0,
+            1
+          ],
+          "input": [
+            5
+          ],
+          "image": [
+            4,
+            5,
+            6
+          ],
+          "initial_value": 0,
+          "final_value": 0,
+          "defect": 0
+        },
+        {
+          "outer_bits": [
+            1,
+            0
+          ],
+          "input": [
+            -1
+          ],
+          "image": [
+            -2,
+            -1,
+            0
+          ],
+          "initial_value": 0,
+          "final_value": 0,
+          "defect": 0
+        },
+        {
+          "outer_bits": [
+            1,
+            1
+          ],
+          "input": [
+            -1,
+            5
+          ],
+          "image": [
+            -2,
+            -1,
+            0,
+            4,
+            5,
+            6
+          ],
+          "initial_value": 0,
+          "final_value": 2,
+          "defect": 2
+        }
+      ]
+    },
+    "width37_sparse_density": {
+      "trivial_after_spatial_cancellation": false,
+      "canonical_width": 37,
+      "branch": "two_outer_sites",
+      "period": 1,
+      "modulus": 0,
+      "eigenvalue": -1,
+      "expected_mixed_defect": 3,
+      "actual_mixed_defect": 3,
+      "violating_case": 1,
+      "cases": [
+        {
+          "outer_bits": [
+            0,
+            0
+          ],
+          "input": [],
+          "image": [],
+          "initial_value": 0,
+          "final_value": 0,
+          "defect": 0
+        },
+        {
+          "outer_bits": [
+            0,
+            1
+          ],
+          "input": [
+            37
+          ],
+          "image": [
+            36,
+            37,
+            38
+          ],
+          "initial_value": 7,
+          "final_value": 21,
+          "defect": 28
+        },
+        {
+          "outer_bits": [
+            1,
+            0
+          ],
+          "input": [
+            -1
+          ],
+          "image": [
+            -2,
+            -1,
+            0
+          ],
+          "initial_value": 7,
+          "final_value": 21,
+          "defect": 28
+        },
+        {
+          "outer_bits": [
+            1,
+            1
+          ],
+          "input": [
+            -1,
+            37
+          ],
+          "image": [
+            -2,
+            -1,
+            0,
+            36,
+            37,
+            38
+          ],
+          "initial_value": 14,
+          "final_value": 45,
+          "defect": 59
+        }
+      ]
+    }
+  },
+  "scope": "Constructive checks of the proof mechanism; no conservation-rank or seed-orbit census.",
+  "script_sha256": "24d9afa9f723dcf2e74b1969caab36bb960bc884ecf9ecfa8b913a8e992341e1"
+}

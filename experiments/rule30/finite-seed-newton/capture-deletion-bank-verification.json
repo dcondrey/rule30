@@ -1,0 +1,135 @@
+{
+  "substance": "certified finite counterexample to capture-only payment180",
+  "producer_seed": 138,
+  "minimized_seed": 138,
+  "endpoint": 1,
+  "first_violated_endpoint": 1,
+  "first_violated_source": 0,
+  "original_states": [
+    [
+      0,
+      "138"
+    ],
+    [
+      1,
+      "16"
+    ]
+  ],
+  "unit_counts": [
+    0,
+    1
+  ],
+  "captured_columns": [
+    [],
+    []
+  ],
+  "newly_captured_columns": [],
+  "credit_before": 0,
+  "credit_after": -1,
+  "deletion_worlds": [
+    {
+      "removed_bit": 1,
+      "seed": 136,
+      "initial_sigma": 0,
+      "states": [
+        [
+          0,
+          "136"
+        ],
+        [
+          -1,
+          "267490"
+        ]
+      ],
+      "in_X": [
+        false,
+        false
+      ]
+    },
+    {
+      "removed_bit": 3,
+      "seed": 130,
+      "initial_sigma": 1,
+      "states": [
+        [
+          1,
+          "1"
+        ],
+        [
+          0,
+          "2210"
+        ]
+      ],
+      "in_X": [
+        false,
+        false
+      ]
+    },
+    {
+      "removed_bit": 7,
+      "seed": 10,
+      "initial_sigma": 0,
+      "states": [
+        [
+          0,
+          "10"
+        ],
+        [
+          0,
+          "162"
+        ]
+      ],
+      "in_X": [
+        false,
+        false
+      ]
+    }
+  ],
+  "irreducible_deletions": [
+    {
+      "removed_bit": 3,
+      "candidate": 130,
+      "initial_sigma": 1
+    },
+    {
+      "removed_bit": 7,
+      "candidate": 10,
+      "initial_sigma": 0
+    }
+  ],
+  "minimality": "no normalized head01 one deletion retains the fixed-endpoint violation",
+  "first_game_exit": 3,
+  "original_states_through_exit": [
+    [
+      0,
+      "138"
+    ],
+    [
+      1,
+      "16"
+    ],
+    [
+      0,
+      "35234"
+    ],
+    [
+      0,
+      "539146"
+    ]
+  ],
+  "physical_stop": {
+    "seed": "138",
+    "stop_kind": "cap",
+    "stop": 3,
+    "explicit_stop_width": 14,
+    "initial_guard": 26,
+    "forced_initial_ones": 3,
+    "units_through_stop": 1,
+    "unit_indices": [
+      0
+    ],
+    "charge_inequality": true,
+    "final_first_difference": 4
+  },
+  "historical_guard": 26
+}

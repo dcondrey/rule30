@@ -1,0 +1,190 @@
+{
+  "tag": "rule30",
+  "engine": "experiments/rule30/two_block_column_orbit.cpp",
+  "seconds_per_family": 90.0,
+  "families": {
+    "idx05": {
+      "family": {
+        "prefix": "21213",
+        "body1": "13",
+        "seam": "031",
+        "body2": "31",
+        "suffix": "303"
+      },
+      "trials": [
+        {
+          "depth": 4,
+          "complete": true,
+          "stop_reason": "exact_joint_closure",
+          "first_states": 32,
+          "joint_states": 32,
+          "survivors": 2,
+          "mortality_flag": false
+        },
+        {
+          "depth": 8,
+          "complete": true,
+          "stop_reason": "exact_joint_closure",
+          "first_states": 256,
+          "joint_states": 256,
+          "survivors": 4,
+          "mortality_flag": false
+        },
+        {
+          "depth": 12,
+          "complete": true,
+          "stop_reason": "exact_joint_closure",
+          "first_states": 4096,
+          "joint_states": 4096,
+          "survivors": 4,
+          "mortality_flag": false
+        },
+        {
+          "depth": 16,
+          "complete": true,
+          "stop_reason": "exact_joint_closure",
+          "first_states": 32768,
+          "joint_states": 32768,
+          "survivors": 2,
+          "mortality_flag": false
+        },
+        {
+          "depth": 20,
+          "complete": true,
+          "stop_reason": "exact_joint_closure",
+          "first_states": 524288,
+          "joint_states": 524288,
+          "survivors": 2,
+          "mortality_flag": false
+        },
+        {
+          "depth": 24,
+          "complete": true,
+          "stop_reason": "exact_joint_closure",
+          "first_states": 1048576,
+          "joint_states": 1048576,
+          "survivors": 0,
+          "mortality_flag": true
+        }
+      ],
+      "seconds": 76.92807183298282
+    },
+    "idx12": {
+      "family": {
+        "prefix": "213",
+        "body1": "13",
+        "seam": "031",
+        "body2": "31",
+        "suffix": "303"
+      },
+      "trials": [
+        {
+          "depth": 4,
+          "complete": true,
+          "stop_reason": "exact_joint_closure",
+          "first_states": 16,
+          "joint_states": 16,
+          "survivors": 0,
+          "mortality_flag": true
+        }
+      ],
+      "seconds": 0.006813707994297147
+    },
+    "idx27": {
+      "family": {
+        "prefix": "3031",
+        "body1": "31",
+        "seam": "3031",
+        "body2": "31",
+        "suffix": "303"
+      },
+      "trials": [
+        {
+          "depth": 4,
+          "complete": true,
+          "stop_reason": "exact_joint_closure",
+          "first_states": 32,
+          "joint_states": 32,
+          "survivors": 2,
+          "mortality_flag": false
+        },
+        {
+          "depth": 8,
+          "complete": true,
+          "stop_reason": "exact_joint_closure",
+          "first_states": 128,
+          "joint_states": 128,
+          "survivors": 2,
+          "mortality_flag": false
+        },
+        {
+          "depth": 12,
+          "complete": true,
+          "stop_reason": "exact_joint_closure",
+          "first_states": 512,
+          "joint_states": 512,
+          "survivors": 2,
+          "mortality_flag": false
+        },
+        {
+          "depth": 16,
+          "complete": true,
+          "stop_reason": "exact_joint_closure",
+          "first_states": 2048,
+          "joint_states": 2048,
+          "survivors": 0,
+          "mortality_flag": true
+        }
+      ],
+      "seconds": 0.022210084018297493
+    },
+    "idx15": {
+      "family": {
+        "prefix": "213",
+        "body1": "13",
+        "seam": "1213",
+        "body2": "13",
+        "suffix": "03"
+      },
+      "trials": [
+        {
+          "depth": 4,
+          "complete": true,
+          "stop_reason": "exact_joint_closure",
+          "first_states": 16,
+          "joint_states": 128,
+          "survivors": 8,
+          "mortality_flag": false
+        },
+        {
+          "depth": 8,
+          "complete": true,
+          "stop_reason": "exact_joint_closure",
+          "first_states": 128,
+          "joint_states": 15104,
+          "survivors": 62,
+          "mortality_flag": false
+        },
+        {
+          "depth": 12,
+          "complete": true,
+          "stop_reason": "exact_joint_closure",
+          "first_states": 256,
+          "joint_states": 441088,
+          "survivors": 125,
+          "mortality_flag": false
+        },
+        {
+          "depth": 16,
+          "complete": false,
+          "stop_reason": "joint_state_cap",
+          "first_states": 2048,
+          "joint_states": 2000000,
+          "survivors": 0,
+          "mortality_flag": false
+        }
+      ],
+      "seconds": 1.0240890419809148
+    }
+  }
+}

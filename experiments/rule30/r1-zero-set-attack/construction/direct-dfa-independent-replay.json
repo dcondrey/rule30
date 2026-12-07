@@ -1,0 +1,115 @@
+{
+  "evidence": "C",
+  "reconstructions": [
+    {
+      "file": "direct-dfa-R30-N3-T4-q14-msb-complete42-canonical.json",
+      "states": 3,
+      "counterexamples": 81,
+      "variables": 2236,
+      "clauses": 16150,
+      "reported_sat": false,
+      "exact_reconstruction": true,
+      "candidate_models_replayed": 0,
+      "failing_cuts_scalar_replayed": 0,
+      "preceding_constraints_scalar_replayed": 0,
+      "proof_reverified": true
+    },
+    {
+      "file": "direct-dfa-R30-N3-T4-q14.json",
+      "states": 3,
+      "counterexamples": 81,
+      "variables": 2092,
+      "clauses": 15305,
+      "reported_sat": false,
+      "exact_reconstruction": true,
+      "candidate_models_replayed": 0,
+      "failing_cuts_scalar_replayed": 0,
+      "preceding_constraints_scalar_replayed": 0,
+      "proof_reverified": true
+    },
+    {
+      "file": "direct-dfa-R30-N5-T4-q14-bits88-batch32.json",
+      "states": 5,
+      "counterexamples": 1108,
+      "variables": 19097,
+      "clauses": 230089,
+      "reported_sat": null,
+      "exact_reconstruction": true,
+      "candidate_models_replayed": 23,
+      "failing_cuts_scalar_replayed": 423,
+      "preceding_constraints_scalar_replayed": 20703
+    },
+    {
+      "file": "direct-dfa-R30-N5-T4-q14-msb-complete111-cadical.json",
+      "states": 5,
+      "counterexamples": 1422,
+      "variables": 24930,
+      "clauses": 301356,
+      "reported_sat": null,
+      "exact_reconstruction": true,
+      "candidate_models_replayed": 15,
+      "failing_cuts_scalar_replayed": 281,
+      "preceding_constraints_scalar_replayed": 18852
+    },
+    {
+      "file": "direct-dfa-R30-N5-T4-q14-msb-complete111-canonical.json",
+      "states": 5,
+      "counterexamples": 1141,
+      "variables": 19902,
+      "clauses": 239404,
+      "reported_sat": null,
+      "exact_reconstruction": true,
+      "candidate_models_replayed": 2,
+      "failing_cuts_scalar_replayed": 33,
+      "preceding_constraints_scalar_replayed": 2248
+    },
+    {
+      "file": "direct-dfa-R30-N5-T4-q14.json",
+      "states": 5,
+      "counterexamples": 685,
+      "variables": 11941,
+      "clauses": 141761,
+      "reported_sat": null,
+      "exact_reconstruction": true,
+      "candidate_models_replayed": 0,
+      "failing_cuts_scalar_replayed": 0,
+      "preceding_constraints_scalar_replayed": 0
+    }
+  ],
+  "control": {
+    "rule": 90,
+    "period": 2,
+    "spatial": 1,
+    "core_states": 5,
+    "aperiodicity_witness": {
+      "coarse_time": 8589934591,
+      "phase": 1,
+      "actual_times": [
+        17179869183,
+        1240417074208453515280383
+      ],
+      "automatic_state_bound": 32,
+      "bound_automaton": "reversed LSD",
+      "onset_bound": 4294967296,
+      "period_bound": 620208537104218167705600,
+      "witness_bits": 88
+    },
+    "reversed_state_counts": [
+      1,
+      3
+    ]
+  },
+  "direct_msb_control": {
+    "coarse_time": 618970019642690137449562111,
+    "phase": 1,
+    "actual_times": [
+      1237940039285380274899124223,
+      1237940039285380274899128063
+    ],
+    "automatic_state_bound": 5,
+    "bound_automaton": "MSB",
+    "onset_bound": 32,
+    "period_bound": 1920,
+    "witness_bits": 111
+  }
+}

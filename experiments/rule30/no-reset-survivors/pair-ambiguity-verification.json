@@ -1,0 +1,97 @@
+{
+  "controls": {
+    "event_E_memberships": [
+      true,
+      false,
+      true,
+      false,
+      true,
+      false,
+      true,
+      false
+    ],
+    "internal_010_witnesses": 2,
+    "invariant_eight_cycle_right_prefixes": [
+      "1101",
+      "0001",
+      "1011",
+      "0010",
+      "0111",
+      "0100",
+      "1110",
+      "1000"
+    ],
+    "ordered_two_loop_seams": 4,
+    "pair_state_return_path": [
+      [
+        0,
+        3
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        0
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        0,
+        3
+      ]
+    ],
+    "periodic_event_control": [
+      "1110",
+      "1000",
+      "1101",
+      "0001",
+      "1011",
+      "0010",
+      "0111",
+      "0100",
+      "1110"
+    ],
+    "return_loop_edges": 8,
+    "scope": "Local all-concatenation reduction and invariant event control; no invariant-law counterexample to reverse-entropy rigidity."
+  },
+  "evidence_scope": "Alternative ambiguity control; the invariant eight-cycle disproves event invariance.",
+  "hash_scope": {
+    "PAIR-AMBIGUITY-CONTROL.md": {
+      "excludes": "Section 6 opposite-phase history appendix",
+      "kind": "unchanged_report_prefix",
+      "prefix_bytes": 6950,
+      "prefix_sha256": "65298bf50bf9b0848dc67a7f4c50b9c408b7524cc901ae447805b0aa7267da58",
+      "sections": "1-5"
+    },
+    "verify_pair_ambiguity.py": {
+      "kind": "whole_file"
+    }
+  },
+  "provenance_annotation": {
+    "explanation": "The original report hash continues to identify its unchanged first6950 bytes. The report append has separate verification in phase_history_verification.json; the original control object and both original hashes are preserved.",
+    "original_checker_replayed": false,
+    "original_controls_changed": false,
+    "original_receipt_sha256": "fcfe4ff9a11d3b93d61c6b2a1f5b7d38b08cb1ce8d3124d7867c888ff36ccc73"
+  },
+  "sha256": {
+    "PAIR-AMBIGUITY-CONTROL.md": "65298bf50bf9b0848dc67a7f4c50b9c408b7524cc901ae447805b0aa7267da58",
+    "verify_pair_ambiguity.py": "0bad0aee16d9392854df69ffb0b4751b168eff3404c49399c346bbad04fc1003"
+  },
+  "status": "PASS"
+}

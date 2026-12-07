@@ -1,0 +1,185 @@
+{
+  "controls": {
+    "consumed_neighbor_checks": 384,
+    "extinct_tags": 656,
+    "finite_rows": 512,
+    "fresh_carrier_noncollision_checks": 1248,
+    "fresh_gap_row_checks": 512,
+    "height_site_updates": 5632,
+    "new_tag_checks": 1200,
+    "old_tag_checks": 1856,
+    "ordered_event_row_checks": 512,
+    "ordered_extension_checks": 1856,
+    "surviving_extension_0": 816,
+    "surviving_extension_2": 352,
+    "surviving_extension_4": 32,
+    "temporal_run_checks": 2304
+  },
+  "finite_prefix_lineage_controls": [
+    {
+      "activity": [
+        0,
+        1
+      ],
+      "maximum_cyclic_active_run": 1,
+      "prefix_period": 2,
+      "tag": 1
+    },
+    {
+      "activity": [
+        1,
+        1
+      ],
+      "maximum_cyclic_active_run": null,
+      "prefix_period": 2,
+      "tag": 2
+    },
+    {
+      "activity": [
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "maximum_cyclic_active_run": 2,
+      "prefix_period": 8,
+      "tag": 4
+    },
+    {
+      "activity": [
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "maximum_cyclic_active_run": 4,
+      "prefix_period": 16,
+      "tag": 6
+    }
+  ],
+  "open_target": "Unbounded singleton center one-run lengths are not proved.",
+  "scope": "Finite independent controls; arbitrary-height theorem is a written proof.",
+  "sha256": {
+    "RESULTS.md": "eae44900f7b7043bed4b985888c47c17db45262249afb04844dfac4f4fefc7e7",
+    "verify.py": "32971420b76f9c0a507704c24303469481f237be4e8759c941124a191c2a6896"
+  },
+  "singleton_times_0_to_3": [
+    {
+      "heights": {
+        "0": 2
+      },
+      "support": [
+        0
+      ],
+      "tags": {
+        "2": [
+          0
+        ]
+      },
+      "time": 0
+    },
+    {
+      "heights": {
+        "-1": 2,
+        "0": 1,
+        "1": 1
+      },
+      "support": [
+        -1,
+        0,
+        1
+      ],
+      "tags": {
+        "1": [
+          1
+        ],
+        "2": [
+          0
+        ],
+        "4": [
+          -1
+        ]
+      },
+      "time": 1
+    },
+    {
+      "heights": {
+        "-2": 2,
+        "-1": 1,
+        "2": 2
+      },
+      "support": [
+        -2,
+        -1,
+        2
+      ],
+      "tags": {
+        "2": [
+          2
+        ],
+        "4": [
+          -1
+        ],
+        "6": [
+          -2
+        ]
+      },
+      "time": 2
+    },
+    {
+      "heights": {
+        "-3": 2,
+        "-2": 1,
+        "0": 3,
+        "1": 1,
+        "2": 1,
+        "3": 1
+      },
+      "support": [
+        -3,
+        -2,
+        0,
+        1,
+        2,
+        3
+      ],
+      "tags": {
+        "1": [
+          3
+        ],
+        "2": [
+          2
+        ],
+        "3": [
+          1
+        ],
+        "6": [
+          -2,
+          0
+        ],
+        "8": [
+          -3
+        ]
+      },
+      "time": 3
+    }
+  ],
+  "status": "PASS",
+  "verified_at_utc": "2026-09-28T14:20:21.717870+00:00"
+}

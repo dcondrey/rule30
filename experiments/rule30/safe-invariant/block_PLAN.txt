@@ -1,0 +1,57 @@
+block_* experiments: the near-wall period-8 block of the 0111-driven right half-line
+Pre-registered 2026-10-02, before any block_* computation was run.
+
+Setting: drive (0,1,1,1)[t mod 4], x_j(t+1) = x_(j-1)(t) XOR (x_j(t) OR x_(j+1)(t)); prefix
+integer bit j-1 = x_j at times 4k; one block = 4 updates; closure = forward closure of a set of
+L-cell prefixes under one block with each of the 16 exterior words (cycle_closure.closure).
+SAFE = closure finite (<= 3,000,000 states) and every member has x_1 = 0.
+
+Q1 (width-22 misses). Recompute the full list of width-22 seeds whose 28-prefix never enters
+lift(S20) union T28 by t < 3000 (block_census22.py, bit-sliced, chunked; must reproduce
+never_entered = 38 and the first 20 of entry28_W22.json; otherwise stop and report).
+For each miss R and L in 28,30,...,48: starts = L-prefixes of RHP(R) at times 4k in
+[2400, 2800); record closure status/size; minimal SAFE L per seed. Then per L the closure of
+the union of all misses' starts: does one closed set cover all misses at that L?
+Also run the six width-20 misses the same way for comparison.
+
+Q2 (block width). For each miss, row at late time t (t = 2400..2800, t = 0 mod 4) vs row at
+t+8: b = (first differing column) - 1, minimised over the sampled t (also report max). Record
+the 8-step pattern of columns 1..b. Report L_min - b per seed.
+
+Q3 (orbit family). Build the space-time-periodic orbit(s) with column 1 alternating, zero at
+zero times, from the pair graph of periodic_orbits.py (P = 8; report the number of infinite
+paths / branching, since uniqueness of the column-1 orbit does not imply uniqueness of the
+deeper columns). For m = 16,20,24,28,32 and L = m+4, m+6, ..., (cap: m+20 or 2^(L-m+1) starts
+too many for the Python closure):
+  (a) starts = orbit columns 1..m at both zero-time phases, all 2^(L-m) completions of cells
+      m+1..L; close; smallest SAFE L; c(m) = L_min - m; closure sizes.
+  (b) starts = the orbit's own L-cell window states (no free cells); smallest SAFE L.
+Also compare the seeds' blocks (Q2) with the orbit's columns.
+
+Kill condition (pre-registered): the minimal certifying window minus block width grows with m
+(in Q3a: c(m) not constant over m = 16..32; in Q1/Q2: L_min - b increasing with b). If killed,
+report the growth and do not state a lemma.
+
+Independent check: any SAFE claim used in the report is re-verified by a pure-list
+cell-by-cell closure check (no shift arithmetic, no imports from cycle_closure.py), and seed
+late states by a pure-list simulation.
+Resources: <= 3 cores, < 6 GB.
+
+AMENDMENT 1 (2026-10-02, after block_orbit.py / block_shape.py / block_family.py, before Q1 runs
+and before any synthetic-k run):
+Observed: every S20 miss examined (width 18: a = 15; width 20/22: a = 22; one width-22 seed
+1305537: a = 29) has the alternating orbit on columns 1..a, a = 7k+1, then a 7-column period-8
+defect D (t%8=0: 0100101, t%8=4: 1010110), then a non-periodic tail; b8 = a+7. The bare orbit
+prefix is UNSAFE at every window 6..40 (38 hit the cap); orbit+D with all completions is
+UNSAFE at b..b+10 for k = 0..3. So the literal Q3 family (orbit on 1..m, arbitrary beyond)
+has no certifying window <= 40, by monotonicity of closure in L and in the start set.
+Added tests:
+ (i) bare orbit closure at L = 42..56 (one phase suffices, orbit has time period 4);
+ (ii) Q1 windows scanned at every integer L from b upward (even-only grid reported too),
+      stopping one window after the first SAFE (SAFE is monotone in L); also two width-18
+      misses (k = 2);
+ (iii) synthetic k = 4, 5, 6 seeds: a late row (t = 0 mod 8) of a k = 3 seed with 7j orbit
+      columns inserted after column a (exact, the orbit has spatial period 7 and columns
+      1..a stay on the orbit at all later times); first check synthetic k = 4 reproduces the
+      L_min of the real k = 4 seed 1305537.
+Kill condition restated: L_min - b8 increasing in k over k = 2..6.

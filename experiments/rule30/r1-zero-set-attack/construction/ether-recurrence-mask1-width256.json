@@ -1,0 +1,51 @@
+{
+  "defect_mask": 1,
+  "first_defect": 0,
+  "defect_width": 1,
+  "outcome": "nonrecurrent",
+  "completed_width": 2,
+  "records": [
+    {
+      "coordinate": 0,
+      "parent_period": 5,
+      "kind": "identity",
+      "monodromy": [
+        0,
+        1
+      ],
+      "prescribed_initial_bit": 0,
+      "period": 5
+    },
+    {
+      "coordinate": 1,
+      "parent_period": 5,
+      "kind": "constant",
+      "monodromy": [
+        1,
+        1
+      ],
+      "prescribed_initial_bit": 1,
+      "period": 5
+    }
+  ],
+  "failure": {
+    "coordinate": 2,
+    "parent_period": 5,
+    "kind": "constant",
+    "monodromy": [
+      0,
+      0
+    ],
+    "prescribed_initial_bit": 1,
+    "driver_left": "00011",
+    "driver_middle": "11111"
+  },
+  "evidence": "C/M: exact finite prefix outcome; survival is not infinite recurrence",
+  "ether": [
+    7,
+    19,
+    123,
+    18,
+    126
+  ]
+}

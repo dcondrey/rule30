@@ -1,0 +1,933 @@
+\documentclass[11pt]{article}
+
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{booktabs}
+\usepackage[margin=0.85in]{geometry}
+\usepackage{microtype}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{
+  pdftitle={Excluded Eventual Periods for the Center Column of Rule 30},
+  pdfauthor={David Lee Condrey},
+  pdfsubject={Rule 30 center column, excluded eventual periods},
+  pdfkeywords={cellular automata, Rule 30, eventual periodicity, Wolfram Rule 30 Prize, certified computation}
+}
+\usepackage{tikz}
+\usepackage{caption}
+\captionsetup{font=small,labelfont=bf,skip=6pt}
+
+\definecolor{ruleblue}{RGB}{31,78,121}
+\definecolor{rulegold}{RGB}{191,125,17}
+\definecolor{ruleink}{RGB}{23,33,48}
+\definecolor{ruleband}{RGB}{250,232,199}
+\tikzset{
+  rulecardfill/.style={fill=ruleblue!4, rounded corners=2.4pt},
+  rulecardline/.style={draw=ruleblue!70!black, line width=0.6pt,
+    rounded corners=2.4pt},
+}
+\newcommand{\stlabel}[1]{{\small\textcolor{ruleblue!90!black}{\bfseries #1}}}
+\newcommand{\stpanel}[3]{%
+  \begin{tabular}[t]{@{}c@{}}
+    \stlabel{#1}\\[0.5pt]
+    {\scriptsize #2}\\[3.5pt]
+    #3
+  \end{tabular}}
+
+\renewcommand{\qedsymbol}{}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\newcommand{\RHP}{\operatorname{RHP}}
+\newcommand{\LHP}{\operatorname{LHP}}
+\newcommand{\pref}[1]{[#1]}
+\newcommand{\word}[1]{\texttt{#1}}
+\newcommand{\xor}{\oplus}
+
+\title{\vspace{-2.2em}Excluded Eventual Periods for the Center Column of Rule 30}
+\author{David Lee Condrey\\WritersLogic, Inc.\\\texttt{david@writerslogic.com}}
+\date{October 2026\vspace{-1.5em}}
+
+\renewenvironment{abstract}{\small\quotation}{\endquotation}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Wolfram's Rule 30 Prize Problem~1 asks whether the center column of the lone
+black cell ever becomes periodic.  We prove that infinitely many periodic words
+cannot be the eventual center column of any nonzero configuration with finitely
+many ones left of the origin, the lone seed included, at any onset and phase.
+A word is excluded as soon as, for every initial right half, the right half of
+the orbit driven by that word through the center column has a first-neighbor
+column that is eventually periodic on the word's zeros; the reduction rests on
+two results checked in Lean~4.  A
+constant-one drive captures the first two cells within nine steps, an effect of
+the OR in the rule, and this yields written proofs for four infinite families,
+among them every word whose one-runs all have length at least nine.  Checked
+unit-propagation certificates extend the families to every word whose zero-runs
+all have length at least twenty-one.  Finite cones, made all-time by a
+shift lemma and settled by exact enumeration or by replayed refutations,
+give $651$ distinct explicit necklace exclusions.  Every exclusion rests on a written proof, a Lean
+check, an exact enumeration or an independently replayed certificate.  Among
+the $160$ words $1^a0^b$ with $a\le8$ and $b\le20$, $83$ remain open, every word
+of period at most four among them.
+Problem~1 is not resolved.
+\end{abstract}
+
+\noindent\textbf{Keywords.} cellular automata; Rule 30; eventual periodicity;
+center column; certified computation
+
+\noindent\textbf{2020 Mathematics Subject Classification.} 37B15, 68Q80, 68V15.
+
+\section{Introduction}
+
+Rule 30 updates a bi-infinite binary row by
+\begin{equation}\label{eq:rule}
+x_i(t+1)=x_{i-1}(t)\xor\bigl(x_i(t)\lor x_{i+1}(t)\bigr),
+\end{equation}
+where $\xor$ is addition modulo $2$ and $\lor$ is disjunction; we write
+$f(a,b,c)=a\xor(b\lor c)$ for the local rule.  The lone seed
+has $x_0(0)=1$ and $x_i(0)=0$ for $i\ne0$; its center column is $c_t=x_0(t)$.
+Problem~1 of the Wolfram Rule 30 Prizes \cite{wolfram-prizes,rule30prize} asks
+whether $c$ is eventually periodic.  Wolfram reports that ``the sequence doesn't
+become periodic in the first billion steps'' \cite{wolfram-prizes}.
+
+\paragraph{Relation to earlier work.}
+Jen proved that at most one column of a nonzero finite Rule 30 orbit is
+eventually periodic \cite[Thm.~2b]{jen1986}\cite[Prop.~3]{jen1990}, and Jen's
+\cite[Thm.~7a]{jen1986} excludes an eventually-one column; the companion note
+\cite{condrey2026} excludes an eventually-zero column, which closes period one
+for finite configurations.  Kopra derived the adjacent-column theorem from
+rapid left expansivity \cite[Cor.~3.7]{kopra2023}, poses the lone-seed
+question as \cite[Problem~3.10]{kopra2023}, and records the width-one question
+for nonzero finite configurations as open \cite[after Thm.~3.1.12]{kopra2019}.
+The cited results leave the nonconstant-word case open.  The pin
+identity (Lemma~\ref{lem:pin}), a one-line consequence of \eqref{eq:rule}, and
+the driven left half-plane theorem (Theorem~\ref{thm:lhp}), a one-sided form of
+the adjacent-column theorem, are not new in substance.  The contributions are
+the exclusion criterion (Theorem~\ref{thm:criterion}), which turns the question for a fixed word into a
+property of a driven half-line that finite computations can certify; the
+capture lemma and the four written families of Section~\ref{sec:families}; the
+certified families of Section~\ref{sec:certified}; and the cone closures and
+residual census of Sections~\ref{sec:cones} and~\ref{sec:residual}.
+Section~\ref{sec:periodtwo} records an exact finite-row formulation of the
+remaining period-two case and the elementary constraints on its trace language.
+
+\paragraph{Results.}  A configuration is \emph{left-finite} if it has finitely
+many ones at negative positions.  A word $w\in\{0,1\}^p$, $p\ge2$, containing
+both symbols is \emph{excluded} if no nonzero left-finite configuration has a
+center column that eventually equals a rotation of $w^\infty$.  The excluded
+words established here, and the evidence behind each statement, are listed in
+Table~\ref{tab:status}.  Rule~90, $x_i'=x_{i-1}\xor x_{i+1}$, is left permutive with a quiescent zero,
+so Theorem~\ref{thm:lhp} and Lemmas~\ref{lem:shift} and~\ref{lem:phase} hold
+for it, yet its lone-seed center column is zero from time~$1$.  The OR in
+\eqref{eq:rule} is used twice, and neither use survives for Rule~90.  Its pin
+identity $x_{-1}(t)=c_{t+1}\xor x_1(t)$ reads the first
+neighbor at every time, whereas Lemma~\ref{lem:pin} reads it only on the zero
+set of the center, which is what lets Theorem~\ref{thm:criterion} ignore the
+response at the ones.  And under a constant-one drive Rule~90 has
+$x_1'=1\xor x_2$ and no absorbing pair, so the capture lemma that every family
+enters through is false for it.
+
+\begin{table}[t]
+\centering\small
+\begin{tabular}{@{}lll@{}}
+\toprule
+Statement & Evidence & Checked by \\
+\midrule
+Pin identity, driven half-plane, shift lemma & written proofs & Lean~4 kernel \\
+Exclusion criterion, Theorem~\ref{thm:criterion} & written proof & -- \\
+Capture and return lemmas, Section~\ref{sec:capture} & written proofs & exhaustive enumeration \\
+One-runs $\ge9$; dominant run; two run-length families & written proofs & -- \\
+Zero-runs $\ge21$; thresholds $b^*(a)$ for $1^a0^b$ & RUP certificates & independent replay \\
+\word{01111111} and twenty-two words $1^a0^b$ & exact cones & enumeration of all prefixes \\
+Fifty-eight words $1^a0^b$, five necklaces, 378 words $1^Lv$ & RUP certificates & independent replay \\
+206 words at periods $13$--$17$ & RUP certificates & independent replay \\
+\bottomrule
+\end{tabular}
+\caption{Excluded words and the evidence class of each statement.  The finite
+lists overlap; their canonical union contains $651$ necklaces.  RUP is
+reverse unit propagation \cite{goldberg2003,heule2013drup}.}
+\label{tab:status}
+\end{table}
+
+\section{Preliminaries}\label{sec:prelim}
+
+Since $f(0,0,0)=0$ the zero row is fixed, and a row with no ones left of $-M$
+has none left of $-M-t$ after $t$ steps, so left-finiteness is preserved.  A
+sequence $(u_t)_{t\ge0}$ is \emph{eventually periodic} if $u_{t+q}=u_t$ for some
+$q\ge1$ and all $t\ge T$.  For a word $w$ of length $p$ and a phase $\varphi$,
+the \emph{drive} is $c^{(\varphi)}_t=w_{(t+\varphi)\bmod p}$, and its
+\emph{zero set} is $Z(c)=\{t\ge0:c_t=0\}$.
+
+Given a drive $c$ and an infinite right row $R=(R_1,R_2,\dots)$, the
+\emph{driven right half-line} $\RHP(R,c)$ is the array $x_i(t)$, $i\ge1$, with
+$x_i(0)=R_i$ and \eqref{eq:rule} at every $i\ge1$ with $x_0(t)=c_t$.  Its
+\emph{response} is $\rho_R(t)=x_1(t)$, which depends on $R$ only through
+$R_1,\dots,R_{t+1}$.  We write $G_b$ for one update with boundary bit $b$ and
+$\pref{u}$ for the set of right rows that begin with the word $u$.  Given a left
+row $y=(y_{-1},y_{-2},\dots)$, the \emph{driven left half-plane} $\LHP_y(c)$ is
+the array $s(t,i)$, $i\le0$, with $s(0,i)=y_i$ for $i\le-1$, $s(t,0)=c_t$, and
+\eqref{eq:rule} at every $i\le-1$; its column $-1$ is $l_t=s(t,-1)$.  In an
+orbit with center column $c$, the cells $i\ge1$ form $\RHP(R,c)$ and the cells
+$i\le0$ form $\LHP_y(c)$, where $R$ and $y$ are the two halves of the initial
+row (Figure~\ref{fig:split}).
+
+\begin{figure}[t]
+\centering
+\begin{tikzpicture}[scale=3.1]\input{figures/fig-split}\end{tikzpicture}
+\caption{The lone-seed orbit for $0\le t\le22$; filled cells are $1$, time runs
+downward, and the gold band is the center column.  The cells to its left form
+$\LHP_y(c)$ and those to its right $\RHP(R,c)$; the two halves interact only
+through the band.  At $t=12$ the center is $0$ and $x_1=1$; the framed cells are
+the four values that Lemma~\ref{lem:pin} relates.}
+\label{fig:split}
+\end{figure}
+
+\section{The pin identity and the driven left half-plane}\label{sec:lhp}
+
+\begin{lemma}[pin identity]\label{lem:pin}
+In any orbit, with $Z_t=(1-c_t)\,x_1(t)$,
+\begin{equation}\label{eq:pin}
+x_{-1}(t)=c_{t+1}\xor c_t\xor Z_t .
+\end{equation}
+\end{lemma}
+\begin{proof}
+By \eqref{eq:rule} at $i=0$, $c_{t+1}=x_{-1}(t)\xor(c_t\lor x_1(t))$, and
+$c_t\lor x_1(t)=c_t\xor Z_t$.
+\end{proof}
+
+\begin{lemma}[columns propagate periodicity]\label{lem:columns}
+In $\LHP_y(c)$, if columns $0$ and $-1$ satisfy $s(t+P,i)=s(t,i)$ for all
+$t\ge T$, then so does every column $i\le0$.
+\end{lemma}
+\begin{proof}
+Adding $s(t,i)\lor s(t,i+1)$ to both sides of \eqref{eq:rule} gives
+$s(t,i-1)=s(t+1,i)\xor\bigl(s(t,i)\lor s(t,i+1)\bigr)$; induct on $-i$.
+\end{proof}
+
+\begin{lemma}[moving edge]\label{lem:edge}
+Let $y$ have finitely many ones, and let $e_0$ be the leftmost one among the
+cells $i\le0$ of $\LHP_y(c)$ at time $t_0$.  Then for every $k\ge0$ the cell
+$e_0-k$ is the leftmost one at time $t_0+k$.
+\end{lemma}
+\begin{proof}
+If $e\le0$ is the leftmost one at some time, \eqref{eq:rule} gives
+$0\xor(0\lor1)=1$ at cell $e-1$ and $0\xor(0\lor0)=0$ at every cell further
+left.
+\end{proof}
+
+\begin{theorem}[driven left half-plane]\label{thm:lhp}
+Let $y$ have finitely many ones, let $c$ be eventually periodic, and suppose $y$
+or $c$ contains a one.  Then column $-1$ of $\LHP_y(c)$ is not eventually
+periodic.
+\end{theorem}
+\begin{proof}
+Otherwise columns $0$ and $-1$ have a common period $P$ from some time $T$, and
+by Lemma~\ref{lem:columns} so does every column.  Some time $t_0$ has a one in a
+cell $i\le0$; take $t_1\ge\max(t_0,T)$ and let $e_1$ be the leftmost one at
+time $t_1$.  By Lemma~\ref{lem:edge}, $s(t_1,e_1-P)=0$ while
+$s(t_1+P,e_1-P)=1$, contradicting $P$-periodicity of column $e_1-P$.
+\end{proof}
+
+For a nonzero left-finite orbit, Theorem~\ref{thm:lhp} says that columns $0$
+and $-1$ are not both eventually periodic.  Its proof uses only
+Lemma~\ref{lem:columns}, $f(0,0,0)=0$ and $f(0,0,1)=1$.
+
+\section{The exclusion criterion}\label{sec:criterion}
+
+\begin{theorem}[exclusion criterion]\label{thm:criterion}
+Let $w\in\{0,1\}^p$, $p\ge2$, contain both symbols, let $c=c^{(\varphi)}$ be
+its drive at some phase, and let $\tau_0<\tau_1<\cdots$ enumerate $Z(c)$.  If
+for every infinite right row $R$ the sequence $(\rho_R(\tau_k))_{k\ge0}$ is
+eventually periodic, then $w$ is excluded.
+\end{theorem}
+
+Two lemmas come first.  The second removes the dependence on the phase; the
+first is what makes a finite computation an all-time certificate.
+
+\begin{lemma}[shift lemma]\label{lem:shift}
+Let $c$ be periodic with period $p$ from time $0$.  If $x_1(T)=v$ in
+$\RHP(R,c)$ for every infinite right row $R$, then $x_1(T+kp)=v$ for every $R$
+and every $k\ge0$.
+\end{lemma}
+\begin{proof}
+The row of $\RHP(R,c)$ at time $kp$ is an infinite right row $R'$, and the drive
+seen from time $kp$ is $c$ again, so $x_1(T+kp)$ for $R$ is $x_1(T)$ for $R'$.
+\end{proof}
+
+\begin{lemma}[phase transfer]\label{lem:phase}
+If the hypothesis of Theorem~\ref{thm:criterion} holds at one phase, it holds at
+every phase.
+\end{lemma}
+\begin{proof}
+Let it hold at $\varphi'$, and take $\varphi$, $R$, and $k\ge0$ with
+$\varphi+k\equiv\varphi'\pmod p$.  The row $R'$ of $\RHP(R,c^{(\varphi)})$ at
+time $k$ evolves from then on under $c^{(\varphi')}$, and
+$Z(c^{(\varphi)})\cap[k,\infty)=k+Z(c^{(\varphi')})$.  So the response of $R$
+along $Z(c^{(\varphi)})$ is, after finitely many terms, the response of $R'$
+along $Z(c^{(\varphi')})$.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:criterion}]
+Let $x$ be nonzero and left-finite with $c_t=w_{(t+\psi)\bmod p}$ for
+$t\ge t_0$.  From time $t_0$ the cells $i\ge1$ form $\RHP(R,c^{(\psi')})$ and
+the cells $i\le0$ form $\LHP_y(c^{(\psi')})$, where $\psi'=(\psi+t_0)\bmod p$
+and $R,y$ are the halves of the row at time $t_0$.  By Lemma~\ref{lem:phase}
+there are $q$ and $m$ with $\rho_R(\tau_{k+q})=\rho_R(\tau_k)$ for $k\ge m$.
+If $w$ has $z$ zeros, then $\tau_{k+z}=\tau_k+p$, so
+$\rho_R(\tau_{k+zq})=\rho_R(\tau_k)$: the response repeats with period $qp$ on
+the zero set from $\tau_m$ on.  Off the zero set the mask $Z_t$ of
+\eqref{eq:pin} vanishes, so $Z$ is $qp$-periodic from time $t_0+\tau_m$, and by
+\eqref{eq:pin} so is column $-1$.  Since $w$ contains a one, this contradicts
+Theorem~\ref{thm:lhp}.
+\end{proof}
+
+\begin{corollary}[cone criterion]\label{cor:cone}
+Let $c=w^\infty$.  Suppose that for every residue $\varrho$ with $w_\varrho=0$
+there are a time $T_\varrho\equiv\varrho\pmod p$ and a value $v_\varrho$ with
+$x_1(T_\varrho)=v_\varrho$ in $\RHP(R,c)$ for every infinite right row $R$.  Then
+$w$ is excluded.
+\end{corollary}
+\begin{proof}
+By Lemma~\ref{lem:shift} the response along $Z(c)$ is constant on each zero
+residue from $\max_\varrho T_\varrho$ on.  Apply Theorem~\ref{thm:criterion}.
+\end{proof}
+
+Whether $x_1(T)$ is forced is a finite question about $R_1,\dots,R_{T+1}$.  It
+can be settled by evolving all $2^{T+1}$ prefixes, or by refuting
+$x_1(T)=1-v$ over the dependency cone of $x_1(T)$; no cell outside the cone is
+consulted.
+
+\section{Capture by a constant-one wall}\label{sec:capture}
+
+Each lemma in this section concerns the first few cells of a driven half-line
+over all right rows, and each is also verified by enumerating every prefix that
+can influence those cells (Appendix~\ref{app:repro}).
+
+\begin{lemma}[capture]\label{lem:capture}
+Under the constant drive $1$, every infinite right row has
+$(x_1,x_2)=\word{01}$ at time $9$, and the pair stays $\word{01}$ while the
+drive is $1$.
+\end{lemma}
+\begin{proof}
+With boundary $1$, $x_1'=1\xor(x_1\lor x_2)$ and $x_2'=x_1\xor(x_2\lor x_3)$,
+so whatever $x_3$ is,
+\[
+\word{00}\to\word{10}\text{ or }\word{11},\qquad
+\word{01}\to\word{01},\qquad
+\word{10}\to\word{00}\text{ or }\word{01},\qquad
+\word{11}\to\word{00}.
+\]
+Thus $\word{01}$ is absorbing and every pair other than $\word{00}$ and
+$\word{01}$ is $\word{00}$ or $\word{01}$ one step later, so it suffices to show that a pair equal to
+$\word{00}$ at time $0$ reaches $\word{01}$ by time $8$.  Suppose not.  The only
+transitions avoiding $\word{01}$ are $\word{00}\to\word{10}\to\word{00}$ and
+$\word{00}\to\word{11}\to\word{00}$, so $x_1(t)=t\bmod2$ for $0\le t\le8$ and
+$x_2=0$ at $t=0,2,4,6,8$, and cells $i\ge2$ are driven through cell $1$ by the
+inputs $0,1,0,1,\dots$.  Writing $(a,b,c)$ for cells $2,3,4$ at an even time,
+two updates with inputs $0$ then $1$ give
+\[
+\word{000}\mapsto\word{1{*}{*}},\qquad
+\word{001}\mapsto\word{010},\qquad
+\word{010}\mapsto\word{000},\qquad
+\word{011}\mapsto\word{00{*}},
+\]
+where $*$ depends on cells $5$ and $6$.  The longest chain keeping $a=0$ is
+$\word{011}\to\word{001}\to\word{010}\to\word{000}$, four even times, so $x_2$
+cannot vanish at all five.
+\end{proof}
+
+The constant nine is sharp (Figure~\ref{fig:capture}(a)).  Applying the lemma
+to the half-line beyond each frozen pair gives the following.
+
+\begin{lemma}[expanding region]\label{lem:expand}
+Under the constant drive $1$, for every infinite right row, every $k\ge0$ and
+every $t\ge9k$, the first $2k$ cells read $(\word{01})^k$.
+\end{lemma}
+\begin{proof}
+Once cells $1,\dots,2k$ are frozen at $(\word{01})^k$, cell $2k$ is a constant
+one, which drives cells $i\ge2k+1$; Lemma~\ref{lem:capture} freezes cells
+$2k+1,2k+2$ within nine more steps.
+\end{proof}
+
+\begin{lemma}[five-cell return]\label{lem:return}
+Under the constant drive $1$, a half-line with prefix $\word{10101}$ passes,
+whatever its exterior, through the prefixes
+\[
+\word{10101}\to\word{00101}\to\word{11101}\to\word{00001}\to\word{10011}\to\word{01110},
+\]
+after which $\word{01}$ is captured.  During a one-run started from
+$\word{10101}$ the response is $1,0,1,0,1$ at offsets $0,\dots,4$ and $0$
+afterwards.
+\end{lemma}
+\begin{proof}
+In each displayed prefix the fifth cell is $1$, so $x_5'=x_4\xor1$ does not read
+cell $6$.  Evaluate \eqref{eq:rule}.
+\end{proof}
+
+\begin{lemma}[latch and refill]\label{lem:latch}
+Under the drive $0$, $x_1'=x_1\lor x_2$, so a one at cell $1$ persists.  If
+$x_1=1$ at the start of a zero-run of length at least $18$, the prefix is
+$\word{10101}$ at its end, and $\word{10101}$ is fixed by every further zero
+update.
+\end{lemma}
+\begin{proof}
+With $x_1\equiv1$, cells $i\ge2$ are driven by the constant $1$, and
+Lemma~\ref{lem:expand} with $k=2$ gives cells $2,\dots,5$ equal to
+$\word{0101}$ after $18$ updates.  Under the drive $0$, $\word{10101}$ maps to
+itself because $x_5'=x_4\xor(1\lor x_6)=1$.
+\end{proof}
+
+\begin{lemma}[delays]\label{lem:delays}
+Start a one-run of length $L\ge1$ from prefix $\word{10101}$ and follow it by
+zeros.  The response is $0$ at the first $d(L)$ zero times and $1$ afterwards,
+where
+\[
+d(1)=2,\quad d(2)=0,\quad d(3)=4,\quad d(4)=0,\quad d(L)=1\ (L\ge5),
+\]
+and a zero-run of length at least $d(L)+18$, hence any of length at least $22$,
+ends with prefix $\word{10101}$.
+\end{lemma}
+\begin{proof}
+By Lemma~\ref{lem:return} the prefix after the run is $\word{00101}$,
+$\word{11101}$, $\word{00001}$, $\word{10011}$, or begins $\word{01}$, for
+$L=1,2,3,4,\ge5$: the leftmost one sits at cell $d(L)+1$.  Under the drive $0$
+the zero left of the leftmost one becomes $1$ at each update, so cell $1$
+becomes $1$ after $d(L)$ updates and then latches; Lemma~\ref{lem:latch} does
+the rest.
+\end{proof}
+
+\begin{figure}[t]
+\centering
+\begin{tabular}{@{}c@{\hspace{9mm}}c@{\hspace{9mm}}c@{}}
+\stpanel{(a)}{capture is sharp}{%
+  \begin{tikzpicture}[scale=2.5,baseline=(current bounding box.north)]\input{figures/fig-capture}\end{tikzpicture}}
+&
+\stpanel{(b)}{the frozen region grows}{%
+  \begin{tikzpicture}[scale=2.5,baseline=(current bounding box.north)]\input{figures/fig-expand}\end{tikzpicture}}
+&
+\stpanel{(c)}{drive $1^90^{19}$}{%
+  \begin{tikzpicture}[scale=2.5,baseline=(current bounding box.north)]\input{figures/fig-response}\end{tikzpicture}}
+\end{tabular}
+\caption{Driven right half-lines; the drive is the gold column and time runs
+downward.  (a)~The row $\word{1100100000}$ followed by zeros, under the
+constant drive $1$, still has $(x_1,x_2)=\word{10}$ at $t=8$ and reaches the
+absorbing pair $\word{01}$ (framed) at $t=9$.  (b)~A random right row under the
+same drive: cells $2k-1,2k$ are frozen at $\word{01}$ from time $9k$ (tinted),
+as Lemma~\ref{lem:expand} states.  (c)~A random right row under the drive
+$1^90^{19}$, covered by Theorems~\ref{thm:ones9} and~\ref{thm:five19}.  The
+response $x_1$ is read where the drive is $0$, the light stretches of the band:
+it is $0$ at the first such time after each one-run (framed) and $1$ at every
+other, the same in each period whatever the row.}
+\label{fig:capture}
+\end{figure}
+
+\section{Families with written proofs}\label{sec:families}
+
+Throughout, $c$ is the drive of $w$ at some phase; by Lemma~\ref{lem:phase} one
+phase suffices.  Runs are the maximal blocks of equal symbols of $w$, read
+cyclically.
+
+\begin{theorem}[one-runs at least nine]\label{thm:ones9}
+If every one-run of $w$ has length at least nine, then $w$ is excluded.
+\end{theorem}
+\begin{proof}
+Let a complete one-run of $c$ end at time $b$.  By Lemma~\ref{lem:capture}
+$(x_1,x_2)(b)=\word{01}$, so $\rho_R(b)=0$; the first zero update gives
+$x_1(b+1)=1$, which latches through the zero-run (Lemma~\ref{lem:latch}).  From
+the first complete one-run on, the response is $0$ at the first time of each
+zero-run and $1$ at its other times, a function of $c$ alone.  Apply
+Theorem~\ref{thm:criterion}.
+\end{proof}
+
+\begin{theorem}[dominant run]\label{thm:dominant}
+Let $w=1^Lv$ cyclically, with $v$ of length $M\ge1$ containing a zero, and
+suppose $2\lfloor L/9\rfloor\ge M$.  Then $w$ is excluded.
+\end{theorem}
+\begin{proof}
+By Lemma~\ref{lem:expand}, at the end of every displayed one-run the first
+$N=2\lfloor L/9\rfloor$ cells read $(\word{01})^{N/2}$.  The response at offset
+$q<M$ into the following block $v$ depends only on cells $1,\dots,q+1\le N$ at
+the start of the block and on $v$, so it is the same in every period.  Apply
+Theorem~\ref{thm:criterion}.
+\end{proof}
+
+\begin{theorem}[one-runs at least five, zero-runs at least nineteen]\label{thm:five19}
+If every one-run of $w$ has length at least five, every zero-run has length at
+least nineteen, and some one-run has length at least nine, then $w$ is
+excluded.
+\end{theorem}
+\begin{proof}
+After a one-run of length at least nine, $(x_1,x_2)=\word{01}$, the first zero
+update sets $x_1=1$, and the remaining $18$ or more zero updates produce and
+keep $\word{10101}$ (Lemma~\ref{lem:latch}).  A following one-run of length
+$L\ge5$ emits $1,0,1,0,1,0,\dots$ and captures $\word{01}$
+(Lemma~\ref{lem:return}), and the next zero-run, of length at least
+$19=d(L)+18$, restores $\word{10101}$ (Lemma~\ref{lem:delays}).  By induction
+every later one-run starts from $\word{10101}$, and the response is a function
+of $c$.  Apply Theorem~\ref{thm:criterion}.
+\end{proof}
+
+\begin{theorem}[zero-runs at least twenty-two, a one-run at least nine]\label{thm:zeros22long}
+If every zero-run of $w$ has length at least twenty-two and some one-run has
+length at least nine, then $w$ is excluded.
+\end{theorem}
+\begin{proof}
+As in Theorem~\ref{thm:five19}, the zero-run after the long one-run ends at
+$\word{10101}$.  A one-run of any length $L\ge1$ started there emits the first
+$L$ terms of $1,0,1,0,1,0,0,\dots$ (Lemma~\ref{lem:return}), and the following
+zero-run, of length at least $22\ge d(L)+18$, emits a response fixed by $L$ and
+restores $\word{10101}$ (Lemma~\ref{lem:delays}).  Induct and apply
+Theorem~\ref{thm:criterion}.
+\end{proof}
+
+These families contain infinitely many words of every sufficiently large period,
+including words with zero-runs of length one, such as $1^9\word{0}$, and words
+with short one-runs inside $v$, such as $1^{18}\word{010}$.  The written
+arguments need one long one-run because a short one-run returns to
+$\word{10101}$ only if it starts there, and an arbitrary row need not.  The
+next section supplies the missing entry by certificates.
+
+\section{Certified families}\label{sec:certified}
+
+Each certificate refutes a propositional formula that encodes a cone of the
+driven half-line exactly: the eight clauses of the truth table of
+\eqref{eq:rule} at every update, the prescribed drive at cell~$1$, no
+constraint on the initial cells, only cells whose full dependency cone is
+present, and one clause asserting that the claimed conclusion fails.
+Unsatisfiability therefore means the conclusion holds for every infinite right
+row.  The refutations are RUP proof traces \cite{goldberg2003,heule2013drup}
+produced by CaDiCaL \cite{biere2020cadical} and replayed by an independent
+checker.  The checker rebuilds each formula from the rule number and a
+closed-form variable index, imports no solver, requires the empty clause, and
+rejects four negative controls: a premature empty clause, a missing empty
+clause, Rule~90 in place of Rule~30, and a wrong target.
+
+\begin{theorem}[entry]\label{thm:entry}
+For every $L\in\{1,\dots,8\}$ and every infinite right row $X$,
+\begin{equation}\label{eq:entry}
+G_0^{22}\,G_1^{L}\,G_0^{22}(X)\in\pref{\word{10101}}.
+\end{equation}
+Consequently, for all $A,B\ge22$, all $L\ge1$ and every $X$,
+\[
+G_0^{B}\,G_1^{L}\,G_0^{A}(X)\in\pref{\word{10101}}.
+\]
+\end{theorem}
+\begin{proof}
+The eight cases are certified cones of initial widths $50$ to $57$, with $1{,}265$
+to $1{,}643$ variables and $22{,}808$ checked RUP additions in total.  For
+$A>22$ apply \eqref{eq:entry} to $G_0^{A-22}(X)$; for $B>22$ use that zero
+updates fix $\word{10101}$; for $L\ge9$ Lemmas~\ref{lem:capture}
+and~\ref{lem:latch} give $\word{10101}$ after nineteen zero updates.
+\end{proof}
+
+\begin{theorem}[zero-runs at least twenty-two]\label{thm:zeros22}
+If every zero-run of $w$ has length at least twenty-two, then $w$ is excluded.
+\end{theorem}
+\begin{proof}
+After the onset a zero-run, a one-run and a zero-run occur in succession, so by
+Theorem~\ref{thm:entry} some one-run starts from $\word{10101}$.  From there
+the proof of Theorem~\ref{thm:zeros22long} applies.
+\end{proof}
+
+\begin{theorem}[zero-runs at least twenty-one]\label{thm:zeros21}
+If every zero-run of $w$ has length at least twenty-one, then $w$ is excluded.
+\end{theorem}
+\begin{proof}
+Ten certificates give, for $a=1,\dots,5$, the entry
+$G_0^{21}G_1^{a}G_0^{21}(X)\in\pref{\word{10101}}$ and the return
+$G_0^{21}G_1^{a}(\pref{\word{10101}})\subseteq\pref{\word{10101}}$, with the
+response during the block $1^a0^{21}$ the same for every row in
+$\pref{\word{10101}}$.  An eleventh gives
+$G_0^{21}G_1^{6}(X)\in\pref{\word{10101}}$ for every $X$; since
+$G_1^L=G_1^6G_1^{L-6}$, this is entry for every $L\ge6$, and the return for
+$L\ge6$ is Lemma~\ref{lem:delays} with $d(L)+18=19\le21$.  Longer zero-runs are
+absorbed as in Theorem~\ref{thm:entry}.  So after one complete one-run, every
+one-run starts from $\word{10101}$ and the response is a function of $c$; apply
+Theorem~\ref{thm:criterion}.
+\end{proof}
+
+The constant $21$ is sharp for this argument, though not claimed sharp for the
+question: at zero-run length $20$, no prefix cylinder satisfies both entry and
+return for $1^30^{20}$ or for $1^70^{20}$, as certified failures with explicit
+witness rows show.
+
+\begin{theorem}[single-run thresholds]\label{thm:thresholds}
+Let
+\[
+b^*(1)=11,\ b^*(2)=10,\ b^*(3)=21,\ b^*(4)=10,\ b^*(5)=19,\ b^*(6)=19,\ b^*(7)=21,\ b^*(8)=19 .
+\]
+For $1\le a\le8$ and every $b\ge b^*(a)$ the word $1^a0^b$ is excluded.
+\end{theorem}
+\begin{proof}
+For $b^*(a)\le b\le22$ there is a prefix $u$, namely $\word{101}$ for
+$(a,b)\in\{1\}\times[11,19]\cup\{2,4\}\times[10,18]$ and $\word{10101}$
+otherwise, with certified entry $G_0^bG_1^aG_0^b(X)\in\pref{u}$ for every $X$,
+certified return $G_0^bG_1^a(\pref{u})\subseteq\pref{u}$, and a certified
+response during one block that is the same for every row in $\pref{u}$.  Apply
+Theorem~\ref{thm:criterion}.  For $b>22$ apply Theorem~\ref{thm:zeros22}.
+\end{proof}
+
+\section{Cone closures}\label{sec:cones}
+
+Corollary~\ref{cor:cone} reduces a word to one finite question per zero
+residue.  An \emph{exact cone} evolves every prefix of width $K$ under the drive
+and records the values of $x_1$ at each time up to $K-2$; this is an
+enumeration.  A \emph{refutation} shows that $x_1(T)=1-v$ is unsatisfiable on the cone of
+depth $T$; each one used below is a RUP trace replayed as in
+Section~\ref{sec:certified}.
+
+\paragraph{\word{01111111}.}  At the phase \word{11110111}, whose zero times are
+$4,12,20,\dots$, the exact cone over all $2^{13}$ prefixes has $x_1(12)=0$ for
+every right row.  The word has one zero residue, so
+Corollary~\ref{cor:cone} excludes it.  Under Rule~90 no zero phase is forced
+within the same horizon.
+
+\paragraph{Twenty-two words $1^a0^b$.}  The words $1^20^b$ ($8\le b\le21$),
+$1^10^b$ ($10\le b\le15$), $1^40^{12}$ and $1^80^{16}$ have every zero residue
+forced by an exact cone of depth at most $32$.  In the $a=2$ band every residue
+is forced to $1$ at depth $p+6$, except $1^20^{10}$ at $p+7$ and $1^20^8$ at
+$32$.  The ten words $1^20^b$, $9\le b\le18$, were re-derived by a second,
+unoptimized implementation; the other twelve rest on one implementation and on
+replay by direct simulation of all $2^{10}$ seeds for thirty periods past the
+certified depth.
+
+\paragraph{Refutations.}  The following words have every zero residue
+forced by a refutation.
+\begin{itemize}
+\item Fifty-eight words $1^a0^b$, at depths $33$ to $120$:
+$b\in\{7,16,\dots,21\}$ at $a=1$; $b\in\{16,18,\dots,21\}$ at $a=3$;
+$b\in\{7,9,10,11,13,\dots,21\}$ at $a=4$; $b\in\{12,\dots,21\}$ at $a=5$;
+$b\in\{14,\dots,21\}$ at $a=6$; $b\in\{12,13,15,\dots,21\}$ at $a=7$;
+$b\in\{2,17,\dots,21\}$ at $a=8$.
+\item Five necklaces of period at most $12$, at depths at most $57$:
+\word{00000011} $=1^20^6$ (one residue at depth $40$), \word{00000001011},
+\word{01011111111}, \word{000000000101} and \word{010111111111}.
+\item 378 words $1^Lv$ of periods $8$ to $32$, with $v$ of length at most $6$
+beginning and ending with $0$ and $L$ below the bound of
+Theorem~\ref{thm:dominant}, each residue forced within depth $4p+10$.
+\end{itemize}
+The original combined replay receipt also includes $56$ tail words excluded
+otherwise. It reports $2{,}590$ residue certificates on $496$ words, replayed
+with $2{,}773{,}894$ RUP additions against
+formulas rebuilt from the rule number; the replay also checks that the
+certified residues of each word are exactly its zero residues, and it rejects
+the Rule~90 formula, the flipped value and a trace without its empty clause.
+
+To locate candidates, an unreplayed solver sweep of the $730$ necklaces of
+period $2$ to $12$ not excluded by the families or single-run closures above
+ran to depth $200$.  It
+forces $789$ of their $3{,}940$ zero residues and closes exactly the five
+necklaces above; every period from $2$ to $12$ keeps open necklaces, and no zero
+residue of \word{01}, \word{011}, \word{0001}, \word{0011} or \word{0111} is
+forced.  In four words (\word{0000000001}, \word{00000011101},
+\word{00111111}, \word{00001111111}) some residue takes both values at every
+depth tested, up to about $400$; these are satisfying assignments, checkable by
+direct evaluation.
+
+\paragraph{Completed receipts at periods thirteen through seventeen.}
+The same cone criterion applies to the completed receipts in
+\texttt{necklace-period13/} and \texttt{necklace-periods-14-16/}.
+The latter directory retains its original name but also contains the completed
+period-seventeen run.  Their coverage is:
+\begin{center}
+\begin{tabular}{@{}rrr@{}}
+\toprule
+Period & Certified necklaces & Zero-residue certificates \\
+\midrule
+$13$ & $11$ & $107$ \\
+$14$ & $18$ & $177$ \\
+$15$ & $34$ & $342$ \\
+$16$ & $52$ & $509$ \\
+$17$ & $91$ & $867$ \\
+\midrule
+Total & $206$ & $2{,}002$ \\
+\bottomrule
+\end{tabular}
+\end{center}
+For each word the receipt records a replayed refutation at every zero residue,
+the periodic left-column recursion, and rejection of the Rule~90,
+flipped-value and missing-empty-clause controls.  The first of these facts,
+with Corollary~\ref{cor:cone}, suffices for the exclusion at arbitrary onset and
+phase for nonzero left-finite configurations.  These are retained completed
+certificates; the present census checks their recorded coverage and artifact
+hashes and does not claim a new RUP replay.
+
+Counts of newly found words depend on the earlier filter.  We instead identify
+rotations and repetitions and take the exact union of the explicit lists.
+The older lists contain $464$ entries but $461$ distinct necklaces:
+\word{00000011}, \word{01011111111} and \word{010111111111} each occur in two
+lists.  The period-thirteen through period-seventeen receipts add $190$
+distinct necklaces to that union, giving $651$ in total.  This is a count of
+explicitly listed necklaces, not of exclusions disjoint from the infinite
+families.  The lists and the exact set operations are retained in
+\texttt{exclusion-census.json} and \texttt{exclusion\_census.py}.  No
+period-eighteen result is inferred from partial producer output, and no whole
+nonconstant period is closed.
+
+\section{The residual single-run words}\label{sec:residual}
+
+Theorems~\ref{thm:ones9} and~\ref{thm:zeros21} exclude every $1^a0^b$ with
+$a\ge9$ or $b\ge21$.  Figure~\ref{fig:status} shows the remaining $160$:
+\begin{itemize}
+\item $43$ are excluded by a certified threshold or an exact cone;
+\item $34$ are additionally excluded by replayed refutations;
+\item $83$ are open, among them every word of period at most four:
+\word{01}, \word{001}, \word{011}, \word{0001}, \word{0011} and \word{0111}.
+\end{itemize}
+The newer receipts close $(a,b)=(5,9),(5,10),(5,11)$.  Every other cell marked
+open in the earlier $86$-word census remains open in these lists.
+For four open words, $1^10^2$, $1^10^3$, $1^20^2$ and $1^40^1$, the seeds of
+width at most $10$ take both values of $x_1$ at every time $t\equiv r\pmod p$
+in $[4096,8192]$ for some zero residue $r$, so by Lemma~\ref{lem:shift} no cone
+certificate for $r$ exists at any depth up to $8192$.  In simulation the
+disagreement does not end; if it never does, Corollary~\ref{cor:cone} cannot
+exclude these words at any depth, while Theorem~\ref{thm:criterion} still
+might.
+
+\begin{figure}[t]
+\centering
+\begin{tikzpicture}[scale=1.22]\input{figures/fig-status}\end{tikzpicture}
+\caption{Status of the words $1^a0^b$ with $a\le8$ and $b\le20$.  Dark: a
+certified threshold (Theorem~\ref{thm:thresholds}); light: an exact cone;
+gold: a replayed refutation (Section~\ref{sec:cones}); white: open.  Dots mark
+the six words of period at most four.  Generated from the same data as the
+counts in the text.}
+\label{fig:status}
+\end{figure}
+
+\section{The remaining period-two case}\label{sec:periodtwo}
+
+The shortest unresolved word is \word{01}.  Its response admits a useful exact
+reformulation that retains both finite initial halves, rather than only a
+finite cone.  Fix the drive $c_t=t\bmod2$ and write
+\[
+\rho_k(R)=x_1(2k),\qquad
+l_{2k}=1\xor\rho_k(R),\qquad l_{2k+1}=1.
+\]
+These are precisely the values forced on column $-1$ by the pin identity.
+Define columns $h_j(t)$ recursively by
+\[
+h_0(t)=c_t,\quad h_1(t)=l_t,\quad
+h_{j+1}(t)=h_j(t+1)\xor\bigl(h_j(t)\lor h_{j-1}(t)\bigr),
+\qquad j\ge1,
+\]
+and let $\widehat W_j(R)=h_j(0)$.  The recursion is Rule~30 solved for the
+left neighbour, so it constructs the unique left half-plane compatible with
+the two prescribed columns.
+
+\begin{lemma}[finite-prefix compatibility]\label{lem:prefix}
+Let $W$ and $R$ be the initial left and right rows, with the center initially
+zero.  For every integer $T\ge1$, their unforced Rule~30 orbit has
+$c_t=t\bmod2$ for $0\le t\le T$ if and
+only if $W_j=\widehat W_j(R)$ for $1\le j\le T$.
+\end{lemma}
+\begin{proof}
+Induct on $T$.  If the pin holds through $T-1$, both halves through that time
+are the driven halves.  The next center update agrees with the pin exactly
+when the driven value at $(-1,T-1)$ equals $l_{T-1}$.  Left permutivity makes
+that value $W_T\xor g(W_1,\dots,W_{T-1})$ for a fixed Boolean function $g$:
+at each step the next unused initial cell enters once through the left input.
+The reconstructed half-plane has the same expression with $\widehat W$ in
+place of $W$.  The induction hypothesis cancels the other inputs, leaving
+exactly $W_T=\widehat W_T(R)$.  This proves both directions, including $T=1$.
+\end{proof}
+
+Consequently, the word \word{01} is excluded for every nonzero finite initial
+configuration if and only if $\widehat W(R)$ has infinite support for every
+finite right row $R$.  Time translation and a shift by one step cover every
+eventual onset and both phases.  Eventual periodicity of $\rho(R)$ is a
+sufficient condition, by the pin identity and Theorem~\ref{thm:lhp}; no such
+condition for all finite $R$ is proved here.  The finite-prefix equivalence
+does not assert that every finite trace prefix has a finite partner for all
+future times.
+
+\paragraph{The response language.}
+Let $L_n$ be the set of length-$n$ words in $\rho(R)$ and put $a(n)=|L_n|$.
+The samples through time $2n-2$ depend only on the first $2n-1$ initial right
+cells, so finite and infinite right rows give the same $L_n$.  Every word
+extends by at least one letter.  Prefixes remain realizable using the same
+row, and a suffix is realized by starting from the evolved right row at an
+even time, which preserves the drive phase.  Thus the language is closed
+under factors.
+
+\begin{lemma}[response detector]\label{lem:detector}
+For every right row,
+\[
+\rho_{k+1}=1\quad\Longleftrightarrow\quad
+x_1(2k)=x_2(2k)=x_3(2k)=0.
+\]
+In particular, \word{11} is a forbidden factor.
+\end{lemma}
+\begin{proof}
+Since $c_{2k}=0$, the next value at cell $1$ is
+$x_1(2k)\lor x_2(2k)$.  Since $c_{2k+1}=1$, the following value is one
+exactly when cells $1$ and $2$ at time $2k+1$ are both zero.  The first
+condition forces $x_1(2k)=x_2(2k)=0$; under it the second cell at time $2k+1$
+is $x_3(2k)$.  This proves the equivalence, and a one sample therefore forces
+the next sample to be zero.
+\end{proof}
+
+For every $n,m\ge1$,
+\[
+a(n+1)=a(n)+|\{w\in L_n:w0,w1\in L_{n+1}\}|,
+\qquad a(n+m)\le a(n)a(m).
+\]
+The first identity uses surjectivity of prefix deletion; the second uses the
+injection of a word into its prefix of length $n$ and suffix of length $m$.
+The initial counts are $2,3,5,8,12,17,25,36$, proposed in OEIS draft A400892.
+The ancillary validator checks these counts from the local rule.  These
+language constraints do not establish infinite support of $\widehat W(R)$;
+that remains the period-two obligation.
+
+\section{Conclusion}
+
+Every exclusion above holds uniformly in onset and phase for every nonzero
+left-finite configuration.  None is extrapolated from simulation: each finite
+input is either enumerated or certified by a replayed refutation.
+
+The criterion is a sufficient condition, not an equivalence with word exclusion.
+For the lone seed, proving eventual periodicity of its masked response under a
+hypothetically periodic center would settle Problem~1 by the proof of
+Theorem~\ref{thm:criterion}.  The theorem asks for the stronger condition over
+every right row, which can be checked word by word.  Failure of that condition
+would not produce a finite configuration with a periodic center.
+No cone through depth $8192$ excludes \word{001}, \word{0001} or \word{0011}
+(Section~\ref{sec:residual}), and the sweep forces no zero residue of
+\word{01}, \word{011} or \word{0111} to depth $200$.  These finite horizons do
+not rule out a deeper cone.  They identify the range already tested, while
+Lemma~\ref{lem:prefix} gives a separate exact condition for the finite-row
+period-two question.
+
+Rule~210, $x_{i-1}\xor(\neg x_i\wedge x_{i+1})$, shows what the criterion
+alone does not separate.  Its pin identity is gated by the zero set as in
+Lemma~\ref{lem:pin}, so it shares the criterion and some closures, yet its
+lone-seed center column is eventually constant, the case that for Rule~30 is
+excluded by \cite{jen1986,condrey2026}.  The separating ingredient is
+Lemma~\ref{lem:capture}.
+
+\appendix
+\section{Reproducibility}\label{app:repro}
+\sloppy
+\begingroup\raggedright
+
+Paths are relative to the research repository
+\href{https://github.com/dcondrey/rule30}{\texttt{github.com/dcondrey/rule30}};
+the files beside this paper accompany the submission.  The retained verification
+record reports that the Lean files, validation and figure scripts and original
+three replay checkers passed on 2026-10-09.  The later period-thirteen through
+period-seventeen receipts record their own completed replay checks.  The
+2026-10-18 revision checks the word union, receipt consistency and compressed
+trace hashes; it is not a fresh replay of every archived proof trace.
+
+\paragraph{Lean.}  \texttt{experiments/rule30/formal-barriers/} contains
+\texttt{Rule30PinIdentity.lean} (Lemma~\ref{lem:pin} and the inverse rule),
+\texttt{Rule30DrivenLHP.lean} (Lemmas~\ref{lem:columns}, \ref{lem:edge} and
+Theorem~\ref{thm:lhp}) and \texttt{Rule30ShiftLemma.lean}
+(Lemma~\ref{lem:shift}).  Each is self-contained over Lean~4.33.1 core
+\cite{lean4}, contains no \texttt{sorry}, \texttt{native\_decide} or added
+axiom, and is checked by \texttt{lean <file>}.
+
+\paragraph{Finite lemmas.}  \texttt{validate\_excluded\_periods.py}
+transcribes \eqref{eq:rule} once, imports nothing else, and checks
+Lemmas~\ref{lem:capture}--\ref{lem:delays}, the sharpness of nine and the
+moving edge over every prefix that can influence the cells in question; it
+then prints the residual lists of Section~\ref{sec:residual} from the bundled
+canonical-word census.  It also checks the period-two detector and the first
+eight trace-language counts directly from the local rule.
+\texttt{figures.py} computes every cell of the figures from \eqref{eq:rule},
+asserts each property the captions state, and reads the status of
+Figure~\ref{fig:status} from the validation script.
+
+\paragraph{Certificates.}  \texttt{experiments/rule30/long-zero-basin-entry/}
+holds the entry certificates \texttt{certificates/entry\_L\{1..8\}.rup}, the
+$109$ threshold, family and control certificates under
+\texttt{certificates/short/}, and the replay checkers
+\texttt{verify\_entry.py} and \texttt{verify\_shorter\_walls.py}.  They replay
+$22{,}808$ RUP additions for Theorem~\ref{thm:entry} and $144{,}620$ for the
+$54$ threshold words of Theorems~\ref{thm:zeros21} and~\ref{thm:thresholds},
+and reject every negative control.  \texttt{independent\_controls.py} rebuilds
+the cases $L=1$ and $L=8$ with a second encoding, solver and checker.
+
+\paragraph{Cones.}  \texttt{experiments/rule30/driven-halfline-settling/} holds
+\word{01111111} and the twenty-two exact-cone words, with
+\texttt{cone\_certificate.py} as the unoptimized exact cone, and the search
+that found the fifty-eight refuted words;
+\texttt{experiments/rule30/two-sided-pin-sieve/} the necklace sweep; and
+\texttt{experiments/rule30/tail-capture-families/} the search over words
+$1^Lv$.  \texttt{experiments/rule30/solver-closure-certificates/} holds the
+$2{,}590$ traces of Section~\ref{sec:cones}: \texttt{certify.py} writes them and
+\texttt{verify.py} replays them with the checker of
+\texttt{verify\_entry.py}; \texttt{seven\_words\_audit.py} there reproduces the
+depth-$8192$ statement of Section~\ref{sec:residual}.
+
+\paragraph{Later receipts and census.}
+\texttt{experiments/rule30/necklace-period13/certify.json} and
+\texttt{experiments/rule30/necklace-periods-14-16/certify-\{14,15,16,17\}.json}
+record the $2{,}002$ later residue certificates.  Their producer is
+\texttt{certify\_words.py} in each directory; it uses the same independent
+formula builder and RUP checker.  \texttt{exclusion-census.json} lists every
+word in the $651$-necklace union, the receipt hashes and all $2{,}002$
+compressed-trace hashes.  \texttt{exclusion\_census.py} validates this standalone
+snapshot; its \texttt{--check-sources <repository>} option also compares the
+original receipts and traces.  Neither command invokes SAT or labels a
+consistency check as a new proof replay.  The period-two reconstruction lemma
+comes from the companion working draft; its short proof is included here.
+
+\paragraph{Use of AI tools.}
+The model \texttt{anthropic/claude-opus-5} assisted with drafting, with the audit
+and figure scripts, and with locating references.  OpenAI tools assisted with
+the revision audit.  The distinctions above between written proofs, finite
+checks, retained proof replays and receipt consistency specify the verification
+coverage.  The author takes full responsibility for all contents of this paper
+irrespective of how they were generated.
+\par\endgroup
+
+\begin{thebibliography}{99}\footnotesize
+\setlength{\itemsep}{1pt}\setlength{\parskip}{0pt}
+\bibitem{biere2020cadical} A. Biere, K. Fazekas, M. Fleury, M. Heisinger,
+CaDiCaL, Kissat, Paracooba, Plingeling and Treengeling entering the SAT
+Competition 2020, in \emph{Proc.\ SAT Competition 2020: Solver and Benchmark
+Descriptions}, Dept.\ of Computer Science Report Series B, vol.\ B-2020-1,
+University of Helsinki (2020), 50--53.
+\bibitem{condrey2026} D. L. Condrey, Finite configurations cannot generate a
+constant trace in Rule 30, preprint (2026).
+\href{https://arxiv.org/abs/2609.09431}{arXiv:2609.09431}.
+\bibitem{goldberg2003} E. Goldberg, Y. Novikov, Verification of proofs of
+unsatisfiability for CNF formulas, in \emph{Design, Automation and Test in
+Europe (DATE 2003)}, IEEE (2003), 886--891.
+DOI: \href{https://doi.org/10.1109/DATE.2003.1253718}{10.1109/DATE.2003.1253718}.
+\bibitem{heule2013drup} M. J. H. Heule, W. A. Hunt, N. Wetzler, Trimming while
+checking clausal proofs, in \emph{Formal Methods in Computer-Aided Design
+(FMCAD 2013)}, IEEE (2013), 181--188.
+DOI: \href{https://doi.org/10.1109/FMCAD.2013.6679408}{10.1109/FMCAD.2013.6679408}.
+\bibitem{jen1986} E. Jen, Global properties of cellular automata,
+\emph{Journal of Statistical Physics} 43(1--2) (1986), 219--242.
+DOI: \href{https://doi.org/10.1007/BF01010579}{10.1007/BF01010579}.
+\bibitem{jen1990} E. Jen, Aperiodicity in one-dimensional cellular automata,
+\emph{Physica D: Nonlinear Phenomena} 45(1--3) (1990), 3--18.
+DOI: \href{https://doi.org/10.1016/0167-2789(90)90169-P}{10.1016/0167-2789(90)90169-P}.
+\bibitem{kopra2019} J. Kopra, \emph{Cellular Automata with Complicated
+Dynamics}, doctoral dissertation, University of Turku, TUCS Dissertations
+No.~249 (2019).
+\href{https://urn.fi/URN:ISBN:978-952-12-3891-8}{URN:ISBN:978-952-12-3891-8}.
+\bibitem{kopra2023} J. Kopra, Rapid left expansivity, a commonality between
+Wolfram's Rule 30 and powers of $p/q$, \emph{Theoretical Computer Science} 946
+(2023), 113668.
+DOI: \href{https://doi.org/10.1016/j.tcs.2022.12.018}{10.1016/j.tcs.2022.12.018}.
+\bibitem{lean4} L. de Moura, S. Ullrich, The Lean 4 theorem prover and
+programming language, in \emph{Automated Deduction -- CADE 28}, LNCS 12699,
+Springer (2021), 625--635.
+DOI: \href{https://doi.org/10.1007/978-3-030-79876-5_37}{10.1007/978-3-030-79876-5\_37}.
+\bibitem{rule30prize} The Wolfram Rule 30 Prizes.
+\href{https://www.rule30prize.org/}{rule30prize.org}, accessed 2026-10-09.
+\bibitem{wolfram-prizes} S. Wolfram, Announcing the Rule 30 prizes, Stephen
+Wolfram Writings, 1 October 2019.
+\href{https://writings.stephenwolfram.com/2019/10/announcing-the-rule-30-prizes/}{writings.stephenwolfram.com}.
+\end{thebibliography}
+
+\end{document}

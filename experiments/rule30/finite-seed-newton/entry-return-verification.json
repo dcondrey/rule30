@@ -1,0 +1,394 @@
+{
+  "status": "passed",
+  "scope": "All-tail bounded return to head 0000 before K union D entry; exact complete-row first-return operator, eventual constant wall word with at most two switches, unique globally time-periodic infinite entry avoider at every period, linear prefix-length obstructions to quiet lifts, rigidity of synchronized complete finite suffix projections, and capped quiet realizations of arbitrary finite wall observations. Iteration termination for arbitrary finite seeds remains unproved.",
+  "heads": {
+    "complete_four_cell_cones": 256,
+    "maximum_rank_outside_0000_and_target": 2,
+    "maximum_first_positive_return_or_entry_blocks": 3
+  },
+  "returns": {
+    "complete_sixteen_cell_return_cones": 4096,
+    "numbered_rule_cells": 800198,
+    "complete_twelve_cell_two_block_cones": 256,
+    "first_return_kind_and_time_initial_bits": 9,
+    "outcomes": [
+      {
+        "kind": "entry",
+        "blocks": 2,
+        "cones": 2560
+      },
+      {
+        "kind": "zero_return",
+        "blocks": 2,
+        "cones": 896
+      },
+      {
+        "kind": "zero_return",
+        "blocks": 3,
+        "cones": 640
+      }
+    ],
+    "complete_row_branch_drives": [
+      {
+        "core_residues_mod_32": [
+          7,
+          11,
+          15,
+          23,
+          27,
+          31
+        ],
+        "drive": "01101111",
+        "blocks": 2
+      },
+      {
+        "core_residues_mod_32": [
+          16
+        ],
+        "drive": "00000111",
+        "blocks": 2
+      },
+      {
+        "core_residues_mod_32": [
+          2,
+          6,
+          10,
+          18,
+          26
+        ],
+        "drive": "001101101111",
+        "blocks": 3
+      }
+    ],
+    "sharp_three_block_return_seed": 32
+  },
+  "constant_branch_quiet_lift": {
+    "complete_eleven_cell_interface_cones": 2,
+    "constant_branch_eight_cell_head_cones": 1,
+    "complete_sixteen_cell_constant_branch_cones": 128,
+    "numbered_rule_cells": 29961,
+    "lift": "J(u) = 10 + 128*u",
+    "quiet_lift_relay_change_per_block": 0,
+    "scope": "An eventually constant v=16 mod 32 return itinerary would violate (60); mixed itineraries remain unresolved."
+  },
+  "itinerary_reduction": {
+    "complete_selector_cones": 22272,
+    "numbered_rule_cells": 6115342,
+    "maximum_initial_dependency_cells": 17,
+    "successor_residues_mod_32": {
+      "2": [
+        2,
+        13,
+        15,
+        18,
+        25,
+        29,
+        31
+      ],
+      "6": [
+        1,
+        2,
+        13,
+        17,
+        18,
+        25,
+        29,
+        31
+      ],
+      "7": [
+        6,
+        10,
+        15,
+        18,
+        22,
+        23,
+        30,
+        31
+      ],
+      "10": [
+        2,
+        13,
+        18,
+        25,
+        29
+      ],
+      "11": [
+        6,
+        10,
+        18,
+        22,
+        30
+      ],
+      "15": [
+        1,
+        15,
+        25,
+        31
+      ],
+      "16": [
+        0,
+        6,
+        16,
+        22
+      ],
+      "18": [
+        10,
+        13,
+        18,
+        25,
+        26,
+        29,
+        30
+      ],
+      "23": [
+        15,
+        31
+      ],
+      "26": [
+        1,
+        2,
+        13,
+        17,
+        18,
+        25,
+        31
+      ],
+      "27": [
+        15,
+        18,
+        23,
+        31
+      ],
+      "31": [
+        1,
+        13,
+        15,
+        23,
+        25,
+        29,
+        31
+      ]
+    },
+    "nonincreasing_regime_ranks": {
+      "7": 4,
+      "11": 4,
+      "15": 1,
+      "23": 1,
+      "27": 4,
+      "31": 1,
+      "16": 3,
+      "2": 2,
+      "6": 2,
+      "10": 2,
+      "18": 2,
+      "26": 2
+    },
+    "maximum_wall_word_changes": 2,
+    "stable_two_block_residues_mod_32": [
+      15,
+      23,
+      31
+    ],
+    "stable_three_block_residues_mod_32": [
+      2,
+      10,
+      18,
+      26
+    ],
+    "same_branch_first_cell_columns": [
+      {
+        "drive": "01101111",
+        "packed_columns": [
+          83
+        ]
+      },
+      {
+        "drive": "00000111",
+        "packed_columns": [
+          176
+        ]
+      },
+      {
+        "drive": "001101101111",
+        "packed_columns": [
+          422,
+          1446
+        ]
+      }
+    ],
+    "scope": "Every infinite guarded P itinerary eventually uses one fixed wall word. The rank bounds switches, not the duration of a constant-wall run; finite termination remains unproved."
+  },
+  "periodic_interfaces": {
+    "interfaces": [
+      {
+        "interface": "a",
+        "microstep_period": 8,
+        "backward_preperiod": 0,
+        "backward_cycle_length": 80,
+        "quiet_wall_pair_offsets": []
+      },
+      {
+        "interface": "b",
+        "microstep_period": 8,
+        "backward_preperiod": 10,
+        "backward_cycle_length": 7,
+        "quiet_wall_pair_offsets": [
+          11
+        ]
+      },
+      {
+        "interface": "c_left",
+        "microstep_period": 12,
+        "backward_preperiod": 7,
+        "backward_cycle_length": 60,
+        "quiet_wall_pair_offsets": []
+      }
+    ],
+    "numbered_rule_cells": 1604,
+    "scope": "The only globally time-periodic infinite H orbit avoiding entry is the period-eight control, up to its H phase. No temporal periodicity is asserted for a general finite-seed nonhalting orbit."
+  },
+  "quiet_prefix_bounds": {
+    "branches": [
+      {
+        "branch": "a",
+        "microsteps_per_return": 8,
+        "maximum_pair_agreement_samples": 4,
+        "maximum_microsteps_minus_prefix_cells": 1,
+        "compatible_shorter_prefix_representatives": [
+          [
+            63,
+            1
+          ]
+        ],
+        "exact_quiet_prefix_cells": null
+      },
+      {
+        "branch": "b",
+        "first_exact_quiet_prefix_cells": 11,
+        "first_exact_quiet_prefix_packed": 10,
+        "additional_prefix_cells_period": 7
+      },
+      {
+        "branch": "c",
+        "microsteps_per_return": 12,
+        "maximum_pair_agreement_samples": 4,
+        "maximum_microsteps_minus_prefix_cells": 3,
+        "compatible_shorter_prefix_representatives": [
+          [
+            11,
+            1
+          ],
+          [
+            34,
+            2
+          ],
+          [
+            35,
+            1
+          ],
+          [
+            57,
+            3
+          ],
+          [
+            59,
+            1
+          ]
+        ],
+        "exact_quiet_prefix_cells": null
+      }
+    ],
+    "numbered_rule_cells": 1580,
+    "finite_quiet_lift_witnesses": [
+      {
+        "branch": "a",
+        "finite_seed": 7682,
+        "prefix_cells": 9,
+        "guarded_returns": 1,
+        "numbered_rule_cells": 140
+      },
+      {
+        "branch": "c",
+        "finite_seed": 4106,
+        "prefix_cells": 11,
+        "guarded_returns": 1,
+        "numbered_rule_cells": 234
+      }
+    ],
+    "scope": "A fixed spatial prefix producing a quiet G lift starting 01 for n consecutive guarded a or c returns needs at least 8*n-1 or 12*n-3 cells, respectively. This excludes fixed-width quiet lifts, not finite constant-wall nonhalting orbits."
+  },
+  "complete_suffix_projections": {
+    "complete_wall_histories": 480,
+    "numbered_inverse_rule_cells": 9824,
+    "finite_interval_lift_witnesses": [
+      {
+        "branch": "a",
+        "tail": 15,
+        "guarded_returns": 1,
+        "microsteps": 8,
+        "prefix_cells": 22,
+        "lifted_seed": "62931466",
+        "initial_cap": 522,
+        "numbered_rule_cells": 270
+      },
+      {
+        "branch": "a",
+        "tail": 527,
+        "guarded_returns": 5,
+        "microsteps": 40,
+        "prefix_cells": 54,
+        "lifted_seed": "9493675933697491466",
+        "initial_cap": 522,
+        "numbered_rule_cells": 3444
+      },
+      {
+        "branch": "c",
+        "tail": 2,
+        "guarded_returns": 3,
+        "microsteps": 36,
+        "prefix_cells": 50,
+        "lifted_seed": "2257349418549770",
+        "initial_cap": 522,
+        "numbered_rule_cells": 2590
+      },
+      {
+        "branch": "c",
+        "tail": 4114,
+        "guarded_returns": 6,
+        "microsteps": 72,
+        "prefix_cells": 86,
+        "lifted_seed": "318305713967196489885107421706",
+        "initial_cap": 522,
+        "numbered_rule_cells": 9855
+      }
+    ],
+    "scope": "Complete finite-row suffix projections at synchronized returns force a fixed cut and the exact branch wall history, even if moving cuts were allowed. Every finite wall observation has a capped quiet lift with M+14 prefix cells. These are obstructions and finite lifts, not termination proofs."
+  },
+  "infinite_periodic_control": {
+    "finite_seed": false,
+    "spatial_period": 80,
+    "packed_spatial_row_wall_at_bit_zero": "188805045409927309869536",
+    "microstep_period": 8,
+    "wall": "00010001",
+    "block_heads": [
+      0,
+      10,
+      0
+    ],
+    "fixed_tail_return_residue_mod_32": 15,
+    "numbered_rule_cells": 640,
+    "scope": "An explicit infinite periodic right tail avoids entry forever; its finite truncations have arbitrarily long transients, not a certified infinite lifetime."
+  },
+  "certificate": "entry-return-certificate.json",
+  "certificate_sha256": "f81b533c528383fb898f5169ebf86b6f5358c292e0aea2ec7a737c1b812f65a0",
+  "sha256": {
+    "RESULTS.md": "148208c4f33782b4610d9d14c4b22b8ccb2326b1cee467b1d09df6e2bb189c59",
+    "entry_returns.py": "1ce6eec7ea1fa4b9be3c969b315c4c8811cf61fb961dd7f484438cd941c9115e",
+    "test_entry_returns.py": "5280d009ebc4426495d40da8b554288b36118d658b51ef39fca78803cef7e8c1",
+    "history_rank.py": "87cb3dd3943df9f63e96509bbff8b55bddcd31a40740c2529772c738821a6276",
+    "quiet_returns.py": "08ee0dc5a3d85636c757f1483283a16379a3499996883e8fbef3522775c032d4",
+    "survivors.py": "3a79e7f04f7f69a88b061d85187a227c6cc67a93b87c23f82c6f204561e9a075",
+    "verify.py": "c44b56f34239dd4dc3fa14ef0194be6fe440a8c405f1a2911f9c18304771eef4",
+    "zero_suffix.py": "b2c7d491665446c3302e9fa2185562f7b7468ff5d10a9047ba9ad79b74b0a165"
+  }
+}

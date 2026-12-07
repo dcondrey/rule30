@@ -1,0 +1,85 @@
+{
+ "schedule": "011",
+ "k": 2,
+ "m": 3,
+ "class": "nonneg",
+ "graphs": 4,
+ "states": 1816,
+ "initial_live": [
+  4124,
+  28
+ ],
+ "build_seconds": 0.0,
+ "stages": [
+  {
+   "stage": 1,
+   "live_before": [
+    4124,
+    28
+   ],
+   "lp_opt": 52.0,
+   "lp_rows": 4152,
+   "lp_vars": 1888,
+   "lp_seconds": 0.0,
+   "features": 44,
+   "stall": false,
+   "z": {
+    "023": 1,
+    "123": 1,
+    "13": 1,
+    "133": 1,
+    "203": 1,
+    "213": 1,
+    "223": 1,
+    "23": 1,
+    "233": 1
+   },
+   "strict_ends": 20,
+   "live_after": [
+    4124,
+    8
+   ]
+  },
+  {
+   "stage": 2,
+   "live_before": [
+    4124,
+    8
+   ],
+   "lp_opt": 4.0,
+   "lp_rows": 4132,
+   "lp_vars": 1859,
+   "lp_seconds": 0.0,
+   "features": 35,
+   "stall": false,
+   "z": {
+    "103": 1
+   },
+   "strict_ends": 4,
+   "live_after": [
+    4124,
+    4
+   ]
+  },
+  {
+   "stage": 3,
+   "live_before": [
+    4124,
+    4
+   ],
+   "lp_opt": -0.0,
+   "lp_rows": 4128,
+   "lp_vars": 1854,
+   "lp_seconds": 0.1,
+   "features": 34,
+   "stall": true,
+   "farkas": {
+    "exact_dual_bound_zero": true,
+    "violations": 0,
+    "support": 202,
+    "rows": 4128
+   }
+  }
+ ],
+ "wall_seconds": 0.3
+}

@@ -1,0 +1,63 @@
+name: Publish proof atlas to Pages
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/pages.yml
+      - rule30-proof-atlas/index.html
+      - rule30-proof-atlas/geometry.html
+      - rule30-proof-atlas/atlas-data.json
+      - rule30-proof-atlas/fonts/**
+      - data/research-metadata/**
+      - assets/social-banner.png
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: github-pages
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - name: The committed atlas equals a clean rebuild
+        run: make verify
+      - name: Prepare static files
+        run: |
+          mkdir _site
+          # Source links point at the deployed commit, not at a branch that moves.
+          sed 's|<meta name="source-commit" content="main">|<meta name="source-commit" content="'"$GITHUB_SHA"'">|' rule30-proof-atlas/index.html > _site/index.html
+          grep -q "content=\"$GITHUB_SHA\"" _site/index.html
+          cp rule30-proof-atlas/geometry.html _site/geometry.html
+          cp rule30-proof-atlas/atlas-data.json _site/atlas-data.json
+          cp -R rule30-proof-atlas/fonts _site/fonts
+          cp assets/social-banner.png _site/social-banner.png
+          base=https://dcondrey.github.io/rule30/
+          day=$(git log -1 --format=%cs)
+          printf '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n<url><loc>%s</loc><lastmod>%s</lastmod></url>\n<url><loc>%sgeometry.html</loc><lastmod>%s</lastmod></url>\n</urlset>\n' "$base" "$day" "$base" "$day" > _site/sitemap.xml
+          printf 'User-agent: *\nAllow: /\nSitemap: %ssitemap.xml\n' "$base" > _site/robots.txt
+          touch _site/.nojekyll
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: _site
+      - id: deployment
+        uses: actions/deploy-pages@v4

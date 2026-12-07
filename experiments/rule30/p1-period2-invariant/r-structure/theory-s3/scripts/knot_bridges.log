@@ -1,0 +1,29 @@
+knot_bridges.py NMAX=11 L=10
+
+T1 braid / pseudo-Anosov
+  (x-1)(x^3-x^2-2) = [1, -2, 1, -2, 2]  (want [1,-2,1,-2,2]): PASS
+  largest root lambda = 1.695621; rational roots of the cubic: [] (none means irreducible over Q)
+  norm of lambda = product of roots = +2.000000; constant term -2
+  algebraic unit: False -> KILLED (a pA stretch factor must be a unit)
+
+T2 knot colourings (biquandle gate) on cyclic columns of length n
+  n=1: R1 bijective=False (image 3/4), R2 bijective=False (image 3/4), R1 YBE violations=0/8, R2 YBE violations=0/8
+  n=2: R1 bijective=False (image 9/16), R2 bijective=False (image 9/16), R1 YBE violations=24/64, R2 YBE violations=24/64
+  n=3: R1 bijective=False (image 27/64), R2 bijective=False (image 27/64), R1 YBE violations=384/512, R2 YBE violations=384/512
+  n=4: R1 bijective=False (image 81/256), R2 bijective=False (image 81/256), R1 YBE violations=3552/4096, R2 YBE violations=3552/4096
+  n=5: R1 bijective=False (image 243/1024), R2 bijective=False (image 243/1024)
+  n=6: R1 bijective=False (image 729/4096), R2 bijective=False (image 729/4096)
+  -> KILLED (no invertible braiding on column pairs)
+
+T3 iterated monodromy / kneading: distinct sections g|_u at depth n, truncated to depth 10
+  rule30: tree automorphism on words of length <= 12: True
+  rule90: tree automorphism on words of length <= 12: True
+  odometer: tree automorphism on words of length <= 12: True
+  odometer n=0..11: [1, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2]   (2^n max: [1, 2, 4, 8, 16, 32, 64, 128, 256, 512, 1024, 2048])
+  rule90   n=0..11: [1, 2, 4, 8, 16, 32, 64, 128, 128, 64, 32, 32]   (2^n max: [1, 2, 4, 8, 16, 32, 64, 128, 256, 512, 1024, 2048])
+  rule30   n=0..11: [1, 2, 4, 7, 12, 21, 35, 60, 100, 168, 279, 465]   (2^n max: [1, 2, 4, 8, 16, 32, 64, 128, 256, 512, 1024, 2048])
+  control gate (odometer reads 2 at every n >= 1): PASS
+  rule30 saturates 2^n at every n <= 11: False
+  -> KILLED (section count unbounded on the tested range)
+
+SUMMARY T1=KILLED T2=KILLED T3=KILLED control=PASS

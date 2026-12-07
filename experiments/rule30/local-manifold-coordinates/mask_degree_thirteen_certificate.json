@@ -1,0 +1,323 @@
+{
+  "verified": true,
+  "depth": 13,
+  "witness_count": 16,
+  "scalar_full_row_replays": 32,
+  "vanishing_cubic_feature_parities": 378,
+  "output_parity": 1,
+  "center_prefix": "01101110010000",
+  "free_mask_indices": [
+    0,
+    3,
+    8,
+    11
+  ],
+  "mask_cube": "(a,0,0,b,0,0,0,0,c,0,0,d,1)",
+  "output": "c+ac+bc+abc+bd+acd+abcd",
+  "parameter_anf_terms": [
+    4,
+    5,
+    6,
+    7,
+    10,
+    13,
+    15
+  ],
+  "full_driven_center": "C_0...C_12=0110111001000; C_t=1 for t>=13",
+  "full_driven_masks": "the certified thirteen-bit prefixes followed by zeros",
+  "full_driven_output": "1+c+ac+bc+abc+bd+acd+abcd",
+  "scope": "Finite rows share fourteen center bits. Common full driven centers may require infinite initial left support. No LE counterexample.",
+  "negative_control": {
+    "rejected": true,
+    "error": "initial output mismatch"
+  },
+  "data_sha256": "4c54e344d4e4a2dd05ede734270f0a914f64b2aca2516f224bca23749ce4a73e",
+  "checker_sha256": "56441db81db39f6b9fa394d183b92fbb4201fb66db5b9bd53be2b6ae131fb4be",
+  "witnesses": [
+    {
+      "mask": "0000000000001",
+      "right_seed": "0000000000000",
+      "value": 0,
+      "initial_left": "1111111110110",
+      "initial_ones": [
+        -12,
+        -11,
+        -9,
+        -8,
+        -7,
+        -6,
+        -5,
+        -4,
+        -3,
+        -2,
+        -1
+      ],
+      "scalar_replay": true
+    },
+    {
+      "mask": "1000000000001",
+      "right_seed": "1111000000000",
+      "value": 0,
+      "initial_left": "0000000001110",
+      "initial_ones": [
+        -12,
+        -11,
+        -10,
+        1,
+        2,
+        3,
+        4
+      ],
+      "scalar_replay": true
+    },
+    {
+      "mask": "0001000000001",
+      "right_seed": "0100111000000",
+      "value": 0,
+      "initial_left": "1110101001010",
+      "initial_ones": [
+        -12,
+        -10,
+        -7,
+        -5,
+        -3,
+        -2,
+        -1,
+        2,
+        5,
+        6,
+        7
+      ],
+      "scalar_replay": true
+    },
+    {
+      "mask": "1001000000001",
+      "right_seed": "1001000000000",
+      "value": 0,
+      "initial_left": "0001101001010",
+      "initial_ones": [
+        -12,
+        -10,
+        -7,
+        -5,
+        -4,
+        1,
+        4
+      ],
+      "scalar_replay": true
+    },
+    {
+      "mask": "0000000010001",
+      "right_seed": "0000000010000",
+      "value": 1,
+      "initial_left": "1111111100111",
+      "initial_ones": [
+        -13,
+        -12,
+        -11,
+        -8,
+        -7,
+        -6,
+        -5,
+        -4,
+        -3,
+        -2,
+        -1,
+        9
+      ],
+      "scalar_replay": true
+    },
+    {
+      "mask": "1000000010001",
+      "right_seed": "1110000000000",
+      "value": 0,
+      "initial_left": "0000000010000",
+      "initial_ones": [
+        -9,
+        1,
+        2,
+        3
+      ],
+      "scalar_replay": true
+    },
+    {
+      "mask": "0001000010001",
+      "right_seed": "0111000000000",
+      "value": 0,
+      "initial_left": "1110101010000",
+      "initial_ones": [
+        -9,
+        -7,
+        -5,
+        -3,
+        -2,
+        -1,
+        2,
+        3,
+        4
+      ],
+      "scalar_replay": true
+    },
+    {
+      "mask": "1001000010001",
+      "right_seed": "1000010000000",
+      "value": 0,
+      "initial_left": "0001101010000",
+      "initial_ones": [
+        -9,
+        -7,
+        -5,
+        -4,
+        1,
+        6
+      ],
+      "scalar_replay": true
+    },
+    {
+      "mask": "0000000000011",
+      "right_seed": "0010001000000",
+      "value": 0,
+      "initial_left": "1111111110100",
+      "initial_ones": [
+        -11,
+        -9,
+        -8,
+        -7,
+        -6,
+        -5,
+        -4,
+        -3,
+        -2,
+        -1,
+        3,
+        7
+      ],
+      "scalar_replay": true
+    },
+    {
+      "mask": "1000000000011",
+      "right_seed": "1111110000000",
+      "value": 0,
+      "initial_left": "0000000001100",
+      "initial_ones": [
+        -11,
+        -10,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "scalar_replay": true
+    },
+    {
+      "mask": "0001000000011",
+      "right_seed": "0100000000000",
+      "value": 1,
+      "initial_left": "1110101001001",
+      "initial_ones": [
+        -13,
+        -10,
+        -7,
+        -5,
+        -3,
+        -2,
+        -1,
+        2
+      ],
+      "scalar_replay": true
+    },
+    {
+      "mask": "1001000000011",
+      "right_seed": "1000111000000",
+      "value": 1,
+      "initial_left": "0001101001001",
+      "initial_ones": [
+        -13,
+        -10,
+        -7,
+        -5,
+        -4,
+        1,
+        5,
+        6,
+        7
+      ],
+      "scalar_replay": true
+    },
+    {
+      "mask": "0000000010011",
+      "right_seed": "0000100000000",
+      "value": 1,
+      "initial_left": "1111111100101",
+      "initial_ones": [
+        -13,
+        -11,
+        -8,
+        -7,
+        -6,
+        -5,
+        -4,
+        -3,
+        -2,
+        -1,
+        5
+      ],
+      "scalar_replay": true
+    },
+    {
+      "mask": "1000000010011",
+      "right_seed": "1110010000000",
+      "value": 1,
+      "initial_left": "0000000010011",
+      "initial_ones": [
+        -13,
+        -12,
+        -9,
+        1,
+        2,
+        3,
+        6
+      ],
+      "scalar_replay": true
+    },
+    {
+      "mask": "0001000010011",
+      "right_seed": "0111100000000",
+      "value": 1,
+      "initial_left": "1110101010011",
+      "initial_ones": [
+        -13,
+        -12,
+        -9,
+        -7,
+        -5,
+        -3,
+        -2,
+        -1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "scalar_replay": true
+    },
+    {
+      "mask": "1001000010011",
+      "right_seed": "1000000000000",
+      "value": 1,
+      "initial_left": "0001101010011",
+      "initial_ones": [
+        -13,
+        -12,
+        -9,
+        -7,
+        -5,
+        -4,
+        1
+      ],
+      "scalar_replay": true
+    }
+  ]
+}

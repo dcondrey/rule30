@@ -1,0 +1,76 @@
+{
+  "status": "PASS",
+  "pin_counterexample": {
+    "drive": "110^infinity",
+    "all_nonvacuous_pin_times": [
+      0,
+      1
+    ],
+    "left_first_three": [
+      0,
+      1,
+      1
+    ],
+    "right_first_three": [
+      0,
+      1,
+      0
+    ],
+    "first_glue_failure_update_time": 2,
+    "prescribed_c3": 0,
+    "rule_requires_c3": 1
+  },
+  "recentered_archive_tori": {
+    "001": {
+      "rows_x0_first": [
+        "000100111110",
+        "001111100001",
+        "111000010011"
+      ],
+      "spatial_period": 12,
+      "time_period": 3,
+      "forward_cells_checked": 36,
+      "centre": "001",
+      "right": "001",
+      "zero_time_samples": "0^infinity",
+      "archive_spatial_shift": 10,
+      "new_torus_claim": false
+    },
+    "0001": {
+      "rows_x0_first": [
+        "0000100",
+        "0001110",
+        "0011001",
+        "1110111"
+      ],
+      "spatial_period": 7,
+      "time_period": 4,
+      "forward_cells_checked": 28,
+      "centre": "0001",
+      "right": "0001",
+      "zero_time_samples": "0^infinity",
+      "archive_spatial_shift": 2,
+      "new_torus_claim": false
+    }
+  },
+  "quantitative_mismatch_controls": [
+    {
+      "rule": 30,
+      "length_12_drives_c0_one": 2048,
+      "T_P_checks": 43008,
+      "eligible_finite_centre_hypotheses": 7680,
+      "total_witness_mismatches": 12862,
+      "failures": 0
+    },
+    {
+      "rule": 90,
+      "length_12_drives_c0_one": 2048,
+      "T_P_checks": 43008,
+      "eligible_finite_centre_hypotheses": 7680,
+      "total_witness_mismatches": 12736,
+      "failures": 0
+    }
+  ],
+  "scope": "Symbolic corollaries and finite certificates; no P1 or mortality proof.",
+  "script_sha256": "78706ab47ade4ce6b29f71e239b049fdaa36e2122c1455897b02b23ac6896fe4"
+}

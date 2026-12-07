@@ -1,0 +1,4 @@
+invariant periodic tails (period <= 6, bit 0 first): [[0], [1, 0], [0, 1]]
+tail [1, 0]: heads z < 2^12: {'dead': 4096, 'immortal': 0, 'cap': 0}, max finite tau 5, first immortal head z0 (row = z0 XOR tail) None
+tail [0, 1]: heads z < 2^12: {'dead': 4096, 'immortal': 0, 'cap': 0}, max finite tau 5, first immortal head z0 (row = z0 XOR tail) None
+uv run python ablate_py.py tails 12 300  0.10s user 0.01s system 86% cpu 0.132 total

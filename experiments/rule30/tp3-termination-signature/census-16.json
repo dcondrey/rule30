@@ -1,0 +1,2914 @@
+{
+ "date": "2026-09-29",
+ "n_bits": 16,
+ "runs": [
+  {
+   "rule": 30,
+   "schedule": "001",
+   "phase": 0,
+   "n_bits": 16,
+   "vector_horizon": 46,
+   "long_cap": 500,
+   "histogram": {
+    "2": 32768,
+    "5": 16384,
+    "8": 8192,
+    "11": 4096,
+    "14": 2048,
+    "17": 1035,
+    "20": 513,
+    "23": 295,
+    "26": 88,
+    "29": 53,
+    "32": 24,
+    "35": 11,
+    "38": 19,
+    "41": 10
+   },
+   "alive_counts": [
+    65536,
+    65536,
+    65536,
+    32768,
+    32768,
+    32768,
+    16384,
+    16384,
+    16384,
+    8192,
+    8192,
+    8192,
+    4096,
+    4096,
+    4096,
+    2048,
+    2048,
+    2048,
+    1013,
+    1013,
+    1013,
+    500,
+    500,
+    500,
+    205,
+    205,
+    205,
+    117,
+    117,
+    117,
+    64,
+    64,
+    64,
+    40,
+    40,
+    40,
+    29,
+    29,
+    29,
+    10,
+    10,
+    10,
+    0
+   ],
+   "L_of_n": [
+    {
+     "n": 0,
+     "L": 2,
+     "argmax": 0
+    },
+    {
+     "n": 1,
+     "L": 2,
+     "argmax": 0
+    },
+    {
+     "n": 2,
+     "L": 5,
+     "argmax": 3
+    },
+    {
+     "n": 3,
+     "L": 5,
+     "argmax": 3
+    },
+    {
+     "n": 4,
+     "L": 14,
+     "argmax": 13
+    },
+    {
+     "n": 5,
+     "L": 14,
+     "argmax": 13
+    },
+    {
+     "n": 6,
+     "L": 14,
+     "argmax": 13
+    },
+    {
+     "n": 7,
+     "L": 14,
+     "argmax": 13
+    },
+    {
+     "n": 8,
+     "L": 17,
+     "argmax": 163
+    },
+    {
+     "n": 9,
+     "L": 23,
+     "argmax": 340
+    },
+    {
+     "n": 10,
+     "L": 29,
+     "argmax": 525
+    },
+    {
+     "n": 11,
+     "L": 29,
+     "argmax": 525
+    },
+    {
+     "n": 12,
+     "L": 29,
+     "argmax": 525
+    },
+    {
+     "n": 13,
+     "L": 41,
+     "argmax": 4948
+    },
+    {
+     "n": 14,
+     "L": 41,
+     "argmax": 4948
+    },
+    {
+     "n": 15,
+     "L": 41,
+     "argmax": 4948
+    },
+    {
+     "n": 16,
+     "L": 41,
+     "argmax": 4948
+    }
+   ],
+   "longest": [
+    {
+     "x": 4949,
+     "lifetime": 41
+    },
+    {
+     "x": 4989,
+     "lifetime": 41
+    },
+    {
+     "x": 4963,
+     "lifetime": 41
+    },
+    {
+     "x": 5005,
+     "lifetime": 41
+    },
+    {
+     "x": 4948,
+     "lifetime": 41
+    },
+    {
+     "x": 58556,
+     "lifetime": 41
+    },
+    {
+     "x": 58555,
+     "lifetime": 41
+    },
+    {
+     "x": 5006,
+     "lifetime": 41
+    }
+   ],
+   "beyond_horizon": 0,
+   "immortal_candidates_at_cap": [],
+   "immortal_candidate_count": 0,
+   "accepted_transitions": 327470,
+   "measure_increases": {
+    "popcount": {
+     "count": 168041,
+     "first": {
+      "start": 1,
+      "time": 0,
+      "x": 1,
+      "before": 1,
+      "after": 2
+     }
+    },
+    "one_blocks": {
+     "count": 120553,
+     "first": {
+      "start": 6,
+      "time": 0,
+      "x": 6,
+      "before": 1,
+      "after": 2
+     }
+    },
+    "v2_x": {
+     "count": 98191,
+     "first": {
+      "start": 3,
+      "time": 0,
+      "x": 3,
+      "before": 0,
+      "after": 1
+     }
+    },
+    "v2_x_plus_1": {
+     "count": 114520,
+     "first": {
+      "start": 1,
+      "time": 0,
+      "x": 1,
+      "before": 1,
+      "after": 2
+     }
+    },
+    "v2_x_xor_half": {
+     "count": 81807,
+     "first": {
+      "start": 1,
+      "time": 0,
+      "x": 1,
+      "before": 0,
+      "after": 1
+     }
+    },
+    "zero_blocks_interior": {
+     "count": 120553,
+     "first": {
+      "start": 6,
+      "time": 0,
+      "x": 6,
+      "before": 1,
+      "after": 2
+     }
+    }
+   },
+   "seconds": 0.2
+  },
+  {
+   "rule": 30,
+   "schedule": "001",
+   "phase": 1,
+   "n_bits": 16,
+   "vector_horizon": 46,
+   "long_cap": 500,
+   "histogram": {
+    "1": 32768,
+    "4": 16384,
+    "7": 8192,
+    "10": 4096,
+    "13": 2048,
+    "16": 1054,
+    "19": 535,
+    "22": 241,
+    "25": 116,
+    "28": 49,
+    "31": 31,
+    "34": 4,
+    "37": 12,
+    "40": 6
+   },
+   "alive_counts": [
+    65536,
+    65536,
+    32768,
+    32768,
+    32768,
+    16384,
+    16384,
+    16384,
+    8192,
+    8192,
+    8192,
+    4096,
+    4096,
+    4096,
+    2048,
+    2048,
+    2048,
+    994,
+    994,
+    994,
+    459,
+    459,
+    459,
+    218,
+    218,
+    218,
+    102,
+    102,
+    102,
+    53,
+    53,
+    53,
+    22,
+    22,
+    22,
+    18,
+    18,
+    18,
+    6,
+    6,
+    6,
+    0
+   ],
+   "L_of_n": [
+    {
+     "n": 0,
+     "L": 1,
+     "argmax": 0
+    },
+    {
+     "n": 1,
+     "L": 7,
+     "argmax": 1
+    },
+    {
+     "n": 2,
+     "L": 10,
+     "argmax": 2
+    },
+    {
+     "n": 3,
+     "L": 10,
+     "argmax": 2
+    },
+    {
+     "n": 4,
+     "L": 10,
+     "argmax": 2
+    },
+    {
+     "n": 5,
+     "L": 13,
+     "argmax": 21
+    },
+    {
+     "n": 6,
+     "L": 13,
+     "argmax": 21
+    },
+    {
+     "n": 7,
+     "L": 13,
+     "argmax": 21
+    },
+    {
+     "n": 8,
+     "L": 16,
+     "argmax": 157
+    },
+    {
+     "n": 9,
+     "L": 19,
+     "argmax": 277
+    },
+    {
+     "n": 10,
+     "L": 25,
+     "argmax": 514
+    },
+    {
+     "n": 11,
+     "L": 28,
+     "argmax": 1665
+    },
+    {
+     "n": 12,
+     "L": 28,
+     "argmax": 1665
+    },
+    {
+     "n": 13,
+     "L": 28,
+     "argmax": 1665
+    },
+    {
+     "n": 14,
+     "L": 40,
+     "argmax": 15674
+    },
+    {
+     "n": 15,
+     "L": 40,
+     "argmax": 15674
+    },
+    {
+     "n": 16,
+     "L": 40,
+     "argmax": 15674
+    }
+   ],
+   "longest": [
+    {
+     "x": 15961,
+     "lifetime": 40
+    },
+    {
+     "x": 15970,
+     "lifetime": 40
+    },
+    {
+     "x": 15958,
+     "lifetime": 40
+    },
+    {
+     "x": 15957,
+     "lifetime": 40
+    },
+    {
+     "x": 15674,
+     "lifetime": 40
+    },
+    {
+     "x": 15937,
+     "lifetime": 40
+    },
+    {
+     "x": 26901,
+     "lifetime": 37
+    },
+    {
+     "x": 26902,
+     "lifetime": 37
+    }
+   ],
+   "beyond_horizon": 0,
+   "immortal_candidates_at_cap": [],
+   "immortal_candidate_count": 0,
+   "accepted_transitions": 261616,
+   "measure_increases": {
+    "popcount": {
+     "count": 134235,
+     "first": {
+      "start": 1,
+      "time": 0,
+      "x": 1,
+      "before": 1,
+      "after": 2
+     }
+    },
+    "one_blocks": {
+     "count": 93341,
+     "first": {
+      "start": 6,
+      "time": 0,
+      "x": 6,
+      "before": 1,
+      "after": 2
+     }
+    },
+    "v2_x": {
+     "count": 81792,
+     "first": {
+      "start": 3,
+      "time": 0,
+      "x": 3,
+      "before": 0,
+      "after": 1
+     }
+    },
+    "v2_x_plus_1": {
+     "count": 89866,
+     "first": {
+      "start": 1,
+      "time": 0,
+      "x": 1,
+      "before": 1,
+      "after": 2
+     }
+    },
+    "v2_x_xor_half": {
+     "count": 65408,
+     "first": {
+      "start": 1,
+      "time": 0,
+      "x": 1,
+      "before": 0,
+      "after": 1
+     }
+    },
+    "zero_blocks_interior": {
+     "count": 93341,
+     "first": {
+      "start": 6,
+      "time": 0,
+      "x": 6,
+      "before": 1,
+      "after": 2
+     }
+    }
+   },
+   "seconds": 0.0
+  },
+  {
+   "rule": 30,
+   "schedule": "001",
+   "phase": 2,
+   "n_bits": 16,
+   "vector_horizon": 46,
+   "long_cap": 500,
+   "histogram": {
+    "0": 32768,
+    "3": 16384,
+    "6": 8192,
+    "9": 4096,
+    "12": 2048,
+    "15": 1024,
+    "18": 526,
+    "21": 244,
+    "24": 118,
+    "27": 48,
+    "30": 50,
+    "33": 13,
+    "36": 13,
+    "39": 12
+   },
+   "alive_counts": [
+    65536,
+    32768,
+    32768,
+    32768,
+    16384,
+    16384,
+    16384,
+    8192,
+    8192,
+    8192,
+    4096,
+    4096,
+    4096,
+    2048,
+    2048,
+    2048,
+    1024,
+    1024,
+    1024,
+    498,
+    498,
+    498,
+    254,
+    254,
+    254,
+    136,
+    136,
+    136,
+    88,
+    88,
+    88,
+    38,
+    38,
+    38,
+    25,
+    25,
+    25,
+    12,
+    12,
+    12,
+    0
+   ],
+   "L_of_n": [
+    {
+     "n": 0,
+     "L": 0,
+     "argmax": 0
+    },
+    {
+     "n": 1,
+     "L": 6,
+     "argmax": 1
+    },
+    {
+     "n": 2,
+     "L": 6,
+     "argmax": 1
+    },
+    {
+     "n": 3,
+     "L": 15,
+     "argmax": 5
+    },
+    {
+     "n": 4,
+     "L": 15,
+     "argmax": 5
+    },
+    {
+     "n": 5,
+     "L": 15,
+     "argmax": 5
+    },
+    {
+     "n": 6,
+     "L": 15,
+     "argmax": 5
+    },
+    {
+     "n": 7,
+     "L": 15,
+     "argmax": 5
+    },
+    {
+     "n": 8,
+     "L": 24,
+     "argmax": 225
+    },
+    {
+     "n": 9,
+     "L": 24,
+     "argmax": 225
+    },
+    {
+     "n": 10,
+     "L": 24,
+     "argmax": 225
+    },
+    {
+     "n": 11,
+     "L": 27,
+     "argmax": 1493
+    },
+    {
+     "n": 12,
+     "L": 27,
+     "argmax": 1493
+    },
+    {
+     "n": 13,
+     "L": 27,
+     "argmax": 1493
+    },
+    {
+     "n": 14,
+     "L": 27,
+     "argmax": 1493
+    },
+    {
+     "n": 15,
+     "L": 39,
+     "argmax": 23187
+    },
+    {
+     "n": 16,
+     "L": 39,
+     "argmax": 23187
+    }
+   ],
+   "longest": [
+    {
+     "x": 25045,
+     "lifetime": 39
+    },
+    {
+     "x": 23187,
+     "lifetime": 39
+    },
+    {
+     "x": 42375,
+     "lifetime": 39
+    },
+    {
+     "x": 25059,
+     "lifetime": 39
+    },
+    {
+     "x": 23207,
+     "lifetime": 39
+    },
+    {
+     "x": 23557,
+     "lifetime": 39
+    },
+    {
+     "x": 23233,
+     "lifetime": 39
+    },
+    {
+     "x": 23539,
+     "lifetime": 39
+    }
+   ],
+   "beyond_horizon": 0,
+   "immortal_candidates_at_cap": [],
+   "immortal_candidate_count": 0,
+   "accepted_transitions": 196689,
+   "measure_increases": {
+    "popcount": {
+     "count": 99416,
+     "first": {
+      "start": 1,
+      "time": 0,
+      "x": 1,
+      "before": 1,
+      "after": 2
+     }
+    },
+    "one_blocks": {
+     "count": 69956,
+     "first": {
+      "start": 49,
+      "time": 0,
+      "x": 49,
+      "before": 2,
+      "after": 3
+     }
+    },
+    "v2_x": {
+     "count": 65527,
+     "first": {
+      "start": 3,
+      "time": 0,
+      "x": 3,
+      "before": 0,
+      "after": 1
+     }
+    },
+    "v2_x_plus_1": {
+     "count": 65506,
+     "first": {
+      "start": 1,
+      "time": 0,
+      "x": 1,
+      "before": 1,
+      "after": 2
+     }
+    },
+    "v2_x_xor_half": {
+     "count": 49143,
+     "first": {
+      "start": 1,
+      "time": 0,
+      "x": 1,
+      "before": 0,
+      "after": 1
+     }
+    },
+    "zero_blocks_interior": {
+     "count": 69956,
+     "first": {
+      "start": 49,
+      "time": 0,
+      "x": 49,
+      "before": 2,
+      "after": 3
+     }
+    }
+   },
+   "seconds": 0.0
+  },
+  {
+   "rule": 30,
+   "schedule": "011",
+   "phase": 0,
+   "n_bits": 16,
+   "vector_horizon": 46,
+   "long_cap": 500,
+   "histogram": {
+    "1": 32768,
+    "2": 16384,
+    "4": 8192,
+    "5": 4096,
+    "7": 2048,
+    "8": 1024,
+    "10": 512,
+    "11": 256,
+    "13": 128,
+    "14": 64,
+    "16": 43,
+    "17": 12,
+    "19": 4,
+    "20": 4,
+    "25": 1
+   },
+   "alive_counts": [
+    65536,
+    65536,
+    32768,
+    16384,
+    16384,
+    8192,
+    4096,
+    4096,
+    2048,
+    1024,
+    1024,
+    512,
+    256,
+    256,
+    128,
+    64,
+    64,
+    21,
+    9,
+    9,
+    5,
+    1,
+    1,
+    1,
+    1,
+    1,
+    0
+   ],
+   "L_of_n": [
+    {
+     "n": 0,
+     "L": 5,
+     "argmax": 0
+    },
+    {
+     "n": 1,
+     "L": 5,
+     "argmax": 0
+    },
+    {
+     "n": 2,
+     "L": 5,
+     "argmax": 0
+    },
+    {
+     "n": 3,
+     "L": 5,
+     "argmax": 0
+    },
+    {
+     "n": 4,
+     "L": 5,
+     "argmax": 0
+    },
+    {
+     "n": 5,
+     "L": 7,
+     "argmax": 31
+    },
+    {
+     "n": 6,
+     "L": 8,
+     "argmax": 32
+    },
+    {
+     "n": 7,
+     "L": 10,
+     "argmax": 95
+    },
+    {
+     "n": 8,
+     "L": 16,
+     "argmax": 159
+    },
+    {
+     "n": 9,
+     "L": 16,
+     "argmax": 159
+    },
+    {
+     "n": 10,
+     "L": 16,
+     "argmax": 159
+    },
+    {
+     "n": 11,
+     "L": 17,
+     "argmax": 1271
+    },
+    {
+     "n": 12,
+     "L": 17,
+     "argmax": 1271
+    },
+    {
+     "n": 13,
+     "L": 17,
+     "argmax": 1271
+    },
+    {
+     "n": 14,
+     "L": 20,
+     "argmax": 11359
+    },
+    {
+     "n": 15,
+     "L": 20,
+     "argmax": 11359
+    },
+    {
+     "n": 16,
+     "L": 25,
+     "argmax": 64800
+    }
+   ],
+   "longest": [
+    {
+     "x": 64800,
+     "lifetime": 25
+    },
+    {
+     "x": 52920,
+     "lifetime": 20
+    },
+    {
+     "x": 52919,
+     "lifetime": 20
+    },
+    {
+     "x": 11360,
+     "lifetime": 20
+    },
+    {
+     "x": 11359,
+     "lifetime": 20
+    },
+    {
+     "x": 38071,
+     "lifetime": 19
+    },
+    {
+     "x": 38072,
+     "lifetime": 19
+    },
+    {
+     "x": 15096,
+     "lifetime": 19
+    }
+   ],
+   "beyond_horizon": 0,
+   "immortal_candidates_at_cap": [],
+   "immortal_candidate_count": 0,
+   "accepted_transitions": 152881,
+   "measure_increases": {
+    "popcount": {
+     "count": 82344,
+     "first": {
+      "start": 1,
+      "time": 0,
+      "x": 1,
+      "before": 1,
+      "after": 2
+     }
+    },
+    "one_blocks": {
+     "count": 59385,
+     "first": {
+      "start": 6,
+      "time": 0,
+      "x": 6,
+      "before": 1,
+      "after": 2
+     }
+    },
+    "v2_x": {
+     "count": 43674,
+     "first": {
+      "start": 3,
+      "time": 0,
+      "x": 3,
+      "before": 0,
+      "after": 1
+     }
+    },
+    "v2_x_plus_1": {
+     "count": 60063,
+     "first": {
+      "start": 1,
+      "time": 0,
+      "x": 1,
+      "before": 1,
+      "after": 2
+     }
+    },
+    "v2_x_xor_half": {
+     "count": 43685,
+     "first": {
+      "start": 1,
+      "time": 0,
+      "x": 1,
+      "before": 0,
+      "after": 1
+     }
+    },
+    "zero_blocks_interior": {
+     "count": 59385,
+     "first": {
+      "start": 6,
+      "time": 0,
+      "x": 6,
+      "before": 1,
+      "after": 2
+     }
+    }
+   },
+   "seconds": 0.0
+  },
+  {
+   "rule": 30,
+   "schedule": "011",
+   "phase": 1,
+   "n_bits": 16,
+   "vector_horizon": 46,
+   "long_cap": 500,
+   "histogram": {
+    "0": 32768,
+    "1": 16384,
+    "3": 8192,
+    "4": 4096,
+    "6": 2048,
+    "7": 1024,
+    "9": 512,
+    "10": 256,
+    "12": 128,
+    "13": 64,
+    "15": 32,
+    "16": 13,
+    "18": 5,
+    "19": 8,
+    "21": 3,
+    "22": 2,
+    "25": 1
+   },
+   "alive_counts": [
+    65536,
+    32768,
+    16384,
+    16384,
+    8192,
+    4096,
+    4096,
+    2048,
+    1024,
+    1024,
+    512,
+    256,
+    256,
+    128,
+    64,
+    64,
+    32,
+    19,
+    19,
+    14,
+    6,
+    6,
+    3,
+    1,
+    1,
+    1,
+    0
+   ],
+   "L_of_n": [
+    {
+     "n": 0,
+     "L": 4,
+     "argmax": 0
+    },
+    {
+     "n": 1,
+     "L": 4,
+     "argmax": 0
+    },
+    {
+     "n": 2,
+     "L": 4,
+     "argmax": 0
+    },
+    {
+     "n": 3,
+     "L": 7,
+     "argmax": 4
+    },
+    {
+     "n": 4,
+     "L": 7,
+     "argmax": 4
+    },
+    {
+     "n": 5,
+     "L": 7,
+     "argmax": 4
+    },
+    {
+     "n": 6,
+     "L": 7,
+     "argmax": 4
+    },
+    {
+     "n": 7,
+     "L": 7,
+     "argmax": 4
+    },
+    {
+     "n": 8,
+     "L": 12,
+     "argmax": 164
+    },
+    {
+     "n": 9,
+     "L": 15,
+     "argmax": 496
+    },
+    {
+     "n": 10,
+     "L": 15,
+     "argmax": 496
+    },
+    {
+     "n": 11,
+     "L": 15,
+     "argmax": 496
+    },
+    {
+     "n": 12,
+     "L": 16,
+     "argmax": 2544
+    },
+    {
+     "n": 13,
+     "L": 19,
+     "argmax": 4260
+    },
+    {
+     "n": 14,
+     "L": 22,
+     "argmax": 8656
+    },
+    {
+     "n": 15,
+     "L": 22,
+     "argmax": 8656
+    },
+    {
+     "n": 16,
+     "L": 25,
+     "argmax": 58064
+    }
+   ],
+   "longest": [
+    {
+     "x": 58064,
+     "lifetime": 25
+    },
+    {
+     "x": 18308,
+     "lifetime": 22
+    },
+    {
+     "x": 8656,
+     "lifetime": 22
+    },
+    {
+     "x": 29936,
+     "lifetime": 21
+    },
+    {
+     "x": 46320,
+     "lifetime": 21
+    },
+    {
+     "x": 28580,
+     "lifetime": 21
+    },
+    {
+     "x": 20644,
+     "lifetime": 19
+    },
+    {
+     "x": 18928,
+     "lifetime": 19
+    }
+   ],
+   "beyond_horizon": 0,
+   "immortal_candidates_at_cap": [],
+   "immortal_candidate_count": 0,
+   "accepted_transitions": 87398,
+   "measure_increases": {
+    "popcount": {
+     "count": 47838,
+     "first": {
+      "start": 0,
+      "time": 0,
+      "x": 0,
+      "before": 0,
+      "after": 1
+     }
+    },
+    "one_blocks": {
+     "count": 35001,
+     "first": {
+      "start": 0,
+      "time": 0,
+      "x": 0,
+      "before": 0,
+      "after": 1
+     }
+    },
+    "v2_x": {
+     "count": 27313,
+     "first": {
+      "start": 6,
+      "time": 0,
+      "x": 6,
+      "before": 1,
+      "after": 2
+     }
+    },
+    "v2_x_plus_1": {
+     "count": 35510,
+     "first": {
+      "start": 0,
+      "time": 0,
+      "x": 0,
+      "before": 0,
+      "after": 1
+     }
+    },
+    "v2_x_xor_half": {
+     "count": 27314,
+     "first": {
+      "start": 4,
+      "time": 0,
+      "x": 4,
+      "before": 1,
+      "after": 3
+     }
+    },
+    "zero_blocks_interior": {
+     "count": 35001,
+     "first": {
+      "start": 0,
+      "time": 0,
+      "x": 0,
+      "before": 0,
+      "after": 1
+     }
+    }
+   },
+   "seconds": 0.0
+  },
+  {
+   "rule": 30,
+   "schedule": "011",
+   "phase": 2,
+   "n_bits": 16,
+   "vector_horizon": 46,
+   "long_cap": 500,
+   "histogram": {
+    "0": 32768,
+    "2": 16384,
+    "3": 8192,
+    "5": 4096,
+    "6": 2048,
+    "8": 1024,
+    "9": 512,
+    "11": 256,
+    "12": 128,
+    "14": 64,
+    "15": 32,
+    "17": 9,
+    "18": 14,
+    "20": 5,
+    "21": 4
+   },
+   "alive_counts": [
+    65536,
+    32768,
+    32768,
+    16384,
+    8192,
+    8192,
+    4096,
+    2048,
+    2048,
+    1024,
+    512,
+    512,
+    256,
+    128,
+    128,
+    64,
+    32,
+    32,
+    23,
+    9,
+    9,
+    4,
+    0
+   ],
+   "L_of_n": [
+    {
+     "n": 0,
+     "L": 0,
+     "argmax": 0
+    },
+    {
+     "n": 1,
+     "L": 3,
+     "argmax": 1
+    },
+    {
+     "n": 2,
+     "L": 3,
+     "argmax": 1
+    },
+    {
+     "n": 3,
+     "L": 3,
+     "argmax": 1
+    },
+    {
+     "n": 4,
+     "L": 8,
+     "argmax": 9
+    },
+    {
+     "n": 5,
+     "L": 8,
+     "argmax": 9
+    },
+    {
+     "n": 6,
+     "L": 11,
+     "argmax": 63
+    },
+    {
+     "n": 7,
+     "L": 11,
+     "argmax": 63
+    },
+    {
+     "n": 8,
+     "L": 11,
+     "argmax": 63
+    },
+    {
+     "n": 9,
+     "L": 11,
+     "argmax": 63
+    },
+    {
+     "n": 10,
+     "L": 14,
+     "argmax": 777
+    },
+    {
+     "n": 11,
+     "L": 17,
+     "argmax": 1087
+    },
+    {
+     "n": 12,
+     "L": 17,
+     "argmax": 1087
+    },
+    {
+     "n": 13,
+     "L": 18,
+     "argmax": 5001
+    },
+    {
+     "n": 14,
+     "L": 18,
+     "argmax": 5001
+    },
+    {
+     "n": 15,
+     "L": 21,
+     "argmax": 29391
+    },
+    {
+     "n": 16,
+     "L": 21,
+     "argmax": 29391
+    }
+   ],
+   "longest": [
+    {
+     "x": 60495,
+     "lifetime": 21
+    },
+    {
+     "x": 60057,
+     "lifetime": 21
+    },
+    {
+     "x": 29391,
+     "lifetime": 21
+    },
+    {
+     "x": 29465,
+     "lifetime": 21
+    },
+    {
+     "x": 51263,
+     "lifetime": 20
+    },
+    {
+     "x": 40713,
+     "lifetime": 20
+    },
+    {
+     "x": 43071,
+     "lifetime": 20
+    },
+    {
+     "x": 42889,
+     "lifetime": 20
+    }
+   ],
+   "beyond_horizon": 0,
+   "immortal_candidates_at_cap": [],
+   "immortal_candidate_count": 0,
+   "accepted_transitions": 109229,
+   "measure_increases": {
+    "popcount": {
+     "count": 56096,
+     "first": {
+      "start": 1,
+      "time": 0,
+      "x": 1,
+      "before": 1,
+      "after": 2
+     }
+    },
+    "one_blocks": {
+     "count": 39607,
+     "first": {
+      "start": 49,
+      "time": 0,
+      "x": 49,
+      "before": 2,
+      "after": 3
+     }
+    },
+    "v2_x": {
+     "count": 38239,
+     "first": {
+      "start": 3,
+      "time": 0,
+      "x": 3,
+      "before": 0,
+      "after": 1
+     }
+    },
+    "v2_x_plus_1": {
+     "count": 38227,
+     "first": {
+      "start": 1,
+      "time": 0,
+      "x": 1,
+      "before": 1,
+      "after": 2
+     }
+    },
+    "v2_x_xor_half": {
+     "count": 30046,
+     "first": {
+      "start": 1,
+      "time": 0,
+      "x": 1,
+      "before": 0,
+      "after": 1
+     }
+    },
+    "zero_blocks_interior": {
+     "count": 39607,
+     "first": {
+      "start": 49,
+      "time": 0,
+      "x": 49,
+      "before": 2,
+      "after": 3
+     }
+    }
+   },
+   "seconds": 0.0
+  },
+  {
+   "rule": 210,
+   "schedule": "001",
+   "phase": 0,
+   "n_bits": 16,
+   "vector_horizon": 46,
+   "long_cap": 500,
+   "histogram": {
+    "2": 32768,
+    "5": 16384,
+    "8": 8192,
+    "11": 4096,
+    "14": 2048,
+    "17": 896,
+    "20": 1018,
+    "23": 63,
+    "26": 71
+   },
+   "alive_counts": [
+    65536,
+    65536,
+    65536,
+    32768,
+    32768,
+    32768,
+    16384,
+    16384,
+    16384,
+    8192,
+    8192,
+    8192,
+    4096,
+    4096,
+    4096,
+    2048,
+    2048,
+    2048,
+    1152,
+    1152,
+    1152,
+    134,
+    134,
+    134,
+    71,
+    71,
+    71,
+    0
+   ],
+   "L_of_n": [
+    {
+     "n": 0,
+     "L": 5,
+     "argmax": 0
+    },
+    {
+     "n": 1,
+     "L": 5,
+     "argmax": 0
+    },
+    {
+     "n": 2,
+     "L": 8,
+     "argmax": 2
+    },
+    {
+     "n": 3,
+     "L": 8,
+     "argmax": 2
+    },
+    {
+     "n": 4,
+     "L": 8,
+     "argmax": 2
+    },
+    {
+     "n": 5,
+     "L": 8,
+     "argmax": 2
+    },
+    {
+     "n": 6,
+     "L": 8,
+     "argmax": 2
+    },
+    {
+     "n": 7,
+     "L": 17,
+     "argmax": 66
+    },
+    {
+     "n": 8,
+     "L": 20,
+     "argmax": 138
+    },
+    {
+     "n": 9,
+     "L": 20,
+     "argmax": 138
+    },
+    {
+     "n": 10,
+     "L": 20,
+     "argmax": 138
+    },
+    {
+     "n": 11,
+     "L": 20,
+     "argmax": 138
+    },
+    {
+     "n": 12,
+     "L": 23,
+     "argmax": 2178
+    },
+    {
+     "n": 13,
+     "L": 23,
+     "argmax": 2178
+    },
+    {
+     "n": 14,
+     "L": 26,
+     "argmax": 10320
+    },
+    {
+     "n": 15,
+     "L": 26,
+     "argmax": 10320
+    },
+    {
+     "n": 16,
+     "L": 26,
+     "argmax": 10320
+    }
+   ],
+   "longest": [
+    {
+     "x": 44333,
+     "lifetime": 26
+    },
+    {
+     "x": 43290,
+     "lifetime": 26
+    },
+    {
+     "x": 43291,
+     "lifetime": 26
+    },
+    {
+     "x": 43293,
+     "lifetime": 26
+    },
+    {
+     "x": 11330,
+     "lifetime": 26
+    },
+    {
+     "x": 11331,
+     "lifetime": 26
+    },
+    {
+     "x": 11333,
+     "lifetime": 26
+    },
+    {
+     "x": 11338,
+     "lifetime": 26
+    }
+   ],
+   "beyond_horizon": 0,
+   "immortal_candidates_at_cap": [],
+   "immortal_candidate_count": 0,
+   "accepted_transitions": 325607,
+   "measure_increases": {
+    "popcount": {
+     "count": 155612,
+     "first": {
+      "start": 2,
+      "time": 0,
+      "x": 2,
+      "before": 1,
+      "after": 2
+     }
+    },
+    "one_blocks": {
+     "count": 164912,
+     "first": {
+      "start": 2,
+      "time": 0,
+      "x": 2,
+      "before": 1,
+      "after": 2
+     }
+    },
+    "v2_x": {
+     "count": 82253,
+     "first": {
+      "start": 1,
+      "time": 0,
+      "x": 1,
+      "before": 0,
+      "after": 1
+     }
+    },
+    "v2_x_plus_1": {
+     "count": 98501,
+     "first": {
+      "start": 2,
+      "time": 0,
+      "x": 2,
+      "before": 0,
+      "after": 1
+     }
+    },
+    "v2_x_xor_half": {
+     "count": 88583,
+     "first": {
+      "start": 5,
+      "time": 0,
+      "x": 5,
+      "before": 0,
+      "after": 2
+     }
+    },
+    "zero_blocks_interior": {
+     "count": 164912,
+     "first": {
+      "start": 2,
+      "time": 0,
+      "x": 2,
+      "before": 1,
+      "after": 2
+     }
+    }
+   },
+   "seconds": 0.0
+  },
+  {
+   "rule": 210,
+   "schedule": "001",
+   "phase": 1,
+   "n_bits": 16,
+   "vector_horizon": 46,
+   "long_cap": 500,
+   "histogram": {
+    "1": 32768,
+    "4": 16384,
+    "7": 8192,
+    "10": 4096,
+    "13": 2048,
+    "16": 512,
+    "19": 1120,
+    "22": 22,
+    "25": 329,
+    "28": 1,
+    "34": 64
+   },
+   "alive_counts": [
+    65536,
+    65536,
+    32768,
+    32768,
+    32768,
+    16384,
+    16384,
+    16384,
+    8192,
+    8192,
+    8192,
+    4096,
+    4096,
+    4096,
+    2048,
+    2048,
+    2048,
+    1536,
+    1536,
+    1536,
+    416,
+    416,
+    416,
+    394,
+    394,
+    394,
+    65,
+    65,
+    65,
+    64,
+    64,
+    64,
+    64,
+    64,
+    64,
+    0
+   ],
+   "L_of_n": [
+    {
+     "n": 0,
+     "L": 4,
+     "argmax": 0
+    },
+    {
+     "n": 1,
+     "L": 4,
+     "argmax": 0
+    },
+    {
+     "n": 2,
+     "L": 4,
+     "argmax": 0
+    },
+    {
+     "n": 3,
+     "L": 10,
+     "argmax": 4
+    },
+    {
+     "n": 4,
+     "L": 10,
+     "argmax": 4
+    },
+    {
+     "n": 5,
+     "L": 19,
+     "argmax": 16
+    },
+    {
+     "n": 6,
+     "L": 19,
+     "argmax": 16
+    },
+    {
+     "n": 7,
+     "L": 19,
+     "argmax": 16
+    },
+    {
+     "n": 8,
+     "L": 19,
+     "argmax": 16
+    },
+    {
+     "n": 9,
+     "L": 19,
+     "argmax": 16
+    },
+    {
+     "n": 10,
+     "L": 19,
+     "argmax": 16
+    },
+    {
+     "n": 11,
+     "L": 19,
+     "argmax": 16
+    },
+    {
+     "n": 12,
+     "L": 19,
+     "argmax": 16
+    },
+    {
+     "n": 13,
+     "L": 28,
+     "argmax": 5201
+    },
+    {
+     "n": 14,
+     "L": 28,
+     "argmax": 5201
+    },
+    {
+     "n": 15,
+     "L": 28,
+     "argmax": 5201
+    },
+    {
+     "n": 16,
+     "L": 34,
+     "argmax": 43024
+    }
+   ],
+   "longest": [
+    {
+     "x": 44304,
+     "lifetime": 34
+    },
+    {
+     "x": 43077,
+     "lifetime": 34
+    },
+    {
+     "x": 44173,
+     "lifetime": 34
+    },
+    {
+     "x": 44172,
+     "lifetime": 34
+    },
+    {
+     "x": 44169,
+     "lifetime": 34
+    },
+    {
+     "x": 44168,
+     "lifetime": 34
+    },
+    {
+     "x": 44165,
+     "lifetime": 34
+    },
+    {
+     "x": 44397,
+     "lifetime": 34
+    }
+   ],
+   "beyond_horizon": 0,
+   "immortal_candidates_at_cap": [],
+   "immortal_candidate_count": 0,
+   "accepted_transitions": 263617,
+   "measure_increases": {
+    "popcount": {
+     "count": 128205,
+     "first": {
+      "start": 2,
+      "time": 0,
+      "x": 2,
+      "before": 1,
+      "after": 2
+     }
+    },
+    "one_blocks": {
+     "count": 136016,
+     "first": {
+      "start": 2,
+      "time": 0,
+      "x": 2,
+      "before": 1,
+      "after": 2
+     }
+    },
+    "v2_x": {
+     "count": 67051,
+     "first": {
+      "start": 1,
+      "time": 0,
+      "x": 1,
+      "before": 0,
+      "after": 1
+     }
+    },
+    "v2_x_plus_1": {
+     "count": 83447,
+     "first": {
+      "start": 2,
+      "time": 0,
+      "x": 2,
+      "before": 0,
+      "after": 1
+     }
+    },
+    "v2_x_xor_half": {
+     "count": 72973,
+     "first": {
+      "start": 5,
+      "time": 0,
+      "x": 5,
+      "before": 0,
+      "after": 2
+     }
+    },
+    "zero_blocks_interior": {
+     "count": 136016,
+     "first": {
+      "start": 2,
+      "time": 0,
+      "x": 2,
+      "before": 1,
+      "after": 2
+     }
+    }
+   },
+   "seconds": 0.0
+  },
+  {
+   "rule": 210,
+   "schedule": "001",
+   "phase": 2,
+   "n_bits": 16,
+   "vector_horizon": 46,
+   "long_cap": 500,
+   "histogram": {
+    "0": 32768,
+    "3": 16384,
+    "6": 8192,
+    "9": 4096,
+    "12": 2048,
+    "15": 1024,
+    "18": 320,
+    "21": 402,
+    "24": 261,
+    "27": 41
+   },
+   "alive_counts": [
+    65536,
+    32768,
+    32768,
+    32768,
+    16384,
+    16384,
+    16384,
+    8192,
+    8192,
+    8192,
+    4096,
+    4096,
+    4096,
+    2048,
+    2048,
+    2048,
+    1024,
+    1024,
+    1024,
+    704,
+    704,
+    704,
+    302,
+    302,
+    302,
+    41,
+    41,
+    41,
+    0
+   ],
+   "L_of_n": [
+    {
+     "n": 0,
+     "L": 3,
+     "argmax": 0
+    },
+    {
+     "n": 1,
+     "L": 3,
+     "argmax": 0
+    },
+    {
+     "n": 2,
+     "L": 3,
+     "argmax": 0
+    },
+    {
+     "n": 3,
+     "L": 9,
+     "argmax": 4
+    },
+    {
+     "n": 4,
+     "L": 9,
+     "argmax": 4
+    },
+    {
+     "n": 5,
+     "L": 9,
+     "argmax": 4
+    },
+    {
+     "n": 6,
+     "L": 18,
+     "argmax": 40
+    },
+    {
+     "n": 7,
+     "L": 18,
+     "argmax": 40
+    },
+    {
+     "n": 8,
+     "L": 18,
+     "argmax": 40
+    },
+    {
+     "n": 9,
+     "L": 18,
+     "argmax": 40
+    },
+    {
+     "n": 10,
+     "L": 18,
+     "argmax": 40
+    },
+    {
+     "n": 11,
+     "L": 18,
+     "argmax": 40
+    },
+    {
+     "n": 12,
+     "L": 18,
+     "argmax": 40
+    },
+    {
+     "n": 13,
+     "L": 27,
+     "argmax": 4132
+    },
+    {
+     "n": 14,
+     "L": 27,
+     "argmax": 4132
+    },
+    {
+     "n": 15,
+     "L": 27,
+     "argmax": 4132
+    },
+    {
+     "n": 16,
+     "L": 27,
+     "argmax": 4132
+    }
+   ],
+   "longest": [
+    {
+     "x": 8842,
+     "lifetime": 27
+    },
+    {
+     "x": 43720,
+     "lifetime": 27
+    },
+    {
+     "x": 4820,
+     "lifetime": 27
+    },
+    {
+     "x": 4760,
+     "lifetime": 27
+    },
+    {
+     "x": 4634,
+     "lifetime": 27
+    },
+    {
+     "x": 4152,
+     "lifetime": 27
+    },
+    {
+     "x": 43732,
+     "lifetime": 27
+    },
+    {
+     "x": 6666,
+     "lifetime": 27
+    }
+   ],
+   "beyond_horizon": 0,
+   "immortal_candidates_at_cap": [],
+   "immortal_candidate_count": 0,
+   "accepted_transitions": 196677,
+   "measure_increases": {
+    "popcount": {
+     "count": 98388,
+     "first": {
+      "start": 0,
+      "time": 0,
+      "x": 0,
+      "before": 0,
+      "after": 1
+     }
+    },
+    "one_blocks": {
+     "count": 102981,
+     "first": {
+      "start": 0,
+      "time": 0,
+      "x": 0,
+      "before": 0,
+      "after": 1
+     }
+    },
+    "v2_x": {
+     "count": 49687,
+     "first": {
+      "start": 2,
+      "time": 0,
+      "x": 2,
+      "before": 1,
+      "after": 2
+     }
+    },
+    "v2_x_plus_1": {
+     "count": 65999,
+     "first": {
+      "start": 0,
+      "time": 0,
+      "x": 0,
+      "before": 0,
+      "after": 1
+     }
+    },
+    "v2_x_xor_half": {
+     "count": 56477,
+     "first": {
+      "start": 2,
+      "time": 0,
+      "x": 2,
+      "before": 0,
+      "after": 1
+     }
+    },
+    "zero_blocks_interior": {
+     "count": 102981,
+     "first": {
+      "start": 0,
+      "time": 0,
+      "x": 0,
+      "before": 0,
+      "after": 1
+     }
+    }
+   },
+   "seconds": 0.0
+  },
+  {
+   "rule": 210,
+   "schedule": "011",
+   "phase": 0,
+   "n_bits": 16,
+   "vector_horizon": 46,
+   "long_cap": 500,
+   "histogram": {
+    "1": 32768,
+    "2": 16384,
+    "4": 8192,
+    "5": 4096,
+    "7": 2048,
+    "8": 1024,
+    "10": 512,
+    "11": 256,
+    "13": 128,
+    "14": 64,
+    "16": 64
+   },
+   "alive_counts": [
+    65536,
+    65536,
+    32768,
+    16384,
+    16384,
+    8192,
+    4096,
+    4096,
+    2048,
+    1024,
+    1024,
+    512,
+    256,
+    256,
+    128,
+    64,
+    64,
+    0
+   ],
+   "L_of_n": [
+    {
+     "n": 0,
+     "L": 1,
+     "argmax": 0
+    },
+    {
+     "n": 1,
+     "L": 1,
+     "argmax": 0
+    },
+    {
+     "n": 2,
+     "L": 4,
+     "argmax": 2
+    },
+    {
+     "n": 3,
+     "L": 4,
+     "argmax": 2
+    },
+    {
+     "n": 4,
+     "L": 4,
+     "argmax": 2
+    },
+    {
+     "n": 5,
+     "L": 7,
+     "argmax": 18
+    },
+    {
+     "n": 6,
+     "L": 7,
+     "argmax": 18
+    },
+    {
+     "n": 7,
+     "L": 7,
+     "argmax": 18
+    },
+    {
+     "n": 8,
+     "L": 10,
+     "argmax": 146
+    },
+    {
+     "n": 9,
+     "L": 10,
+     "argmax": 146
+    },
+    {
+     "n": 10,
+     "L": 10,
+     "argmax": 146
+    },
+    {
+     "n": 11,
+     "L": 13,
+     "argmax": 1170
+    },
+    {
+     "n": 12,
+     "L": 13,
+     "argmax": 1170
+    },
+    {
+     "n": 13,
+     "L": 13,
+     "argmax": 1170
+    },
+    {
+     "n": 14,
+     "L": 16,
+     "argmax": 9362
+    },
+    {
+     "n": 15,
+     "L": 16,
+     "argmax": 9362
+    },
+    {
+     "n": 16,
+     "L": 16,
+     "argmax": 9362
+    }
+   ],
+   "longest": [
+    {
+     "x": 46746,
+     "lifetime": 16
+    },
+    {
+     "x": 46298,
+     "lifetime": 16
+    },
+    {
+     "x": 46291,
+     "lifetime": 16
+    },
+    {
+     "x": 46290,
+     "lifetime": 16
+    },
+    {
+     "x": 46235,
+     "lifetime": 16
+    },
+    {
+     "x": 9427,
+     "lifetime": 16
+    },
+    {
+     "x": 46234,
+     "lifetime": 16
+    },
+    {
+     "x": 46227,
+     "lifetime": 16
+    }
+   ],
+   "beyond_horizon": 0,
+   "immortal_candidates_at_cap": [],
+   "immortal_candidate_count": 0,
+   "accepted_transitions": 152832,
+   "measure_increases": {
+    "popcount": {
+     "count": 66349,
+     "first": {
+      "start": 2,
+      "time": 0,
+      "x": 2,
+      "before": 1,
+      "after": 2
+     }
+    },
+    "one_blocks": {
+     "count": 74657,
+     "first": {
+      "start": 2,
+      "time": 0,
+      "x": 2,
+      "before": 1,
+      "after": 2
+     }
+    },
+    "v2_x": {
+     "count": 49152,
+     "first": {
+      "start": 1,
+      "time": 0,
+      "x": 1,
+      "before": 0,
+      "after": 1
+     }
+    },
+    "v2_x_plus_1": {
+     "count": 32736,
+     "first": {
+      "start": 2,
+      "time": 0,
+      "x": 2,
+      "before": 0,
+      "after": 1
+     }
+    },
+    "v2_x_xor_half": {
+     "count": 40960,
+     "first": {
+      "start": 5,
+      "time": 0,
+      "x": 5,
+      "before": 0,
+      "after": 2
+     }
+    },
+    "zero_blocks_interior": {
+     "count": 74657,
+     "first": {
+      "start": 2,
+      "time": 0,
+      "x": 2,
+      "before": 1,
+      "after": 2
+     }
+    }
+   },
+   "seconds": 0.0
+  },
+  {
+   "rule": 210,
+   "schedule": "011",
+   "phase": 1,
+   "n_bits": 16,
+   "vector_horizon": 46,
+   "long_cap": 500,
+   "histogram": {
+    "0": 32768,
+    "1": 16384,
+    "3": 8192,
+    "4": 4096,
+    "6": 2048,
+    "7": 1024,
+    "9": 512,
+    "10": 256,
+    "12": 128,
+    "13": 64,
+    "15": 32,
+    "18": 32
+   },
+   "alive_counts": [
+    65536,
+    32768,
+    16384,
+    16384,
+    8192,
+    4096,
+    4096,
+    2048,
+    1024,
+    1024,
+    512,
+    256,
+    256,
+    128,
+    64,
+    64,
+    32,
+    32,
+    32,
+    0
+   ],
+   "L_of_n": [
+    {
+     "n": 0,
+     "L": 0,
+     "argmax": 0
+    },
+    {
+     "n": 1,
+     "L": 3,
+     "argmax": 1
+    },
+    {
+     "n": 2,
+     "L": 3,
+     "argmax": 1
+    },
+    {
+     "n": 3,
+     "L": 3,
+     "argmax": 1
+    },
+    {
+     "n": 4,
+     "L": 6,
+     "argmax": 9
+    },
+    {
+     "n": 5,
+     "L": 6,
+     "argmax": 9
+    },
+    {
+     "n": 6,
+     "L": 6,
+     "argmax": 9
+    },
+    {
+     "n": 7,
+     "L": 9,
+     "argmax": 73
+    },
+    {
+     "n": 8,
+     "L": 9,
+     "argmax": 73
+    },
+    {
+     "n": 9,
+     "L": 9,
+     "argmax": 73
+    },
+    {
+     "n": 10,
+     "L": 12,
+     "argmax": 585
+    },
+    {
+     "n": 11,
+     "L": 12,
+     "argmax": 585
+    },
+    {
+     "n": 12,
+     "L": 12,
+     "argmax": 585
+    },
+    {
+     "n": 13,
+     "L": 15,
+     "argmax": 4681
+    },
+    {
+     "n": 14,
+     "L": 15,
+     "argmax": 4681
+    },
+    {
+     "n": 15,
+     "L": 15,
+     "argmax": 4681
+    },
+    {
+     "n": 16,
+     "L": 18,
+     "argmax": 37449
+    }
+   ],
+   "longest": [
+    {
+     "x": 56141,
+     "lifetime": 18
+    },
+    {
+     "x": 39501,
+     "lifetime": 18
+    },
+    {
+     "x": 37741,
+     "lifetime": 18
+    },
+    {
+     "x": 54125,
+     "lifetime": 18
+    },
+    {
+     "x": 56173,
+     "lifetime": 18
+    },
+    {
+     "x": 54121,
+     "lifetime": 18
+    },
+    {
+     "x": 37737,
+     "lifetime": 18
+    },
+    {
+     "x": 56169,
+     "lifetime": 18
+    }
+   ],
+   "beyond_horizon": 0,
+   "immortal_candidates_at_cap": [],
+   "immortal_candidate_count": 0,
+   "accepted_transitions": 87392,
+   "measure_increases": {
+    "popcount": {
+     "count": 38497,
+     "first": {
+      "start": 9,
+      "time": 0,
+      "x": 9,
+      "before": 2,
+      "after": 3
+     }
+    },
+    "one_blocks": {
+     "count": 43409,
+     "first": {
+      "start": 3,
+      "time": 0,
+      "x": 3,
+      "before": 1,
+      "after": 2
+     }
+    },
+    "v2_x": {
+     "count": 32800,
+     "first": {
+      "start": 1,
+      "time": 0,
+      "x": 1,
+      "before": 0,
+      "after": 1
+     }
+    },
+    "v2_x_plus_1": {
+     "count": 16400,
+     "first": {
+      "start": 5,
+      "time": 1,
+      "x": 8,
+      "before": 0,
+      "after": 1
+     }
+    },
+    "v2_x_xor_half": {
+     "count": 24576,
+     "first": {
+      "start": 5,
+      "time": 0,
+      "x": 5,
+      "before": 0,
+      "after": 2
+     }
+    },
+    "zero_blocks_interior": {
+     "count": 43409,
+     "first": {
+      "start": 3,
+      "time": 0,
+      "x": 3,
+      "before": 1,
+      "after": 2
+     }
+    }
+   },
+   "seconds": 0.0
+  },
+  {
+   "rule": 210,
+   "schedule": "011",
+   "phase": 2,
+   "n_bits": 16,
+   "vector_horizon": 46,
+   "long_cap": 500,
+   "histogram": {
+    "0": 32768,
+    "2": 16384,
+    "3": 8192,
+    "5": 4096,
+    "6": 2048,
+    "8": 1024,
+    "9": 512,
+    "11": 256,
+    "12": 128,
+    "14": 64,
+    "15": 32,
+    "17": 32
+   },
+   "alive_counts": [
+    65536,
+    32768,
+    32768,
+    16384,
+    8192,
+    8192,
+    4096,
+    2048,
+    2048,
+    1024,
+    512,
+    512,
+    256,
+    128,
+    128,
+    64,
+    32,
+    32,
+    0
+   ],
+   "L_of_n": [
+    {
+     "n": 0,
+     "L": 2,
+     "argmax": 0
+    },
+    {
+     "n": 1,
+     "L": 2,
+     "argmax": 0
+    },
+    {
+     "n": 2,
+     "L": 2,
+     "argmax": 0
+    },
+    {
+     "n": 3,
+     "L": 5,
+     "argmax": 4
+    },
+    {
+     "n": 4,
+     "L": 5,
+     "argmax": 4
+    },
+    {
+     "n": 5,
+     "L": 5,
+     "argmax": 4
+    },
+    {
+     "n": 6,
+     "L": 8,
+     "argmax": 36
+    },
+    {
+     "n": 7,
+     "L": 8,
+     "argmax": 36
+    },
+    {
+     "n": 8,
+     "L": 8,
+     "argmax": 36
+    },
+    {
+     "n": 9,
+     "L": 11,
+     "argmax": 292
+    },
+    {
+     "n": 10,
+     "L": 11,
+     "argmax": 292
+    },
+    {
+     "n": 11,
+     "L": 11,
+     "argmax": 292
+    },
+    {
+     "n": 12,
+     "L": 14,
+     "argmax": 2340
+    },
+    {
+     "n": 13,
+     "L": 14,
+     "argmax": 2340
+    },
+    {
+     "n": 14,
+     "L": 14,
+     "argmax": 2340
+    },
+    {
+     "n": 15,
+     "L": 17,
+     "argmax": 18724
+    },
+    {
+     "n": 16,
+     "L": 17,
+     "argmax": 18724
+    }
+   ],
+   "longest": [
+    {
+     "x": 27060,
+     "lifetime": 17
+    },
+    {
+     "x": 19894,
+     "lifetime": 17
+    },
+    {
+     "x": 28070,
+     "lifetime": 17
+    },
+    {
+     "x": 28068,
+     "lifetime": 17
+    },
+    {
+     "x": 19892,
+     "lifetime": 17
+    },
+    {
+     "x": 27956,
+     "lifetime": 17
+    },
+    {
+     "x": 27958,
+     "lifetime": 17
+    },
+    {
+     "x": 18870,
+     "lifetime": 17
+    }
+   ],
+   "beyond_horizon": 0,
+   "immortal_candidates_at_cap": [],
+   "immortal_candidate_count": 0,
+   "accepted_transitions": 109184,
+   "measure_increases": {
+    "popcount": {
+     "count": 51762,
+     "first": {
+      "start": 0,
+      "time": 0,
+      "x": 0,
+      "before": 0,
+      "after": 1
+     }
+    },
+    "one_blocks": {
+     "count": 55638,
+     "first": {
+      "start": 0,
+      "time": 0,
+      "x": 0,
+      "before": 0,
+      "after": 1
+     }
+    },
+    "v2_x": {
+     "count": 32768,
+     "first": {
+      "start": 2,
+      "time": 0,
+      "x": 2,
+      "before": 1,
+      "after": 2
+     }
+    },
+    "v2_x_plus_1": {
+     "count": 32736,
+     "first": {
+      "start": 0,
+      "time": 0,
+      "x": 0,
+      "before": 0,
+      "after": 1
+     }
+    },
+    "v2_x_xor_half": {
+     "count": 32752,
+     "first": {
+      "start": 2,
+      "time": 0,
+      "x": 2,
+      "before": 0,
+      "after": 1
+     }
+    },
+    "zero_blocks_interior": {
+     "count": 55638,
+     "first": {
+      "start": 0,
+      "time": 0,
+      "x": 0,
+      "before": 0,
+      "after": 1
+     }
+    }
+   },
+   "seconds": 0.0
+  }
+ ],
+ "sha256_self": "b61d2b52b53fb45c00bbc8b9c4bb3e7045601218028ab06411c4a4301f8c034f"
+}

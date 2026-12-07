@@ -1,0 +1,55 @@
+check_tokens.py start 2026-09-22 11:34:52 CONE=((0, 1, 3, 2), (3, 2, 1, 0), (3, 2, 0, 1), (3, 2, 1, 0))
+gate1: run and forced word agree with seam_history_inheritance.run on 1968 (W, c) pairs, n <= 12
+n=8 c=2: words=55 min(m_2-run)=0 min deficit_universal=0 argmin=['12121212', '21212121'] min deficit_factor=0 argmin=['12121212', '12121221', '12121222', '12122121', '12122122', '12122212']... words with m_2<run=0 mean|D_j|=4.6 maxrun=3 0.0s
+    gate2 n=8 c=2: min(m_2-run)=0 matches injection_probe_n8-16.log
+n=8 c=3: words=55 min(m_2-run)=-1 min deficit_universal=2 argmin=['12222212', '22222212'] min deficit_factor=0 argmin=['12121212', '12121221', '12121222', '12122121', '12122122', '12122212']... words with m_2<run=2 mean|D_j|=5.0 maxrun=3 0.0s
+    m_2<run: W=12222212 run=1 Q=1 m_2=0 m_factor=1 #2=6 n22=4 D=[[6]]
+    m_2<run: W=22222212 run=1 Q=1 m_2=0 m_factor=1 #2=7 n22=5 D=[[6]]
+    gate2 n=8 c=3: min(m_2-run)=-1 matches injection_probe_n8-16.log
+n=9 c=2: words=89 min(m_2-run)=0 min deficit_universal=0 argmin=['121212121', '212121212'] min deficit_factor=0 argmin=['121212121', '121212122', '121212212', '121212221', '121212222', '121221212']... words with m_2<run=0 mean|D_j|=5.7 maxrun=2 0.0s
+    gate2 n=9 c=2: min(m_2-run)=0 matches injection_probe_n8-16.log
+n=9 c=3: words=89 min(m_2-run)=-3 min deficit_universal=0 argmin=['122222122', '222222122'] min deficit_factor=0 argmin=['121212121', '121212122', '121212212', '121212221', '121212222', '121221212']... words with m_2<run=5 mean|D_j|=4.8 maxrun=8 0.0s
+    m_2<run: W=121222122 run=8 Q=12212221 m_2=6 m_factor=8 #2=6 n22=3 D=[[1, 4, 5, 8], [1, 3, 5, 6], [1, 3, 5, 6, 7, 8], [3, 5, 7, 8], [3, 5, 6, 7, 8], [6, 7, 8], [5, 6, 7, 8], [6, 7]]
+    m_2<run: W=122222122 run=8 Q=12212221 m_2=5 m_factor=8 #2=7 n22=5 D=[[3, 5, 7, 8], [3, 4, 5, 6], [3, 4, 5, 6, 7, 8], [5, 7, 8], [5, 6, 7, 8], [6, 7, 8], [5, 6, 7, 8], [6, 7]]
+    m_2<run: W=212222122 run=8 Q=12212221 m_2=6 m_factor=8 #2=7 n22=4 D=[[2, 3, 5, 7, 8], [2, 3, 4, 5, 6], [2, 3, 4, 5, 6, 7, 8], [5, 7, 8], [5, 6, 7, 8], [6, 7, 8], [5, 6, 7, 8], [6, 7]]
+    m_2<run: W=221222122 run=8 Q=12212221 m_2=6 m_factor=8 #2=7 n22=4 D=[[1, 4, 5, 8], [1, 3, 5, 6], [1, 3, 5, 6, 7, 8], [3, 5, 7, 8], [3, 5, 6, 7, 8], [6, 7, 8], [5, 6, 7, 8], [6, 7]]
+    m_2<run: W=222222122 run=8 Q=12212221 m_2=5 m_factor=8 #2=8 n22=6 D=[[3, 5, 7, 8], [3, 4, 5, 6], [3, 4, 5, 6, 7, 8], [5, 7, 8], [5, 6, 7, 8], [6, 7, 8], [5, 6, 7, 8], [6, 7]]
+    gate2 n=9 c=3: min(m_2-run)=-3 matches injection_probe_n8-16.log
+n=10 c=2: words=144 min(m_2-run)=0 min deficit_universal=0 argmin=['1212121212', '2121212121'] min deficit_factor=0 argmin=['1212121212', '1212121221', '1212121222', '1212122121', '1212122122', '1212122212']... words with m_2<run=0 mean|D_j|=6.0 maxrun=4 0.0s
+    gate2 n=10 c=2: min(m_2-run)=0 matches injection_probe_n8-16.log
+n=10 c=3: words=144 min(m_2-run)=-1 min deficit_universal=2 argmin=['1222212212', '2222212212'] min deficit_factor=0 argmin=['1212121212', '1212121221', '1212121222', '1212122121', '1212122122', '1212122212']... words with m_2<run=2 mean|D_j|=5.9 maxrun=6 0.0s
+    m_2<run: W=1222212212 run=6 Q=212221 m_2=5 m_factor=6 #2=7 n22=4 D=[[1, 2, 3, 4, 5, 6, 7, 8, 9], [4, 6, 7, 8, 9], [4, 5, 6, 7, 9], [5, 6, 7, 8, 9], [4, 5, 6, 7, 8], [5, 6, 8, 9]]
+    m_2<run: W=2222212212 run=6 Q=212221 m_2=5 m_factor=6 #2=8 n22=5 D=[[2, 3, 4, 5, 6, 7, 8, 9], [4, 6, 7, 8, 9], [4, 5, 6, 7, 9], [5, 6, 7, 8, 9], [4, 5, 6, 7, 8], [5, 6, 8, 9]]
+    gate2 n=10 c=3: min(m_2-run)=-1 matches injection_probe_n8-16.log
+n=11 c=2: words=233 min(m_2-run)=0 min deficit_universal=0 argmin=['12121212121', '21212121212'] min deficit_factor=0 argmin=['12121212121', '12121212122', '12121212212', '12121212221', '12121212222', '12121221212']... words with m_2<run=0 mean|D_j|=6.8 maxrun=4 0.0s
+    gate2 n=11 c=2: min(m_2-run)=0 matches injection_probe_n8-16.log
+n=11 c=3: words=233 min(m_2-run)=0 min deficit_universal=3 argmin=['12121212121', '12121212122', '12121212212', '12121212221', '12121212222', '12121221212']... min deficit_factor=0 argmin=['12121212121', '12121212122', '12121212212', '12121212221', '12121212222', '12121221212']... words with m_2<run=0 mean|D_j|=6.5 maxrun=4 0.0s
+    gate2 n=11 c=3: min(m_2-run)=0 matches injection_probe_n8-16.log
+n=12 c=2: words=377 min(m_2-run)=0 min deficit_universal=0 argmin=['121212121212', '212121212121'] min deficit_factor=0 argmin=['121212121212', '121212121221', '121212121222', '121212122121', '121212122122', '121212122212']... words with m_2<run=0 mean|D_j|=7.0 maxrun=5 0.0s
+    gate2 n=12 c=2: min(m_2-run)=0 matches injection_probe_n8-16.log
+n=12 c=3: words=377 min(m_2-run)=0 min deficit_universal=3 argmin=['121212121212', '121212121221', '121212121222', '121212122121', '121212122122', '121212122212']... min deficit_factor=0 argmin=['121212121212', '121212121221', '121212121222', '121212122121', '121212122122', '121212122212']... words with m_2<run=0 mean|D_j|=7.7 maxrun=5 0.0s
+    gate2 n=12 c=3: min(m_2-run)=0 matches injection_probe_n8-16.log
+n=13 c=2: words=610 min(m_2-run)=0 min deficit_universal=0 argmin=['1212121212121', '2121212121212'] min deficit_factor=0 argmin=['1212121212121', '1212121212122', '1212121212212', '1212121212221', '1212121212222', '1212121221212']... words with m_2<run=0 mean|D_j|=8.4 maxrun=5 0.0s
+    gate2 n=13 c=2: min(m_2-run)=0 matches injection_probe_n8-16.log
+n=13 c=3: words=610 min(m_2-run)=0 min deficit_universal=3 argmin=['1212121212121', '1212121212122', '1212121212212', '1212121212221', '1212121212222', '1212121221212']... min deficit_factor=0 argmin=['1212121212121', '1212121212122', '1212121212212', '1212121212221', '1212121212222', '1212121221212']... words with m_2<run=0 mean|D_j|=7.9 maxrun=5 0.0s
+    gate2 n=13 c=3: min(m_2-run)=0 matches injection_probe_n8-16.log
+n=14 c=2: words=987 min(m_2-run)=0 min deficit_universal=0 argmin=['12121212121212', '21212121212121'] min deficit_factor=0 argmin=['12121212121212', '12121212121221', '12121212121222', '12121212122121', '12121212122122', '12121212122212']... words with m_2<run=0 mean|D_j|=8.8 maxrun=7 0.0s
+    gate2 n=14 c=2: min(m_2-run)=0 matches injection_probe_n8-16.log
+n=14 c=3: words=987 min(m_2-run)=0 min deficit_universal=3 argmin=['12121212121212', '12121212121221', '12121212121222', '12121212122121', '12121212122122', '12121212122212']... min deficit_factor=0 argmin=['12121212121212', '12121212121221', '12121212121222', '12121212122121', '12121212122122', '12121212122212']... words with m_2<run=0 mean|D_j|=8.7 maxrun=5 0.0s
+    gate2 n=14 c=3: min(m_2-run)=0 matches injection_probe_n8-16.log
+n=15 c=2: words=1597 min(m_2-run)=0 min deficit_universal=0 argmin=['121212121212121', '212121212121212'] min deficit_factor=0 argmin=['121212121212121', '121212121212122', '121212121212212', '121212121212221', '121212121212222', '121212121221212']... words with m_2<run=0 mean|D_j|=9.4 maxrun=7 0.0s
+    gate2 n=15 c=2: min(m_2-run)=0 matches injection_probe_n8-16.log
+n=15 c=3: words=1597 min(m_2-run)=0 min deficit_universal=3 argmin=['121212121212121', '121212121212122', '121212121212212', '121212121212221', '121212121212222', '121212121221212']... min deficit_factor=0 argmin=['121212121212121', '121212121212122', '121212121212212', '121212121212221', '121212121212222', '121212121221212']... words with m_2<run=0 mean|D_j|=9.5 maxrun=6 0.0s
+    gate2 n=15 c=3: min(m_2-run)=0 matches injection_probe_n8-16.log
+n=16 c=2: words=2584 min(m_2-run)=0 min deficit_universal=0 argmin=['1212121212121212', '2121212121212121'] min deficit_factor=0 argmin=['1212121212121212', '1212121212121221', '1212121212121222', '1212121212122121', '1212121212122122', '1212121212122212']... words with m_2<run=0 mean|D_j|=9.9 maxrun=10 0.1s
+    gate2 n=16 c=2: min(m_2-run)=0 matches injection_probe_n8-16.log
+n=16 c=3: words=2584 min(m_2-run)=0 min deficit_universal=3 argmin=['1212121212121212', '1212121212121221', '1212121212121222', '1212121212122121', '1212121212122122', '1212121212122212']... min deficit_factor=0 argmin=['1212121212121212', '1212121212121221', '1212121212121222', '1212121212122121', '1212121212122122', '1212121212122212']... words with m_2<run=0 mean|D_j|=10.1 maxrun=6 0.1s
+    gate2 n=16 c=3: min(m_2-run)=0 matches injection_probe_n8-16.log
+n=17 c=2: words=4181 min(m_2-run)=-2 min deficit_universal=-1 argmin=['12212121212121212'] min deficit_factor=-1 argmin=['12212121212121212'] words with m_2<run=2 mean|D_j|=10.4 maxrun=10 0.1s
+    m_2<run: W=12212121212121212 run=10 Q=2122122121 m_2=8 m_factor=9 #2=9 n22=1 D=[[5, 6, 7, 9, 10, 12, 13, 14, 15], [2, 4, 5, 6, 7, 8, 9, 12, 13, 14, 16], [2, 4, 5, 6, 7, 8, 12, 13, 14, 15, 16], [2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16], [2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16], [4, 5, 6, 7, 8, 9, 10, 11, 14, 15, 16], [4, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16], [7, 8, 9, 10, 11, 13, 15], [6, 7, 8, 9, 10, 12, 14, 15], [7, 8, 10, 11, 12, 13, 14, 15]]
+    m_2<run: W=22212121212121212 run=10 Q=2122122121 m_2=9 m_factor=10 #2=10 n22=2 D=[[1, 5, 6, 7, 9, 10, 12, 13, 14, 15], [2, 4, 5, 6, 7, 8, 9, 12, 13, 14, 16], [2, 4, 5, 6, 7, 8, 12, 13, 14, 15, 16], [2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16], [2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16], [4, 5, 6, 7, 8, 9, 10, 11, 14, 15, 16], [4, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16], [7, 8, 9, 10, 11, 13, 15], [6, 7, 8, 9, 10, 12, 14, 15], [7, 8, 10, 11, 12, 13, 14, 15]]
+n=17 c=3: words=4181 min(m_2-run)=0 min deficit_universal=3 argmin=['12121212121212121', '12121212121212122', '12121212121212212', '12121212121212221', '12121212121212222', '12121212121221212']... min deficit_factor=0 argmin=['12121212121212121', '12121212121212122', '12121212121212212', '12121212121212221', '12121212121212222', '12121212121221212']... words with m_2<run=0 mean|D_j|=10.9 maxrun=5 0.1s
+n=18 c=2: words=6765 min(m_2-run)=0 min deficit_universal=0 argmin=['121212121212121212', '212121212121212121'] min deficit_factor=0 argmin=['121212121212121212', '121212121212121221', '121212121212121222', '121212121212122121', '121212121212122122', '121212121212122212']... words with m_2<run=0 mean|D_j|=11.0 maxrun=9 0.2s
+n=18 c=3: words=6765 min(m_2-run)=0 min deficit_universal=3 argmin=['121212121212121212', '121212121212121221', '121212121212121222', '121212121212122121', '121212121212122122', '121212121212122212']... min deficit_factor=0 argmin=['121212121212121212', '121212121212121221', '121212121212121222', '121212121212122121', '121212121212122122', '121212121212122212']... words with m_2<run=0 mean|D_j|=11.2 maxrun=9 0.2s
+wrote check_tokens_n17-18.json: 8362 records at n=17, 13530 at n=18
+gate2 passed; end 2026-09-22 11:34:54

@@ -1,0 +1,185 @@
+{
+  "schema": "rule30.billion-nist-block.v1",
+  "preregistration": "PREREGISTRATION-billion-scale-battery.md (DEVIATIONS D5, Test E)",
+  "label": "ac_iid_02",
+  "source": "<scratch>",
+  "N": 1000000000,
+  "block_bits": 10000,
+  "K": 100000,
+  "imported_from": "a18_cryptanalysis/test3_nist.py (all_subtests, meta, STREAMS)",
+  "per_stream": {
+    "monobit": {
+      "K": 100000,
+      "n_pass_at_0.01": 99003,
+      "pass_proportion": 0.99003,
+      "nist_interval": [
+        0.9890560720366468,
+        0.9909439279633532
+      ],
+      "proportion_ok": true,
+      "chi2_uniformity": 276.467,
+      "P_T": 2.5322774118662948e-54,
+      "P_T_ok": false,
+      "ks_stat": 0.010962892678812786,
+      "ks_p": 7.218755417663418e-11
+    },
+    "block_frequency": {
+      "K": 100000,
+      "n_pass_at_0.01": 99048,
+      "pass_proportion": 0.99048,
+      "nist_interval": [
+        0.9890560720366468,
+        0.9909439279633532
+      ],
+      "proportion_ok": true,
+      "chi2_uniformity": 6.0396,
+      "P_T": 0.7359485009542619,
+      "P_T_ok": true,
+      "ks_stat": 0.0018829713939351178,
+      "ks_p": 0.8695685786000232
+    },
+    "runs": {
+      "K": 100000,
+      "n_pass_at_0.01": 98975,
+      "pass_proportion": 0.98975,
+      "nist_interval": [
+        0.9890560720366468,
+        0.9909439279633532
+      ],
+      "proportion_ok": true,
+      "chi2_uniformity": 56.93879999999999,
+      "P_T": 5.191699791652409e-09,
+      "P_T_ok": false,
+      "ks_stat": 0.003658596752444704,
+      "ks_p": 0.13714963068048336
+    },
+    "longest_run": {
+      "K": 100000,
+      "n_pass_at_0.01": 98987,
+      "pass_proportion": 0.98987,
+      "nist_interval": [
+        0.9890560720366468,
+        0.9909439279633532
+      ],
+      "proportion_ok": true,
+      "chi2_uniformity": 37.752399999999994,
+      "P_T": 1.9307315194076097e-05,
+      "P_T_ok": false,
+      "ks_stat": 0.007136395601207157,
+      "ks_p": 7.505183373866528e-05
+    },
+    "cusum_fwd": {
+      "K": 100000,
+      "n_pass_at_0.01": 99029,
+      "pass_proportion": 0.99029,
+      "nist_interval": [
+        0.9890560720366468,
+        0.9909439279633532
+      ],
+      "proportion_ok": true,
+      "chi2_uniformity": 118.8252,
+      "P_T": 2.3241638124545646e-21,
+      "P_T_ok": false,
+      "ks_stat": 0.00938871759094706,
+      "ks_p": 4.382673095058463e-08
+    },
+    "cusum_rev": {
+      "K": 100000,
+      "n_pass_at_0.01": 99006,
+      "pass_proportion": 0.99006,
+      "nist_interval": [
+        0.9890560720366468,
+        0.9909439279633532
+      ],
+      "proportion_ok": true,
+      "chi2_uniformity": 139.8826,
+      "P_T": 1.0908494963838855e-25,
+      "P_T_ok": false,
+      "ks_stat": 0.008259909093475737,
+      "ks_p": 2.35786089462432e-06
+    },
+    "approx_entropy_m3": {
+      "K": 100000,
+      "n_pass_at_0.01": 98967,
+      "pass_proportion": 0.98967,
+      "nist_interval": [
+        0.9890560720366468,
+        0.9909439279633532
+      ],
+      "proportion_ok": true,
+      "chi2_uniformity": 14.221999999999998,
+      "P_T": 0.11464450270932876,
+      "P_T_ok": true,
+      "ks_stat": 0.0034057061278022216,
+      "ks_p": 0.19596197311795838
+    },
+    "serial_m3_p1": {
+      "K": 100000,
+      "n_pass_at_0.01": 98978,
+      "pass_proportion": 0.98978,
+      "nist_interval": [
+        0.9890560720366468,
+        0.9909439279633532
+      ],
+      "proportion_ok": true,
+      "chi2_uniformity": 10.2162,
+      "P_T": 0.3332679221358288,
+      "P_T_ok": true,
+      "ks_stat": 0.0029007886938714478,
+      "ks_p": 0.36857900626721485
+    },
+    "serial_m3_p2": {
+      "K": 100000,
+      "n_pass_at_0.01": 99009,
+      "pass_proportion": 0.99009,
+      "nist_interval": [
+        0.9890560720366468,
+        0.9909439279633532
+      ],
+      "proportion_ok": true,
+      "chi2_uniformity": 22.6029,
+      "P_T": 0.0071524995617603705,
+      "P_T_ok": true,
+      "ks_stat": NaN,
+      "ks_p": NaN
+    },
+    "dft_spectral": {
+      "K": 100000,
+      "n_pass_at_0.01": 98850,
+      "pass_proportion": 0.9885,
+      "nist_interval": [
+        0.9890560720366468,
+        0.9909439279633532
+      ],
+      "proportion_ok": false,
+      "chi2_uniformity": 4897.6062,
+      "P_T": 0.0,
+      "P_T_ok": false,
+      "ks_stat": 0.043124804460509814,
+      "ks_p": 4.856750199346896e-162
+    }
+  },
+  "not_implemented": {
+    "binary_matrix_rank": "Not implemented. Needs GF(2) rank of 32x32 submatrices; a 10^4-bit block supplies only ~9 matrices against the 38 NIST requires for the chi-square to be valid, so it could not be run under this arm's block protocol without changing the block size.",
+    "non_overlapping_template": "Not implemented. 148 templates x 100 blocks would add ~14,800 hypotheses to a ledger fixed at N = 100,838 before data; adding it post hoc would break the pre-registration.",
+    "overlapping_template": "Not implemented, same reason, plus it needs the Pi-value table for m = 9 at the NIST-recommended n = 10^6 per block, which this block protocol does not supply.",
+    "maurer_universal": "Not implemented. NIST requires n >= 387,840 for L = 6 and much more for larger L; a 10^4-bit block cannot support it. It would run on the whole 2^20 sequence but not under the block protocol, and a whole-sequence-only stream is the weaker statement this test 3 avoids.",
+    "linear_complexity": "Deliberately omitted as REDUNDANT: test 1 measures the Berlekamp-Massey profile directly, to n = 2^20, with a 500-seed non-parametric null. NIST's version is a coarser chi-square on jump classes over short blocks and would add nothing test 1 does not cover.",
+    "random_excursions": "Not implemented. Requires at least 500 cycles of the cumulative-sum random walk; a 10^4-bit block yields far fewer, so NIST's own applicability condition fails at this block size.",
+    "random_excursions_variant": "Not implemented, same applicability failure."
+  },
+  "summary": {
+    "streams_failing_pass_proportion": [
+      "dft_spectral"
+    ],
+    "streams_failing_uniformity_P_T": [
+      "monobit",
+      "runs",
+      "longest_run",
+      "cusum_fwd",
+      "cusum_rev",
+      "dft_spectral"
+    ]
+  },
+  "seconds": 578.3068888187408
+}

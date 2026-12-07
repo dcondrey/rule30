@@ -1,0 +1,149 @@
+{
+  "review_date": "2026-10-18",
+  "scope": "Targeted OEIS-to-primary-source Hankel/apwenian search; not an exhaustive OEIS survey or new all-proof replay.",
+  "local_inputs": [
+    "RULE30-STATE-OF-KNOWLEDGE.md Hankel rows and computational-model statement",
+    "experiments/rule30/hankel-lift/RESULTS.md",
+    "docs/references/literature-2026-10-04/hankel-determinants.md",
+    "selected r30-hl and r30-p3p catalog records"
+  ],
+  "sources": [
+    {
+      "id": "oeis-rueppel",
+      "title": "A036987: Fredholm-Rueppel sequence",
+      "url": "https://oeis.org/A036987",
+      "kind": "primary_sequence_entry",
+      "locator": "OFFSET and FORMULA: support n=2^k-1; Catalan parity",
+      "review": "definition_and_indexing_read",
+      "accessed": "2026-10-18"
+    },
+    {
+      "id": "oeis-period-doubling",
+      "title": "A035263: period-doubling sequence",
+      "url": "https://oeis.org/A035263",
+      "kind": "primary_sequence_entry",
+      "locator": "OFFSET1; morphism1→10,0→11; formula a(2n)=1-a(n),a(2n+1)=1",
+      "review": "definition_indexing_and_recurrences_read",
+      "accessed": "2026-10-18"
+    },
+    {
+      "id": "oeis-period-doubling-hankel",
+      "title": "A265025: period-doubling Hankel determinants",
+      "url": "https://oeis.org/A265025",
+      "kind": "primary_sequence_entry",
+      "locator": "NAME, FORMULA, linked Fokkink–Kraaikamp–Shallit paper",
+      "review": "definition_and_primary_paper_link_followed",
+      "accessed": "2026-10-18"
+    },
+    {
+      "id": "oeis-complement-hankel",
+      "title": "A274186: Hankel determinants for complement of period doubling",
+      "url": "https://oeis.org/A274186",
+      "kind": "primary_sequence_entry",
+      "locator": "NAME, DATA, complement morphism",
+      "review": "definition_and_zero_pattern_read",
+      "accessed": "2026-10-18"
+    },
+    {
+      "id": "oeis-apwenian-count",
+      "title": "A331838: number of specified Apwenian series",
+      "url": "https://oeis.org/A331838",
+      "kind": "primary_sequence_entry",
+      "locator": "NAME and link to Guo–Han–Wu",
+      "review": "entry_definition_and_paper_link_read; no counting result transferred",
+      "accessed": "2026-10-18"
+    },
+    {
+      "id": "ghw-criterion",
+      "authors": [
+        "Ying-Jun Guo",
+        "Guo-Niu Han",
+        "Wen Wu"
+      ],
+      "title": "Criteria for apwenian sequences",
+      "year": 2021,
+      "url": "https://arxiv.org/html/2001.10246v5",
+      "doi": "10.1016/j.aim.2021.107899",
+      "kind": "primary_research_paper",
+      "locator": "Theorem1.5 and Lemma3.1; Theorem1.6 scope",
+      "review": "exact_hypotheses_and_statements_read; not a fresh full-proof audit",
+      "accessed": "2026-10-18"
+    },
+    {
+      "id": "ahn-plcp",
+      "authors": [
+        "Jean-Paul Allouche",
+        "Guo-Niu Han",
+        "Harald Niederreiter"
+      ],
+      "title": "Perfect linear complexity profile and Apwenian sequences",
+      "year": 2020,
+      "url": "https://arxiv.org/html/2008.12160",
+      "doi": "10.1016/j.ffa.2020.101761",
+      "kind": "primary_research_paper",
+      "locator": "Theorems7,9,12,14; Remark10 selectorphi2 and sparsephi3; Remark13",
+      "review": "statements_and_relevant_construction_proofs_read; report derives query-work consequence separately",
+      "accessed": "2026-10-18"
+    },
+    {
+      "id": "fks-determinants",
+      "authors": [
+        "Robbert Fokkink",
+        "Cor Kraaikamp",
+        "Jeffrey Shallit"
+      ],
+      "title": "Hankel matrices for the period-doubling sequence",
+      "year": 2017,
+      "url": "https://arxiv.org/html/1511.06569",
+      "doi": "10.1016/j.indag.2016.11.008",
+      "kind": "primary_research_paper",
+      "locator": "Theorems1–2; morphic block structure",
+      "review": "exact_statement_and_hypothesis_read; no determinant enumeration rerun",
+      "accessed": "2026-10-18"
+    },
+    {
+      "id": "gh-automatic-apwenian",
+      "authors": [
+        "Ying-Jun Guo",
+        "Guo-Niu Han"
+      ],
+      "title": "On a family of automatic apwenian sequences",
+      "year": 2025,
+      "url": "https://irma.math.unistra.fr/~guoniu/papers/p120autoapw.pdf",
+      "doi": "10.1016/j.disc.2025.114399",
+      "kind": "primary_author_hosted_manuscript",
+      "locator": "Introduction,Definition1,section3 comparator-family scope",
+      "review": "definition_and_scope_read; no Rule30 transfer found",
+      "accessed": "2026-10-18"
+    },
+    {
+      "id": "su-weighted-digits",
+      "authors": [
+        "Bartosz Sobolewski",
+        "Maciej Ulas"
+      ],
+      "title": "Hankel determinants of weighted binary sums of digits",
+      "year": 2026,
+      "posted": "2026-07-10",
+      "url": "https://arxiv.org/html/2607.09376",
+      "kind": "primary_research_preprint",
+      "locator": "Weighted-digit definition;Proposition3.1;Theorem4.2;Theorem4.4",
+      "review": "exact_model_and_recurrence_hypotheses_read; direct characteristic2 specialization not justified",
+      "accessed": "2026-10-18"
+    }
+  ],
+  "established_here": [
+    "Re-derived formal selector relation U=1+z(1+z)C^2+z^2U^2 from the publishedphi2 construction.",
+    "Gave a uniform multitape o(n)-query equivalence proof between input and selector completion.",
+    "Specified a rational-correction/bounded-rank-error contract that would transfer actual Hankel rank."
+  ],
+  "not_established": [
+    "No rational correction or actual-moment rank comparison for the Rule30 center.",
+    "No unbounded actual Hankel rank, asymptotic balance or uniform query-work lower bound.",
+    "No new catalog/state/atlas/manuscript edits; no SAT, broad grid or full proof replay."
+  ],
+  "artifacts": [
+    "HANKEL-LEADS.md",
+    "sources-hankel.json"
+  ]
+}

@@ -1,0 +1,99 @@
+{
+ "G_bitwise_equals_truth_table": true,
+ "G90_bitwise_equals_truth_table": true,
+ "trigger_depends_only_on_cells_1_5": true,
+ "trigger_equals_1H_all_32": true,
+ "trigger_table_ones": [
+  8,
+  16,
+  24
+ ],
+ "Gmod32_depends_on_cells_1_9": true,
+ "h_in_H_implies_G_h_not_in_H": true,
+ "next_word_depends_on_cells_1_8": true,
+ "next_words_after_H": [
+  "1100",
+  "1101"
+ ],
+ "next_word_by_h_mod_256": {
+  "8": "1101",
+  "16": "1100",
+  "24": "1101",
+  "40": "1101",
+  "48": "1100",
+  "56": "1101",
+  "72": "1101",
+  "80": "1100",
+  "88": "1101",
+  "104": "1101",
+  "112": "1100",
+  "120": "1101",
+  "136": "1101",
+  "144": "1100",
+  "152": "1101",
+  "168": "1101",
+  "176": "1100",
+  "184": "1101",
+  "200": "1101",
+  "208": "1100",
+  "216": "1101",
+  "232": "1101",
+  "240": "1100",
+  "248": "1101"
+ },
+ "peeling_truth_table_y_lt_2_14": true,
+ "peeling_bitwise_y_lt_2_20": true,
+ "width_plus_4_y_lt_2_16": true,
+ "G0": 6,
+ "witness_8": {
+  "path": [
+   8,
+   141,
+   2128
+  ],
+  "first_return": [
+   2128,
+   2
+  ],
+  "intermediates_in_H": [
+   false
+  ]
+ },
+ "witness_56": {
+  "path": [
+   56,
+   953,
+   14542,
+   242872
+  ],
+  "first_return_chain": [
+   [
+    242872,
+    3
+   ],
+   "14542 not in H"
+  ],
+  "intermediates_in_H": [
+   false,
+   false
+  ]
+ },
+ "inH_of_listed": {
+  "8": true,
+  "141": false,
+  "2128": true,
+  "56": true,
+  "953": false,
+  "14542": false,
+  "242872": true
+ },
+ "rule90_trigger": {
+  "constant": 0,
+  "cells": [
+   3,
+   5
+  ],
+  "affine_exact_2_12": true
+ },
+ "seconds": 1.2
+}

@@ -1,0 +1,21 @@
+{
+  "status": "kernel_checked",
+  "lean_version": "Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "files": [
+    {
+      "source": "experiments/rule30/isolated-pulse-bound/IsolatedPulse.lean",
+      "source_sha256": "6c5723a72ab83853d59a818e33c73ff0e7fe0d9d0ef48dba22af3e71b62d4cbc",
+      "command": "lean experiments/rule30/isolated-pulse-bound/IsolatedPulse.lean",
+      "exit_code": 0,
+      "stdout": "'IsolatedPulse.pulse_obstruction' depends on axioms: [propext]\n'IsolatedPulse.zero_predecessor' does not depend on any axioms\n'IsolatedPulse.run_stable' depends on axioms: [propext, Quot.sound]\n'IsolatedPulse.arrival' depends on axioms: [propext, Quot.sound]\n'IsolatedPulse.arbitrary_front_two' does not depend on any axioms\n'IsolatedPulse.prehistory_front_two' does not depend on any axioms\n'IsolatedPulse.arrival_from_two' depends on axioms: [propext, Quot.sound]\n'IsolatedPulse.pulse_response' depends on axioms: [propext]\n"
+    },
+    {
+      "source": "experiments/rule30/isolated-pulse-bound/PrefixPreimage.lean",
+      "source_sha256": "ac66faff63449eff45a27542f89f8c724fd5a37e671ac88b82dfd1af346dcf1f",
+      "command": "lean experiments/rule30/isolated-pulse-bound/PrefixPreimage.lean",
+      "exit_code": 0,
+      "stdout": "'PrefixPreimage.back_gate' does not depend on any axioms\n'PrefixPreimage.cycle_step' depends on axioms: [propext, Quot.sound]\n'PrefixPreimage.ones_cycle' depends on axioms: [propext, Quot.sound]\n'PrefixPreimage.suffix_equal' depends on axioms: [propext]\n'PrefixPreimage.center_zero' depends on axioms: [propext, Quot.sound]\n"
+    }
+  ],
+  "scope": "The local pulse obstruction, arbitrary-time front formulas, pulse response, and all-length inverse-prefix boundary are formalized. Sampling geometry, finite-row embedding, rotation bounds, and minimum strip width are proved in RESULTS.md."
+}

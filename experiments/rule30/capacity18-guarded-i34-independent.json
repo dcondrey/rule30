@@ -1,0 +1,947 @@
+{
+  "schema": "rule30.guarded-two-block-lift-independent.v1",
+  "all_saved_layers_verified": true,
+  "uniform_family_mortality_verified": false,
+  "continuation_complete": false,
+  "last_completed_depth": 17,
+  "remaining_surviving_columns": 14098,
+  "producer_stop_reason": "route_cache_state_cap",
+  "family": {
+    "prefix": "30322",
+    "body1": "2",
+    "seam": "100",
+    "body2": "0",
+    "suffix": "32",
+    "initial_tape": "01"
+  },
+  "parameter_domain": "All independent integers a,b>=0 at every verified temporal depth",
+  "base": {
+    "depth": 8,
+    "first_phases": 512,
+    "joint_columns": 30016,
+    "survivors": 161,
+    "all_guards_and_births_verified": true,
+    "data_sha256": {
+      "first": "7dde71171f5f8703e8d5eacf669a9e4e23b2741bc33a9a0e5f17fd27ed82140c",
+      "seeds": "6d2e92307ecf81a1ee3ad15a4d38f437136b51d005869c2845d1953d4a33d89f",
+      "joint": "0366298aecbc09268efd7e2e753636f03aac29c9a9497c058787e1ecd9e53193",
+      "survivors": "8ba70afd2d92d0674b40d5371a878aacf13df1aaff416f25f5e9182ed2e09ef4",
+      "tapes": "aaf499783e29ae9541b69da11912c8b62964f066064acbb7b7c79446293ebef0"
+    }
+  },
+  "layers": [
+    {
+      "depth": 9,
+      "first_phases": 1024,
+      "routes_verified": 7408,
+      "four_sheet_local_maps_verified": 29632,
+      "cover_vertices": 624,
+      "survivors": 312,
+      "dead_first_phases_after_filter": 777,
+      "guard_counts": [
+        {
+          "depth": 1,
+          "successful_joint_states": 624,
+          "newly_failed_joint_states": 0
+        },
+        {
+          "depth": 2,
+          "successful_joint_states": 624,
+          "newly_failed_joint_states": 0
+        },
+        {
+          "depth": 3,
+          "successful_joint_states": 624,
+          "newly_failed_joint_states": 0
+        },
+        {
+          "depth": 4,
+          "successful_joint_states": 624,
+          "newly_failed_joint_states": 0
+        },
+        {
+          "depth": 5,
+          "successful_joint_states": 624,
+          "newly_failed_joint_states": 0
+        },
+        {
+          "depth": 6,
+          "successful_joint_states": 624,
+          "newly_failed_joint_states": 0
+        },
+        {
+          "depth": 7,
+          "successful_joint_states": 624,
+          "newly_failed_joint_states": 0
+        },
+        {
+          "depth": 8,
+          "successful_joint_states": 624,
+          "newly_failed_joint_states": 0
+        },
+        {
+          "depth": 9,
+          "successful_joint_states": 312,
+          "newly_failed_joint_states": 312
+        }
+      ],
+      "max_further_successes": 9,
+      "max_total_repeats": 8,
+      "data_sha256": {
+        "first": "7dce48acda74887fd166edb48a76e0880ae24191b2641491b47e9ef8a3f138b1",
+        "routes": "e61c071866534ad349eaa5fd919ec39923dc4f03b2cf96beeeed42cf7a7f5ffb",
+        "cover": "105b8c4db281cff96db9e13c8ae6e1f9c8ab3e79063ad3d2d911e7a1f87fab4a",
+        "entries": "36a348c0407e3b82d16b613961b5e9a5d69eceab083b8aa06232d9a87fdb37d1"
+      },
+      "N_witness": {
+        "a": 388,
+        "b": 104,
+        "tape": "01011100111",
+        "further_successes": 9,
+        "D": 5,
+        "survives_certified_depth": true
+      },
+      "D_witness": {
+        "a": 581,
+        "b": 91,
+        "tape": "01110000000",
+        "further_successes": 9,
+        "D": 8,
+        "survives_certified_depth": true
+      }
+    },
+    {
+      "depth": 10,
+      "first_phases": 2048,
+      "routes_verified": 26272,
+      "four_sheet_local_maps_verified": 105088,
+      "cover_vertices": 1184,
+      "survivors": 602,
+      "dead_first_phases_after_filter": 1581,
+      "guard_counts": [
+        {
+          "depth": 1,
+          "successful_joint_states": 1184,
+          "newly_failed_joint_states": 0
+        },
+        {
+          "depth": 2,
+          "successful_joint_states": 1184,
+          "newly_failed_joint_states": 0
+        },
+        {
+          "depth": 3,
+          "successful_joint_states": 1184,
+          "newly_failed_joint_states": 0
+        },
+        {
+          "depth": 4,
+          "successful_joint_states": 1184,
+          "newly_failed_joint_states": 0
+        },
+        {
+          "depth": 5,
+          "successful_joint_states": 1184,
+          "newly_failed_joint_states": 0
+        },
+        {
+          "depth": 6,
+          "successful_joint_states": 1184,
+          "newly_failed_joint_states": 0
+        },
+        {
+          "depth": 7,
+          "successful_joint_states": 1184,
+          "newly_failed_joint_states": 0
+        },
+        {
+          "depth": 8,
+          "successful_joint_states": 1184,
+          "newly_failed_joint_states": 0
+        },
+        {
+          "depth": 9,
+          "successful_joint_states": 1184,
+          "newly_failed_joint_states": 0
+        },
+        {
+          "depth": 10,
+          "successful_joint_states": 602,
+          "newly_failed_joint_states": 582
+        }
+      ],
+      "max_further_successes": 10,
+      "max_total_repeats": 9,
+      "data_sha256": {
+        "first": "a71a0a58e2b3e17be8b22e22ef0804200a252efb9a82a280e8f2dee1e29aa58e",
+        "routes": "ec3efe496c749c0365ff43801cf21f891f91f1de651dc45c8623873de84b5e64",
+        "cover": "02628fb9a8e3fc77bc6984144bcb50b5b5532b2dbe3fee182de3fac5a945a7f5",
+        "entries": "dc74c442d03fc01c47a0e7fa464ec38f54decf54de78daf8136dffd89388ce80"
+      },
+      "N_witness": {
+        "a": 1850,
+        "b": 58,
+        "tape": "010001010100",
+        "further_successes": 10,
+        "D": 3,
+        "survives_certified_depth": true
+      },
+      "D_witness": {
+        "a": 581,
+        "b": 91,
+        "tape": "011100000000",
+        "further_successes": 10,
+        "D": 9,
+        "survives_certified_depth": true
+      }
+    },
+    {
+      "depth": 11,
+      "first_phases": 2048,
+      "routes_verified": 94176,
+      "four_sheet_local_maps_verified": 376704,
+      "cover_vertices": 1691,
+      "survivors": 845,
+      "dead_first_phases_after_filter": 1626,
+      "guard_counts": [
+        {
+          "depth": 1,
+          "successful_joint_states": 1691,
+          "newly_failed_joint_states": 0
+        },
+        {
+          "depth": 2,
+          "successful_joint_states": 1691,
+          "newly_failed_joint_states": 0
+        },
+        {
+          "depth": 3,
+          "successful_joint_states": 1691,
+          "newly_failed_joint_states": 0
+        },
+        {
+          "depth": 4,
+          "successful_joint_states": 1691,
+          "newly_failed_joint_states": 0
+        },
+        {
+          "depth": 5,
+          "successful_joint_states": 1691,
+          "newly_failed_joint_states": 0
+        },
+        {
+          "depth": 6,
+          "successful_joint_states": 1691,
+          "newly_failed_joint_states": 0
+        },
+        {
+          "depth": 7,
+          "successful_joint_states": 1691,
+          "newly_failed_joint_states": 0
+        },
+        {
+          "depth": 8,
+          "successful_joint_states": 1691,
+          "newly_failed_joint_states": 0
+        },
+        {
+          "depth": 9,
+          "successful_joint_states": 1691,
+          "newly_failed_joint_states": 0
+        },
+        {
+          "depth": 10,
+          "successful_joint_states": 1691,
+          "newly_failed_joint_states": 0
+        },
+        {
+          "depth": 11,
+          "successful_joint_states": 845,
+          "newly_failed_joint_states": 846
+        }
+      ],
+      "max_further_successes": 11,
+      "max_total_repeats": 10,
+      "data_sha256": {
+        "first": "2542d6f1feca8bbabbcb0fcb339ddac82f1ad813c88b87d3a5037289184750fd",
+        "routes": "f50851a06f1b83a0cbefc019515aa680fdc7fa83195a3ae7bc6014bca8be4a62",
+        "cover": "8aa1c46d3c7aadca0cfc6a0f814d26508da5642e95c07bc0292c89c690fc60bd",
+        "entries": "675f48fc3035be1dd5e95315f708106374aebd757e2ed61d72c7193d492c4083"
+      },
+      "N_witness": {
+        "a": 555,
+        "b": 579,
+        "tape": "0110011011100",
+        "further_successes": 11,
+        "D": 6,
+        "survives_certified_depth": true
+      },
+      "D_witness": {
+        "a": 581,
+        "b": 91,
+        "tape": "0111000000000",
+        "further_successes": 11,
+        "D": 10,
+        "survives_certified_depth": true
+      }
+    },
+    {
+      "depth": 12,
+      "first_phases": 8192,
+      "routes_verified": 253696,
+      "four_sheet_local_maps_verified": 1014784,
+      "cover_vertices": 3380,
+      "survivors": 1690,
+      "dead_first_phases_after_filter": 6663,
+      "guard_counts": [
+        {
+          "depth": 1,
+          "successful_joint_states": 3380,
+          "newly_failed_joint_states": 0
+        },
+        {
+          "depth": 2,
+          "successful_joint_states": 3380,
+          "newly_failed_joint_states": 0
+        },
+        {
+          "depth": 3,
+          "successful_joint_states": 3380,
+          "newly_failed_joint_states": 0
+        },
+        {
+          "depth": 4,
+          "successful_joint_states": 3380,
+          "newly_failed_joint_states": 0
+        },
+        {
+          "depth": 5,
+          "successful_joint_states": 3380,
+          "newly_failed_joint_states": 0
+        },
+        {
+          "depth": 6,
+          "successful_joint_states": 3380,
+          "newly_failed_joint_states": 0
+        },
+        {
+          "depth": 7,
+          "successful_joint_states": 3380,
+          "newly_failed_joint_states": 0
+        },
+        {
+          "depth": 8,
+          "successful_joint_states": 3380,
+          "newly_failed_joint_states": 0
+        },
+        {
+          "depth": 9,
+          "successful_joint_states": 3380,
+          "newly_failed_joint_states": 0
+        },
+        {
+          "depth": 10,
+          "successful_joint_states": 3380,
+          "newly_failed_joint_states": 0
+        },
+        {
+          "depth": 11,
+          "successful_joint_states": 3380,
+          "newly_failed_joint_states": 0
+        },
+        {
+          "depth": 12,
+          "successful_joint_states": 1690,
+          "newly_failed_joint_states": 1690
+        }
+      ],
+      "max_further_successes": 12,
+      "max_total_repeats": 11,
+      "data_sha256": {
+        "first": "1f4086b467367b993485f1e14c0738dc700f801616fd793c460340efd37b536c",
+        "routes": "42ffddd8b7cc317b3c906a9d5a5557f82429dfc751911a47d51f073eb3fda306",
+        "cover": "d79df6810f9703632150e8a03e2699117f8640df84cd72871d13b4723099fa6c",
+        "entries": "f5124261059d1a317b8e21b2c38bc5673b88bbf965025a0a8c37a8c483666309"
+      },
+      "N_witness": {
+        "a": 1029,
+        "b": 39,
+        "tape": "01110100010110",
+        "further_successes": 12,
+        "D": 5,
+        "survives_certified_depth": true
+      },
+      "D_witness": {
+        "a": 581,
+        "b": 91,
+        "tape": "01110000000000",
+        "further_successes": 12,
+        "D": 11,
+        "survives_certified_depth": true
+      }
+    },
+    {
+      "depth": 13,
+      "first_phases": 16384,
+      "routes_verified": 927360,
+      "four_sheet_local_maps_verified": 3709440,
+      "cover_vertices": 6084,
+      "survivors": 3042,
+      "dead_first_phases_after_filter": 13643,
+      "guard_counts": [
+        {
+          "depth": 1,
+          "successful_joint_states": 6084,
+          "newly_failed_joint_states": 0
+        },
+        {
+          "depth": 2,
+          "successful_joint_states": 6084,
+          "newly_failed_joint_states": 0
+        },
+        {
+          "depth": 3,
+          "successful_joint_states": 6084,
+          "newly_failed_joint_states": 0
+        },
+        {
+          "depth": 4,
+          "successful_joint_states": 6084,
+          "newly_failed_joint_states": 0
+        },
+        {
+          "depth": 5,
+          "successful_joint_states": 6084,
+          "newly_failed_joint_states": 0
+        },
+        {
+          "depth": 6,
+          "successful_joint_states": 6084,
+          "newly_failed_joint_states": 0
+        },
+        {
+          "depth": 7,
+          "successful_joint_states": 6084,
+          "newly_failed_joint_states": 0
+        },
+        {
+          "depth": 8,
+          "successful_joint_states": 6084,
+          "newly_failed_joint_states": 0
+        },
+        {
+          "depth": 9,
+          "successful_joint_states": 6084,
+          "newly_failed_joint_states": 0
+        },
+        {
+          "depth": 10,
+          "successful_joint_states": 6084,
+          "newly_failed_joint_states": 0
+        },
+        {
+          "depth": 11,
+          "successful_joint_states": 6084,
+          "newly_failed_joint_states": 0
+        },
+        {
+          "depth": 12,
+          "successful_joint_states": 6084,
+          "newly_failed_joint_states": 0
+        },
+        {
+          "depth": 13,
+          "successful_joint_states": 3042,
+          "newly_failed_joint_states": 3042
+        }
+      ],
+      "max_further_successes": 13,
+      "max_total_repeats": 12,
+      "data_sha256": {
+        "first": "785d2a8e4401a95ec0e03ae8665316a967a51c973fe621ce375c80bccc86f7de",
+        "routes": "d67ef6b961bda9e338be786972c1fb99bf7134864de93a7a4c359c86011cfede",
+        "cover": "db512ac9c52e6d8decfb87c88df5d4024e9b3630ca3b7d40b26cd1d190ea4813",
+        "entries": "a6a5e3425120952941993b6868b72973feec17a04525fcbd21d9825dd7e1510f"
+      },
+      "N_witness": {
+        "a": 1029,
+        "b": 39,
+        "tape": "011101000101101",
+        "further_successes": 13,
+        "D": 5,
+        "survives_certified_depth": true
+      },
+      "D_witness": {
+        "a": 8773,
+        "b": 91,
+        "tape": "011100000000000",
+        "further_successes": 13,
+        "D": 12,
+        "survives_certified_depth": true
+      }
+    },
+    {
+      "depth": 14,
+      "first_phases": 16384,
+      "routes_verified": 3046144,
+      "four_sheet_local_maps_verified": 12184576,
+      "cover_vertices": 8980,
+      "survivors": 4482,
+      "dead_first_phases_after_filter": 13899,
+      "guard_counts": [
+        {
+          "depth": 1,
+          "successful_joint_states": 8980,
+          "newly_failed_joint_states": 0
+        },
+        {
+          "depth": 2,
+          "successful_joint_states": 8980,
+          "newly_failed_joint_states": 0
+        },
+        {
+          "depth": 3,
+          "successful_joint_states": 8980,
+          "newly_failed_joint_states": 0
+        },
+        {
+          "depth": 4,
+          "successful_joint_states": 8980,
+          "newly_failed_joint_states": 0
+        },
+        {
+          "depth": 5,
+          "successful_joint_states": 8980,
+          "newly_failed_joint_states": 0
+        },
+        {
+          "depth": 6,
+          "successful_joint_states": 8980,
+          "newly_failed_joint_states": 0
+        },
+        {
+          "depth": 7,
+          "successful_joint_states": 8980,
+          "newly_failed_joint_states": 0
+        },
+        {
+          "depth": 8,
+          "successful_joint_states": 8980,
+          "newly_failed_joint_states": 0
+        },
+        {
+          "depth": 9,
+          "successful_joint_states": 8980,
+          "newly_failed_joint_states": 0
+        },
+        {
+          "depth": 10,
+          "successful_joint_states": 8980,
+          "newly_failed_joint_states": 0
+        },
+        {
+          "depth": 11,
+          "successful_joint_states": 8980,
+          "newly_failed_joint_states": 0
+        },
+        {
+          "depth": 12,
+          "successful_joint_states": 8980,
+          "newly_failed_joint_states": 0
+        },
+        {
+          "depth": 13,
+          "successful_joint_states": 8980,
+          "newly_failed_joint_states": 0
+        },
+        {
+          "depth": 14,
+          "successful_joint_states": 4482,
+          "newly_failed_joint_states": 4498
+        }
+      ],
+      "max_further_successes": 14,
+      "max_total_repeats": 13,
+      "data_sha256": {
+        "first": "ccdf274a567adae7dff46952776050f7aeca3037dd5ccd87c5a42dc4386b21eb",
+        "routes": "68863df18417bac052dfb89479f19357e4958396e05058186846edbaaa4ab350",
+        "cover": "5806d168115c387db42da6536f52910054bc928c1e0d81797c685e2bd8760e86",
+        "entries": "c6f07edc7c620168f258e5b23b72fa1c257dfeb21c40a8f5915032caa7a6d5d9"
+      },
+      "N_witness": {
+        "a": 1029,
+        "b": 39,
+        "tape": "0111010001011011",
+        "further_successes": 14,
+        "D": 6,
+        "survives_certified_depth": true
+      },
+      "D_witness": {
+        "a": 11333,
+        "b": 1499,
+        "tape": "0111000000000000",
+        "further_successes": 14,
+        "D": 13,
+        "survives_certified_depth": true
+      }
+    },
+    {
+      "depth": 15,
+      "first_phases": 16384,
+      "routes_verified": 8441344,
+      "four_sheet_local_maps_verified": 33765376,
+      "cover_vertices": 10715,
+      "survivors": 5406,
+      "dead_first_phases_after_filter": 14147,
+      "guard_counts": [
+        {
+          "depth": 1,
+          "successful_joint_states": 10715,
+          "newly_failed_joint_states": 0
+        },
+        {
+          "depth": 2,
+          "successful_joint_states": 10715,
+          "newly_failed_joint_states": 0
+        },
+        {
+          "depth": 3,
+          "successful_joint_states": 10715,
+          "newly_failed_joint_states": 0
+        },
+        {
+          "depth": 4,
+          "successful_joint_states": 10715,
+          "newly_failed_joint_states": 0
+        },
+        {
+          "depth": 5,
+          "successful_joint_states": 10715,
+          "newly_failed_joint_states": 0
+        },
+        {
+          "depth": 6,
+          "successful_joint_states": 10715,
+          "newly_failed_joint_states": 0
+        },
+        {
+          "depth": 7,
+          "successful_joint_states": 10715,
+          "newly_failed_joint_states": 0
+        },
+        {
+          "depth": 8,
+          "successful_joint_states": 10715,
+          "newly_failed_joint_states": 0
+        },
+        {
+          "depth": 9,
+          "successful_joint_states": 10715,
+          "newly_failed_joint_states": 0
+        },
+        {
+          "depth": 10,
+          "successful_joint_states": 10715,
+          "newly_failed_joint_states": 0
+        },
+        {
+          "depth": 11,
+          "successful_joint_states": 10715,
+          "newly_failed_joint_states": 0
+        },
+        {
+          "depth": 12,
+          "successful_joint_states": 10715,
+          "newly_failed_joint_states": 0
+        },
+        {
+          "depth": 13,
+          "successful_joint_states": 10715,
+          "newly_failed_joint_states": 0
+        },
+        {
+          "depth": 14,
+          "successful_joint_states": 10715,
+          "newly_failed_joint_states": 0
+        },
+        {
+          "depth": 15,
+          "successful_joint_states": 5406,
+          "newly_failed_joint_states": 5309
+        }
+      ],
+      "max_further_successes": 15,
+      "max_total_repeats": 14,
+      "data_sha256": {
+        "first": "0f4588422c79529ed31432e920b781f6718211133a5fa326e97a0031812d21f3",
+        "routes": "81008d506c0e3149bbf57e694185596c327276cd57de977fdbaaf3b95134eea9",
+        "cover": "3d3474d6909a6b819469ee1cfa9c5342129d9a7cc6d9f7db873e69af770ea5cd",
+        "entries": "228b72625e622211538aec11909bd03242504675a77c8c015d7ac42ee5a3754e"
+      },
+      "N_witness": {
+        "a": 884,
+        "b": 6067,
+        "tape": "01010000010110110",
+        "further_successes": 15,
+        "D": 6,
+        "survives_certified_depth": true
+      },
+      "D_witness": {
+        "a": 4677,
+        "b": 5211,
+        "tape": "01110000000000000",
+        "further_successes": 15,
+        "D": 14,
+        "survives_certified_depth": true
+      }
+    },
+    {
+      "depth": 16,
+      "first_phases": 32768,
+      "routes_verified": 19171328,
+      "four_sheet_local_maps_verified": 76685312,
+      "cover_vertices": 17306,
+      "survivors": 8562,
+      "dead_first_phases_after_filter": 28744,
+      "guard_counts": [
+        {
+          "depth": 1,
+          "successful_joint_states": 17306,
+          "newly_failed_joint_states": 0
+        },
+        {
+          "depth": 2,
+          "successful_joint_states": 17306,
+          "newly_failed_joint_states": 0
+        },
+        {
+          "depth": 3,
+          "successful_joint_states": 17306,
+          "newly_failed_joint_states": 0
+        },
+        {
+          "depth": 4,
+          "successful_joint_states": 17306,
+          "newly_failed_joint_states": 0
+        },
+        {
+          "depth": 5,
+          "successful_joint_states": 17306,
+          "newly_failed_joint_states": 0
+        },
+        {
+          "depth": 6,
+          "successful_joint_states": 17306,
+          "newly_failed_joint_states": 0
+        },
+        {
+          "depth": 7,
+          "successful_joint_states": 17306,
+          "newly_failed_joint_states": 0
+        },
+        {
+          "depth": 8,
+          "successful_joint_states": 17306,
+          "newly_failed_joint_states": 0
+        },
+        {
+          "depth": 9,
+          "successful_joint_states": 17306,
+          "newly_failed_joint_states": 0
+        },
+        {
+          "depth": 10,
+          "successful_joint_states": 17306,
+          "newly_failed_joint_states": 0
+        },
+        {
+          "depth": 11,
+          "successful_joint_states": 17306,
+          "newly_failed_joint_states": 0
+        },
+        {
+          "depth": 12,
+          "successful_joint_states": 17306,
+          "newly_failed_joint_states": 0
+        },
+        {
+          "depth": 13,
+          "successful_joint_states": 17306,
+          "newly_failed_joint_states": 0
+        },
+        {
+          "depth": 14,
+          "successful_joint_states": 17306,
+          "newly_failed_joint_states": 0
+        },
+        {
+          "depth": 15,
+          "successful_joint_states": 17306,
+          "newly_failed_joint_states": 0
+        },
+        {
+          "depth": 16,
+          "successful_joint_states": 8562,
+          "newly_failed_joint_states": 8744
+        }
+      ],
+      "max_further_successes": 16,
+      "max_total_repeats": 14,
+      "data_sha256": {
+        "first": "515dca0842807e90cbebe1d0dbad1608fdf12eedf88ca6e9a3f79c6d60e283f4",
+        "routes": "cbbb3a050da8ea2a3467a4ac46cd9870f1251ea38968772061b1330bfbf5c444",
+        "cover": "6f4497223de1bc5c7618485fa654aef50a949951866b8c9902aff43aad659326",
+        "entries": "4a2b8e955a1b92d805ca0d841e6a81cf43d9a1adbfac34f3b3e39e9638dd21cd"
+      },
+      "N_witness": {
+        "a": 17268,
+        "b": 6067,
+        "tape": "010100000101101101",
+        "further_successes": 16,
+        "D": 6,
+        "survives_certified_depth": true
+      },
+      "D_witness": {
+        "a": 21061,
+        "b": 5211,
+        "tape": "011100000000000001",
+        "further_successes": 16,
+        "D": 14,
+        "survives_certified_depth": true
+      }
+    },
+    {
+      "depth": 17,
+      "first_phases": 65536,
+      "routes_verified": 57742080,
+      "four_sheet_local_maps_verified": 230968320,
+      "cover_vertices": 28200,
+      "survivors": 14098,
+      "dead_first_phases_after_filter": 58256,
+      "guard_counts": [
+        {
+          "depth": 1,
+          "successful_joint_states": 28200,
+          "newly_failed_joint_states": 0
+        },
+        {
+          "depth": 2,
+          "successful_joint_states": 28200,
+          "newly_failed_joint_states": 0
+        },
+        {
+          "depth": 3,
+          "successful_joint_states": 28200,
+          "newly_failed_joint_states": 0
+        },
+        {
+          "depth": 4,
+          "successful_joint_states": 28200,
+          "newly_failed_joint_states": 0
+        },
+        {
+          "depth": 5,
+          "successful_joint_states": 28200,
+          "newly_failed_joint_states": 0
+        },
+        {
+          "depth": 6,
+          "successful_joint_states": 28200,
+          "newly_failed_joint_states": 0
+        },
+        {
+          "depth": 7,
+          "successful_joint_states": 28200,
+          "newly_failed_joint_states": 0
+        },
+        {
+          "depth": 8,
+          "successful_joint_states": 28200,
+          "newly_failed_joint_states": 0
+        },
+        {
+          "depth": 9,
+          "successful_joint_states": 28200,
+          "newly_failed_joint_states": 0
+        },
+        {
+          "depth": 10,
+          "successful_joint_states": 28200,
+          "newly_failed_joint_states": 0
+        },
+        {
+          "depth": 11,
+          "successful_joint_states": 28200,
+          "newly_failed_joint_states": 0
+        },
+        {
+          "depth": 12,
+          "successful_joint_states": 28200,
+          "newly_failed_joint_states": 0
+        },
+        {
+          "depth": 13,
+          "successful_joint_states": 28200,
+          "newly_failed_joint_states": 0
+        },
+        {
+          "depth": 14,
+          "successful_joint_states": 28200,
+          "newly_failed_joint_states": 0
+        },
+        {
+          "depth": 15,
+          "successful_joint_states": 28200,
+          "newly_failed_joint_states": 0
+        },
+        {
+          "depth": 16,
+          "successful_joint_states": 28200,
+          "newly_failed_joint_states": 0
+        },
+        {
+          "depth": 17,
+          "successful_joint_states": 14098,
+          "newly_failed_joint_states": 14102
+        }
+      ],
+      "max_further_successes": 17,
+      "max_total_repeats": 15,
+      "data_sha256": {
+        "first": "c7c9c150b304a755ca161c590a2b3aef48a259a40bae07395bc079f52871ee61",
+        "routes": "c4c5c9dc67ddaa6f5430c6cc41096cc189c56327f8fc4b8a487078c39b977e24",
+        "cover": "fce28dbeb484a62b496759745b497e45a052b2e7ab79474ad123ebeacb8e6719",
+        "entries": "4293739371adb92187aebebaceb87eb0049a1ed52a7d2d222a881e1fde7f36d4"
+      },
+      "N_witness": {
+        "a": 50036,
+        "b": 22451,
+        "tape": "0101000001011011010",
+        "further_successes": 17,
+        "D": 6,
+        "survives_certified_depth": true
+      },
+      "D_witness": {
+        "a": 16965,
+        "b": 18523,
+        "tape": "0111000000000000111",
+        "further_successes": 17,
+        "D": 15,
+        "survives_certified_depth": true
+      }
+    }
+  ],
+  "observed_max_original_successes": 19,
+  "observed_max_original_repeats": 15,
+  "source_sha256": {
+    "experiments/rule30/verify_guarded_two_block_lift.py": "f0a854b1bf18ef486429415dff7e0db891cbec50153fa2a2081e85b01a15443a",
+    "experiments/rule30/verify_two_block_family.py": "cbc054ef480c034456f4739bbb2e2483cc13d3711eb9e32110085a656ef95a99",
+    "experiments/rule30/panel/cert33.py": "fc723bdceb17641934264d158c49952d89400e207312a11d9ab4007e63e4637f",
+    "experiments/rule30/two_block_guarded_lift.cpp": "6658c14e812d27de3f3cfff673c861330e0e67700589534fbc471aadbb2ea1a0",
+    "experiments/rule30/two_block_column_orbit.cpp": "a198df6f2c14cef3d6fb13238c96a445eea014fc6977cd68ac8b7a6b44d55bdd",
+    "experiments/rule30/capacity18-guarded-i34.json": "49f57db34c95176f8114cfe263b50fdbca656ddc614cbf0df4d284ef7bdd2800",
+    "experiments/rule30/capacity18-joint-34.data/depth-08.json": "b5e8ff6ae504b512d02b9c9618ed66106acbf81df065ae5d451a44f564cc2b21"
+  },
+  "seconds": 72.75126958300825,
+  "scope": "Exact full-family survivor sets through the last verified depth. A capped continuation gives no mortality conclusion or global N/D bound. Initial-history ancestry is supplied by the capacity-language theorem; joint columns are not ancestor counts."
+}

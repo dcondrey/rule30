@@ -1,0 +1,794 @@
+{
+ "H": 2048,
+ "T0": 512,
+ "PMAX": 128,
+ "radius": 4,
+ "rules": {
+  "GF(2) beta=1 alpha=0 gamma=1": {
+   "0": {
+    "rows": 512,
+    "predicted_periodic": 32,
+    "found_periodic": 32,
+    "closed_form_matches": 32,
+    "mismatches": []
+   },
+   "1": {
+    "rows": 512,
+    "predicted_periodic": 16,
+    "found_periodic": 16,
+    "closed_form_matches": 16,
+    "mismatches": []
+   },
+   "3": {
+    "rows": 512,
+    "predicted_periodic": 4,
+    "found_periodic": 4,
+    "closed_form_matches": 4,
+    "mismatches": []
+   }
+  },
+  "GF(2) beta=1 alpha=1 gamma=1": {
+   "0": {
+    "rows": 512,
+    "predicted_periodic": 32,
+    "found_periodic": 32,
+    "closed_form_matches": 32,
+    "mismatches": []
+   },
+   "1": {
+    "rows": 512,
+    "predicted_periodic": 16,
+    "found_periodic": 16,
+    "closed_form_matches": 16,
+    "mismatches": []
+   },
+   "3": {
+    "rows": 512,
+    "predicted_periodic": 4,
+    "found_periodic": 4,
+    "closed_form_matches": 4,
+    "mismatches": []
+   }
+  },
+  "GF(3) beta=1 alpha=0 gamma=1": {
+   "0": {
+    "rows": 19683,
+    "predicted_periodic": 81,
+    "found_periodic": 81,
+    "closed_form_matches": 81,
+    "mismatches": []
+   },
+   "2": {
+    "rows": 19683,
+    "predicted_periodic": 9,
+    "found_periodic": 9,
+    "closed_form_matches": 9,
+    "mismatches": []
+   }
+  },
+  "GF(3) beta=1 alpha=1 gamma=1": {
+   "0": {
+    "rows": 19683,
+    "predicted_periodic": 81,
+    "found_periodic": 81,
+    "closed_form_matches": 81,
+    "mismatches": []
+   },
+   "2": {
+    "rows": 19683,
+    "predicted_periodic": 9,
+    "found_periodic": 9,
+    "closed_form_matches": 9,
+    "mismatches": []
+   }
+  },
+  "GF(3) beta=1 alpha=2 gamma=1": {
+   "0": {
+    "rows": 19683,
+    "predicted_periodic": 81,
+    "found_periodic": 81,
+    "closed_form_matches": 81,
+    "mismatches": []
+   }
+  },
+  "GF(3) beta=1 alpha=0 gamma=2": {
+   "0": {
+    "rows": 19683,
+    "predicted_periodic": 81,
+    "found_periodic": 81,
+    "closed_form_matches": 81,
+    "mismatches": []
+   },
+   "1": {
+    "rows": 19683,
+    "predicted_periodic": 27,
+    "found_periodic": 27,
+    "closed_form_matches": 27,
+    "mismatches": []
+   }
+  },
+  "GF(3) beta=1 alpha=1 gamma=2": {
+   "0": {
+    "rows": 19683,
+    "predicted_periodic": 81,
+    "found_periodic": 81,
+    "closed_form_matches": 81,
+    "mismatches": []
+   }
+  }
+ },
+ "rule30_hybrids": {
+  "0": {
+   "support": [
+    0,
+    0
+   ],
+   "left_edge": [
+    1,
+    0,
+    0
+   ],
+   "right_edge": [
+    1,
+    0,
+    0
+   ],
+   "edge_identity": true,
+   "symmetric_about": [
+    0
+   ],
+   "periodic_observers": {
+    "rule90_k0": [
+     1,
+     2,
+     3
+    ],
+    "rule150_k0": [
+     1,
+     2,
+     3
+    ]
+   }
+  },
+  "1": {
+   "support": [
+    -1,
+    1
+   ],
+   "left_edge": [
+    1,
+    1,
+    1
+   ],
+   "right_edge": [
+    1,
+    1,
+    1
+   ],
+   "edge_identity": true,
+   "symmetric_about": [
+    0
+   ],
+   "periodic_observers": {
+    "rule90_k0": [
+     1,
+     2,
+     3
+    ],
+    "rule150_k0": [
+     1,
+     2,
+     3
+    ]
+   }
+  },
+  "2": {
+   "support": [
+    -2,
+    2
+   ],
+   "left_edge": [
+    1,
+    1,
+    0
+   ],
+   "right_edge": [
+    1,
+    0,
+    0
+   ],
+   "edge_identity": true,
+   "symmetric_about": [],
+   "periodic_observers": {}
+  },
+  "3": {
+   "support": [
+    -3,
+    3
+   ],
+   "left_edge": [
+    1,
+    1,
+    0
+   ],
+   "right_edge": [
+    1,
+    1,
+    1
+   ],
+   "edge_identity": true,
+   "symmetric_about": [],
+   "periodic_observers": {}
+  },
+  "4": {
+   "support": [
+    -4,
+    4
+   ],
+   "left_edge": [
+    1,
+    1,
+    0
+   ],
+   "right_edge": [
+    1,
+    0,
+    0
+   ],
+   "edge_identity": true,
+   "symmetric_about": [],
+   "periodic_observers": {}
+  },
+  "5": {
+   "support": [
+    -5,
+    5
+   ],
+   "left_edge": [
+    1,
+    1,
+    0
+   ],
+   "right_edge": [
+    1,
+    1,
+    1
+   ],
+   "edge_identity": true,
+   "symmetric_about": [],
+   "periodic_observers": {}
+  },
+  "6": {
+   "support": [
+    -6,
+    6
+   ],
+   "left_edge": [
+    1,
+    1,
+    0
+   ],
+   "right_edge": [
+    1,
+    0,
+    0
+   ],
+   "edge_identity": true,
+   "symmetric_about": [],
+   "periodic_observers": {}
+  },
+  "7": {
+   "support": [
+    -7,
+    7
+   ],
+   "left_edge": [
+    1,
+    1,
+    0
+   ],
+   "right_edge": [
+    1,
+    1,
+    1
+   ],
+   "edge_identity": true,
+   "symmetric_about": [],
+   "periodic_observers": {}
+  },
+  "8": {
+   "support": [
+    -8,
+    8
+   ],
+   "left_edge": [
+    1,
+    1,
+    0
+   ],
+   "right_edge": [
+    1,
+    0,
+    0
+   ],
+   "edge_identity": true,
+   "symmetric_about": [],
+   "periodic_observers": {}
+  },
+  "9": {
+   "support": [
+    -9,
+    9
+   ],
+   "left_edge": [
+    1,
+    1,
+    0
+   ],
+   "right_edge": [
+    1,
+    1,
+    1
+   ],
+   "edge_identity": true,
+   "symmetric_about": [],
+   "periodic_observers": {}
+  },
+  "10": {
+   "support": [
+    -10,
+    10
+   ],
+   "left_edge": [
+    1,
+    1,
+    0
+   ],
+   "right_edge": [
+    1,
+    0,
+    0
+   ],
+   "edge_identity": true,
+   "symmetric_about": [],
+   "periodic_observers": {}
+  },
+  "11": {
+   "support": [
+    -11,
+    11
+   ],
+   "left_edge": [
+    1,
+    1,
+    0
+   ],
+   "right_edge": [
+    1,
+    1,
+    1
+   ],
+   "edge_identity": true,
+   "symmetric_about": [],
+   "periodic_observers": {}
+  },
+  "12": {
+   "support": [
+    -12,
+    12
+   ],
+   "left_edge": [
+    1,
+    1,
+    0
+   ],
+   "right_edge": [
+    1,
+    0,
+    0
+   ],
+   "edge_identity": true,
+   "symmetric_about": [],
+   "periodic_observers": {}
+  },
+  "13": {
+   "support": [
+    -13,
+    13
+   ],
+   "left_edge": [
+    1,
+    1,
+    0
+   ],
+   "right_edge": [
+    1,
+    1,
+    1
+   ],
+   "edge_identity": true,
+   "symmetric_about": [],
+   "periodic_observers": {}
+  },
+  "14": {
+   "support": [
+    -14,
+    14
+   ],
+   "left_edge": [
+    1,
+    1,
+    0
+   ],
+   "right_edge": [
+    1,
+    0,
+    0
+   ],
+   "edge_identity": true,
+   "symmetric_about": [],
+   "periodic_observers": {}
+  },
+  "15": {
+   "support": [
+    -15,
+    15
+   ],
+   "left_edge": [
+    1,
+    1,
+    0
+   ],
+   "right_edge": [
+    1,
+    1,
+    1
+   ],
+   "edge_identity": true,
+   "symmetric_about": [],
+   "periodic_observers": {}
+  },
+  "16": {
+   "support": [
+    -16,
+    16
+   ],
+   "left_edge": [
+    1,
+    1,
+    0
+   ],
+   "right_edge": [
+    1,
+    0,
+    0
+   ],
+   "edge_identity": true,
+   "symmetric_about": [],
+   "periodic_observers": {}
+  },
+  "17": {
+   "support": [
+    -17,
+    17
+   ],
+   "left_edge": [
+    1,
+    1,
+    0
+   ],
+   "right_edge": [
+    1,
+    1,
+    1
+   ],
+   "edge_identity": true,
+   "symmetric_about": [],
+   "periodic_observers": {}
+  },
+  "18": {
+   "support": [
+    -18,
+    18
+   ],
+   "left_edge": [
+    1,
+    1,
+    0
+   ],
+   "right_edge": [
+    1,
+    0,
+    0
+   ],
+   "edge_identity": true,
+   "symmetric_about": [],
+   "periodic_observers": {}
+  },
+  "19": {
+   "support": [
+    -19,
+    19
+   ],
+   "left_edge": [
+    1,
+    1,
+    0
+   ],
+   "right_edge": [
+    1,
+    1,
+    1
+   ],
+   "edge_identity": true,
+   "symmetric_about": [],
+   "periodic_observers": {}
+  },
+  "20": {
+   "support": [
+    -20,
+    20
+   ],
+   "left_edge": [
+    1,
+    1,
+    0
+   ],
+   "right_edge": [
+    1,
+    0,
+    0
+   ],
+   "edge_identity": true,
+   "symmetric_about": [],
+   "periodic_observers": {}
+  },
+  "21": {
+   "support": [
+    -21,
+    21
+   ],
+   "left_edge": [
+    1,
+    1,
+    0
+   ],
+   "right_edge": [
+    1,
+    1,
+    1
+   ],
+   "edge_identity": true,
+   "symmetric_about": [],
+   "periodic_observers": {}
+  },
+  "22": {
+   "support": [
+    -22,
+    22
+   ],
+   "left_edge": [
+    1,
+    1,
+    0
+   ],
+   "right_edge": [
+    1,
+    0,
+    0
+   ],
+   "edge_identity": true,
+   "symmetric_about": [],
+   "periodic_observers": {}
+  },
+  "23": {
+   "support": [
+    -23,
+    23
+   ],
+   "left_edge": [
+    1,
+    1,
+    0
+   ],
+   "right_edge": [
+    1,
+    1,
+    1
+   ],
+   "edge_identity": true,
+   "symmetric_about": [],
+   "periodic_observers": {}
+  },
+  "24": {
+   "support": [
+    -24,
+    24
+   ],
+   "left_edge": [
+    1,
+    1,
+    0
+   ],
+   "right_edge": [
+    1,
+    0,
+    0
+   ],
+   "edge_identity": true,
+   "symmetric_about": [],
+   "periodic_observers": {}
+  },
+  "25": {
+   "support": [
+    -25,
+    25
+   ],
+   "left_edge": [
+    1,
+    1,
+    0
+   ],
+   "right_edge": [
+    1,
+    1,
+    1
+   ],
+   "edge_identity": true,
+   "symmetric_about": [],
+   "periodic_observers": {}
+  },
+  "26": {
+   "support": [
+    -26,
+    26
+   ],
+   "left_edge": [
+    1,
+    1,
+    0
+   ],
+   "right_edge": [
+    1,
+    0,
+    0
+   ],
+   "edge_identity": true,
+   "symmetric_about": [],
+   "periodic_observers": {}
+  },
+  "27": {
+   "support": [
+    -27,
+    27
+   ],
+   "left_edge": [
+    1,
+    1,
+    0
+   ],
+   "right_edge": [
+    1,
+    1,
+    1
+   ],
+   "edge_identity": true,
+   "symmetric_about": [],
+   "periodic_observers": {}
+  },
+  "28": {
+   "support": [
+    -28,
+    28
+   ],
+   "left_edge": [
+    1,
+    1,
+    0
+   ],
+   "right_edge": [
+    1,
+    0,
+    0
+   ],
+   "edge_identity": true,
+   "symmetric_about": [],
+   "periodic_observers": {}
+  },
+  "29": {
+   "support": [
+    -29,
+    29
+   ],
+   "left_edge": [
+    1,
+    1,
+    0
+   ],
+   "right_edge": [
+    1,
+    1,
+    1
+   ],
+   "edge_identity": true,
+   "symmetric_about": [],
+   "periodic_observers": {}
+  },
+  "30": {
+   "support": [
+    -30,
+    30
+   ],
+   "left_edge": [
+    1,
+    1,
+    0
+   ],
+   "right_edge": [
+    1,
+    0,
+    0
+   ],
+   "edge_identity": true,
+   "symmetric_about": [],
+   "periodic_observers": {}
+  },
+  "31": {
+   "support": [
+    -31,
+    31
+   ],
+   "left_edge": [
+    1,
+    1,
+    0
+   ],
+   "right_edge": [
+    1,
+    1,
+    1
+   ],
+   "edge_identity": true,
+   "symmetric_about": [],
+   "periodic_observers": {}
+  },
+  "32": {
+   "support": [
+    -32,
+    32
+   ],
+   "left_edge": [
+    1,
+    1,
+    0
+   ],
+   "right_edge": [
+    1,
+    0,
+    0
+   ],
+   "edge_identity": true,
+   "symmetric_about": [],
+   "periodic_observers": {}
+  }
+ },
+ "left_finite_rule90_odd_ones_centre": [
+  0,
+  1,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0
+ ],
+ "seconds": 29.0
+}

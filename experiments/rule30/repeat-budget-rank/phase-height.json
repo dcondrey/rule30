@@ -1,0 +1,253 @@
+{
+  "scope": "Finite verification; uniform arguments are stated in the report",
+  "maximum_initial_length": 9,
+  "counts": {
+    "legal_starts": 174762,
+    "successful_updates": 173478,
+    "raw_birth_starts": 21845,
+    "raw_birth_repeat_checks": 5461,
+    "image_transitions": 85927,
+    "repeat_transitions": 39932,
+    "switch_transitions": 45995,
+    "balance_prefix_checks": 173478,
+    "same_phase_return_checks": 9666
+  },
+  "distinct_image_states": 1469,
+  "complete_one_step_image_lengths": {
+    "minimum": 2,
+    "maximum": 10
+  },
+  "balance": "rho_N = rho_1 - D - E + sum_switch J",
+  "witnesses": {
+    "smallest_positive_switch": {
+      "before": {
+        "word": "30303",
+        "length": 5,
+        "scalar": 0,
+        "H": 4,
+        "rho": 0
+      },
+      "after": {
+        "word": "321032",
+        "length": 6,
+        "scalar": 1,
+        "H": 1,
+        "rho": 4
+      },
+      "change": 4,
+      "seed": "302",
+      "onset": 2
+    },
+    "largest_switch_in_census": {
+      "before": {
+        "word": "30312121303030303032",
+        "length": 20,
+        "scalar": 1,
+        "H": 11,
+        "rho": 8
+      },
+      "after": {
+        "word": "321021321032103210303",
+        "length": 21,
+        "scalar": 0,
+        "H": 2,
+        "rho": 18
+      },
+      "change": 10,
+      "seed": "320000001",
+      "onset": 11
+    },
+    "tight_repeat": {
+      "before": {
+        "word": "2103",
+        "length": 4,
+        "scalar": 0,
+        "H": 0,
+        "rho": 3
+      },
+      "after": {
+        "word": "21303",
+        "length": 5,
+        "scalar": 0,
+        "H": 2,
+        "rho": 2
+      },
+      "change": -1,
+      "seed": "201",
+      "onset": 1
+    },
+    "strict_repeat": {
+      "before": {
+        "word": "3203",
+        "length": 4,
+        "scalar": 0,
+        "H": 1,
+        "rho": 2
+      },
+      "after": {
+        "word": "30303",
+        "length": 5,
+        "scalar": 0,
+        "H": 4,
+        "rho": 0
+      },
+      "change": -2,
+      "seed": "302",
+      "onset": 1
+    }
+  },
+  "same_phase_return": {
+    "seed": "20001",
+    "arrivals": [
+      {
+        "update": 3,
+        "word": "21321032",
+        "length": 8,
+        "scalar": 1,
+        "H": 1,
+        "rho": 6
+      },
+      {
+        "update": 5,
+        "word": "2132221032",
+        "length": 10,
+        "scalar": 1,
+        "H": 1,
+        "rho": 8
+      }
+    ]
+  },
+  "virtual_boundary_example": [
+    {
+      "word": "32",
+      "length": 2,
+      "scalar": 1,
+      "H": 1,
+      "rho": 0
+    },
+    {
+      "word": "303",
+      "length": 3,
+      "scalar": 0,
+      "H": 2,
+      "rho": 0
+    }
+  ],
+  "raw_birth_pattern_outside_image": {
+    "word": "332",
+    "length": 3,
+    "scalar": 1,
+    "H": 0,
+    "rho": 2
+  },
+  "unbounded_refill_family": {
+    "formula": "3 2^(4k-1) -> (30)^(2k) 3 -> (3210)^k 32",
+    "scalars": [
+      0,
+      1
+    ],
+    "rank_change_at_switch": "4k",
+    "checked_instances": [
+      {
+        "k": 1,
+        "legal_predecessor": "3222",
+        "source": {
+          "word": "30303",
+          "length": 5,
+          "scalar": 0,
+          "H": 4,
+          "rho": 0
+        },
+        "target": {
+          "word": "321032",
+          "length": 6,
+          "scalar": 1,
+          "H": 1,
+          "rho": 4
+        },
+        "switch_credit": 4
+      },
+      {
+        "k": 2,
+        "legal_predecessor": "32222222",
+        "source": {
+          "word": "303030303",
+          "length": 9,
+          "scalar": 0,
+          "H": 8,
+          "rho": 0
+        },
+        "target": {
+          "word": "3210321032",
+          "length": 10,
+          "scalar": 1,
+          "H": 1,
+          "rho": 8
+        },
+        "switch_credit": 8
+      },
+      {
+        "k": 3,
+        "legal_predecessor": "322222222222",
+        "source": {
+          "word": "3030303030303",
+          "length": 13,
+          "scalar": 0,
+          "H": 12,
+          "rho": 0
+        },
+        "target": {
+          "word": "32103210321032",
+          "length": 14,
+          "scalar": 1,
+          "H": 1,
+          "rho": 12
+        },
+        "switch_credit": 12
+      },
+      {
+        "k": 8,
+        "legal_predecessor": "32222222222222222222222222222222",
+        "source": {
+          "word": "303030303030303030303030303030303",
+          "length": 33,
+          "scalar": 0,
+          "H": 32,
+          "rho": 0
+        },
+        "target": {
+          "word": "3210321032103210321032103210321032",
+          "length": 34,
+          "scalar": 1,
+          "H": 1,
+          "rho": 32
+        },
+        "switch_credit": 32
+      },
+      {
+        "k": 64,
+        "legal_predecessor": "3222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222",
+        "source": {
+          "word": "30303030303030303030303030303030303030303030303030303030303030303030303030303030303030303030303030303030303030303030303030303030303030303030303030303030303030303030303030303030303030303030303030303030303030303030303030303030303030303030303030303030303030303",
+          "length": 257,
+          "scalar": 0,
+          "H": 256,
+          "rho": 0
+        },
+        "target": {
+          "word": "321032103210321032103210321032103210321032103210321032103210321032103210321032103210321032103210321032103210321032103210321032103210321032103210321032103210321032103210321032103210321032103210321032103210321032103210321032103210321032103210321032103210321032",
+          "length": 258,
+          "scalar": 1,
+          "H": 1,
+          "rho": 256
+        },
+        "switch_credit": 256
+      }
+    ]
+  },
+  "source_sha256": {
+    "experiments/rule30/repeat-budget-rank/phase_height.py": "e78d0a1d2e82d532a7f846dc018112b4677562fd4dd9fe0c299ad7b105a29324",
+    "experiments/rule30/image-dfa/image_dfa.py": "ce1f09b2968b15ded0310d4266dfb809326804f0183064bdd298786083bfeecb",
+    "experiments/rule30/panel/cert33.py": "fc723bdceb17641934264d158c49952d89400e207312a11d9ab4007e63e4637f"
+  }
+}

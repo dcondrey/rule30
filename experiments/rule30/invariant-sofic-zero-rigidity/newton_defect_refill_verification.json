@@ -1,0 +1,40 @@
+{
+  "status": "passed",
+  "scope": "Only n=20 and n=21; exact nonrefill counterexample, no all-depth conclusion.",
+  "cases": [
+    {
+      "zero_prefix_length": 20,
+      "least_whole_tail_period": 256,
+      "leading_column_binomial_degree": 255,
+      "defect": 0,
+      "coefficients_250_through_255": [
+        0,
+        1,
+        0,
+        1,
+        1,
+        1
+      ],
+      "leading_column_period_sha256": "5b1eafb9bef27aceb05ced1a23ef3ca7d5ae88249b3aaa992c81dc2f4e70d941"
+    },
+    {
+      "zero_prefix_length": 21,
+      "least_whole_tail_period": 256,
+      "leading_column_binomial_degree": 254,
+      "defect": 1,
+      "coefficients_250_through_255": [
+        1,
+        1,
+        1,
+        0,
+        1,
+        0
+      ],
+      "leading_column_period_sha256": "a6efb075afedd30f8359c9e569c5dca93a78cab97d784ee29e2721e50fcf46cd"
+    }
+  ],
+  "sha256": {
+    "RESULTS-NEWTON-DEFECT-REFILL.md": "165eb516f0036d5b1c41cc3b5991941979db052ba795440ffd395383f73a9d84",
+    "verify_newton_defect_refill.py": "e2d3f685aae1a7be13e501d7ae1852a10503d429026645961c39366d203cad87"
+  }
+}

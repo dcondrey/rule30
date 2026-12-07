@@ -1,0 +1,2645 @@
+{
+  "schema": "rule30.canonical-ancestry-certificate.v1",
+  "complete": true,
+  "scope": {
+    "all_length_two_step_connectivity_proved": true,
+    "unique_irreducible_proved": true,
+    "repeat_rate_proved": false,
+    "period_two_excluded": false
+  },
+  "local_checks": {
+    "two_layer_column_cases": 128,
+    "E_cases": 8,
+    "F_two_symbol_cases": 32,
+    "F_terminal_cases": 8
+  },
+  "product_automaton": {
+    "vertices": [
+      [
+        [
+          [
+            1,
+            1,
+            0,
+            1,
+            0
+          ],
+          0
+        ],
+        [
+          [
+            1,
+            1,
+            0,
+            1,
+            0
+          ],
+          0
+        ],
+        false
+      ],
+      [
+        [
+          [
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          0
+        ],
+        [
+          [
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          0
+        ],
+        false
+      ],
+      [
+        [
+          [
+            0,
+            0,
+            1,
+            0,
+            1
+          ],
+          0
+        ],
+        [
+          [
+            0,
+            0,
+            1,
+            0,
+            1
+          ],
+          0
+        ],
+        false
+      ],
+      [
+        [
+          [
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          0
+        ],
+        [
+          [
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          0
+        ],
+        false
+      ],
+      [
+        [
+          [
+            1,
+            0,
+            0,
+            1,
+            0
+          ],
+          0
+        ],
+        [
+          [
+            1,
+            0,
+            0,
+            1,
+            0
+          ],
+          0
+        ],
+        false
+      ],
+      [
+        [
+          [
+            0,
+            1,
+            1,
+            1,
+            0
+          ],
+          0
+        ],
+        [
+          [
+            0,
+            1,
+            1,
+            1,
+            0
+          ],
+          0
+        ],
+        false
+      ],
+      [
+        [
+          [
+            0,
+            0,
+            0,
+            1,
+            1
+          ],
+          0
+        ],
+        [
+          [
+            0,
+            0,
+            0,
+            1,
+            1
+          ],
+          0
+        ],
+        false
+      ],
+      [
+        [
+          [
+            0,
+            0,
+            0,
+            1,
+            1
+          ],
+          0
+        ],
+        [
+          [
+            1,
+            1,
+            0,
+            1,
+            1
+          ],
+          0
+        ],
+        true
+      ],
+      [
+        [
+          [
+            1,
+            1,
+            0,
+            1,
+            1
+          ],
+          0
+        ],
+        [
+          [
+            0,
+            0,
+            0,
+            1,
+            1
+          ],
+          0
+        ],
+        true
+      ],
+      [
+        [
+          [
+            1,
+            1,
+            0,
+            1,
+            1
+          ],
+          0
+        ],
+        [
+          [
+            1,
+            1,
+            0,
+            1,
+            1
+          ],
+          0
+        ],
+        false
+      ],
+      [
+        [
+          [
+            0,
+            1,
+            0,
+            1,
+            1
+          ],
+          0
+        ],
+        [
+          [
+            0,
+            1,
+            0,
+            1,
+            1
+          ],
+          0
+        ],
+        false
+      ],
+      [
+        [
+          [
+            0,
+            1,
+            0,
+            1,
+            1
+          ],
+          0
+        ],
+        [
+          [
+            0,
+            0,
+            1,
+            1,
+            1
+          ],
+          2
+        ],
+        true
+      ],
+      [
+        [
+          [
+            0,
+            1,
+            0,
+            1,
+            1
+          ],
+          0
+        ],
+        [
+          [
+            1,
+            0,
+            0,
+            1,
+            1
+          ],
+          1
+        ],
+        true
+      ],
+      [
+        [
+          [
+            0,
+            0,
+            1,
+            1,
+            1
+          ],
+          2
+        ],
+        [
+          [
+            0,
+            1,
+            0,
+            1,
+            1
+          ],
+          0
+        ],
+        true
+      ],
+      [
+        [
+          [
+            0,
+            0,
+            1,
+            1,
+            1
+          ],
+          2
+        ],
+        [
+          [
+            0,
+            0,
+            1,
+            1,
+            1
+          ],
+          2
+        ],
+        false
+      ],
+      [
+        [
+          [
+            0,
+            0,
+            1,
+            1,
+            1
+          ],
+          2
+        ],
+        [
+          [
+            1,
+            0,
+            0,
+            1,
+            1
+          ],
+          1
+        ],
+        true
+      ],
+      [
+        [
+          [
+            1,
+            0,
+            0,
+            1,
+            1
+          ],
+          1
+        ],
+        [
+          [
+            0,
+            1,
+            0,
+            1,
+            1
+          ],
+          0
+        ],
+        true
+      ],
+      [
+        [
+          [
+            1,
+            0,
+            0,
+            1,
+            1
+          ],
+          1
+        ],
+        [
+          [
+            0,
+            0,
+            1,
+            1,
+            1
+          ],
+          2
+        ],
+        true
+      ],
+      [
+        [
+          [
+            1,
+            0,
+            0,
+            1,
+            1
+          ],
+          1
+        ],
+        [
+          [
+            1,
+            0,
+            0,
+            1,
+            1
+          ],
+          1
+        ],
+        false
+      ],
+      [
+        [
+          [
+            0,
+            1,
+            1,
+            0,
+            1
+          ],
+          0
+        ],
+        [
+          [
+            0,
+            1,
+            1,
+            0,
+            1
+          ],
+          0
+        ],
+        false
+      ],
+      [
+        [
+          [
+            0,
+            0,
+            1,
+            0,
+            1
+          ],
+          0
+        ],
+        [
+          [
+            0,
+            1,
+            0,
+            0,
+            1
+          ],
+          2
+        ],
+        true
+      ],
+      [
+        [
+          [
+            0,
+            0,
+            1,
+            0,
+            1
+          ],
+          0
+        ],
+        [
+          [
+            1,
+            0,
+            0,
+            0,
+            1
+          ],
+          1
+        ],
+        true
+      ],
+      [
+        [
+          [
+            0,
+            1,
+            0,
+            0,
+            1
+          ],
+          2
+        ],
+        [
+          [
+            0,
+            0,
+            1,
+            0,
+            1
+          ],
+          0
+        ],
+        true
+      ],
+      [
+        [
+          [
+            0,
+            1,
+            0,
+            0,
+            1
+          ],
+          2
+        ],
+        [
+          [
+            0,
+            1,
+            0,
+            0,
+            1
+          ],
+          2
+        ],
+        false
+      ],
+      [
+        [
+          [
+            0,
+            1,
+            0,
+            0,
+            1
+          ],
+          2
+        ],
+        [
+          [
+            1,
+            0,
+            0,
+            0,
+            1
+          ],
+          1
+        ],
+        true
+      ],
+      [
+        [
+          [
+            1,
+            0,
+            0,
+            0,
+            1
+          ],
+          1
+        ],
+        [
+          [
+            0,
+            0,
+            1,
+            0,
+            1
+          ],
+          0
+        ],
+        true
+      ],
+      [
+        [
+          [
+            1,
+            0,
+            0,
+            0,
+            1
+          ],
+          1
+        ],
+        [
+          [
+            0,
+            1,
+            0,
+            0,
+            1
+          ],
+          2
+        ],
+        true
+      ],
+      [
+        [
+          [
+            1,
+            0,
+            0,
+            0,
+            1
+          ],
+          1
+        ],
+        [
+          [
+            1,
+            0,
+            0,
+            0,
+            1
+          ],
+          1
+        ],
+        false
+      ],
+      [
+        [
+          [
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          0
+        ],
+        [
+          [
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          0
+        ],
+        false
+      ],
+      [
+        [
+          [
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          0
+        ],
+        [
+          [
+            1,
+            1,
+            0,
+            0,
+            1
+          ],
+          0
+        ],
+        true
+      ],
+      [
+        [
+          [
+            0,
+            1,
+            1,
+            0,
+            0
+          ],
+          0
+        ],
+        [
+          [
+            0,
+            1,
+            1,
+            0,
+            0
+          ],
+          0
+        ],
+        false
+      ],
+      [
+        [
+          [
+            1,
+            1,
+            0,
+            0,
+            1
+          ],
+          0
+        ],
+        [
+          [
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          0
+        ],
+        true
+      ],
+      [
+        [
+          [
+            1,
+            1,
+            0,
+            0,
+            1
+          ],
+          0
+        ],
+        [
+          [
+            1,
+            1,
+            0,
+            0,
+            1
+          ],
+          0
+        ],
+        false
+      ],
+      [
+        [
+          [
+            0,
+            0,
+            1,
+            1,
+            0
+          ],
+          0
+        ],
+        [
+          [
+            0,
+            0,
+            1,
+            1,
+            0
+          ],
+          0
+        ],
+        false
+      ],
+      [
+        [
+          [
+            0,
+            0,
+            1,
+            1,
+            0
+          ],
+          0
+        ],
+        [
+          [
+            1,
+            0,
+            0,
+            1,
+            0
+          ],
+          1
+        ],
+        true
+      ],
+      [
+        [
+          [
+            1,
+            0,
+            0,
+            1,
+            0
+          ],
+          1
+        ],
+        [
+          [
+            0,
+            0,
+            1,
+            1,
+            0
+          ],
+          0
+        ],
+        true
+      ],
+      [
+        [
+          [
+            1,
+            0,
+            0,
+            1,
+            0
+          ],
+          1
+        ],
+        [
+          [
+            1,
+            0,
+            0,
+            1,
+            0
+          ],
+          1
+        ],
+        false
+      ],
+      [
+        [
+          [
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          0
+        ],
+        [
+          [
+            0,
+            1,
+            1,
+            0,
+            0
+          ],
+          3
+        ],
+        true
+      ],
+      [
+        [
+          [
+            0,
+            1,
+            1,
+            0,
+            0
+          ],
+          3
+        ],
+        [
+          [
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          0
+        ],
+        true
+      ],
+      [
+        [
+          [
+            0,
+            1,
+            1,
+            0,
+            0
+          ],
+          3
+        ],
+        [
+          [
+            0,
+            1,
+            1,
+            0,
+            0
+          ],
+          3
+        ],
+        false
+      ],
+      [
+        [
+          [
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          0
+        ],
+        [
+          [
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          0
+        ],
+        false
+      ],
+      [
+        [
+          [
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          0
+        ],
+        [
+          [
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          1
+        ],
+        true
+      ],
+      [
+        [
+          [
+            0,
+            1,
+            0,
+            1,
+            0
+          ],
+          0
+        ],
+        [
+          [
+            0,
+            1,
+            0,
+            1,
+            0
+          ],
+          0
+        ],
+        false
+      ],
+      [
+        [
+          [
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          1
+        ],
+        [
+          [
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          0
+        ],
+        true
+      ],
+      [
+        [
+          [
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          1
+        ],
+        [
+          [
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          1
+        ],
+        false
+      ],
+      [
+        [
+          [
+            0,
+            1,
+            1,
+            1,
+            0
+          ],
+          0
+        ],
+        [
+          [
+            0,
+            1,
+            0,
+            1,
+            0
+          ],
+          3
+        ],
+        true
+      ],
+      [
+        [
+          [
+            0,
+            1,
+            0,
+            1,
+            0
+          ],
+          3
+        ],
+        [
+          [
+            0,
+            1,
+            1,
+            1,
+            0
+          ],
+          0
+        ],
+        true
+      ],
+      [
+        [
+          [
+            0,
+            1,
+            0,
+            1,
+            0
+          ],
+          3
+        ],
+        [
+          [
+            0,
+            1,
+            0,
+            1,
+            0
+          ],
+          3
+        ],
+        false
+      ],
+      [
+        [
+          [
+            0,
+            0,
+            1,
+            1,
+            1
+          ],
+          0
+        ],
+        [
+          [
+            0,
+            0,
+            1,
+            1,
+            1
+          ],
+          0
+        ],
+        false
+      ],
+      [
+        [
+          [
+            0,
+            0,
+            1,
+            1,
+            1
+          ],
+          0
+        ],
+        [
+          [
+            0,
+            1,
+            0,
+            1,
+            1
+          ],
+          2
+        ],
+        true
+      ],
+      [
+        [
+          [
+            0,
+            0,
+            1,
+            1,
+            1
+          ],
+          0
+        ],
+        [
+          [
+            1,
+            0,
+            0,
+            1,
+            1
+          ],
+          1
+        ],
+        true
+      ],
+      [
+        [
+          [
+            0,
+            1,
+            0,
+            1,
+            1
+          ],
+          2
+        ],
+        [
+          [
+            0,
+            0,
+            1,
+            1,
+            1
+          ],
+          0
+        ],
+        true
+      ],
+      [
+        [
+          [
+            0,
+            1,
+            0,
+            1,
+            1
+          ],
+          2
+        ],
+        [
+          [
+            0,
+            1,
+            0,
+            1,
+            1
+          ],
+          2
+        ],
+        false
+      ],
+      [
+        [
+          [
+            0,
+            1,
+            0,
+            1,
+            1
+          ],
+          2
+        ],
+        [
+          [
+            1,
+            0,
+            0,
+            1,
+            1
+          ],
+          1
+        ],
+        true
+      ],
+      [
+        [
+          [
+            1,
+            0,
+            0,
+            1,
+            1
+          ],
+          1
+        ],
+        [
+          [
+            0,
+            0,
+            1,
+            1,
+            1
+          ],
+          0
+        ],
+        true
+      ],
+      [
+        [
+          [
+            1,
+            0,
+            0,
+            1,
+            1
+          ],
+          1
+        ],
+        [
+          [
+            0,
+            1,
+            0,
+            1,
+            1
+          ],
+          2
+        ],
+        true
+      ],
+      [
+        [
+          [
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          0
+        ],
+        [
+          [
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          0
+        ],
+        false
+      ],
+      [
+        [
+          [
+            1,
+            1,
+            0,
+            0,
+            0
+          ],
+          0
+        ],
+        [
+          [
+            1,
+            1,
+            0,
+            0,
+            0
+          ],
+          0
+        ],
+        false
+      ],
+      [
+        [
+          [
+            0,
+            1,
+            1,
+            1,
+            1
+          ],
+          0
+        ],
+        [
+          [
+            0,
+            1,
+            1,
+            1,
+            1
+          ],
+          0
+        ],
+        false
+      ],
+      [
+        [
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          0
+        ],
+        [
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          0
+        ],
+        false
+      ],
+      [
+        [
+          [
+            0,
+            1,
+            0,
+            0,
+            1
+          ],
+          0
+        ],
+        [
+          [
+            0,
+            1,
+            0,
+            0,
+            1
+          ],
+          0
+        ],
+        false
+      ],
+      [
+        [
+          [
+            0,
+            1,
+            0,
+            0,
+            1
+          ],
+          0
+        ],
+        [
+          [
+            0,
+            0,
+            1,
+            0,
+            1
+          ],
+          2
+        ],
+        true
+      ],
+      [
+        [
+          [
+            0,
+            1,
+            0,
+            0,
+            1
+          ],
+          0
+        ],
+        [
+          [
+            1,
+            0,
+            0,
+            0,
+            1
+          ],
+          1
+        ],
+        true
+      ],
+      [
+        [
+          [
+            0,
+            0,
+            1,
+            0,
+            1
+          ],
+          2
+        ],
+        [
+          [
+            0,
+            1,
+            0,
+            0,
+            1
+          ],
+          0
+        ],
+        true
+      ],
+      [
+        [
+          [
+            0,
+            0,
+            1,
+            0,
+            1
+          ],
+          2
+        ],
+        [
+          [
+            0,
+            0,
+            1,
+            0,
+            1
+          ],
+          2
+        ],
+        false
+      ],
+      [
+        [
+          [
+            0,
+            0,
+            1,
+            0,
+            1
+          ],
+          2
+        ],
+        [
+          [
+            1,
+            0,
+            0,
+            0,
+            1
+          ],
+          1
+        ],
+        true
+      ],
+      [
+        [
+          [
+            1,
+            0,
+            0,
+            0,
+            1
+          ],
+          1
+        ],
+        [
+          [
+            0,
+            1,
+            0,
+            0,
+            1
+          ],
+          0
+        ],
+        true
+      ],
+      [
+        [
+          [
+            1,
+            0,
+            0,
+            0,
+            1
+          ],
+          1
+        ],
+        [
+          [
+            0,
+            0,
+            1,
+            0,
+            1
+          ],
+          2
+        ],
+        true
+      ],
+      [
+        [
+          [
+            0,
+            1,
+            1,
+            0,
+            0
+          ],
+          0
+        ],
+        [
+          [
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          3
+        ],
+        true
+      ],
+      [
+        [
+          [
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          3
+        ],
+        [
+          [
+            0,
+            1,
+            1,
+            0,
+            0
+          ],
+          0
+        ],
+        true
+      ],
+      [
+        [
+          [
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          3
+        ],
+        [
+          [
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          3
+        ],
+        false
+      ],
+      [
+        [
+          [
+            0,
+            1,
+            0,
+            1,
+            0
+          ],
+          0
+        ],
+        [
+          [
+            0,
+            1,
+            1,
+            1,
+            0
+          ],
+          3
+        ],
+        true
+      ],
+      [
+        [
+          [
+            0,
+            1,
+            1,
+            1,
+            0
+          ],
+          3
+        ],
+        [
+          [
+            0,
+            1,
+            0,
+            1,
+            0
+          ],
+          0
+        ],
+        true
+      ],
+      [
+        [
+          [
+            0,
+            1,
+            1,
+            1,
+            0
+          ],
+          3
+        ],
+        [
+          [
+            0,
+            1,
+            1,
+            1,
+            0
+          ],
+          3
+        ],
+        false
+      ]
+    ],
+    "edges": [
+      {
+        "source": 0,
+        "left_input": 0,
+        "right_input": 0,
+        "common_output": 1,
+        "target": 2
+      },
+      {
+        "source": 1,
+        "left_input": 0,
+        "right_input": 0,
+        "common_output": 0,
+        "target": 3
+      },
+      {
+        "source": 1,
+        "left_input": 2,
+        "right_input": 2,
+        "common_output": 2,
+        "target": 4
+      },
+      {
+        "source": 2,
+        "left_input": 0,
+        "right_input": 0,
+        "common_output": 2,
+        "target": 5
+      },
+      {
+        "source": 2,
+        "left_input": 1,
+        "right_input": 1,
+        "common_output": 3,
+        "target": 6
+      },
+      {
+        "source": 2,
+        "left_input": 1,
+        "right_input": 3,
+        "common_output": 3,
+        "target": 7
+      },
+      {
+        "source": 2,
+        "left_input": 3,
+        "right_input": 1,
+        "common_output": 3,
+        "target": 8
+      },
+      {
+        "source": 2,
+        "left_input": 3,
+        "right_input": 3,
+        "common_output": 3,
+        "target": 9
+      },
+      {
+        "source": 3,
+        "left_input": 0,
+        "right_input": 0,
+        "common_output": 3,
+        "target": 10
+      },
+      {
+        "source": 3,
+        "left_input": 0,
+        "right_input": 1,
+        "common_output": 3,
+        "target": 11
+      },
+      {
+        "source": 3,
+        "left_input": 0,
+        "right_input": 2,
+        "common_output": 3,
+        "target": 12
+      },
+      {
+        "source": 3,
+        "left_input": 1,
+        "right_input": 0,
+        "common_output": 3,
+        "target": 13
+      },
+      {
+        "source": 3,
+        "left_input": 1,
+        "right_input": 1,
+        "common_output": 3,
+        "target": 14
+      },
+      {
+        "source": 3,
+        "left_input": 1,
+        "right_input": 2,
+        "common_output": 3,
+        "target": 15
+      },
+      {
+        "source": 3,
+        "left_input": 2,
+        "right_input": 0,
+        "common_output": 3,
+        "target": 16
+      },
+      {
+        "source": 3,
+        "left_input": 2,
+        "right_input": 1,
+        "common_output": 3,
+        "target": 17
+      },
+      {
+        "source": 3,
+        "left_input": 2,
+        "right_input": 2,
+        "common_output": 3,
+        "target": 18
+      },
+      {
+        "source": 4,
+        "left_input": 0,
+        "right_input": 0,
+        "common_output": 1,
+        "target": 19
+      },
+      {
+        "source": 5,
+        "left_input": 0,
+        "right_input": 0,
+        "common_output": 1,
+        "target": 2
+      },
+      {
+        "source": 5,
+        "left_input": 0,
+        "right_input": 1,
+        "common_output": 1,
+        "target": 20
+      },
+      {
+        "source": 5,
+        "left_input": 0,
+        "right_input": 3,
+        "common_output": 1,
+        "target": 21
+      },
+      {
+        "source": 5,
+        "left_input": 1,
+        "right_input": 0,
+        "common_output": 1,
+        "target": 22
+      },
+      {
+        "source": 5,
+        "left_input": 1,
+        "right_input": 1,
+        "common_output": 1,
+        "target": 23
+      },
+      {
+        "source": 5,
+        "left_input": 1,
+        "right_input": 3,
+        "common_output": 1,
+        "target": 24
+      },
+      {
+        "source": 5,
+        "left_input": 3,
+        "right_input": 0,
+        "common_output": 1,
+        "target": 25
+      },
+      {
+        "source": 5,
+        "left_input": 3,
+        "right_input": 1,
+        "common_output": 1,
+        "target": 26
+      },
+      {
+        "source": 5,
+        "left_input": 3,
+        "right_input": 3,
+        "common_output": 1,
+        "target": 27
+      },
+      {
+        "source": 6,
+        "left_input": 0,
+        "right_input": 0,
+        "common_output": 1,
+        "target": 28
+      },
+      {
+        "source": 6,
+        "left_input": 0,
+        "right_input": 2,
+        "common_output": 1,
+        "target": 29
+      },
+      {
+        "source": 6,
+        "left_input": 1,
+        "right_input": 1,
+        "common_output": 0,
+        "target": 30
+      },
+      {
+        "source": 6,
+        "left_input": 2,
+        "right_input": 0,
+        "common_output": 1,
+        "target": 31
+      },
+      {
+        "source": 6,
+        "left_input": 2,
+        "right_input": 2,
+        "common_output": 1,
+        "target": 32
+      },
+      {
+        "source": 9,
+        "left_input": 0,
+        "right_input": 0,
+        "common_output": 2,
+        "target": 33
+      },
+      {
+        "source": 10,
+        "left_input": 0,
+        "right_input": 0,
+        "common_output": 0,
+        "target": 3
+      },
+      {
+        "source": 10,
+        "left_input": 1,
+        "right_input": 1,
+        "common_output": 2,
+        "target": 33
+      },
+      {
+        "source": 10,
+        "left_input": 1,
+        "right_input": 2,
+        "common_output": 2,
+        "target": 34
+      },
+      {
+        "source": 10,
+        "left_input": 2,
+        "right_input": 1,
+        "common_output": 2,
+        "target": 35
+      },
+      {
+        "source": 10,
+        "left_input": 2,
+        "right_input": 2,
+        "common_output": 2,
+        "target": 36
+      },
+      {
+        "source": 11,
+        "left_input": 0,
+        "right_input": 0,
+        "common_output": 0,
+        "target": 37
+      },
+      {
+        "source": 13,
+        "left_input": 0,
+        "right_input": 0,
+        "common_output": 0,
+        "target": 38
+      },
+      {
+        "source": 14,
+        "left_input": 0,
+        "right_input": 0,
+        "common_output": 0,
+        "target": 39
+      },
+      {
+        "source": 14,
+        "left_input": 1,
+        "right_input": 1,
+        "common_output": 1,
+        "target": 28
+      },
+      {
+        "source": 14,
+        "left_input": 1,
+        "right_input": 3,
+        "common_output": 1,
+        "target": 29
+      },
+      {
+        "source": 14,
+        "left_input": 3,
+        "right_input": 1,
+        "common_output": 1,
+        "target": 31
+      },
+      {
+        "source": 14,
+        "left_input": 3,
+        "right_input": 3,
+        "common_output": 1,
+        "target": 32
+      },
+      {
+        "source": 19,
+        "left_input": 0,
+        "right_input": 0,
+        "common_output": 0,
+        "target": 40
+      },
+      {
+        "source": 19,
+        "left_input": 0,
+        "right_input": 3,
+        "common_output": 0,
+        "target": 41
+      },
+      {
+        "source": 19,
+        "left_input": 1,
+        "right_input": 1,
+        "common_output": 2,
+        "target": 42
+      },
+      {
+        "source": 19,
+        "left_input": 3,
+        "right_input": 0,
+        "common_output": 0,
+        "target": 43
+      },
+      {
+        "source": 19,
+        "left_input": 3,
+        "right_input": 3,
+        "common_output": 0,
+        "target": 44
+      },
+      {
+        "source": 20,
+        "left_input": 0,
+        "right_input": 0,
+        "common_output": 2,
+        "target": 45
+      },
+      {
+        "source": 22,
+        "left_input": 0,
+        "right_input": 0,
+        "common_output": 2,
+        "target": 46
+      },
+      {
+        "source": 23,
+        "left_input": 0,
+        "right_input": 0,
+        "common_output": 2,
+        "target": 47
+      },
+      {
+        "source": 23,
+        "left_input": 1,
+        "right_input": 1,
+        "common_output": 0,
+        "target": 40
+      },
+      {
+        "source": 23,
+        "left_input": 1,
+        "right_input": 2,
+        "common_output": 0,
+        "target": 41
+      },
+      {
+        "source": 23,
+        "left_input": 2,
+        "right_input": 1,
+        "common_output": 0,
+        "target": 43
+      },
+      {
+        "source": 23,
+        "left_input": 2,
+        "right_input": 2,
+        "common_output": 0,
+        "target": 44
+      },
+      {
+        "source": 28,
+        "left_input": 0,
+        "right_input": 0,
+        "common_output": 3,
+        "target": 6
+      },
+      {
+        "source": 28,
+        "left_input": 0,
+        "right_input": 2,
+        "common_output": 3,
+        "target": 7
+      },
+      {
+        "source": 28,
+        "left_input": 1,
+        "right_input": 1,
+        "common_output": 2,
+        "target": 5
+      },
+      {
+        "source": 28,
+        "left_input": 2,
+        "right_input": 0,
+        "common_output": 3,
+        "target": 8
+      },
+      {
+        "source": 28,
+        "left_input": 2,
+        "right_input": 2,
+        "common_output": 3,
+        "target": 9
+      },
+      {
+        "source": 30,
+        "left_input": 0,
+        "right_input": 0,
+        "common_output": 3,
+        "target": 48
+      },
+      {
+        "source": 30,
+        "left_input": 0,
+        "right_input": 1,
+        "common_output": 3,
+        "target": 49
+      },
+      {
+        "source": 30,
+        "left_input": 0,
+        "right_input": 3,
+        "common_output": 3,
+        "target": 50
+      },
+      {
+        "source": 30,
+        "left_input": 1,
+        "right_input": 0,
+        "common_output": 3,
+        "target": 51
+      },
+      {
+        "source": 30,
+        "left_input": 1,
+        "right_input": 1,
+        "common_output": 3,
+        "target": 52
+      },
+      {
+        "source": 30,
+        "left_input": 1,
+        "right_input": 3,
+        "common_output": 3,
+        "target": 53
+      },
+      {
+        "source": 30,
+        "left_input": 3,
+        "right_input": 0,
+        "common_output": 3,
+        "target": 54
+      },
+      {
+        "source": 30,
+        "left_input": 3,
+        "right_input": 1,
+        "common_output": 3,
+        "target": 55
+      },
+      {
+        "source": 30,
+        "left_input": 3,
+        "right_input": 3,
+        "common_output": 3,
+        "target": 18
+      },
+      {
+        "source": 32,
+        "left_input": 0,
+        "right_input": 0,
+        "common_output": 0,
+        "target": 40
+      },
+      {
+        "source": 33,
+        "left_input": 0,
+        "right_input": 0,
+        "common_output": 1,
+        "target": 19
+      },
+      {
+        "source": 33,
+        "left_input": 1,
+        "right_input": 1,
+        "common_output": 2,
+        "target": 56
+      },
+      {
+        "source": 33,
+        "left_input": 3,
+        "right_input": 3,
+        "common_output": 0,
+        "target": 57
+      },
+      {
+        "source": 40,
+        "left_input": 0,
+        "right_input": 0,
+        "common_output": 3,
+        "target": 58
+      },
+      {
+        "source": 40,
+        "left_input": 1,
+        "right_input": 1,
+        "common_output": 0,
+        "target": 59
+      },
+      {
+        "source": 40,
+        "left_input": 3,
+        "right_input": 3,
+        "common_output": 2,
+        "target": 0
+      },
+      {
+        "source": 42,
+        "left_input": 0,
+        "right_input": 0,
+        "common_output": 1,
+        "target": 60
+      },
+      {
+        "source": 42,
+        "left_input": 0,
+        "right_input": 1,
+        "common_output": 1,
+        "target": 61
+      },
+      {
+        "source": 42,
+        "left_input": 0,
+        "right_input": 2,
+        "common_output": 1,
+        "target": 62
+      },
+      {
+        "source": 42,
+        "left_input": 1,
+        "right_input": 0,
+        "common_output": 1,
+        "target": 63
+      },
+      {
+        "source": 42,
+        "left_input": 1,
+        "right_input": 1,
+        "common_output": 1,
+        "target": 64
+      },
+      {
+        "source": 42,
+        "left_input": 1,
+        "right_input": 2,
+        "common_output": 1,
+        "target": 65
+      },
+      {
+        "source": 42,
+        "left_input": 2,
+        "right_input": 0,
+        "common_output": 1,
+        "target": 66
+      },
+      {
+        "source": 42,
+        "left_input": 2,
+        "right_input": 1,
+        "common_output": 1,
+        "target": 67
+      },
+      {
+        "source": 42,
+        "left_input": 2,
+        "right_input": 2,
+        "common_output": 1,
+        "target": 27
+      },
+      {
+        "source": 48,
+        "left_input": 0,
+        "right_input": 0,
+        "common_output": 0,
+        "target": 30
+      },
+      {
+        "source": 48,
+        "left_input": 1,
+        "right_input": 1,
+        "common_output": 1,
+        "target": 28
+      },
+      {
+        "source": 48,
+        "left_input": 1,
+        "right_input": 3,
+        "common_output": 1,
+        "target": 29
+      },
+      {
+        "source": 48,
+        "left_input": 3,
+        "right_input": 1,
+        "common_output": 1,
+        "target": 31
+      },
+      {
+        "source": 48,
+        "left_input": 3,
+        "right_input": 3,
+        "common_output": 1,
+        "target": 32
+      },
+      {
+        "source": 49,
+        "left_input": 0,
+        "right_input": 0,
+        "common_output": 0,
+        "target": 68
+      },
+      {
+        "source": 51,
+        "left_input": 0,
+        "right_input": 0,
+        "common_output": 0,
+        "target": 69
+      },
+      {
+        "source": 52,
+        "left_input": 0,
+        "right_input": 0,
+        "common_output": 0,
+        "target": 70
+      },
+      {
+        "source": 52,
+        "left_input": 1,
+        "right_input": 1,
+        "common_output": 2,
+        "target": 33
+      },
+      {
+        "source": 52,
+        "left_input": 1,
+        "right_input": 2,
+        "common_output": 2,
+        "target": 34
+      },
+      {
+        "source": 52,
+        "left_input": 2,
+        "right_input": 1,
+        "common_output": 2,
+        "target": 35
+      },
+      {
+        "source": 52,
+        "left_input": 2,
+        "right_input": 2,
+        "common_output": 2,
+        "target": 36
+      },
+      {
+        "source": 56,
+        "left_input": 0,
+        "right_input": 0,
+        "common_output": 2,
+        "target": 56
+      },
+      {
+        "source": 56,
+        "left_input": 1,
+        "right_input": 1,
+        "common_output": 1,
+        "target": 19
+      },
+      {
+        "source": 56,
+        "left_input": 2,
+        "right_input": 2,
+        "common_output": 0,
+        "target": 57
+      },
+      {
+        "source": 57,
+        "left_input": 0,
+        "right_input": 0,
+        "common_output": 3,
+        "target": 48
+      },
+      {
+        "source": 58,
+        "left_input": 0,
+        "right_input": 0,
+        "common_output": 2,
+        "target": 33
+      },
+      {
+        "source": 58,
+        "left_input": 0,
+        "right_input": 3,
+        "common_output": 2,
+        "target": 34
+      },
+      {
+        "source": 58,
+        "left_input": 1,
+        "right_input": 1,
+        "common_output": 0,
+        "target": 3
+      },
+      {
+        "source": 58,
+        "left_input": 3,
+        "right_input": 0,
+        "common_output": 2,
+        "target": 35
+      },
+      {
+        "source": 58,
+        "left_input": 3,
+        "right_input": 3,
+        "common_output": 2,
+        "target": 36
+      },
+      {
+        "source": 59,
+        "left_input": 0,
+        "right_input": 0,
+        "common_output": 0,
+        "target": 59
+      },
+      {
+        "source": 59,
+        "left_input": 1,
+        "right_input": 1,
+        "common_output": 3,
+        "target": 58
+      },
+      {
+        "source": 59,
+        "left_input": 2,
+        "right_input": 2,
+        "common_output": 2,
+        "target": 0
+      },
+      {
+        "source": 60,
+        "left_input": 0,
+        "right_input": 0,
+        "common_output": 2,
+        "target": 42
+      },
+      {
+        "source": 60,
+        "left_input": 1,
+        "right_input": 1,
+        "common_output": 0,
+        "target": 40
+      },
+      {
+        "source": 60,
+        "left_input": 1,
+        "right_input": 2,
+        "common_output": 0,
+        "target": 41
+      },
+      {
+        "source": 60,
+        "left_input": 2,
+        "right_input": 1,
+        "common_output": 0,
+        "target": 43
+      },
+      {
+        "source": 60,
+        "left_input": 2,
+        "right_input": 2,
+        "common_output": 0,
+        "target": 44
+      },
+      {
+        "source": 61,
+        "left_input": 0,
+        "right_input": 0,
+        "common_output": 2,
+        "target": 71
+      },
+      {
+        "source": 63,
+        "left_input": 0,
+        "right_input": 0,
+        "common_output": 2,
+        "target": 72
+      },
+      {
+        "source": 64,
+        "left_input": 0,
+        "right_input": 0,
+        "common_output": 2,
+        "target": 73
+      },
+      {
+        "source": 64,
+        "left_input": 1,
+        "right_input": 1,
+        "common_output": 3,
+        "target": 6
+      },
+      {
+        "source": 64,
+        "left_input": 1,
+        "right_input": 3,
+        "common_output": 3,
+        "target": 7
+      },
+      {
+        "source": 64,
+        "left_input": 3,
+        "right_input": 1,
+        "common_output": 3,
+        "target": 8
+      },
+      {
+        "source": 64,
+        "left_input": 3,
+        "right_input": 3,
+        "common_output": 3,
+        "target": 9
+      }
+    ],
+    "starts": [
+      {
+        "origin_symbol": 2,
+        "vertex": 0
+      },
+      {
+        "origin_symbol": 3,
+        "vertex": 1
+      }
+    ],
+    "compatible_terminal_vertices": [
+      1,
+      6,
+      18,
+      30,
+      39,
+      44,
+      58,
+      59
+    ],
+    "distinct_compatible_terminal_vertices": [],
+    "closed": true
+  },
+  "controls": {
+    "known_complete_classes": [
+      {
+        "originals": 36,
+        "normal_form": "200110",
+        "oracle_checked_decreasing_moves": 84
+      },
+      {
+        "originals": 60,
+        "normal_form": "2000001",
+        "oracle_checked_decreasing_moves": 160
+      },
+      {
+        "originals": 162,
+        "normal_form": "3011111012",
+        "oracle_checked_decreasing_moves": 513
+      }
+    ],
+    "third_update_merger": {
+      "normal_originals": [
+        "3000002",
+        "3000110"
+      ],
+      "tape": "001",
+      "second_images": [
+        "303030303",
+        "303031303"
+      ],
+      "common_third_image": "3210321032"
+    }
+  },
+  "source_sha256": {
+    "canonical_ancestry_certificate.py": "11485ffe3dcf9cb9b9a31839e9ad539e1d3d883f89e7bf7b2c1a31a9da1f9563",
+    "panel/cert33.py": "fc723bdceb17641934264d158c49952d89400e207312a11d9ab4007e63e4637f",
+    "aperiodic_mortality_audit.py": "957317a0548dbcae9f55ed4a033cda0044be4d654517027019316ce634d2d5e4",
+    "lower_multiplicity_certificate.py": "eeca86e26866dbe771a0f1c1eb7820d074fb2d8a5d2d62c108cf3d907c8725a4",
+    "rewrite_ancestry_certificate.py": "52af07ae27c8404a91b992f12a41b902316afa3ff4589a93349070893744c90a"
+  }
+}

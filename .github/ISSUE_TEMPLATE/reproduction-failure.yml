@@ -1,0 +1,23 @@
+name: Reproduction failure
+description: A script, certificate or check does not give the recorded result.
+labels: [reproduction]
+body:
+  - type: input
+    id: where
+    attributes: {label: Record id or file path}
+    validations: {required: true}
+  - type: input
+    id: commit
+    attributes: {label: Commit}
+    validations: {required: true}
+  - type: textarea
+    id: command
+    attributes: {label: Exact command run, render: shell}
+    validations: {required: true}
+  - type: textarea
+    id: output
+    attributes: {label: Output observed, and the output the record states, render: text}
+    validations: {required: true}
+  - type: input
+    id: env
+    attributes: {label: Environment (OS, Python, Lean, solver versions)}

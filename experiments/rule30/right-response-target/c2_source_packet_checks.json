@@ -1,0 +1,1542 @@
+{
+  "scope": "finite verification of proofs in RIGHT_RESPONSE_TARGET.md sections 11--13; RP open",
+  "checker_sha256": "2af887b040added1f0dac202dd10be9b46a39fcb3b156f7d225920228338243f",
+  "series": {
+    "integer_walk_reflection_and_series_cases": 4128,
+    "dyadic_packet_cases": 1104,
+    "selector_truth_table_cases": 16,
+    "series_degree": 192
+  },
+  "packets": {
+    "original_packets": [
+      [
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          5,
+          7
+        ],
+        [
+          6,
+          8
+        ]
+      ],
+      [
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          4,
+          8
+        ],
+        [
+          5,
+          9
+        ]
+      ]
+    ],
+    "visible_packets_seed8": [
+      [
+        [
+          4,
+          1
+        ],
+        [
+          5,
+          2
+        ]
+      ]
+    ],
+    "disjoint_visible_packets_seed56": [
+      [
+        [
+          6,
+          1
+        ],
+        [
+          7,
+          2
+        ]
+      ],
+      [
+        [
+          7,
+          4
+        ],
+        [
+          11,
+          8
+        ]
+      ]
+    ],
+    "visible_overlap_seed8": [
+      [
+        4,
+        1
+      ],
+      [
+        5,
+        2
+      ],
+      [
+        7,
+        4
+      ]
+    ],
+    "overlap_residue_visible_times_through_degree": [
+      8,
+      12,
+      20,
+      36,
+      68,
+      132
+    ],
+    "missing_mate": [
+      6,
+      8
+    ],
+    "next_actual_same_line": [
+      9,
+      11
+    ]
+  },
+  "visible_projection": {
+    "source_projection_cases": 512,
+    "boundary_projection_cases": 16,
+    "initial_projection_cases": 32,
+    "physical_coefficient_cutoff": 192,
+    "initial_physical_coefficient_cutoff": 188,
+    "individually_invisible_controls": [
+      [
+        2,
+        4
+      ],
+      [
+        6,
+        8
+      ],
+      [
+        9,
+        11
+      ],
+      [
+        4,
+        1
+      ]
+    ]
+  },
+  "observable_rewrites": {
+    "history": {
+      "seed": 8,
+      "duration": 8,
+      "drive": "0111"
+    },
+    "three_source_packet": [
+      {
+        "label": [
+          4,
+          3
+        ],
+        "actual_event": {
+          "time": 4,
+          "site": 3,
+          "row": 141,
+          "boundary": 0,
+          "creator": [
+            0,
+            1,
+            1,
+            0
+          ],
+          "collision": 1,
+          "boundary_correction": 0,
+          "advected_endpoint": 0,
+          "next_endpoint": 1,
+          "endpoint_change": 1
+        },
+        "projected_series_bits": 4295033108,
+        "first_visible_time": 8
+      },
+      {
+        "label": [
+          5,
+          4
+        ],
+        "actual_event": {
+          "time": 5,
+          "site": 4,
+          "row": 469,
+          "boundary": 1,
+          "creator": [
+            1,
+            0,
+            1,
+            0
+          ],
+          "collision": 1,
+          "boundary_correction": 0,
+          "advected_endpoint": 1,
+          "next_endpoint": 0,
+          "endpoint_change": -1
+        },
+        "projected_series_bits": 12885099320,
+        "first_visible_time": 12
+      },
+      {
+        "label": [
+          5,
+          2
+        ],
+        "actual_event": {
+          "time": 5,
+          "site": 2,
+          "row": 469,
+          "boundary": 1,
+          "creator": [
+            1,
+            0,
+            1,
+            0
+          ],
+          "collision": 1,
+          "boundary_correction": 0,
+          "advected_endpoint": 1,
+          "next_endpoint": 0,
+          "endpoint_change": -1
+        },
+        "projected_series_bits": 8590066220,
+        "first_visible_time": 8
+      }
+    ],
+    "zero_certificate_original_occurrence_ids": [
+      [
+        "source",
+        4,
+        3
+      ],
+      [
+        "source",
+        5,
+        2
+      ],
+      [
+        "source",
+        5,
+        4
+      ]
+    ],
+    "effective_replacement": {
+      "coordinate": [
+        5,
+        2
+      ],
+      "leaves": [
+        [
+          "source",
+          4,
+          3
+        ],
+        [
+          "source",
+          5,
+          4
+        ]
+      ],
+      "canceled_by_actual_occurrence": [
+        "source",
+        5,
+        2
+      ]
+    },
+    "overlap_with_C19": {
+      "shared_occurrence": [
+        "source",
+        5,
+        2
+      ],
+      "xor_certificate_leaves": [
+        [
+          "drive",
+          5,
+          1
+        ],
+        [
+          "source",
+          4,
+          1
+        ],
+        [
+          "source",
+          4,
+          3
+        ],
+        [
+          "source",
+          5,
+          4
+        ]
+      ],
+      "union_residue": [
+        "source",
+        5,
+        2
+      ]
+    },
+    "unoccupied_effective_replacement": {
+      "actual_leaves": [
+        [
+          5,
+          2
+        ],
+        [
+          6,
+          3
+        ]
+      ],
+      "coordinate": [
+        6,
+        1
+      ],
+      "physical_row": 596,
+      "creator": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "collision": 1,
+      "boundary_correction": 1,
+      "physical_source_present": false
+    },
+    "shared_lifetime_drive": {
+      "births": [
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          3
+        ]
+      ],
+      "deaths": [
+        [
+          5,
+          2
+        ],
+        [
+          5,
+          4
+        ]
+      ],
+      "drive_time": 5,
+      "combined_drive_parity": 0,
+      "unmasked_residue": [
+        "source",
+        4,
+        1
+      ],
+      "visible_residue": 0
+    },
+    "independent_walk_transfer_cases": 3,
+    "boundary_rewrite_cases": 32
+  },
+  "zero_ray_involution_terms": 2860,
+  "initial_edge_matching": {
+    "actual_edge_ray_firings": 1320,
+    "integer_ray_matching_cases": 1320,
+    "widths": [
+      3,
+      4,
+      7,
+      16,
+      64
+    ],
+    "drive": "binary-digit parity of time"
+  },
+  "causal_pole_example": {
+    "actual_seed": 6,
+    "A_exponents": [
+      -3,
+      -1
+    ],
+    "B_exponents": [
+      -4
+    ],
+    "first_arrival": 3
+  },
+  "edge_strips": {
+    "physical_diagonal_recurrence_and_period_cases": 43509,
+    "ray_normal_forms": 180,
+    "forms_with_negative_laurent_powers": 146,
+    "seeds": 10,
+    "drives": 3,
+    "maximum_edge_depth": 6
+  },
+  "complete_returns": [
+    {
+      "seed": 8,
+      "duration": 8,
+      "tau": 2,
+      "rows": [
+        8,
+        28,
+        39,
+        120,
+        141,
+        469,
+        596,
+        2007,
+        2128
+      ],
+      "macro_rows": [
+        8,
+        141,
+        2128
+      ],
+      "events": [
+        {
+          "time": 1,
+          "site": 3,
+          "row": 28,
+          "boundary": 1,
+          "creator": [
+            0,
+            1,
+            1,
+            1
+          ],
+          "collision": 1,
+          "boundary_correction": 0,
+          "advected_endpoint": 0,
+          "next_endpoint": 1,
+          "endpoint_change": 1
+        },
+        {
+          "time": 2,
+          "site": 4,
+          "row": 39,
+          "boundary": 1,
+          "creator": [
+            1,
+            0,
+            0,
+            1
+          ],
+          "collision": 1,
+          "boundary_correction": 0,
+          "advected_endpoint": 1,
+          "next_endpoint": 0,
+          "endpoint_change": -1
+        },
+        {
+          "time": 3,
+          "site": 1,
+          "row": 120,
+          "boundary": 1,
+          "creator": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "collision": 0,
+          "boundary_correction": 1,
+          "advected_endpoint": 0,
+          "next_endpoint": 1,
+          "endpoint_change": 1
+        },
+        {
+          "time": 3,
+          "site": 4,
+          "row": 120,
+          "boundary": 1,
+          "creator": [
+            0,
+            1,
+            1,
+            1
+          ],
+          "collision": 1,
+          "boundary_correction": 0,
+          "advected_endpoint": 0,
+          "next_endpoint": 1,
+          "endpoint_change": 1
+        },
+        {
+          "time": 4,
+          "site": 1,
+          "row": 141,
+          "boundary": 0,
+          "creator": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "collision": 1,
+          "boundary_correction": 0,
+          "advected_endpoint": 0,
+          "next_endpoint": 1,
+          "endpoint_change": 1
+        },
+        {
+          "time": 4,
+          "site": 2,
+          "row": 141,
+          "boundary": 0,
+          "creator": [
+            1,
+            0,
+            1,
+            1
+          ],
+          "collision": 1,
+          "boundary_correction": 0,
+          "advected_endpoint": 1,
+          "next_endpoint": 0,
+          "endpoint_change": -1
+        },
+        {
+          "time": 4,
+          "site": 3,
+          "row": 141,
+          "boundary": 0,
+          "creator": [
+            0,
+            1,
+            1,
+            0
+          ],
+          "collision": 1,
+          "boundary_correction": 0,
+          "advected_endpoint": 0,
+          "next_endpoint": 1,
+          "endpoint_change": 1
+        },
+        {
+          "time": 5,
+          "site": 2,
+          "row": 469,
+          "boundary": 1,
+          "creator": [
+            1,
+            0,
+            1,
+            0
+          ],
+          "collision": 1,
+          "boundary_correction": 0,
+          "advected_endpoint": 1,
+          "next_endpoint": 0,
+          "endpoint_change": -1
+        },
+        {
+          "time": 5,
+          "site": 3,
+          "row": 469,
+          "boundary": 1,
+          "creator": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "collision": 1,
+          "boundary_correction": 0,
+          "advected_endpoint": 0,
+          "next_endpoint": 1,
+          "endpoint_change": 1
+        },
+        {
+          "time": 5,
+          "site": 4,
+          "row": 469,
+          "boundary": 1,
+          "creator": [
+            1,
+            0,
+            1,
+            0
+          ],
+          "collision": 1,
+          "boundary_correction": 0,
+          "advected_endpoint": 1,
+          "next_endpoint": 0,
+          "endpoint_change": -1
+        },
+        {
+          "time": 5,
+          "site": 5,
+          "row": 469,
+          "boundary": 1,
+          "creator": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "collision": 1,
+          "boundary_correction": 0,
+          "advected_endpoint": 0,
+          "next_endpoint": 1,
+          "endpoint_change": 1
+        },
+        {
+          "time": 5,
+          "site": 6,
+          "row": 469,
+          "boundary": 1,
+          "creator": [
+            1,
+            0,
+            1,
+            1
+          ],
+          "collision": 1,
+          "boundary_correction": 0,
+          "advected_endpoint": 1,
+          "next_endpoint": 0,
+          "endpoint_change": -1
+        },
+        {
+          "time": 5,
+          "site": 7,
+          "row": 469,
+          "boundary": 1,
+          "creator": [
+            0,
+            1,
+            1,
+            1
+          ],
+          "collision": 1,
+          "boundary_correction": 0,
+          "advected_endpoint": 0,
+          "next_endpoint": 1,
+          "endpoint_change": 1
+        },
+        {
+          "time": 6,
+          "site": 3,
+          "row": 596,
+          "boundary": 1,
+          "creator": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "collision": 1,
+          "boundary_correction": 0,
+          "advected_endpoint": 0,
+          "next_endpoint": 1,
+          "endpoint_change": 1
+        },
+        {
+          "time": 6,
+          "site": 4,
+          "row": 596,
+          "boundary": 1,
+          "creator": [
+            1,
+            0,
+            1,
+            0
+          ],
+          "collision": 1,
+          "boundary_correction": 0,
+          "advected_endpoint": 1,
+          "next_endpoint": 0,
+          "endpoint_change": -1
+        },
+        {
+          "time": 6,
+          "site": 5,
+          "row": 596,
+          "boundary": 1,
+          "creator": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "collision": 1,
+          "boundary_correction": 0,
+          "advected_endpoint": 0,
+          "next_endpoint": 1,
+          "endpoint_change": 1
+        },
+        {
+          "time": 6,
+          "site": 6,
+          "row": 596,
+          "boundary": 1,
+          "creator": [
+            1,
+            0,
+            1,
+            0
+          ],
+          "collision": 1,
+          "boundary_correction": 0,
+          "advected_endpoint": 1,
+          "next_endpoint": 0,
+          "endpoint_change": -1
+        },
+        {
+          "time": 6,
+          "site": 8,
+          "row": 596,
+          "boundary": 1,
+          "creator": [
+            1,
+            0,
+            0,
+            1
+          ],
+          "collision": 1,
+          "boundary_correction": 0,
+          "advected_endpoint": 1,
+          "next_endpoint": 0,
+          "endpoint_change": -1
+        },
+        {
+          "time": 7,
+          "site": 4,
+          "row": 2007,
+          "boundary": 1,
+          "creator": [
+            1,
+            0,
+            1,
+            0
+          ],
+          "collision": 1,
+          "boundary_correction": 0,
+          "advected_endpoint": 1,
+          "next_endpoint": 0,
+          "endpoint_change": -1
+        },
+        {
+          "time": 7,
+          "site": 5,
+          "row": 2007,
+          "boundary": 1,
+          "creator": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "collision": 1,
+          "boundary_correction": 0,
+          "advected_endpoint": 0,
+          "next_endpoint": 1,
+          "endpoint_change": 1
+        },
+        {
+          "time": 7,
+          "site": 6,
+          "row": 2007,
+          "boundary": 1,
+          "creator": [
+            1,
+            0,
+            1,
+            1
+          ],
+          "collision": 1,
+          "boundary_correction": 0,
+          "advected_endpoint": 1,
+          "next_endpoint": 0,
+          "endpoint_change": -1
+        },
+        {
+          "time": 7,
+          "site": 7,
+          "row": 2007,
+          "boundary": 1,
+          "creator": [
+            0,
+            1,
+            1,
+            1
+          ],
+          "collision": 1,
+          "boundary_correction": 0,
+          "advected_endpoint": 0,
+          "next_endpoint": 1,
+          "endpoint_change": 1
+        }
+      ]
+    },
+    {
+      "seed": 56,
+      "duration": 12,
+      "tau": 3,
+      "rows": [
+        56,
+        76,
+        247,
+        272,
+        953,
+        1167,
+        4048,
+        4185,
+        14542,
+        19827,
+        62748,
+        71079,
+        242872
+      ],
+      "macro_rows": [
+        56,
+        953,
+        14542,
+        242872
+      ],
+      "events": [
+        {
+          "time": 0,
+          "site": 4,
+          "row": 56,
+          "boundary": 0,
+          "creator": [
+            0,
+            1,
+            1,
+            1
+          ],
+          "collision": 1,
+          "boundary_correction": 0,
+          "advected_endpoint": 0,
+          "next_endpoint": 1,
+          "endpoint_change": 1
+        },
+        {
+          "time": 1,
+          "site": 3,
+          "row": 76,
+          "boundary": 1,
+          "creator": [
+            0,
+            1,
+            1,
+            0
+          ],
+          "collision": 1,
+          "boundary_correction": 0,
+          "advected_endpoint": 0,
+          "next_endpoint": 1,
+          "endpoint_change": 1
+        },
+        {
+          "time": 1,
+          "site": 5,
+          "row": 76,
+          "boundary": 1,
+          "creator": [
+            1,
+            0,
+            0,
+            1
+          ],
+          "collision": 1,
+          "boundary_correction": 0,
+          "advected_endpoint": 1,
+          "next_endpoint": 0,
+          "endpoint_change": -1
+        },
+        {
+          "time": 2,
+          "site": 4,
+          "row": 247,
+          "boundary": 1,
+          "creator": [
+            1,
+            0,
+            1,
+            1
+          ],
+          "collision": 1,
+          "boundary_correction": 0,
+          "advected_endpoint": 1,
+          "next_endpoint": 0,
+          "endpoint_change": -1
+        },
+        {
+          "time": 2,
+          "site": 5,
+          "row": 247,
+          "boundary": 1,
+          "creator": [
+            0,
+            1,
+            1,
+            1
+          ],
+          "collision": 1,
+          "boundary_correction": 0,
+          "advected_endpoint": 0,
+          "next_endpoint": 1,
+          "endpoint_change": 1
+        },
+        {
+          "time": 3,
+          "site": 1,
+          "row": 272,
+          "boundary": 1,
+          "creator": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "collision": 0,
+          "boundary_correction": 1,
+          "advected_endpoint": 0,
+          "next_endpoint": 1,
+          "endpoint_change": 1
+        },
+        {
+          "time": 4,
+          "site": 2,
+          "row": 953,
+          "boundary": 0,
+          "creator": [
+            1,
+            0,
+            0,
+            1
+          ],
+          "collision": 1,
+          "boundary_correction": 0,
+          "advected_endpoint": 1,
+          "next_endpoint": 0,
+          "endpoint_change": -1
+        },
+        {
+          "time": 4,
+          "site": 4,
+          "row": 953,
+          "boundary": 0,
+          "creator": [
+            0,
+            1,
+            1,
+            1
+          ],
+          "collision": 1,
+          "boundary_correction": 0,
+          "advected_endpoint": 0,
+          "next_endpoint": 1,
+          "endpoint_change": 1
+        },
+        {
+          "time": 4,
+          "site": 7,
+          "row": 953,
+          "boundary": 0,
+          "creator": [
+            1,
+            0,
+            1,
+            1
+          ],
+          "collision": 1,
+          "boundary_correction": 0,
+          "advected_endpoint": 1,
+          "next_endpoint": 0,
+          "endpoint_change": -1
+        },
+        {
+          "time": 4,
+          "site": 8,
+          "row": 953,
+          "boundary": 0,
+          "creator": [
+            0,
+            1,
+            1,
+            1
+          ],
+          "collision": 1,
+          "boundary_correction": 0,
+          "advected_endpoint": 0,
+          "next_endpoint": 1,
+          "endpoint_change": 1
+        },
+        {
+          "time": 5,
+          "site": 9,
+          "row": 1167,
+          "boundary": 1,
+          "creator": [
+            1,
+            0,
+            0,
+            1
+          ],
+          "collision": 1,
+          "boundary_correction": 0,
+          "advected_endpoint": 1,
+          "next_endpoint": 0,
+          "endpoint_change": -1
+        },
+        {
+          "time": 6,
+          "site": 1,
+          "row": 4048,
+          "boundary": 1,
+          "creator": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "collision": 0,
+          "boundary_correction": 1,
+          "advected_endpoint": 0,
+          "next_endpoint": 1,
+          "endpoint_change": 1
+        },
+        {
+          "time": 6,
+          "site": 5,
+          "row": 4048,
+          "boundary": 1,
+          "creator": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "collision": 1,
+          "boundary_correction": 0,
+          "advected_endpoint": 0,
+          "next_endpoint": 1,
+          "endpoint_change": 1
+        },
+        {
+          "time": 6,
+          "site": 6,
+          "row": 4048,
+          "boundary": 1,
+          "creator": [
+            1,
+            0,
+            1,
+            1
+          ],
+          "collision": 1,
+          "boundary_correction": 0,
+          "advected_endpoint": 1,
+          "next_endpoint": 0,
+          "endpoint_change": -1
+        },
+        {
+          "time": 6,
+          "site": 7,
+          "row": 4048,
+          "boundary": 1,
+          "creator": [
+            0,
+            1,
+            1,
+            1
+          ],
+          "collision": 1,
+          "boundary_correction": 0,
+          "advected_endpoint": 0,
+          "next_endpoint": 1,
+          "endpoint_change": 1
+        },
+        {
+          "time": 7,
+          "site": 2,
+          "row": 4185,
+          "boundary": 1,
+          "creator": [
+            1,
+            0,
+            0,
+            1
+          ],
+          "collision": 1,
+          "boundary_correction": 0,
+          "advected_endpoint": 1,
+          "next_endpoint": 0,
+          "endpoint_change": -1
+        },
+        {
+          "time": 7,
+          "site": 4,
+          "row": 4185,
+          "boundary": 1,
+          "creator": [
+            0,
+            1,
+            1,
+            0
+          ],
+          "collision": 1,
+          "boundary_correction": 0,
+          "advected_endpoint": 0,
+          "next_endpoint": 1,
+          "endpoint_change": 1
+        },
+        {
+          "time": 7,
+          "site": 6,
+          "row": 4185,
+          "boundary": 1,
+          "creator": [
+            1,
+            0,
+            1,
+            0
+          ],
+          "collision": 1,
+          "boundary_correction": 0,
+          "advected_endpoint": 1,
+          "next_endpoint": 0,
+          "endpoint_change": -1
+        },
+        {
+          "time": 8,
+          "site": 2,
+          "row": 14542,
+          "boundary": 0,
+          "creator": [
+            0,
+            1,
+            1,
+            1
+          ],
+          "collision": 1,
+          "boundary_correction": 0,
+          "advected_endpoint": 0,
+          "next_endpoint": 1,
+          "endpoint_change": 1
+        },
+        {
+          "time": 8,
+          "site": 5,
+          "row": 14542,
+          "boundary": 0,
+          "creator": [
+            1,
+            0,
+            0,
+            1
+          ],
+          "collision": 1,
+          "boundary_correction": 0,
+          "advected_endpoint": 1,
+          "next_endpoint": 0,
+          "endpoint_change": -1
+        },
+        {
+          "time": 8,
+          "site": 7,
+          "row": 14542,
+          "boundary": 0,
+          "creator": [
+            0,
+            1,
+            1,
+            0
+          ],
+          "collision": 1,
+          "boundary_correction": 0,
+          "advected_endpoint": 0,
+          "next_endpoint": 1,
+          "endpoint_change": 1
+        },
+        {
+          "time": 8,
+          "site": 12,
+          "row": 14542,
+          "boundary": 0,
+          "creator": [
+            0,
+            1,
+            1,
+            1
+          ],
+          "collision": 1,
+          "boundary_correction": 0,
+          "advected_endpoint": 0,
+          "next_endpoint": 1,
+          "endpoint_change": 1
+        },
+        {
+          "time": 9,
+          "site": 3,
+          "row": 19827,
+          "boundary": 1,
+          "creator": [
+            1,
+            0,
+            0,
+            1
+          ],
+          "collision": 1,
+          "boundary_correction": 0,
+          "advected_endpoint": 1,
+          "next_endpoint": 0,
+          "endpoint_change": -1
+        },
+        {
+          "time": 9,
+          "site": 5,
+          "row": 19827,
+          "boundary": 1,
+          "creator": [
+            0,
+            1,
+            1,
+            1
+          ],
+          "collision": 1,
+          "boundary_correction": 0,
+          "advected_endpoint": 0,
+          "next_endpoint": 1,
+          "endpoint_change": 1
+        },
+        {
+          "time": 9,
+          "site": 8,
+          "row": 19827,
+          "boundary": 1,
+          "creator": [
+            1,
+            0,
+            1,
+            0
+          ],
+          "collision": 1,
+          "boundary_correction": 0,
+          "advected_endpoint": 1,
+          "next_endpoint": 0,
+          "endpoint_change": -1
+        },
+        {
+          "time": 9,
+          "site": 9,
+          "row": 19827,
+          "boundary": 1,
+          "creator": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "collision": 1,
+          "boundary_correction": 0,
+          "advected_endpoint": 0,
+          "next_endpoint": 1,
+          "endpoint_change": 1
+        },
+        {
+          "time": 9,
+          "site": 10,
+          "row": 19827,
+          "boundary": 1,
+          "creator": [
+            1,
+            0,
+            1,
+            1
+          ],
+          "collision": 1,
+          "boundary_correction": 0,
+          "advected_endpoint": 1,
+          "next_endpoint": 0,
+          "endpoint_change": -1
+        },
+        {
+          "time": 9,
+          "site": 11,
+          "row": 19827,
+          "boundary": 1,
+          "creator": [
+            0,
+            1,
+            1,
+            0
+          ],
+          "collision": 1,
+          "boundary_correction": 0,
+          "advected_endpoint": 0,
+          "next_endpoint": 1,
+          "endpoint_change": 1
+        },
+        {
+          "time": 9,
+          "site": 13,
+          "row": 19827,
+          "boundary": 1,
+          "creator": [
+            1,
+            0,
+            0,
+            1
+          ],
+          "collision": 1,
+          "boundary_correction": 0,
+          "advected_endpoint": 1,
+          "next_endpoint": 0,
+          "endpoint_change": -1
+        },
+        {
+          "time": 10,
+          "site": 3,
+          "row": 62748,
+          "boundary": 1,
+          "creator": [
+            0,
+            1,
+            1,
+            1
+          ],
+          "collision": 1,
+          "boundary_correction": 0,
+          "advected_endpoint": 0,
+          "next_endpoint": 1,
+          "endpoint_change": 1
+        },
+        {
+          "time": 10,
+          "site": 9,
+          "row": 62748,
+          "boundary": 1,
+          "creator": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "collision": 1,
+          "boundary_correction": 0,
+          "advected_endpoint": 0,
+          "next_endpoint": 1,
+          "endpoint_change": 1
+        },
+        {
+          "time": 10,
+          "site": 10,
+          "row": 62748,
+          "boundary": 1,
+          "creator": [
+            1,
+            0,
+            1,
+            0
+          ],
+          "collision": 1,
+          "boundary_correction": 0,
+          "advected_endpoint": 1,
+          "next_endpoint": 0,
+          "endpoint_change": -1
+        },
+        {
+          "time": 10,
+          "site": 11,
+          "row": 62748,
+          "boundary": 1,
+          "creator": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "collision": 1,
+          "boundary_correction": 0,
+          "advected_endpoint": 0,
+          "next_endpoint": 1,
+          "endpoint_change": 1
+        },
+        {
+          "time": 10,
+          "site": 12,
+          "row": 62748,
+          "boundary": 1,
+          "creator": [
+            1,
+            0,
+            1,
+            1
+          ],
+          "collision": 1,
+          "boundary_correction": 0,
+          "advected_endpoint": 1,
+          "next_endpoint": 0,
+          "endpoint_change": -1
+        },
+        {
+          "time": 10,
+          "site": 13,
+          "row": 62748,
+          "boundary": 1,
+          "creator": [
+            0,
+            1,
+            1,
+            1
+          ],
+          "collision": 1,
+          "boundary_correction": 0,
+          "advected_endpoint": 0,
+          "next_endpoint": 1,
+          "endpoint_change": 1
+        },
+        {
+          "time": 11,
+          "site": 4,
+          "row": 71079,
+          "boundary": 1,
+          "creator": [
+            1,
+            0,
+            0,
+            1
+          ],
+          "collision": 1,
+          "boundary_correction": 0,
+          "advected_endpoint": 1,
+          "next_endpoint": 0,
+          "endpoint_change": -1
+        },
+        {
+          "time": 11,
+          "site": 6,
+          "row": 71079,
+          "boundary": 1,
+          "creator": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "collision": 1,
+          "boundary_correction": 0,
+          "advected_endpoint": 0,
+          "next_endpoint": 1,
+          "endpoint_change": 1
+        },
+        {
+          "time": 11,
+          "site": 7,
+          "row": 71079,
+          "boundary": 1,
+          "creator": [
+            1,
+            0,
+            1,
+            1
+          ],
+          "collision": 1,
+          "boundary_correction": 0,
+          "advected_endpoint": 1,
+          "next_endpoint": 0,
+          "endpoint_change": -1
+        },
+        {
+          "time": 11,
+          "site": 8,
+          "row": 71079,
+          "boundary": 1,
+          "creator": [
+            0,
+            1,
+            1,
+            0
+          ],
+          "collision": 1,
+          "boundary_correction": 0,
+          "advected_endpoint": 0,
+          "next_endpoint": 1,
+          "endpoint_change": 1
+        },
+        {
+          "time": 11,
+          "site": 10,
+          "row": 71079,
+          "boundary": 1,
+          "creator": [
+            1,
+            0,
+            1,
+            0
+          ],
+          "collision": 1,
+          "boundary_correction": 0,
+          "advected_endpoint": 1,
+          "next_endpoint": 0,
+          "endpoint_change": -1
+        },
+        {
+          "time": 11,
+          "site": 11,
+          "row": 71079,
+          "boundary": 1,
+          "creator": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "collision": 1,
+          "boundary_correction": 0,
+          "advected_endpoint": 0,
+          "next_endpoint": 1,
+          "endpoint_change": 1
+        },
+        {
+          "time": 11,
+          "site": 12,
+          "row": 71079,
+          "boundary": 1,
+          "creator": [
+            1,
+            0,
+            1,
+            0
+          ],
+          "collision": 1,
+          "boundary_correction": 0,
+          "advected_endpoint": 1,
+          "next_endpoint": 0,
+          "endpoint_change": -1
+        }
+      ]
+    }
+  ],
+  "discovery_corrections": [
+    {
+      "refuted": "J_(4,1) has a coefficient at time 8",
+      "corrected": "J_(4,1) is phase-two-only; J_(5,2) is visible at time 8"
+    }
+  ],
+  "implementation_corrections": [
+    "Advance the local row in the edge-strip checker; its first draft omitted this assignment."
+  ],
+  "inputs": {
+    "supplied_note_sha256": "ddc2a480aad16708df8004f19ad99556e09524503b003e7731451c591a9932d3",
+    "panel_transcript_path": "/Users/davidcondrey/rule30-panels/2026-10-07/transcript.md",
+    "panel_transcript_sha256": "de14148df7fc43feb0c19a9bbf516ec1642f45707581f344acf8f8ff115a5b02"
+  }
+}

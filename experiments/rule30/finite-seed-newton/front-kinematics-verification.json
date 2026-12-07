@@ -1,0 +1,742 @@
+{
+  "status": "passed",
+  "scope": "Exact one-microstep retreat kinematics of the lattice front: net retreats occur only at three (phase, residue) gates with difference cells beside the front, six decisions and the unconditional retreat with x_{F+1}=1 bounce by one cell, a retreat lands at or before the first two consecutive agreeing cells, and without a net retreat an advance is forced within a bounded run. No settling theorem.",
+  "retreats": {
+    "pattern_cells": 10,
+    "pairs": 28,
+    "patterns_per_pair": 1024,
+    "classes": {
+      "0,0": {
+        "move": "advance",
+        "by_difference_bits": {
+          "00": [
+            -1
+          ],
+          "01": [
+            -1
+          ],
+          "10": [
+            -1
+          ],
+          "11": [
+            -1
+          ]
+        }
+      },
+      "0,1": {
+        "move": "advance",
+        "by_difference_bits": {
+          "00": [
+            -1
+          ],
+          "01": [
+            -1
+          ],
+          "10": [
+            -1
+          ],
+          "11": [
+            -1
+          ]
+        }
+      },
+      "0,2": {
+        "move": "advance",
+        "by_difference_bits": {
+          "00": [
+            -1
+          ],
+          "01": [
+            -1
+          ],
+          "10": [
+            -1
+          ],
+          "11": [
+            -1
+          ]
+        }
+      },
+      "0,3": {
+        "move": "stay",
+        "by_difference_bits": {
+          "00": [
+            0
+          ],
+          "01": [
+            0
+          ],
+          "10": [
+            0
+          ],
+          "11": [
+            0
+          ]
+        }
+      },
+      "0,4": {
+        "move": "advance",
+        "by_difference_bits": {
+          "00": [
+            -1
+          ],
+          "01": [
+            -1
+          ],
+          "10": [
+            -1
+          ],
+          "11": [
+            -1
+          ]
+        }
+      },
+      "0,5": {
+        "move": "advance",
+        "by_difference_bits": {
+          "00": [
+            -1
+          ],
+          "01": [
+            -1
+          ],
+          "10": [
+            -1
+          ],
+          "11": [
+            -1
+          ]
+        }
+      },
+      "0,6": {
+        "move": "advance",
+        "by_difference_bits": {
+          "00": [
+            -1
+          ],
+          "01": [
+            -1
+          ],
+          "10": [
+            -1
+          ],
+          "11": [
+            -1
+          ]
+        }
+      },
+      "1,0": {
+        "move": "advance",
+        "by_difference_bits": {
+          "00": [
+            -1
+          ],
+          "01": [
+            -1
+          ],
+          "10": [
+            -1
+          ],
+          "11": [
+            -1
+          ]
+        }
+      },
+      "1,1": {
+        "move": "advance",
+        "by_difference_bits": {
+          "00": [
+            -1
+          ],
+          "01": [
+            -1
+          ],
+          "10": [
+            -1
+          ],
+          "11": [
+            -1
+          ]
+        }
+      },
+      "1,2": {
+        "move": "decision",
+        "by_difference_bits": {
+          "00": [
+            1
+          ],
+          "01": [
+            1
+          ],
+          "10": [
+            0
+          ],
+          "11": [
+            0
+          ]
+        }
+      },
+      "1,3": {
+        "move": "decision",
+        "by_difference_bits": {
+          "00": [
+            0
+          ],
+          "01": [
+            0
+          ],
+          "10": [
+            2,
+            3
+          ],
+          "11": [
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ]
+        }
+      },
+      "1,4": {
+        "move": "stay",
+        "by_difference_bits": {
+          "00": [
+            0
+          ],
+          "01": [
+            0
+          ],
+          "10": [
+            0
+          ],
+          "11": [
+            0
+          ]
+        }
+      },
+      "1,5": {
+        "move": "advance",
+        "by_difference_bits": {
+          "00": [
+            -1
+          ],
+          "01": [
+            -1
+          ],
+          "10": [
+            -1
+          ],
+          "11": [
+            -1
+          ]
+        }
+      },
+      "1,6": {
+        "move": "advance",
+        "by_difference_bits": {
+          "00": [
+            -1
+          ],
+          "01": [
+            -1
+          ],
+          "10": [
+            -1
+          ],
+          "11": [
+            -1
+          ]
+        }
+      },
+      "2,0": {
+        "move": "advance",
+        "by_difference_bits": {
+          "00": [
+            -1
+          ],
+          "01": [
+            -1
+          ],
+          "10": [
+            -1
+          ],
+          "11": [
+            -1
+          ]
+        }
+      },
+      "2,1": {
+        "move": "decision",
+        "by_difference_bits": {
+          "00": [
+            0
+          ],
+          "01": [
+            0
+          ],
+          "10": [
+            2,
+            3,
+            5,
+            6,
+            7
+          ],
+          "11": [
+            2
+          ]
+        }
+      },
+      "2,2": {
+        "move": "stay",
+        "by_difference_bits": {
+          "00": [
+            0
+          ],
+          "01": [
+            0
+          ],
+          "10": [
+            0
+          ],
+          "11": [
+            0
+          ]
+        }
+      },
+      "2,3": {
+        "move": "advance",
+        "by_difference_bits": {
+          "00": [
+            -1
+          ],
+          "01": [
+            -1
+          ],
+          "10": [
+            -1
+          ],
+          "11": [
+            -1
+          ]
+        }
+      },
+      "2,4": {
+        "move": "advance",
+        "by_difference_bits": {
+          "00": [
+            -1
+          ],
+          "01": [
+            -1
+          ],
+          "10": [
+            -1
+          ],
+          "11": [
+            -1
+          ]
+        }
+      },
+      "2,5": {
+        "move": "stay",
+        "by_difference_bits": {
+          "00": [
+            0
+          ],
+          "01": [
+            0
+          ],
+          "10": [
+            0
+          ],
+          "11": [
+            0
+          ]
+        }
+      },
+      "2,6": {
+        "move": "advance",
+        "by_difference_bits": {
+          "00": [
+            -1
+          ],
+          "01": [
+            -1
+          ],
+          "10": [
+            -1
+          ],
+          "11": [
+            -1
+          ]
+        }
+      },
+      "3,0": {
+        "move": "decision",
+        "by_difference_bits": {
+          "00": [
+            0
+          ],
+          "01": [
+            0
+          ],
+          "10": [
+            1
+          ],
+          "11": [
+            1
+          ]
+        }
+      },
+      "3,1": {
+        "move": "retreat",
+        "by_difference_bits": {
+          "00": [
+            1
+          ],
+          "01": [
+            1
+          ],
+          "10": [
+            1
+          ],
+          "11": [
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ]
+        }
+      },
+      "3,2": {
+        "move": "advance",
+        "by_difference_bits": {
+          "00": [
+            -1
+          ],
+          "01": [
+            -1
+          ],
+          "10": [
+            -1
+          ],
+          "11": [
+            -1
+          ]
+        }
+      },
+      "3,3": {
+        "move": "decision",
+        "by_difference_bits": {
+          "00": [
+            1
+          ],
+          "01": [
+            1
+          ],
+          "10": [
+            0
+          ],
+          "11": [
+            0
+          ]
+        }
+      },
+      "3,4": {
+        "move": "decision",
+        "by_difference_bits": {
+          "00": [
+            1
+          ],
+          "01": [
+            1
+          ],
+          "10": [
+            0
+          ],
+          "11": [
+            0
+          ]
+        }
+      },
+      "3,5": {
+        "move": "decision",
+        "by_difference_bits": {
+          "00": [
+            1
+          ],
+          "01": [
+            1
+          ],
+          "10": [
+            0
+          ],
+          "11": [
+            0
+          ]
+        }
+      },
+      "3,6": {
+        "move": "decision",
+        "by_difference_bits": {
+          "00": [
+            1
+          ],
+          "01": [
+            1
+          ],
+          "10": [
+            0
+          ],
+          "11": [
+            0
+          ]
+        }
+      }
+    },
+    "net_retreat_gates": {
+      "1,3": {
+        "required_difference_bits": [
+          1
+        ],
+        "x_cells": [
+          1
+        ]
+      },
+      "2,1": {
+        "required_difference_bits": [
+          1
+        ],
+        "x_cells": [
+          1
+        ]
+      },
+      "3,1": {
+        "required_difference_bits": [
+          1,
+          1
+        ],
+        "x_cells": [
+          0,
+          0
+        ]
+      }
+    },
+    "bounce_pairs": [
+      [
+        1,
+        2
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        3,
+        3
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        3,
+        5
+      ],
+      [
+        3,
+        6
+      ]
+    ],
+    "retreat_lands_at_or_before_first_double_agreement": true
+  },
+  "x_cycle": {
+    "trajectories_by_class": {
+      "522": [
+        [
+          4,
+          3,
+          6,
+          5,
+          6
+        ]
+      ],
+      "674": [
+        [
+          6,
+          5,
+          4,
+          3,
+          4
+        ]
+      ]
+    },
+    "decisions_resolved": {
+      "522": {
+        "(1,3)": "+3",
+        "(3,5)": "+1"
+      },
+      "674": {
+        "(3,3)": "+1"
+      }
+    },
+    "x_states": 15
+  },
+  "advance_free_runs": {
+    "microsteps_to_forced_advance_by_state": {
+      "0,0": 1,
+      "0,1": 1,
+      "0,2": 1,
+      "0,3": 3,
+      "0,4": 1,
+      "0,5": 1,
+      "0,6": 1,
+      "1,0": 1,
+      "1,1": 1,
+      "1,2": 3,
+      "1,3": 2,
+      "1,4": 2,
+      "1,5": 1,
+      "1,6": 1,
+      "2,0": 1,
+      "2,1": 4,
+      "2,2": 2,
+      "2,3": 1,
+      "2,4": 1,
+      "2,5": 4,
+      "2,6": 1,
+      "3,0": 3,
+      "3,1": 3,
+      "3,2": 1,
+      "3,3": 4,
+      "3,4": 4,
+      "3,5": 3,
+      "3,6": 3
+    },
+    "maximum": 4,
+    "advance_free_cycles": 0
+  },
+  "block_moves": {
+    "pattern_cells": 12,
+    "block_displacement_by_phase_zero_residue": {
+      "0": {
+        "no gate": [
+          -2
+        ]
+      },
+      "1": {
+        "no gate": [
+          -2
+        ]
+      },
+      "2": {
+        "no gate": [
+          -3,
+          -2
+        ]
+      },
+      "3": {
+        "gate d00": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "no gate": [
+          -2
+        ]
+      },
+      "4": {
+        "gate d00": [
+          2,
+          3,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "gate d01": [
+          2
+        ],
+        "gate d10": [
+          1,
+          2
+        ],
+        "gate d11": [
+          1,
+          2
+        ]
+      },
+      "5": {
+        "no gate": [
+          -2
+        ]
+      },
+      "6": {
+        "no gate": [
+          -2
+        ]
+      }
+    },
+    "gate_from_residue_4": "always",
+    "gate_from_residue_3": "iff d_{F+1}(0) = d_{F+2}(0) = 0",
+    "later_gates_need_a_phase_one_gate": true,
+    "gate_free_residue_walk": {
+      "0": [
+        5
+      ],
+      "1": [
+        6
+      ],
+      "2": [
+        0,
+        6
+      ],
+      "3": [
+        1
+      ],
+      "4": [],
+      "5": [
+        3
+      ],
+      "6": [
+        4
+      ]
+    },
+    "gate_free_blocks_before_forced_gate": {
+      "0": 5,
+      "1": 2,
+      "2": 6,
+      "3": 3,
+      "4": 0,
+      "5": 4,
+      "6": 1
+    }
+  },
+  "sha256": {
+    "RESULTS.md": "148208c4f33782b4610d9d14c4b22b8ccb2326b1cee467b1d09df6e2bb189c59",
+    "front_kinematics.py": "1f01f1a62e4367c3596f4eedfac5635e89a4aaa703b94e83cae8b6f3a1e423c5",
+    "test_front_kinematics.py": "d30701aeefc675fc974b56dce50cc6529afee51dc392b4ff4ff2f546a1c81ea7",
+    "exact_tails.py": "b46bc882579ecec5d1a67e2bfbdef11c0edbaf27d7018fde99505d85e53980d2",
+    "lattice_frame.py": "be185bc62f030f899b6c3c6cfb4fa50991e2fb79eee90cf9c7dd8b00112142e2",
+    "zero_suffix.py": "b2c7d491665446c3302e9fa2185562f7b7468ff5d10a9047ba9ad79b74b0a165",
+    "survivors.py": "3a79e7f04f7f69a88b061d85187a227c6cc67a93b87c23f82c6f204561e9a075",
+    "verify.py": "c44b56f34239dd4dc3fa14ef0194be6fe440a8c405f1a2911f9c18304771eef4"
+  },
+  "cap_sha256": "90313885ec5ddcf4513dce996fce93c655e06b7343e62cdb348c6ace1a30d38b"
+}

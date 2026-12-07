@@ -1,0 +1,352 @@
+{
+ "wfit": 14,
+ "wtest": 18,
+ "domain_counts": {
+  "random-live": 600,
+  "exhaustive": 262143,
+  "census-argmax": 46,
+  "checkerboard-tail": 270
+ },
+ "candidates": {
+  "width": {
+   "descent_viol": 297767,
+   "weak_viol": 297767,
+   "dom_viol": 7,
+   "transitions": 297767,
+   "descent_witness": [
+    "1111110110111111010001001101111101111010",
+    0,
+    40,
+    42
+   ],
+   "dom_witness": [
+    "1",
+    0,
+    1,
+    3
+   ],
+   "verdict": "killed"
+  },
+  "ones": {
+   "descent_viol": 217476,
+   "weak_viol": 175317,
+   "dom_viol": 1771,
+   "transitions": 297767,
+   "descent_witness": [
+    "1111110110111111010001001101111101111010",
+    1,
+    21,
+    26
+   ],
+   "dom_witness": [
+    "1000100111000001011111111010101001111010",
+    1,
+    18,
+    20
+   ],
+   "verdict": "killed"
+  },
+  "defects (adjacent equal pairs)": {
+   "descent_viol": 226089,
+   "weak_viol": 192407,
+   "dom_viol": 10385,
+   "transitions": 297767,
+   "descent_witness": [
+    "1111110110111111010001001101111101111010",
+    0,
+    22,
+    26
+   ],
+   "dom_witness": [
+    "1101101010010010001110100011110100010101",
+    0,
+    15,
+    19
+   ],
+   "verdict": "killed"
+  },
+  "runs": {
+   "descent_viol": 190188,
+   "weak_viol": 146597,
+   "dom_viol": 1148,
+   "transitions": 297767,
+   "descent_witness": [
+    "1111110110111111010001001101111101111010",
+    1,
+    16,
+    23
+   ],
+   "dom_witness": [
+    "1111110110111111010001001101111101111010",
+    0,
+    18,
+    20
+   ],
+   "verdict": "killed"
+  },
+  "zeros inside support": {
+   "descent_viol": 213983,
+   "weak_viol": 168953,
+   "dom_viol": 2202,
+   "transitions": 297767,
+   "descent_witness": [
+    "1111110110111111010001001101111101111010",
+    0,
+    12,
+    21
+   ],
+   "dom_witness": [
+    "1111110110111111010001001101111101111010",
+    0,
+    12,
+    20
+   ],
+   "verdict": "killed"
+  },
+  "shield a(x) (wall checkerboard block)": {
+   "descent_viol": 140789,
+   "weak_viol": 70775,
+   "dom_viol": 167904,
+   "transitions": 297767,
+   "descent_witness": [
+    "1111110110111111010001001101111101111010",
+    0,
+    0,
+    0
+   ],
+   "dom_witness": [
+    "1111110110111111010001001101111101111010",
+    0,
+    0,
+    20
+   ],
+   "verdict": "killed"
+  },
+  "half shield ceil(a/2)": {
+   "descent_viol": 140789,
+   "weak_viol": 70775,
+   "dom_viol": 198895,
+   "transitions": 297767,
+   "descent_witness": [
+    "1111110110111111010001001101111101111010",
+    0,
+    0,
+    0
+   ],
+   "dom_witness": [
+    "1111110110111111010001001101111101111010",
+    0,
+    0,
+    20
+   ],
+   "verdict": "killed"
+  },
+  "core w - a (left of the shield)": {
+   "descent_viol": 279017,
+   "weak_viol": 260502,
+   "dom_viol": 3437,
+   "transitions": 297767,
+   "descent_witness": [
+    "1111110110111111010001001101111101111010",
+    0,
+    40,
+    42
+   ],
+   "dom_witness": [
+    "1",
+    0,
+    0,
+    3
+   ],
+   "verdict": "killed"
+  },
+  "ether distance (Hamming to checkerboard)": {
+   "descent_viol": 208057,
+   "weak_viol": 167639,
+   "dom_viol": 8644,
+   "transitions": 297767,
+   "descent_witness": [
+    "1111110110111111010001001101111101111010",
+    0,
+    18,
+    22
+   ],
+   "dom_witness": [
+    "1111110110111111010001001101111101111010",
+    0,
+    18,
+    20
+   ],
+   "verdict": "killed"
+  },
+  "count of 00 in support": {
+   "descent_viol": 228498,
+   "weak_viol": 157829,
+   "dom_viol": 78961,
+   "transitions": 297767,
+   "descent_witness": [
+    "1111110110111111010001001101111101111010",
+    0,
+    2,
+    9
+   ],
+   "dom_witness": [
+    "1111110110111111010001001101111101111010",
+    0,
+    2,
+    20
+   ],
+   "verdict": "killed"
+  },
+  "count of 11 in support": {
+   "descent_viol": 206679,
+   "weak_viol": 166138,
+   "dom_viol": 50313,
+   "transitions": 297767,
+   "descent_witness": [
+    "1111110110111111010001001101111101111010",
+    1,
+    13,
+    14
+   ],
+   "dom_witness": [
+    "1111110110111111010001001101111101111010",
+    0,
+    19,
+    20
+   ],
+   "verdict": "killed"
+  },
+  "first defect from the wall": {
+   "descent_viol": 140789,
+   "weak_viol": 70775,
+   "dom_viol": 92292,
+   "transitions": 297767,
+   "descent_witness": [
+    "1111110110111111010001001101111101111010",
+    0,
+    1,
+    1
+   ],
+   "dom_witness": [
+    "1111110110111111010001001101111101111010",
+    0,
+    1,
+    20
+   ],
+   "verdict": "killed"
+  },
+  "width minus twice defects": {
+   "descent_viol": 146478,
+   "weak_viol": 105608,
+   "dom_viol": 259504,
+   "transitions": 297767,
+   "descent_witness": [
+    "1111110110111111010001001101111101111010",
+    1,
+    -10,
+    2
+   ],
+   "dom_witness": [
+    "1111110110111111010001001101111101111010",
+    0,
+    -4,
+    20
+   ],
+   "verdict": "killed"
+  },
+  "defects plus half shield": {
+   "descent_viol": 224876,
+   "weak_viol": 176741,
+   "dom_viol": 3514,
+   "transitions": 297767,
+   "descent_witness": [
+    "1111110110111111010001001101111101111010",
+    0,
+    22,
+    26
+   ],
+   "dom_witness": [
+    "1101101010010010001110100011110100010101",
+    0,
+    18,
+    19
+   ],
+   "verdict": "killed"
+  }
+ },
+ "lp_fit": {
+  "class": "constant + counts of factors of length <= 3 in 000x + one-hot right window r=6, bounded below on all finite rows (no negative de Bruijn cycle)",
+  "variables": 83,
+  "constraints": 19192,
+  "status": 2,
+  "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+  "feasible": false,
+  "farkas_support": 18,
+  "farkas_value": -3.9999999999999987,
+  "farkas_support_descent_rows": 10,
+  "farkas_descent_transitions": [
+   [
+    "1001110101010",
+    4,
+    0.934783
+   ],
+   [
+    "1010100111010",
+    2,
+    0.391304
+   ],
+   [
+    "1110001000001",
+    0,
+    0.434783
+   ],
+   [
+    "1111111100101",
+    0,
+    0.043478
+   ],
+   [
+    "10011001010101",
+    0,
+    0.695652
+   ],
+   [
+    "11001100100110",
+    0,
+    0.934783
+   ],
+   [
+    "11100100111010",
+    1,
+    0.434783
+   ],
+   [
+    "11110001110001",
+    0,
+    0.043478
+   ],
+   [
+    "11110001111010",
+    0,
+    0.043478
+   ],
+   [
+    "11110100010101",
+    3,
+    0.043478
+   ]
+  ]
+ },
+ "lp_full": {
+  "class": "constant + counts of factors of length <= 3 in 000x + one-hot right window r=6, bounded below on all finite rows (no negative de Bruijn cycle)",
+  "variables": 83,
+  "constraints": 252616,
+  "status": 2,
+  "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+  "feasible": false,
+  "farkas_support": 14,
+  "farkas_value": -3.999999999999996,
+  "farkas_support_descent_rows": 6
+ }
+}

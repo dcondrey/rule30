@@ -1,0 +1,39 @@
+F7 17 legal 3-blocks; 6624 forbidden sets keep all 7 2-blocks
+F7 filtered singletons (lose a 2-block): ['012', '212']
+F7 forbid [020]: h0 n=4 |X|=20 h(e)=0.00000
+F7 forbid [120]: h0 n=6 |X|=30 h(e)=0.00000
+F7 forbid [122]: h0 n=3 |X|=9 h(e)=0.00000
+F7 forbid [202]: h0 n=5 |X|=12 h(e)=0.00000
+F7 forbid [220]: h0 n=5 |X|=18 h(e)=0.00000
+F7 forbid [021]: h0 n=8 |X|=26 h(e)=0.00000
+F7 forbid [121]: h0 n=6 |X|=27 h(e)=0.00000
+F7 forbid [201]: h0 n=12 |X|=13 h(e)=0.00000
+F7 forbid [002]: h0 n=12 |X|=197 h(e)=0.00000
+F7 forbid [200]: h0 n=12 |X|=199 h(e)=0.00000
+F7 forbid [022]: unresolved-cap n=8 |X|=689 h(e)=0.79178
+F7 forbid [000]: unresolved-cap n=9 |X|=662 h(e)=0.70528
+F7 forbid [001]: unresolved-cap n=9 |X|=623 h(e)=0.62847
+F7 forbid [221]: unresolved-cap n=12 |X|=684 h(e)=0.31674
+F7 forbid [222]: unresolved-n n=12 |X|=555 h(e)=0.12427
+F7 size 1: 15 sets {'unresolved-cap': 4, 'h0': 10, 'unresolved-n': 1}
+F7 forbid [000 022]: unresolved-cap n=8 |X|=662 h(e)=0.70528
+F7 forbid [001 022]: unresolved-cap n=8 |X|=623 h(e)=0.62847
+F7 forbid [001 222]: unresolved-n n=12 |X|=309 h(e)=0.00002
+F7 forbid [000 222]: unresolved-n n=12 |X|=401 h(e)=0.08114
+F7 forbid [022 221]: unresolved-cap n=11 |X|=647 h(e)=0.33803
+F7 forbid [022 222]: unresolved-n n=12 |X|=490 h(e)=0.06271
+F7 forbid [000 001]: unresolved-cap n=10 |X|=1046 h(e)=0.60944
+F7 size 2: 102 sets {'unresolved-cap': 4, 'pruned': 92, 'h0': 3, 'unresolved-n': 3}
+F7 forbid [000 001 222]: unresolved-n n=12 |X|=299 h(e)=0.00001
+F7 forbid [000 022 222]: unresolved-n n=12 |X|=391 h(e)=0.00002
+F7 forbid [000 001 022]: unresolved-cap n=9 |X|=1046 h(e)=0.60944
+F7 size 3: 408 sets {'pruned': 404, 'unresolved-cap': 1, 'unresolved-n': 2, 'h0': 1}
+F7 size 4: 1044 sets {'pruned': 1044}
+F7 size 5: 1737 sets {'pruned': 1737}
+F7 size 6: 1824 sets {'pruned': 1824}
+F7 size 7: 1116 sets {'pruned': 1116}
+F7 size 8: 342 sets {'pruned': 342}
+F7 size 9: 36 sets {'pruned': 36}
+F7 total {'h0': 14, 'unresolved-cap': 9, 'unresolved-n': 6, 'pruned': 6595}; stable with h(e) > 0: []
+uv run --no-project --with numpy --with z3-solver python $f  71.76s user 2.05s system 79% cpu 1:32.97 total
+rc=0

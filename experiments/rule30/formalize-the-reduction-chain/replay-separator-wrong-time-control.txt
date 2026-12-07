@@ -1,0 +1,44 @@
+<temporary>/Rule30WrongTimeControl.lean:84:11: error: Type mismatch
+  actual_boundary y hA o ho j
+has type
+  boundary (actualEndpoint y o j) = cellPair y (o + 2 * j + 1) (-2)
+but is expected to have type
+  cone (actualEndpoint y o) 0 j = cellPair y (o + 2 * j + 0 + 2) (-↑(0 + 2))
+<temporary>/Rule30WrongTimeControl.lean:92:6: error: Type mismatch
+  pair_backward y (o + 2 * j + 2) (-1)
+has type
+  phi (cellPair y (o + 2 * j + 2) (-1)) (cellPair y (o + 2 * j + 2 + 1) (-1 - 1)) = cellPair y (o + 2 * j + 2) (-1 - 2)
+but is expected to have type
+  phi (cellPair y (o + 2 * j + 2) (-1)) (cellPair y (o + 2 * j + 2 + 1) (-2)) =
+    cellPair y (o + 2 * j + 1 + 2) (-↑(1 + 2))
+<temporary>/Rule30WrongTimeControl.lean:100:10: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  o + 2 * (j + 1) + (n + 1) + 1
+in the target expression
+  phi (cellPair y (o + 2 * (j + 1) + n + 2) (-↑(n + 2))) (cellPair y (o + 2 * (j + 1) + (n + 1) + 2) (-↑(n + 1 + 2))) =
+    cellPair y (o + 2 * j + (n + 2) + 2) (-↑(n + 2 + 2))
+
+y : CAConfig
+hA : AlternatingCenter y
+o : Nat
+ho : caEvolve o y 0 = false
+n✝ j n : Nat
+ih : ∀ (m : Nat), m < n + 2 → ∀ (j : Nat), cone (actualEndpoint y o) m j = cellPair y (o + 2 * j + m + 2) (-↑(m + 2))
+h1 : o + 2 * (j + 1) + (n + 1) + 1 = o + 2 * (j + 1) + n + 1 + 1
+h2 : -↑(n + 1 + 2) = -↑(n + 2) - 1
+h3 : o + 2 * j + (n + 2) + 1 = o + 2 * (j + 1) + n + 1
+h4 : -↑(n + 2 + 2) = -↑(n + 2) - 2
+⊢ phi (cellPair y (o + 2 * (j + 1) + n + 2) (-↑(n + 2))) (cellPair y (o + 2 * (j + 1) + (n + 1) + 2) (-↑(n + 1 + 2))) =
+    cellPair y (o + 2 * j + (n + 2) + 2) (-↑(n + 2 + 2))
+<temporary>/Rule30WrongTimeControl.lean:110:4: error: Type mismatch: After simplification, term
+  actual_cone_chart y hA o ho t 0
+ has type
+  cone (actualEndpoint y o) t 0 = cellPair y (o + t + 2) (-↑(t + 2))
+but is expected to have type
+  cone (actualEndpoint y o) t 0 = cellPair y (o + t + 1) (-↑(t + 2))
+'Rule30Wedge.pair_inverse_table' depends on axioms: [propext]
+'Rule30Wedge.actual_cone_chart' depends on axioms: [propext, sorryAx, Quot.sound]
+'Rule30Wedge.actual_endpoint_hardcore' depends on axioms: [propext, Quot.sound]
+'Rule30Wedge.actual_endpoint_finite_rank' depends on axioms: [propext, sorryAx, Quot.sound]
+'Rule30Wedge.sep_implies_period_two' depends on axioms: [propext, sorryAx, Quot.sound]
+'Rule30Wedge.bwh_small_implies_period_two' depends on axioms: [propext, sorryAx, Quot.sound]
+'Rule30Wedge.finite_origin_control' depends on axioms: [propext, Quot.sound]

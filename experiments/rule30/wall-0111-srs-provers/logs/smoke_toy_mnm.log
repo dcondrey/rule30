@@ -1,0 +1,30 @@
+# tool=mnm image=dieterhofbauer/multumnonmulta:3.25.0 digest=dieterhofbauer/multumnonmulta@sha256:da0a0af1fe2ab5f0ee576d75eb5038e521ccc55e13f4738508d0ebf14b9ca4e2
+# problem=experiments/rule30/wall-0111-srs-provers/srs/toy_relative_yes.ari sha256=732c22be701b07f88f2d4d59ff207e5147b873c2ae31d6542d1b01b3819d2969 timeout=120 cert=no
+# start=2026-10-07T12:44:37Z
+YES
+
+********************************************************************************
+Proof Outline:
+
+Remains to prove termination of a 2-rules system (1 strict rule).
+Removing 1 rule by sparse untiling TROCU(2) [Geser/Hofbauer/Waldmann, FSCD 2019].
+Remains to prove termination of a 1-rule system (0 strict rules).
+QED
+
+********************************************************************************
+Proof:
+
+After renaming modulo the bijection { a ↦ 0, b ↦ 1 },
+  it remains to prove termination of the 2-rules system (1 strict rule)
+{ 0 1 ⟶ 1 ,
+  1 →= 1 1 }
+
+Removing 1 rule by sparse untiling TROCU(2) [Geser/Hofbauer/Waldmann, FSCD 2019].
+After renaming modulo the bijection { 1 ↦ 0 },
+  it remains to prove termination of the 1-rule system (0 strict rules)
+{ 0 →= 0 0 }
+
+QED
+
+********************************************************************************
+# exit=0 wall_seconds=2 end=2026-10-07T12:44:39Z

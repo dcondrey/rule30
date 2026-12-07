@@ -1,0 +1,168 @@
+{
+  "schema": "rule30.two-block-column-orbit.v1",
+  "config": {
+    "depth": 16,
+    "prefix": "3031",
+    "body1": "31",
+    "seam": "3031",
+    "body2": "31",
+    "suffix": "303",
+    "initial_tape": "00",
+    "max_states": 2000000,
+    "seconds": 119.2620555,
+    "state_cap_applies_to": "each visited set"
+  },
+  "depth": 16,
+  "prefix": "3031",
+  "body1": "31",
+  "seam": "3031",
+  "body2": "31",
+  "suffix": "303",
+  "initial_scalar_tape": "00",
+  "state_encoding": "A0 in bit0; pair(A_j,B_j)=2*A_j+B_j in bits2*j-1,2*j for j=1..depth",
+  "tape_encoding": "bit0 is the first FURTHER scalar; initial tape supplied separately",
+  "first_orbit": {
+    "closed": true,
+    "states": 2048,
+    "preperiod": 0,
+    "period": 2048,
+    "initial_state": "2290649224",
+    "repeat_state": "2290649224"
+  },
+  "joint": {
+    "all_seeds_included": true,
+    "closed": true,
+    "states": 2048,
+    "seeds": 2048,
+    "successors_checked": 2048
+  },
+  "evaluation": {
+    "complete": true,
+    "states_checked": 2048,
+    "survivors": 0,
+    "distinct_tapes": 17,
+    "max_further_successes": 15,
+    "max_total_repeats": 9,
+    "max_success_witness": {
+      "state": "5482874092",
+      "a": 2023,
+      "b": 0,
+      "final_state": "3615810847",
+      "further_tape": "100111100000101",
+      "total_tape": "00100111100000101",
+      "further_successes": 15,
+      "total_successes": 17,
+      "total_repeats": 9,
+      "survives_depth": false
+    },
+    "max_repeat_witness": {
+      "state": "2194539756",
+      "a": 487,
+      "b": 0,
+      "final_state": "998565151",
+      "further_tape": "100111100000",
+      "total_tape": "00100111100000",
+      "further_successes": 12,
+      "total_successes": 14,
+      "total_repeats": 9,
+      "survives_depth": false
+    }
+  },
+  "first_count": 2048,
+  "first_preperiod": 0,
+  "first_period": 2048,
+  "seed_count": 2048,
+  "joint_count": 2048,
+  "survivor_count": 0,
+  "max_original_successful_updates": 17,
+  "max_original_repeats": 9,
+  "max_tape_witness": {
+    "state": "5482874092",
+    "a": 2023,
+    "b": 0,
+    "final_state": "3615810847",
+    "further_tape": "100111100000101",
+    "total_tape": "00100111100000101",
+    "further_successes": 15,
+    "total_successes": 17,
+    "total_repeats": 9,
+    "survives_depth": false
+  },
+  "complete": true,
+  "uniform_family_mortality_proved": true,
+  "status": "closed_no_survivors",
+  "stop_reason": "exact_joint_closure",
+  "files": {
+    "first": {
+      "path": "depth-16.first.bin",
+      "format": "uint64_le",
+      "records": 2048,
+      "columns": [
+        "state",
+        "a",
+        "b"
+      ]
+    },
+    "seeds": {
+      "path": "depth-16.seeds.bin",
+      "format": "uint64_le",
+      "records": 2048,
+      "columns": [
+        "state",
+        "a",
+        "b"
+      ]
+    },
+    "joint": {
+      "path": "depth-16.joint.bin",
+      "format": "uint64_le",
+      "records": 2048,
+      "columns": [
+        "state",
+        "a",
+        "b"
+      ]
+    },
+    "survivors": {
+      "path": "depth-16.survivors.bin",
+      "format": "uint64_le",
+      "records": 0,
+      "columns": [
+        "state",
+        "a",
+        "b",
+        "final_state",
+        "tape_code"
+      ]
+    },
+    "tapes": {
+      "path": "depth-16.tapes.bin",
+      "format": "uint64_le",
+      "records": 17,
+      "columns": [
+        "tape_code",
+        "successful_steps",
+        "state_count",
+        "state",
+        "a",
+        "b",
+        "final_state",
+        "total_repeats"
+      ]
+    }
+  },
+  "computational_seconds": 0.000466833,
+  "seconds": 0.001166083,
+  "scope": "Exact joint family closure only. Initial tape is supplied from the capacity-language classification; the scanner checks every further guard. A cap is incomplete, and survivor counts count joint states, not parameter pairs or original ancestors.",
+  "sources": {
+    "two_block_family_certificate.py": "08a321c55b9a32ac58cb348061afe1f643ad490f544c4e77df49ffefd43f2fa2",
+    "two_block_column_orbit.cpp": "a198df6f2c14cef3d6fb13238c96a445eea014fc6977cd68ac8b7a6b44d55bdd"
+  },
+  "data_sha256": {
+    "first": "eabc075a41e6cebd63e6df3d15e616fba1d3c82d48b4c3823578813bbb9f42c9",
+    "seeds": "573ce84e04c28c28831749abd12b61dd293f281b239b1500f7a649276540205c",
+    "joint": "573ce84e04c28c28831749abd12b61dd293f281b239b1500f7a649276540205c",
+    "survivors": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "tapes": "587e86c3e1091a4207f6df45558eef77c58649d21f9632aa37c829ea290c253b"
+  }
+}

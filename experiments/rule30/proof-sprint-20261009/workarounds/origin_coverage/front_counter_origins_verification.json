@@ -1,0 +1,36 @@
+{
+  "verified": true,
+  "all_selected_controls_have_unique_singleton_clocks_proved": true,
+  "every_selected_word_excluded_from_actual_singleton_left": true,
+  "every_selected_control_excluded_from_actual_singleton_state": true,
+  "decisive_words": 44,
+  "decisive_controls": 202,
+  "maximum_unique_clock": 1881,
+  "minimum_front_width_detecting_selected_defects": 24,
+  "maximum_front_width_detecting_selected_defects": 401,
+  "all_onset_exclusion_proved": false,
+  "representatives_closed": [],
+  "negative_controls_rejected": 7,
+  "negative_controls": [
+    "complete original singleton history altered",
+    "finite word moved to another purported singleton clock",
+    "actual full left origin replaced by counterword",
+    "complete actual singleton right row discarded",
+    "front-admitted ghost control relabelled actual singleton",
+    "decisive Farkas transition word omitted",
+    "finite origin comparisons promoted to all-onset progress"
+  ],
+  "source_sha256": {
+    "experiments/rule30/proof-sprint-20261009/workarounds/origin_coverage/verify_front_counter_origins.py": "e707a787333941263401f1e7c769810603867f9022d87deea80fab2795166ade",
+    "experiments/rule30/proof-sprint-20261009/workarounds/origin_coverage/verify_coverage.py": "6fb4889892f3867c25a92ea2fb64da60b2b8d3c1ba9a11378571f1c926fec599",
+    "experiments/rule30/proof-sprint-20261009/workarounds/origin_coverage/verify_left_rank.py": "c82771e881f52ea4f3cbe4099c927798d2dbbeca2da4faa3be1a8fc89a8b1235",
+    "experiments/rule30/proof-sprint-20261009/workarounds/origin_coverage/RESULTS.md": "b7a18119f9ab229c879fe9d73f1e4848c7946d22dc5f25f2124a008f0880492b",
+    "experiments/rule30/proof-sprint-20261009/workarounds/origin_coverage/PREREGISTRATION.md": "d55e80c7a5ea291df9961a79874ffc9931d96c4a94d643f441b8861a85a2f659"
+  },
+  "artifact_sha256": {
+    "front_counter_origins.json": "5dfe6958af9fe60958044067fb8687adc699cd1a4978f1655b46dc8a0080e732",
+    "front_origin_defect_depths.json": "5847ad8d7bc74dfd91f687063f92dbbcb8e120ab2df0bba5a35f90a47c1724e8",
+    "front_word_rank.json": "0924bd724c6a44e135fa8b50c6df4e36f459ac35e90e239c96fbde83d4682b0b",
+    "front_graph_result_1.json": "e41cbf51924aefc628227197647e4dd637db093362e8bf736e56f9db7c2084fb"
+  }
+}

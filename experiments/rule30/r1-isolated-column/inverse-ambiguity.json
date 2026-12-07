@@ -1,0 +1,302 @@
+{
+  "evidence": "U exact inverse-product language and fiber bounds; C finite independent calibration",
+  "inverse_maps": [
+    [
+      0,
+      2,
+      3,
+      3
+    ],
+    [
+      2,
+      0,
+      1,
+      1
+    ]
+  ],
+  "pair_nodes": [
+    [
+      0,
+      1
+    ],
+    [
+      0,
+      2
+    ],
+    [
+      0,
+      3
+    ],
+    [
+      1,
+      2
+    ],
+    [
+      1,
+      3
+    ],
+    [
+      2,
+      3
+    ]
+  ],
+  "pair_edges": {
+    "(0, 1)": [
+      [
+        1,
+        [
+          1,
+          2
+        ]
+      ],
+      [
+        1,
+        [
+          1,
+          3
+        ]
+      ]
+    ],
+    "(0, 2)": [
+      [
+        0,
+        [
+          0,
+          1
+        ]
+      ],
+      [
+        1,
+        [
+          0,
+          1
+        ]
+      ]
+    ],
+    "(0, 3)": [
+      [
+        0,
+        [
+          0,
+          2
+        ]
+      ],
+      [
+        0,
+        [
+          0,
+          3
+        ]
+      ]
+    ],
+    "(1, 2)": [
+      [
+        1,
+        [
+          0,
+          2
+        ]
+      ],
+      [
+        1,
+        [
+          0,
+          3
+        ]
+      ]
+    ],
+    "(1, 3)": [],
+    "(2, 3)": [
+      [
+        0,
+        [
+          1,
+          2
+        ]
+      ],
+      [
+        0,
+        [
+          1,
+          3
+        ]
+      ]
+    ]
+  },
+  "productive_pairs": [
+    [
+      0,
+      1
+    ],
+    [
+      0,
+      2
+    ],
+    [
+      0,
+      3
+    ],
+    [
+      1,
+      2
+    ],
+    [
+      2,
+      3
+    ]
+  ],
+  "recurrent_pair_core": [
+    [
+      0,
+      1
+    ],
+    [
+      0,
+      2
+    ],
+    [
+      0,
+      3
+    ],
+    [
+      1,
+      2
+    ]
+  ],
+  "pair_core_avoids": "010",
+  "triple_productive_states": [
+    [
+      0,
+      1,
+      2
+    ],
+    [
+      0,
+      2,
+      3
+    ]
+  ],
+  "triple_edges": {
+    "(0, 1, 2)": [
+      [
+        1,
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      [
+        1,
+        [
+          0,
+          1,
+          3
+        ]
+      ]
+    ],
+    "(0, 1, 3)": [],
+    "(0, 2, 3)": [
+      [
+        0,
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      [
+        0,
+        [
+          0,
+          1,
+          3
+        ]
+      ]
+    ],
+    "(1, 2, 3)": []
+  },
+  "all_infinite_fibers_at_most": 3,
+  "three_preimages_force_eventually_all_ones": true,
+  "aperiodic_targets_at_most": 2,
+  "sharp_three_preimage_examples": [
+    {
+      "boundary": 0,
+      "target_prefix": "110",
+      "target_tail": "1",
+      "preimages": [
+        {
+          "prefix": "100",
+          "periodic_tail": "010"
+        },
+        {
+          "prefix": "010",
+          "periodic_tail": "100"
+        },
+        {
+          "prefix": "011",
+          "periodic_tail": "001"
+        }
+      ]
+    },
+    {
+      "boundary": 1,
+      "target_prefix": "010",
+      "target_tail": "1",
+      "preimages": [
+        {
+          "prefix": "100",
+          "periodic_tail": "010"
+        },
+        {
+          "prefix": "010",
+          "periodic_tail": "100"
+        },
+        {
+          "prefix": "011",
+          "periodic_tail": "001"
+        }
+      ]
+    }
+  ],
+  "finite_output_words_checked": 2040,
+  "finite_initial_rows_checked": 4080,
+  "finite_output_max_length": 8,
+  "Cantor_family_frozen_cell_checks": 13312,
+  "Cantor_output_form": "(1,1,e_n), arbitrary binary e",
+  "Cantor_lifts": "a_0=0 or1; a_(n+1)=1 XOR a_n XOR e_n; input blocks(a_n,1-a_n,0)",
+  "explicit_aperiodic_e": "e_n=v2(n+1) mod2",
+  "unchanged_rule90_control": [
+    {
+      "T": 2,
+      "L90_bijective": true,
+      "max_col_m1_period": 2,
+      "V": "00",
+      "spatial_period": 6,
+      "torus_ok": true,
+      "msg": "ok",
+      "col_m1": "10"
+    },
+    {
+      "T": 4,
+      "L90_bijective": true,
+      "max_col_m1_period": 4,
+      "V": "1000",
+      "spatial_period": 12,
+      "torus_ok": true,
+      "msg": "ok",
+      "col_m1": "0010"
+    },
+    {
+      "T": 6,
+      "L90_bijective": true,
+      "max_col_m1_period": 6,
+      "V": "100000",
+      "spatial_period": 30,
+      "torus_ok": true,
+      "msg": "ok",
+      "col_m1": "001010"
+    }
+  ],
+  "scope": "Ambiguous target rows need not be eventually periodic. No invariant return set, Rule30 aperiodic temporal neighbour, or R1 kill is constructed."
+}

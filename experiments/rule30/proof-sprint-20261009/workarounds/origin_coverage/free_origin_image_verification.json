@@ -1,0 +1,51 @@
+{
+  "verified": true,
+  "first_image_proper": true,
+  "necessary_all_onset_first_image_proved": true,
+  "machine_states": 16,
+  "machine_edges": 64,
+  "missing_core": [
+    1,
+    2,
+    0,
+    0
+  ],
+  "missing_signature_hex": "0x66",
+  "canonical_origin_core_controls": 156,
+  "exact_width_free_history_controls": 64,
+  "old_word_admission": {
+    "signed_refinement.json": {
+      "admitted": 41,
+      "total": 71
+    },
+    "coupled_image_rank.json": {
+      "admitted": 35,
+      "total": 60
+    }
+  },
+  "all_onset_exclusion_proved": false,
+  "representatives_closed": [],
+  "negative_controls_rejected": 9,
+  "negative_controls": [
+    "initial zero normalization edge altered",
+    "complete image-machine state omitted",
+    "proper image promoted to all zero-defect words",
+    "complete actual singleton prefix altered",
+    "full evolving free left row discarded",
+    "missing exact-width free-history control",
+    "noncanonical rank word relabelled as canonical image",
+    "free controls substituted for actual singleton histories",
+    "necessary image entry promoted to singleton exclusion"
+  ],
+  "source_sha256": {
+    "experiments/rule30/proof-sprint-20261009/workarounds/origin_coverage/verify_free_origin_image.py": "7954367962b92b7d6fb50931f6d85fcd9afb5b8fb5a13678724cc0506b74b331",
+    "experiments/rule30/proof-sprint-20261009/workarounds/origin_coverage/verify_left_rank.py": "c82771e881f52ea4f3cbe4099c927798d2dbbeca2da4faa3be1a8fc89a8b1235",
+    "experiments/rule30/proof-sprint-20261009/workarounds/origin_coverage/verify_coverage.py": "6fb4889892f3867c25a92ea2fb64da60b2b8d3c1ba9a11378571f1c926fec599",
+    "experiments/rule30/proof-sprint-20261009/workarounds/origin_coverage/RESULTS.md": "b7a18119f9ab229c879fe9d73f1e4848c7946d22dc5f25f2124a008f0880492b",
+    "experiments/rule30/proof-sprint-20261009/workarounds/origin_coverage/PREREGISTRATION.md": "d55e80c7a5ea291df9961a79874ffc9931d96c4a94d643f441b8861a85a2f659"
+  },
+  "artifact_sha256": {
+    "free_origin_image.json": "6837dc6b69dc5c1313bb25685778d638003d914f7e8bce36605fb926be8be821",
+    "left_guard.json": "75e7849c1d7223232cd5f0de28453d983d95257a61256bb56dced8878a5d3a29"
+  }
+}

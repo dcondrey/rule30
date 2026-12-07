@@ -1,0 +1,565 @@
+{
+  "status": "verified",
+  "claim": {
+    "domain": "Third images of arbitrary finite legal frontiers under Z",
+    "features": [
+      "N_rise",
+      "N_fall",
+      "last_scalar",
+      "sector",
+      "length"
+    ],
+    "excluded_rank": "A nonnegative rank dropping at least one on every repeat of either specified phase. The construction also excludes strict descent in any well-founded order",
+    "arbitrary_strict_nonnegative_real_rank_excluded": false,
+    "original_lone_seed_provenance_claimed": false,
+    "actual_infinite_frontier_trajectory_claimed": false
+  },
+  "inverse_formula": {
+    "scope": "Legal Z images of length at least three",
+    "formula": "predecessors = 2^(1+s+N_rise) * 3^N_fall",
+    "counted_indices": "1 <= i < length-2; omit appended final symbol",
+    "rise": "u_i != u_(i-1), v_i=0, v_(i+1)=1",
+    "fall": "u_i != u_(i-1), v_i=1, v_(i+1)=0",
+    "finite_check": {
+      "distinct_images_checked": 491,
+      "by_source_length": [
+        {
+          "source_length": 2,
+          "distinct_images": 1
+        },
+        {
+          "source_length": 3,
+          "distinct_images": 4
+        },
+        {
+          "source_length": 4,
+          "distinct_images": 8
+        },
+        {
+          "source_length": 5,
+          "distinct_images": 21
+        },
+        {
+          "source_length": 6,
+          "distinct_images": 49
+        },
+        {
+          "source_length": 7,
+          "distinct_images": 120
+        },
+        {
+          "source_length": 8,
+          "distinct_images": 288
+        }
+      ]
+    }
+  },
+  "loop_certificate": {
+    "prefix": [
+      3,
+      2,
+      0,
+      1,
+      0,
+      1,
+      1,
+      0
+    ],
+    "prefix_output_rows": [
+      [
+        3,
+        0,
+        3,
+        2,
+        2,
+        1,
+        0,
+        0
+      ],
+      [
+        3,
+        2,
+        1,
+        2,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        3,
+        0,
+        3,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        3,
+        2,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "exit_memories_u_v_alpha": [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "last_two_symbols_rows_three_and_four": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "loop_input": [
+      0
+    ],
+    "loop_output_rows": [
+      [
+        0
+      ],
+      [
+        0
+      ],
+      [
+        0
+      ],
+      [
+        0
+      ]
+    ],
+    "loop_exit_memories_u_v_alpha": [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "insertion_cut": 8,
+    "all_length_argument": "The zero-memory loop inserts zeros in each of four genuine successors, preserving every terminal guard and appended symbol. The two-zero end contexts preserve crossing counts at both insertion seams. Induction proves each family for every nonnegative insertion length."
+  },
+  "families": [
+    {
+      "repeat_scalar": 0,
+      "sector": 1,
+      "tail": [
+        1,
+        0,
+        1,
+        2,
+        0,
+        0
+      ],
+      "first_four_scalars": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "base_rows": [
+        [
+          3,
+          2,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0,
+          1,
+          0,
+          1,
+          2,
+          0,
+          0
+        ],
+        [
+          3,
+          0,
+          3,
+          2,
+          2,
+          1,
+          0,
+          0,
+          3,
+          1,
+          0,
+          2,
+          1,
+          3,
+          2
+        ],
+        [
+          3,
+          2,
+          1,
+          2,
+          1,
+          0,
+          0,
+          0,
+          3,
+          2,
+          2,
+          0,
+          3,
+          0,
+          3,
+          2
+        ],
+        [
+          3,
+          0,
+          3,
+          1,
+          0,
+          0,
+          0,
+          0,
+          3,
+          0,
+          3,
+          2,
+          1,
+          0,
+          3,
+          0,
+          3
+        ],
+        [
+          3,
+          2,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          3,
+          2,
+          1,
+          2,
+          1,
+          3,
+          0,
+          3,
+          0,
+          3
+        ]
+      ],
+      "source_image_level": 3,
+      "fixed_crossing_counts": [
+        2,
+        5
+      ],
+      "every_source_length_at_least": 17,
+      "finite_replays": [
+        {
+          "inserted_zeros": 0,
+          "source_length": 17,
+          "target_length": 18,
+          "five_rows_sha256": "813053d2d2632a2438ba7a5ac375e6023ff1b43fd2ad372f3b76d7ff69593612"
+        },
+        {
+          "inserted_zeros": 1,
+          "source_length": 18,
+          "target_length": 19,
+          "five_rows_sha256": "efbe53346479694850cccc3b2eeacf596fe4fbfd3a7fd79f019ece1735822131"
+        },
+        {
+          "inserted_zeros": 2,
+          "source_length": 19,
+          "target_length": 20,
+          "five_rows_sha256": "4342403a82462495420e56c26959919978f5782dd373bc0cad0b5a054d24e9e5"
+        },
+        {
+          "inserted_zeros": 3,
+          "source_length": 20,
+          "target_length": 21,
+          "five_rows_sha256": "c8f08abaf5d6fe20d770b90a9b30b1cde302f49b153644546df8b6d96088946e"
+        },
+        {
+          "inserted_zeros": 7,
+          "source_length": 24,
+          "target_length": 25,
+          "five_rows_sha256": "220e1d4f886f26257ee62f182edc53873d85c4642f1cf9e026119c2c972c6dcd"
+        },
+        {
+          "inserted_zeros": 16,
+          "source_length": 33,
+          "target_length": 34,
+          "five_rows_sha256": "1f9df2d3401612625937d9da7af7e93db781ec141fd675e5a603683d36ab91cd"
+        },
+        {
+          "inserted_zeros": 33,
+          "source_length": 50,
+          "target_length": 51,
+          "five_rows_sha256": "f09c8d73596e24608ffdaddaa922cc7234f2f2d21627ca985f795bf1d87b6d62"
+        },
+        {
+          "inserted_zeros": 64,
+          "source_length": 81,
+          "target_length": 82,
+          "five_rows_sha256": "3652b4d79c3a347f3c4a00e718f8615940b7886e77a4b8a8c632185e7c90c4dc"
+        },
+        {
+          "inserted_zeros": 127,
+          "source_length": 144,
+          "target_length": 145,
+          "five_rows_sha256": "5ac5e7a9196feab290c101f26a69f1515fa0ba2ad7ef66506afb5aede9c7ed7f"
+        },
+        {
+          "inserted_zeros": 256,
+          "source_length": 273,
+          "target_length": 274,
+          "five_rows_sha256": "9f2e5212066c073b7653ab0d62a90d8addc681115120d36d4dcda681b36e326e"
+        },
+        {
+          "inserted_zeros": 1000,
+          "source_length": 1017,
+          "target_length": 1018,
+          "five_rows_sha256": "a730db7d7ba32449e5e8a0aea73bd93fbd4802fd5c32011931d1582ef4939073"
+        }
+      ]
+    },
+    {
+      "repeat_scalar": 1,
+      "sector": 1,
+      "tail": [
+        2,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "first_four_scalars": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "base_rows": [
+        [
+          3,
+          2,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0,
+          2,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1
+        ],
+        [
+          3,
+          0,
+          3,
+          2,
+          2,
+          1,
+          0,
+          0,
+          2,
+          1,
+          0,
+          0,
+          3,
+          1,
+          0,
+          3
+        ],
+        [
+          3,
+          2,
+          1,
+          2,
+          1,
+          0,
+          0,
+          0,
+          2,
+          1,
+          3,
+          1,
+          2,
+          1,
+          3,
+          0,
+          3
+        ],
+        [
+          3,
+          0,
+          3,
+          1,
+          0,
+          0,
+          0,
+          0,
+          2,
+          1,
+          2,
+          1,
+          3,
+          2,
+          1,
+          0,
+          3,
+          2
+        ],
+        [
+          3,
+          2,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2,
+          1,
+          3,
+          2,
+          1,
+          2,
+          1,
+          3,
+          0,
+          3,
+          2
+        ]
+      ],
+      "source_image_level": 3,
+      "fixed_crossing_counts": [
+        3,
+        4
+      ],
+      "every_source_length_at_least": 18,
+      "finite_replays": [
+        {
+          "inserted_zeros": 0,
+          "source_length": 18,
+          "target_length": 19,
+          "five_rows_sha256": "6641458b2effabfb22dfdb8656b6073a2828b18b5151948c5afcf635b236065e"
+        },
+        {
+          "inserted_zeros": 1,
+          "source_length": 19,
+          "target_length": 20,
+          "five_rows_sha256": "16ceb85cf9b73a12edeee0c3a758c5b32912475364fdb536992ae03fe4222ef9"
+        },
+        {
+          "inserted_zeros": 2,
+          "source_length": 20,
+          "target_length": 21,
+          "five_rows_sha256": "9017dacaaa2391651d714dc5493cc1d838ebbe69181f6638d610233ae637e561"
+        },
+        {
+          "inserted_zeros": 3,
+          "source_length": 21,
+          "target_length": 22,
+          "five_rows_sha256": "eb4e562ae34bba5ef56cead29f145f8abe54763161e919791d936bb8302aa395"
+        },
+        {
+          "inserted_zeros": 7,
+          "source_length": 25,
+          "target_length": 26,
+          "five_rows_sha256": "0ee1ae9224e10483ccbaab4da48049e4653a823b68eb6c66adbc9608ea66a04a"
+        },
+        {
+          "inserted_zeros": 16,
+          "source_length": 34,
+          "target_length": 35,
+          "five_rows_sha256": "85633515d945d9ce99292113f7a7720bce6996ac1b104decafb331188f588b59"
+        },
+        {
+          "inserted_zeros": 33,
+          "source_length": 51,
+          "target_length": 52,
+          "five_rows_sha256": "30ceb2353af147eae4188e8aa16553c58abbddade0a87cab87570af40d89c11f"
+        },
+        {
+          "inserted_zeros": 64,
+          "source_length": 82,
+          "target_length": 83,
+          "five_rows_sha256": "8e82a92e8ca54f9391bb68bd0d05638890f3dcafc9f8294c1f3cad8d620e7f8b"
+        },
+        {
+          "inserted_zeros": 127,
+          "source_length": 145,
+          "target_length": 146,
+          "five_rows_sha256": "a57b2f819d3d99e286a3c37126381c757ad5abc2434e66ece14da20c27108e10"
+        },
+        {
+          "inserted_zeros": 256,
+          "source_length": 274,
+          "target_length": 275,
+          "five_rows_sha256": "f54fc3f8a0fdd041dc7b4b03f1b50f2a9b5fd4505de5c7f03d4244701c84b6fd"
+        },
+        {
+          "inserted_zeros": 1000,
+          "source_length": 1018,
+          "target_length": 1019,
+          "five_rows_sha256": "9e9a5542664a2729ac3ac0cebcd96e957ac5f54ca4f6bab2824f1a3340187852"
+        }
+      ]
+    }
+  ],
+  "frozen_four_macro_replays": 22,
+  "sources_sha256": {
+    "experiments/rule30/repeat-budget-rank/branch_pump.py": "59fa9829413b4ebe62d4174cdc90d6fac793528a77317690c5bd6a6dc3795b14",
+    "experiments/rule30/panel/cert33.py": "fc723bdceb17641934264d158c49952d89400e207312a11d9ab4007e63e4637f"
+  }
+}
