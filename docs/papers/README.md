@@ -12,8 +12,8 @@ submissions.
 | Equivalences and Obstructions in Rule 30 Density | Supporting research; no separate submission planned | [Source and scope](Equivalences%20and%20Obstructions%20in%20Rule%2030%20Density/README.md) |
 | Structure and Obstructions in the Rule 30 Eventual-Periodic Problem | Historical supporting survey; overlaps the accepted paper and later drafts | [Scope and source](Structure%20and%20Obstructions%20in%20the%20Rule%2030%20Eventual-Periodic%20Problem/README.md) |
 
-The accepted manuscript source is preserved in `jca-accepted/` of its directory
-while the paper is in production. No journal volume, issue, pages or publication
+The accepted manuscript source is kept out of this repository while the paper
+is in production. No journal volume, issue, pages or publication
 date is stated before the publisher assigns them.
 
 The follow-up cites the constant-trace result and consolidates driven half-line
