@@ -13,7 +13,7 @@ remain the only evidence for it. One uniform exclusion falls out as a side resul
 ## 1. The question
 
 R is the trace language of the right half-line under the centre driven to 0101..., rho_k = x_1(2k)
-(`../p1-period2-invariant/RESULTS-R-EXACT-GROWTH.md`). Berzai (correspondence, 2026-10-07) proposes a
+(`../p1-period2-invariant/RESULTS-R-EXACT-GROWTH.md`). Berzai proposes a
 route to a non-eventually-periodic point of R: a finite set F of words such that (A) no purely periodic
 point of R contains a word of F and (B) some point of R contains infinitely many. With
 F = {0001010001, 0001010100, 0010100010, 0010101000} he reports (A) for every period from 2 to 46 by SAT.

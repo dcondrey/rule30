@@ -173,7 +173,7 @@ next valuation nor the all-length inequality is inferred from them.
 
 ## 5. Regeneration checkpoint, 2026-10-07: a uniform paid prefix decoder
 
-The user-directed transfer from PoSME is tested here as regeneration of
+A suggested transfer from a storage-regeneration scheme is tested here as regeneration of
 required orbit values instead of storage of the whole period. This yields
 an executable conditional prefix decoder with linear storage in its
 explicit input length, but work linear in the fine orbit period. The

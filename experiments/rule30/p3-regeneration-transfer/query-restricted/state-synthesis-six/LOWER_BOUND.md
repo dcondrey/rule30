@@ -210,14 +210,14 @@ to every nonlinear computation. P3 and total o(n) in the expanded
 class remain unresolved.
 
 The phrase 784/768 has not been supplied with exact(n,a,m,j) values or
-a usable certificate path. The newest download,
-Designing-IDW-brand-assets.txt, contains only four redacted
+a usable certificate path. The newest supplied file,
+an unrelated text file, contains only four redacted
 cat [STRIPPED ...].json commands and no JSON witness data. No
 unsupported witness or universal P3 conclusion is entered in the atlas.
 
 ## 8. Reproduction and preservation
 
-From /Volumes/A/researchpapers/13-rule30, run synthesize.py,
+From <repo>, run synthesize.py,
 synthesize_extended.py and check_consumer.py in this directory with
 uv run --offline --no-project python. The SAT code uses
 [PySAT's documented solver API](https://pysathq.github.io/docs/html/api/solvers.html).

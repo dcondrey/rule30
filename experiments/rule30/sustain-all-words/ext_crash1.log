@@ -2,33 +2,33 @@ words with every phase at W=70: 69; chains kept 382 of 470
 words with every phase at W=70: 69; chains kept 382 of 470
 Traceback (most recent call last):
   File "<string>", line 1, in <module>
-    import sys; from multiprocessing.forkserver import main; main(11, 12, ['__main__'], sys_argv=sys.argv[1:], **{'sys_path': ['/home/davidcondrey/rule30w/experiments/rule30/sustain-all-words/../finite-row-sustain', '/home/davidcondrey/rule30w/experiments/rule30/sustain-all-words', '/home/davidcondrey/.local/share/uv/python/cpython-3.14.7-linux-x86_64-gnu/lib/python314.zip', '/home/davidcondrey/.local/share/uv/python/cpython-3.14.7-linux-x86_64-gnu/lib/python3.14', '/home/davidcondrey/.local/share/uv/python/cpython-3.14.7-linux-x86_64-gnu/lib/python3.14/lib-dynload', '/home/davidcondrey/.cache/uv/builds-v0/.tmp9GuQM8/lib/python3.14/site-packages', '/home/davidcondrey/.cache/uv/archive-v0/yPMd7UKMj2hqTrP3/lib/python3.14/site-packages', '/home/davidcondrey/.local/share/uv/python/cpython-3.14.7-linux-x86_64-gnu/lib/python3.14/site-packages'], 'main_path': '/home/davidcondrey/rule30w/experiments/rule30/sustain-all-words/sustain_ext.py', 'authkey_r': 14})
+    import sys; from multiprocessing.forkserver import main; main(11, 12, ['__main__'], sys_argv=sys.argv[1:], **{'sys_path': ['~/rule30w/experiments/rule30/sustain-all-words/../finite-row-sustain', '~/rule30w/experiments/rule30/sustain-all-words', '~/.local/share/uv/python/cpython-3.14.7-linux-x86_64-gnu/lib/python314.zip', '~/.local/share/uv/python/cpython-3.14.7-linux-x86_64-gnu/lib/python3.14', '~/.local/share/uv/python/cpython-3.14.7-linux-x86_64-gnu/lib/python3.14/lib-dynload', '~/.cache/uv/builds-v0/.tmp9GuQM8/lib/python3.14/site-packages', '~/.cache/uv/archive-v0/yPMd7UKMj2hqTrP3/lib/python3.14/site-packages', '~/.local/share/uv/python/cpython-3.14.7-linux-x86_64-gnu/lib/python3.14/site-packages'], 'main_path': '~/rule30w/experiments/rule30/sustain-all-words/sustain_ext.py', 'authkey_r': 14})
                                                              ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/davidcondrey/.local/share/uv/python/cpython-3.14.7-linux-x86_64-gnu/lib/python3.14/multiprocessing/forkserver.py", line 230, in main
+  File "~/.local/share/uv/python/cpython-3.14.7-linux-x86_64-gnu/lib/python3.14/multiprocessing/forkserver.py", line 230, in main
     spawn.import_main_path(main_path)
     ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^
-  File "/home/davidcondrey/.local/share/uv/python/cpython-3.14.7-linux-x86_64-gnu/lib/python3.14/multiprocessing/spawn.py", line 307, in import_main_path
+  File "~/.local/share/uv/python/cpython-3.14.7-linux-x86_64-gnu/lib/python3.14/multiprocessing/spawn.py", line 307, in import_main_path
     _fixup_main_from_path(main_path)
     ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^
-  File "/home/davidcondrey/.local/share/uv/python/cpython-3.14.7-linux-x86_64-gnu/lib/python3.14/multiprocessing/spawn.py", line 297, in _fixup_main_from_path
+  File "~/.local/share/uv/python/cpython-3.14.7-linux-x86_64-gnu/lib/python3.14/multiprocessing/spawn.py", line 297, in _fixup_main_from_path
     main_content = runpy.run_path(main_path,
                                   run_name="__mp_main__")
   File "<frozen runpy>", line 294, in run_path
   File "<frozen runpy>", line 98, in _run_module_code
   File "<frozen runpy>", line 88, in _run_code
-  File "/home/davidcondrey/rule30w/experiments/rule30/sustain-all-words/sustain_ext.py", line 35, in <module>
+  File "~/rule30w/experiments/rule30/sustain-all-words/sustain_ext.py", line 35, in <module>
     for k in sorted(frontier, key=lambda k: -len(k[0])): submit(k)
                                                          ~~~~~~^^^
-  File "/home/davidcondrey/rule30w/experiments/rule30/sustain-all-words/sustain_ext.py", line 34, in submit
+  File "~/rule30w/experiments/rule30/sustain-all-words/sustain_ext.py", line 34, in submit
     if W <= WMAX and time.time() < deadline: futs[ex.submit(job, k, W, T_lo)] = k
                                                   ~~~~~~~~~^^^^^^^^^^^^^^^^^
-  File "/home/davidcondrey/.local/share/uv/python/cpython-3.14.7-linux-x86_64-gnu/lib/python3.14/concurrent/futures/process.py", line 914, in submit
+  File "~/.local/share/uv/python/cpython-3.14.7-linux-x86_64-gnu/lib/python3.14/concurrent/futures/process.py", line 914, in submit
     self._adjust_process_count()
     ~~~~~~~~~~~~~~~~~~~~~~~~~~^^
-  File "/home/davidcondrey/.local/share/uv/python/cpython-3.14.7-linux-x86_64-gnu/lib/python3.14/concurrent/futures/process.py", line 878, in _adjust_process_count
+  File "~/.local/share/uv/python/cpython-3.14.7-linux-x86_64-gnu/lib/python3.14/concurrent/futures/process.py", line 878, in _adjust_process_count
     self._spawn_process()
     ~~~~~~~~~~~~~~~~~~~^^
-  File "/home/davidcondrey/.local/share/uv/python/cpython-3.14.7-linux-x86_64-gnu/lib/python3.14/concurrent/futures/process.py", line 889, in _spawn_process
+  File "~/.local/share/uv/python/cpython-3.14.7-linux-x86_64-gnu/lib/python3.14/concurrent/futures/process.py", line 889, in _spawn_process
     _spawn_worker(self._mp_context, self._call_queue,
     ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
                   self._result_queue, self._initializer,
@@ -37,26 +37,26 @@ Traceback (most recent call last):
                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
                   self._processes)
                   ^^^^^^^^^^^^^^^^
-  File "/home/davidcondrey/.local/share/uv/python/cpython-3.14.7-linux-x86_64-gnu/lib/python3.14/concurrent/futures/process.py", line 282, in _spawn_worker
+  File "~/.local/share/uv/python/cpython-3.14.7-linux-x86_64-gnu/lib/python3.14/concurrent/futures/process.py", line 282, in _spawn_worker
     p.start()
     ~~~~~~~^^
-  File "/home/davidcondrey/.local/share/uv/python/cpython-3.14.7-linux-x86_64-gnu/lib/python3.14/multiprocessing/process.py", line 121, in start
+  File "~/.local/share/uv/python/cpython-3.14.7-linux-x86_64-gnu/lib/python3.14/multiprocessing/process.py", line 121, in start
     self._popen = self._Popen(self)
                   ~~~~~~~~~~~^^^^^^
-  File "/home/davidcondrey/.local/share/uv/python/cpython-3.14.7-linux-x86_64-gnu/lib/python3.14/multiprocessing/context.py", line 306, in _Popen
+  File "~/.local/share/uv/python/cpython-3.14.7-linux-x86_64-gnu/lib/python3.14/multiprocessing/context.py", line 306, in _Popen
     return Popen(process_obj)
-  File "/home/davidcondrey/.local/share/uv/python/cpython-3.14.7-linux-x86_64-gnu/lib/python3.14/multiprocessing/popen_forkserver.py", line 35, in __init__
+  File "~/.local/share/uv/python/cpython-3.14.7-linux-x86_64-gnu/lib/python3.14/multiprocessing/popen_forkserver.py", line 35, in __init__
     super().__init__(process_obj)
     ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
-  File "/home/davidcondrey/.local/share/uv/python/cpython-3.14.7-linux-x86_64-gnu/lib/python3.14/multiprocessing/popen_fork.py", line 20, in __init__
+  File "~/.local/share/uv/python/cpython-3.14.7-linux-x86_64-gnu/lib/python3.14/multiprocessing/popen_fork.py", line 20, in __init__
     self._launch(process_obj)
     ~~~~~~~~~~~~^^^^^^^^^^^^^
-  File "/home/davidcondrey/.local/share/uv/python/cpython-3.14.7-linux-x86_64-gnu/lib/python3.14/multiprocessing/popen_forkserver.py", line 42, in _launch
+  File "~/.local/share/uv/python/cpython-3.14.7-linux-x86_64-gnu/lib/python3.14/multiprocessing/popen_forkserver.py", line 42, in _launch
     prep_data = spawn.get_preparation_data(process_obj._name)
-  File "/home/davidcondrey/.local/share/uv/python/cpython-3.14.7-linux-x86_64-gnu/lib/python3.14/multiprocessing/spawn.py", line 164, in get_preparation_data
+  File "~/.local/share/uv/python/cpython-3.14.7-linux-x86_64-gnu/lib/python3.14/multiprocessing/spawn.py", line 164, in get_preparation_data
     _check_not_importing_main()
     ~~~~~~~~~~~~~~~~~~~~~~~~~^^
-  File "/home/davidcondrey/.local/share/uv/python/cpython-3.14.7-linux-x86_64-gnu/lib/python3.14/multiprocessing/spawn.py", line 140, in _check_not_importing_main
+  File "~/.local/share/uv/python/cpython-3.14.7-linux-x86_64-gnu/lib/python3.14/multiprocessing/spawn.py", line 140, in _check_not_importing_main
     raise RuntimeError('''
     ...<16 lines>...
     ''')
@@ -79,19 +79,19 @@ RuntimeError:
         section in https://docs.python.org/3/library/multiprocessing.html
         
 Traceback (most recent call last):
-  File "/home/davidcondrey/rule30w/experiments/rule30/sustain-all-words/sustain_ext.py", line 35, in <module>
+  File "~/rule30w/experiments/rule30/sustain-all-words/sustain_ext.py", line 35, in <module>
     for k in sorted(frontier, key=lambda k: -len(k[0])): submit(k)
                                                          ~~~~~~^^^
-  File "/home/davidcondrey/rule30w/experiments/rule30/sustain-all-words/sustain_ext.py", line 34, in submit
+  File "~/rule30w/experiments/rule30/sustain-all-words/sustain_ext.py", line 34, in submit
     if W <= WMAX and time.time() < deadline: futs[ex.submit(job, k, W, T_lo)] = k
                                                   ~~~~~~~~~^^^^^^^^^^^^^^^^^
-  File "/home/davidcondrey/.local/share/uv/python/cpython-3.14.7-linux-x86_64-gnu/lib/python3.14/concurrent/futures/process.py", line 914, in submit
+  File "~/.local/share/uv/python/cpython-3.14.7-linux-x86_64-gnu/lib/python3.14/concurrent/futures/process.py", line 914, in submit
     self._adjust_process_count()
     ~~~~~~~~~~~~~~~~~~~~~~~~~~^^
-  File "/home/davidcondrey/.local/share/uv/python/cpython-3.14.7-linux-x86_64-gnu/lib/python3.14/concurrent/futures/process.py", line 878, in _adjust_process_count
+  File "~/.local/share/uv/python/cpython-3.14.7-linux-x86_64-gnu/lib/python3.14/concurrent/futures/process.py", line 878, in _adjust_process_count
     self._spawn_process()
     ~~~~~~~~~~~~~~~~~~~^^
-  File "/home/davidcondrey/.local/share/uv/python/cpython-3.14.7-linux-x86_64-gnu/lib/python3.14/concurrent/futures/process.py", line 889, in _spawn_process
+  File "~/.local/share/uv/python/cpython-3.14.7-linux-x86_64-gnu/lib/python3.14/concurrent/futures/process.py", line 889, in _spawn_process
     _spawn_worker(self._mp_context, self._call_queue,
     ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
                   self._result_queue, self._initializer,
@@ -100,34 +100,34 @@ Traceback (most recent call last):
                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
                   self._processes)
                   ^^^^^^^^^^^^^^^^
-  File "/home/davidcondrey/.local/share/uv/python/cpython-3.14.7-linux-x86_64-gnu/lib/python3.14/concurrent/futures/process.py", line 282, in _spawn_worker
+  File "~/.local/share/uv/python/cpython-3.14.7-linux-x86_64-gnu/lib/python3.14/concurrent/futures/process.py", line 282, in _spawn_worker
     p.start()
     ~~~~~~~^^
-  File "/home/davidcondrey/.local/share/uv/python/cpython-3.14.7-linux-x86_64-gnu/lib/python3.14/multiprocessing/process.py", line 121, in start
+  File "~/.local/share/uv/python/cpython-3.14.7-linux-x86_64-gnu/lib/python3.14/multiprocessing/process.py", line 121, in start
     self._popen = self._Popen(self)
                   ~~~~~~~~~~~^^^^^^
-  File "/home/davidcondrey/.local/share/uv/python/cpython-3.14.7-linux-x86_64-gnu/lib/python3.14/multiprocessing/context.py", line 306, in _Popen
+  File "~/.local/share/uv/python/cpython-3.14.7-linux-x86_64-gnu/lib/python3.14/multiprocessing/context.py", line 306, in _Popen
     return Popen(process_obj)
-  File "/home/davidcondrey/.local/share/uv/python/cpython-3.14.7-linux-x86_64-gnu/lib/python3.14/multiprocessing/popen_forkserver.py", line 35, in __init__
+  File "~/.local/share/uv/python/cpython-3.14.7-linux-x86_64-gnu/lib/python3.14/multiprocessing/popen_forkserver.py", line 35, in __init__
     super().__init__(process_obj)
     ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
-  File "/home/davidcondrey/.local/share/uv/python/cpython-3.14.7-linux-x86_64-gnu/lib/python3.14/multiprocessing/popen_fork.py", line 20, in __init__
+  File "~/.local/share/uv/python/cpython-3.14.7-linux-x86_64-gnu/lib/python3.14/multiprocessing/popen_fork.py", line 20, in __init__
     self._launch(process_obj)
     ~~~~~~~~~~~~^^^^^^^^^^^^^
-  File "/home/davidcondrey/.local/share/uv/python/cpython-3.14.7-linux-x86_64-gnu/lib/python3.14/multiprocessing/popen_forkserver.py", line 51, in _launch
+  File "~/.local/share/uv/python/cpython-3.14.7-linux-x86_64-gnu/lib/python3.14/multiprocessing/popen_forkserver.py", line 51, in _launch
     self.sentinel, w = forkserver.connect_to_new_process(self._fds)
                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^
-  File "/home/davidcondrey/.local/share/uv/python/cpython-3.14.7-linux-x86_64-gnu/lib/python3.14/multiprocessing/forkserver.py", line 106, in connect_to_new_process
+  File "~/.local/share/uv/python/cpython-3.14.7-linux-x86_64-gnu/lib/python3.14/multiprocessing/forkserver.py", line 106, in connect_to_new_process
     connection.answer_challenge(
     ~~~~~~~~~~~~~~~~~~~~~~~~~~~^
             wrapped_client, self._forkserver_authkey)
             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/davidcondrey/.local/share/uv/python/cpython-3.14.7-linux-x86_64-gnu/lib/python3.14/multiprocessing/connection.py", line 995, in answer_challenge
+  File "~/.local/share/uv/python/cpython-3.14.7-linux-x86_64-gnu/lib/python3.14/multiprocessing/connection.py", line 995, in answer_challenge
     message = connection.recv_bytes(256)         # reject large message
-  File "/home/davidcondrey/.local/share/uv/python/cpython-3.14.7-linux-x86_64-gnu/lib/python3.14/multiprocessing/connection.py", line 226, in recv_bytes
+  File "~/.local/share/uv/python/cpython-3.14.7-linux-x86_64-gnu/lib/python3.14/multiprocessing/connection.py", line 226, in recv_bytes
     buf = self._recv_bytes(maxlength)
-  File "/home/davidcondrey/.local/share/uv/python/cpython-3.14.7-linux-x86_64-gnu/lib/python3.14/multiprocessing/connection.py", line 451, in _recv_bytes
+  File "~/.local/share/uv/python/cpython-3.14.7-linux-x86_64-gnu/lib/python3.14/multiprocessing/connection.py", line 451, in _recv_bytes
     buf = self._recv(4)
-  File "/home/davidcondrey/.local/share/uv/python/cpython-3.14.7-linux-x86_64-gnu/lib/python3.14/multiprocessing/connection.py", line 416, in _recv
+  File "~/.local/share/uv/python/cpython-3.14.7-linux-x86_64-gnu/lib/python3.14/multiprocessing/connection.py", line 416, in _recv
     chunk = read(handle, to_read)
 ConnectionResetError: [Errno 104] Connection reset by peer

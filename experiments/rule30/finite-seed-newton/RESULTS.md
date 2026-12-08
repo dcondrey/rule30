@@ -3247,7 +3247,7 @@ as unresolved. Initially-01 examples whose debt stays nonnegative are
 retained separately because they directly belong to the setting of (60).
 `defect_interactions.py` writes a summary and selected witnesses for each
 (g,b), with source fingerprints. Remote calculations use an isolated
-snapshot on writerslogic-02, user davidcondrey; no existing remote
+snapshot on a remote build host; no existing remote
 checkout is modified. Results require independent local numbered-rule
 replay before they are used as proof evidence.
 
@@ -3281,8 +3281,8 @@ check in section 31; the sampling itself supplies no universal result.
 
 Run artifacts, source fingerprints, selected witnesses, logs, and the
 remote environment are in `defect-interaction-run/`. The isolated remote
-snapshot is `/home/davidcondrey/rule30-research/defect-interactions-20261015.Yyo846`
-on writerslogic-02. The calculations used eight local worker processes,
+snapshot is the temporary directory `defect-interactions-20261015.Yyo846`
+on that host. The calculations used eight local worker processes,
 not delegated agents, and both remote jobs have finished. Reproduce from
 the repository root with:
 

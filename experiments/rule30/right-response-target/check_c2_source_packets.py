@@ -506,7 +506,7 @@ def main() -> None:
     assert len(first["events"]) == 22 and len(second["events"]) == 42
     root = Path(__file__).parent
     note = root / "C2_SOURCE_PACKET_CONTINUATION.md"
-    panel = Path("/Users/davidcondrey/rule30-panels/2026-10-07/transcript.md")
+    panel = Path.home() / "rule30-panels/2026-10-07/transcript.md"
     result = {"scope": "finite verification of proofs in RIGHT_RESPONSE_TARGET.md sections 11--13; RP open",
               "checker_sha256": hashlib.sha256(Path(__file__).read_bytes()).hexdigest(),
               "series": check_series(), "packets": check_actual_packets(first, second),

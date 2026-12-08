@@ -667,7 +667,7 @@ unrelated workspace file is changed by this checkpoint.
 
 ## 11. Actual-source packets: audited intake and visible overlap
 
-The supplied `/Users/davidcondrey/Downloads/C2_SOURCE_PACKET_CONTINUATION.md`
+The supplied `C2_SOURCE_PACKET_CONTINUATION.md`
 is preserved verbatim in this directory. Its SHA-256 is
 `ddc2a480aad16708df8004f19ad99556e09524503b003e7731451c591a9932d3`.
 Its statements about an unmounted repository describe the supplying
@@ -1120,7 +1120,7 @@ restriction while retaining the correction in (C26), rather than counting
 all firings or demanding periodicity of each projected component.
 
 The panel transcript at
-`/Users/davidcondrey/rule30-panels/2026-10-07/transcript.md` is source
+2026-10-07 model panel transcript (not in this repository) is source
 material, not a closure certificate. Read for this branch: round 3
 Lemma A/B (lines 564--608), round 5 Lemma J (1056--1078), and the final
 scope statements. Its SHA-256 at intake is
@@ -1573,13 +1573,13 @@ Neither arbitrarily large gaps nor an infinite actual firing ray supplies
 an infinite visible counterexample; no compactness over varying finite
 seeds is invoked. The opposite construction remains open as well.
 
-The suggested transfer note was found at
-`/Volumes/A/posme-draft/analysis/research-transfer-2026.md` (the supplied
-`popsme-draft` path is absent). Its reverse-transfer discussion motivates
+A suggested transfer note, a private draft outside this repository,
+was read for this branch; it is not reproduced or cited further
+here. Its reverse-transfer discussion motivates
 checking regeneration, congruence and charged construction; it provides
 no additional closing theorem. Its external cryptographic claims are not
 premises here. The growth/rank balance (C30)--(C31) supplies the actual
-regeneration test for this mechanism. No PoSME files were modified.
+regeneration test for this mechanism. The note was not modified.
 
 Verification:
 
