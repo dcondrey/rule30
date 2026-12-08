@@ -3251,7 +3251,7 @@ snapshot on a remote build host; no existing remote
 checkout is modified. Results require independent local numbered-rule
 replay before they are used as proof evidence.
 
-The writerslogic-02 run completed all 338,709 configurations, including
+The remote run completed all 338,709 configurations, including
 82,677 initially-01 configurations, with no 500-block budget exhaustion. Measured failures
 number 29,139 for the parallel lifetime bound, 16,888 for the serial
 lifetime bound, and 13,816 for the excursion bound. There are 2,062 configurations
@@ -3395,7 +3395,7 @@ For an unbounded region, its three boundary representatives suffice:
 |d|<=2, so all more distant members land in the same unbounded parity
 region. Source constants are checked against `caps.json` and the
 independent three-relay inverse. The certificate is generated on
-writerslogic-02 with GCC and independently checked there and locally
+the remote host with GCC and independently checked there and locally
 with Apple Clang. Regressions reproduce the complete certificate, reject
 missing, duplicate, and forbidden nodes, reject malformed or oversized
 payloads, and check the rightward dependency radius in (94).
