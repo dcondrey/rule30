@@ -17,7 +17,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 MANIFEST = ROOT / "artifacts" / "MANIFEST.tsv"
-BASE = os.environ.get("ARTIFACTS_BASE_URL", "https://github.com/dcondrey/rule30/releases/download/artifacts-v1/")
+BASE = os.environ.get("ARTIFACTS_BASE_URL", "https://github.com/dcondrey/rule30/releases/download/artifacts-v2/")
 
 
 def sha256(path):
