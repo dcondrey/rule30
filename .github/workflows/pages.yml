@@ -9,6 +9,9 @@ on:
       - rule30-proof-atlas/geometry.html
       - rule30-proof-atlas/atlas-data.json
       - rule30-proof-atlas/fonts/**
+      - rule30-proof-atlas/llms.txt
+      - rule30-proof-atlas/did.json
+      - AGENTS.md
       - data/research-metadata/**
       - assets/social-banner.png
   workflow_dispatch:
@@ -47,6 +50,7 @@ jobs:
           sed 's|<meta name="source-commit" content="main">|<meta name="source-commit" content="'"$GITHUB_SHA"'">|' rule30-proof-atlas/index.html > _site/index.html
           grep -q "content=\"$GITHUB_SHA\"" _site/index.html
           cp rule30-proof-atlas/geometry.html _site/geometry.html
+          cp rule30-proof-atlas/llms.txt rule30-proof-atlas/did.json AGENTS.md _site/
           cp rule30-proof-atlas/atlas-data.json _site/atlas-data.json
           cp -R rule30-proof-atlas/fonts _site/fonts
           cp assets/social-banner.png _site/social-banner.png

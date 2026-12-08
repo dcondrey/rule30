@@ -1,0 +1,27 @@
+# Rule 30 Proof Atlas
+
+> An index of results on the three Wolfram Rule 30 Prize Problems (non-periodicity of the centre column, equal colour frequency, and the cost of computing the nth cell). Each record is one statement taken from a source document in the repository, with the status, scope and evidence that document reports. None of the three problems is closed here, and nothing in the atlas is a claim on the prize.
+
+Status is what the source document reports, not an independent verdict. Records marked external are third-party results; their verification level says how far they were checked. Cite an individual record by its id and the commit you read.
+
+## Data
+
+- [atlas-data.json](https://dcondrey.github.io/rule30/atlas-data.json): every record, the reduction ladders, routes, exclusions and source documents the page renders
+- [Record database (JSONL)](https://github.com/dcondrey/rule30/blob/main/data/research-metadata/rule30_research_db.jsonl): one catalog record per line, with source file, line, provenance hash and evidence
+- [State of knowledge](https://github.com/dcondrey/rule30/blob/main/RULE30-STATE-OF-KNOWLEDGE.md): the prose summary of what is proved, refuted and open
+
+## Pages
+
+- [Proof Atlas](https://dcondrey.github.io/rule30/): views for the proof frontier, exclusions, obstructions, dependency graph, grid, next steps, patterns, uniform invariants, leads, accumulation, records and audit; a record is addressable as #r/<record-id>
+- [Geometry lab](https://dcondrey.github.io/rule30/geometry.html): interactive space-time diagrams
+
+## Reuse
+
+- [AGENTS.md](https://dcondrey.github.io/rule30/AGENTS.md): how to read, reproduce and report against the catalog
+- [CITATION.cff](https://github.com/dcondrey/rule30/blob/main/CITATION.cff): how to cite
+- [Issues](https://github.com/dcondrey/rule30/issues): corrections, counterexamples and reproduction failures
+
+## Optional
+
+- [Paper: Finite Configurations Cannot Generate a Constant Trace in Rule 30](https://arxiv.org/abs/2609.09431)
+- [Prize portal register](https://github.com/dcondrey/rule30/blob/main/docs/rule30/REFERENCE/prize-portal-20261207.json): the portal listing as imported, refreshed by pull request
