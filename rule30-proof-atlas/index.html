@@ -31,6 +31,7 @@
 <link rel="me" href="https://oeis.org/wiki/User:David_L._Condrey">
 <link rel="me" href="https://github.com/dcondrey">
 <link rel="me" href="https://writerslogic.com">
+<link rel="manifest" href="manifest.webmanifest">
 <link rel="alternate" type="text/plain" href="llms.txt" title="llms.txt">
 <link rel="alternate" type="application/json" href="atlas-data.json" title="Atlas data">
 <script type="application/ld+json">
@@ -327,6 +328,7 @@ table.dt td.mono{font-family:var(--mono);font-size:11.5px;color:var(--ink-3);whi
 .skip:focus{top:8px}
 .sr-only{position:absolute!important;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip-path:inset(50%);white-space:nowrap;border:0}
 main:focus{outline:none}
+.tag{max-width:100%;white-space:normal;overflow-wrap:anywhere}
 body{font-size:clamp(14px,.35vw + 13px,16px)}
 .wrap{padding-inline:max(clamp(16px,3vw,36px),env(safe-area-inset-left),env(safe-area-inset-right))}
 .sitefoot{padding-bottom:max(34px,calc(env(safe-area-inset-bottom) + 20px))}
@@ -360,8 +362,11 @@ body{font-size:clamp(14px,.35vw + 13px,16px)}
 @media (hover:hover) and (pointer:fine){.navbtn:hover{background:var(--surface-2)}}
 @media (hover:none){.navbtn:hover{color:inherit}}
 @media (pointer:coarse){
-  .navbtn,button,select,summary,input[type="checkbox"],input[type="radio"],.sitefoot a,.relme a{min-height:44px;min-width:44px}
-  .relme a,.sitefoot a{display:inline-flex;align-items:center}
+  .navbtn,button,select,summary,input[type="checkbox"],input[type="radio"],.sitefoot a,.relme a,.chip{min-height:44px}
+  .navbtn{flex:none}
+  button,select,.chip{min-width:44px;flex-shrink:0}
+  .relme a,.sitefoot .relme a{display:inline-flex;align-items:center;justify-content:center;min-width:44px}
+  .skip{min-height:44px;display:inline-flex;align-items:center}
   input[type="checkbox"],input[type="radio"]{width:22px;height:22px}
 }
 @media (any-pointer:coarse){.nodebox{cursor:pointer}}
@@ -388,15 +393,56 @@ body{font-size:clamp(14px,.35vw + 13px,16px)}
   main.wrap{display:grid;grid-template-columns:env(viewport-segment-width 0 0,1fr) 1fr;column-gap:calc(env(viewport-segment-left 1 0,0px) - env(viewport-segment-right 0 0,0px))}
 }
 @media (min-aspect-ratio:21/9){.wrap{max-width:1680px}main.wrap{columns:auto}}
+/* vertical fit: fixed-height regions follow the viewport height on short screens */
+.canvaswrap{height:clamp(320px,calc(100dvh - 180px),620px)}
+.tablewrap{max-height:clamp(300px,calc(100dvh - 200px),640px)}
+@media (max-height:600px){.masthead .wrap{padding-block:12px 10px}.keyfigs{font-size:11px}}
+/* ---------- print: a document, not a screenshot ---------- */
+@page{size:auto;margin:1.8cm 1.5cm 1.6cm;
+  @top-left{content:"Rule 30 Proof Atlas";font:500 8pt/1 'IBM Plex Mono',monospace;color:#555;letter-spacing:.08em;text-transform:uppercase}
+  @top-right{content:var(--print-view,"");font:500 8pt/1 'IBM Plex Mono',monospace;color:#555}
+  @bottom-left{content:"David L. Condrey";font:8pt/1.3 'IBM Plex Mono',monospace;color:#555}
+  @bottom-center{content:"https://dcondrey.github.io/rule30/";font:8pt/1.3 'IBM Plex Mono',monospace;color:#555}
+  @bottom-right{content:"Page " counter(page) " of " counter(pages);font:8pt/1.3 'IBM Plex Mono',monospace;color:#555}}
+@page :first{@top-left{content:none}@top-right{content:none}}
 @media print{
-  @page{margin:1.5cm}
-  :root{color-scheme:light;--bg:#fff;--surface:#fff;--ink:#000;--ink-2:#222;--ink-3:#444;--shadow:none}
-  .navbar,#srBox,#openSearch,.skip,#seedCanvas,.tooltip,#loading{display:none!important}
-  .panel,.exrow,tr{break-inside:avoid}
-  h2,h3{break-after:avoid}
-  a[href^="http"]::after{content:" <" attr(href) ">";font-size:.8em;word-break:break-all}
+  :root{color-scheme:light;--bg:#fff;--surface:#fff;--surface-2:#f6f7f8;--sunk:#f1f3f5;--line:#c9d0d6;--line-soft:#e0e5e9;
+    --ink:#000;--ink-2:#1d2830;--ink-3:#4a5964;--accent:#0b5566;--shadow:none}
+  html,body{background:#fff!important;font-size:10pt;line-height:1.45}
+  *{print-color-adjust:exact;-webkit-print-color-adjust:exact;box-shadow:none!important;text-shadow:none!important}
+  .navbar,#srBox,#openSearch,.skip,#seedCanvas,.tooltip,#loading,noscript,#pipeline-replays,
+  .controls,button,input,select,.chip,[data-brief-target].chip,.long .more,.long .less,.slegend,.sbar{display:none!important}
+  .masthead{border:0;padding:0;background:none}
+  .masthead .wrap{padding:0 0 10pt}
+  .masthead h1{font-size:24pt;margin:2pt 0 4pt}
+  .masthead .dek+.dek{display:none}
+  .keyfigs{display:grid;grid-template-columns:repeat(4,auto);gap:2pt 14pt;justify-content:start;border-top:.5pt solid #999;border-bottom:.5pt solid #999;padding:5pt 0;margin-top:8pt;font-size:8pt}
+  .wrap{max-width:none;padding-inline:0!important}
+  main.wrap{padding:0}
+  section[role="tabpanel"]>h2:first-child,section[role="tabpanel"] h2{font-size:15pt;margin:12pt 0 6pt;break-after:avoid}
+  h2,h3,h4,.panel-h,.sechead,.rectitle{break-after:avoid;break-inside:avoid}
+  p,li,.panel-b{orphans:3;widows:3}
+  .panel,.chartcard,.ctrlcard{border:.5pt solid var(--line);border-radius:3pt;background:#fff;margin-bottom:8pt}
+  .panel-h{background:var(--surface-2);border-bottom:.5pt solid var(--line)}
+  .panel[style*="margin:0"],.chartcard,.ctrlcard,.exrow,tr,figure,svg,.nodedetail,.rec,.detail{break-inside:avoid}
+  .tablewrap{max-height:none!important;overflow:visible!important;border:0}
+  table{width:100%;border-collapse:collapse;font-size:8.5pt}
+  thead{display:table-header-group}
+  th{border-bottom:1pt solid #000}
+  td{border-bottom:.5pt solid #ccc}
+  .canvaswrap{height:auto!important;max-height:16cm;break-inside:avoid;border:.5pt solid var(--line)}
+  .ladderwrap{overflow:visible}.ladder{min-width:0!important;width:100%!important;max-width:100%!important}
+  canvas,svg{max-width:100%!important;height:auto}
+  details:not([open])>summary::marker,details>summary::-webkit-details-marker{display:none}
+  details.long:not([open])>summary .lhead::after{content:" \2026"}
+  a{color:var(--accent);text-decoration:none}
+  main a[href^="http"]::after{content:" (" attr(href) ")";font:7.5pt 'IBM Plex Mono',monospace;color:#555;word-break:break-all}
+  .sitefoot{break-before:page;border-top:1pt solid #000;margin-top:0;padding-top:12pt;background:none}
+  .footgrid{grid-template-columns:1fr 1fr;gap:12pt 24pt}
+  .sitefoot a[href^="http"]::after{content:" " attr(href);font:7.5pt 'IBM Plex Mono',monospace;color:#555;word-break:break-all}
+  .relme{display:block;columns:1;font-size:8pt}.relme li{break-inside:avoid;margin-bottom:2pt}
+  .sitefoot>.wrap>.footgrid>div{break-inside:avoid}
 }
-@media (overflow-block:paged){.panel,details{break-inside:avoid}.sitefoot{break-before:page}}
 </style>
 </head>
 <body>
@@ -2630,7 +2676,7 @@ body{font-size:clamp(14px,.35vw + 13px,16px)}
   }
   let current='problems';
   function selectView(v){
-    current=v; if(!location.hash.startsWith('#'+v+'/')&&location.hash!=='#'+v) setHash(v);
+    current=v; const tb=document.getElementById('tab-'+v); if(tb) document.documentElement.style.setProperty('--print-view', JSON.stringify(tb.firstChild.textContent.trim())); if(!location.hash.startsWith('#'+v+'/')&&location.hash!=='#'+v) setHash(v);
     document.querySelectorAll('.navbtn[data-view]').forEach(b=>{const on=b.dataset.view===v; b.setAttribute('aria-selected', String(on)); b.tabIndex=on?0:-1;});
     ['problems','exclusions','obstructions','map','grid','next','patterns','uniform','leads','timeline','records','audit'].forEach(k=>{ $('#v-'+k).hidden = k!==v; });
     if(v==='map') requestAnimationFrame(draw);

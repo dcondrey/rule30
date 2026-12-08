@@ -11,8 +11,21 @@
 <meta property="og:title" content="Rule 30 Geometry Lab">
 <meta property="og:description" content="Map the Rule 30 bit pattern onto curves, tilings, lattices and surfaces, read from the left, the centre or the right, and compare the three.">
 <meta property="og:image" content="https://dcondrey.github.io/rule30/social-banner.png">
+<meta property="og:url" content="https://dcondrey.github.io/rule30/geometry.html">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#0d6f86">
 <link rel="stylesheet" href="fonts/fonts.css">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="me" href="https://orcid.org/0009-0003-1849-2963">
+<link rel="me" href="https://github.com/dcondrey">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebApplication","name":"Rule 30 Geometry Lab","url":"https://dcondrey.github.io/rule30/geometry.html",
+"description":"Map the Rule 30 bit pattern onto curves, tilings, lattices and surfaces, read from the left, the centre or the right of the pattern, and compare the three side by side.",
+"applicationCategory":"EducationalApplication","operatingSystem":"Any web browser","isAccessibleForFree":true,"inLanguage":"en",
+"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"isPartOf":{"@type":"Dataset","name":"Rule 30 Proof Atlas","url":"https://dcondrey.github.io/rule30/"},
+"author":{"@type":"Person","name":"David L. Condrey","identifier":"https://orcid.org/0009-0003-1849-2963",
+"sameAs":["https://orcid.org/0009-0003-1849-2963","https://arxiv.org/a/condrey_d_1","https://scholar.google.com/citations?user=0OV_Wr8AAAAJ","https://www.researchgate.net/profile/David-Condrey","https://oeis.org/wiki/User:David_L._Condrey","https://github.com/dcondrey","https://writerslogic.com"]}}
+</script>
 <style>
 :root{
   color-scheme:light;
@@ -107,9 +120,99 @@ table.st th{color:var(--ink-3)}
 .sitefoot p{margin:0 0 6px;font-family:var(--serif);font-size:14px;color:var(--ink-2);max-width:90ch}
 .err{color:var(--bad);font-family:var(--mono);font-size:12px}
 </style>
+<style>
+/* ---------- adaptive media ---------- */
+.skip{position:absolute;left:8px;top:-60px;z-index:200;background:var(--accent);color:var(--accent-ink);padding:8px 14px;border-radius:6px;font-weight:600}
+.skip:focus{top:8px}
+main:focus{outline:none}
+body{font-size:clamp(14px,.35vw + 13px,16px)}
+.wrap{padding-inline:max(clamp(16px,3vw,36px),env(safe-area-inset-left),env(safe-area-inset-right))}
+.sitefoot{padding-bottom:max(34px,calc(env(safe-area-inset-bottom) + 20px))}
+.sitefoot,.masthead{container-type:inline-size}
+@container (max-width:520px){.masthead h1{font-size:28px}}
+.relme{display:flex;flex-wrap:wrap;gap:6px 14px;margin:6px 0 0;padding:0;list-style:none;font-family:var(--mono);font-size:12px}
+@supports (text-wrap:balance){.masthead h1,h2,h3{text-wrap:balance}}
+@supports not (position:sticky){#side{position:static}}
+@media (prefers-contrast:more){:root{--line:#7b8a96;--line-soft:#9aa7b1;--ink-2:#1f2b35;--ink-3:#33424e}a{text-decoration-thickness:2px}}
+@media (prefers-contrast:more) and (prefers-color-scheme:dark){:root{--line:#6d7f8d;--ink-2:#d6e1ea;--ink-3:#b4c3cf}}
+@media (prefers-contrast:less){.card,#side{box-shadow:none}}
+@media (prefers-reduced-transparency:reduce){*{backdrop-filter:none!important}}
+@media (prefers-reduced-data:reduce){.hint{display:none}}
+@media (forced-colors:active){
+  :focus-visible{outline:2px solid Highlight}
+  .card,#side,.pane{border:1px solid CanvasText}
+  canvas{forced-color-adjust:none}
+  #list button[aria-current="true"]{forced-color-adjust:none;background:Highlight;color:HighlightText}
+  .skip{forced-color-adjust:none;background:Highlight;color:HighlightText}
+}
+@media (inverted-colors:inverted){canvas{filter:invert(1)}}
+@media (monochrome){:root{--accent:#000;--left:#000;--right:#555;--bad:#000}a{text-decoration:underline}}
+@media (hover:hover) and (pointer:fine){#list button:hover{background:var(--surface-2)}}
+@media (pointer:coarse){
+  button,select,summary,input,#list button,.sitefoot a,.relme a{min-height:44px}
+  button,select{min-width:44px;flex-shrink:0}
+  .relme a,.sitefoot .relme a{display:inline-flex;align-items:center;justify-content:center;min-width:44px}
+  .skip{min-height:44px;display:inline-flex;align-items:center}
+}
+@media (any-pointer:coarse){canvas{touch-action:none}}
+@media (any-hover:none){.hint .mouse{display:none}.hint .touch{display:inline}}
+@media (orientation:landscape) and (max-height:500px){#side{position:static;max-height:160px}.masthead .wrap{padding-block:10px 8px}.masthead .dek:first-of-type{display:none}}
+@media (min-resolution:2dppx){.card,#side{border-width:.5px}}
+@media (color-gamut:p3){:root{--accent:color(display-p3 .05 .43 .53);--left:color(display-p3 .73 .27 .07);--bad:color(display-p3 .73 .2 .34)}}
+@media (color-gamut:p3) and (prefers-color-scheme:dark){:root{--accent:color(display-p3 .3 .71 .81)}}
+@media (dynamic-range:high) and (prefers-color-scheme:dark){:root{--ink:#f5f9fc}}
+@media (update:slow),(update:none){*{animation:none!important;transition:none!important}}
+@media (scripting:none){#controls,#side,.hint{display:none}}
+@media (display-mode:standalone){.masthead{padding-top:env(safe-area-inset-top)}}
+@media (display-mode:window-controls-overlay){.masthead{padding-top:env(titlebar-area-height,0)}}
+@media (display-mode:picture-in-picture){.masthead,#side,.sitefoot,#info,.hint,.caveat,#controls{display:none}.lab{grid-template-columns:1fr}}
+@media (horizontal-viewport-segments:2){.lab{grid-template-columns:env(viewport-segment-width 0 0,260px) 1fr;column-gap:calc(env(viewport-segment-left 1 0,18px) - env(viewport-segment-right 0 0,0px))}#side{position:static}}
+@media (min-aspect-ratio:21/9){.wrap{max-width:1680px}}
+/* vertical fit: the picture never outgrows a short viewport */
+.cv canvas{max-height:calc(100dvh - 120px);object-fit:contain}
+@media (max-height:600px){#panels.single{grid-template-columns:minmax(0,min(640px,calc(100dvh - 90px)))}}
+/* ---------- print: a plate and its legend ---------- */
+@page{size:auto;margin:1.8cm 1.5cm 1.6cm;
+  @top-left{content:"Rule 30 Geometry Lab";font:500 8pt/1 'IBM Plex Mono',monospace;color:#555;letter-spacing:.08em;text-transform:uppercase}
+  @top-right{content:var(--print-map,"");font:500 8pt/1 'IBM Plex Mono',monospace;color:#555}
+  @bottom-left{content:"David L. Condrey";font:8pt/1.3 'IBM Plex Mono',monospace;color:#555}
+  @bottom-center{content:"https://dcondrey.github.io/rule30/geometry.html";font:8pt/1.3 'IBM Plex Mono',monospace;color:#555}
+  @bottom-right{content:"Page " counter(page) " of " counter(pages);font:8pt/1.3 'IBM Plex Mono',monospace;color:#555}}
+@page :first{@top-left{content:none}@top-right{content:none}}
+@media print{
+  :root{color-scheme:light;--bg:#fff;--surface:#fff;--surface-2:#f6f7f8;--line:#c9d0d6;--ink:#000;--ink-2:#1d2830;--ink-3:#4a5964;--accent:#0b5566}
+  html,body{background:#fff!important;font-size:10pt;line-height:1.45}
+  *{print-color-adjust:exact;-webkit-print-color-adjust:exact;box-shadow:none!important}
+  #side,#controls,.hint,.skip,noscript,button,input,select,.hx,.hy,#selftest{display:none!important}
+  .masthead{border:0;background:none}
+  .masthead .wrap{padding:0 0 8pt}
+  .masthead h1{font-size:22pt;margin:2pt 0 4pt}
+  .masthead .dek+.dek{display:none}
+  .wrap{max-width:none;padding-inline:0!important}
+  .lab{display:block;padding:0}
+  .caveat{font-size:9pt;margin:0 0 8pt}
+  #panels,#panels.single,#panels.compare{display:grid;grid-template-columns:repeat(2,minmax(0,7.4cm));justify-content:center;gap:8pt;break-inside:avoid}
+  #panels.single{grid-template-columns:minmax(0,13cm);justify-content:center}
+  .pane{border:.5pt solid var(--line);border-radius:3pt;padding:4pt;break-inside:avoid}
+  .pane h3{font-size:8pt;margin:0 0 3pt}
+  .cv canvas{width:100%!important;height:auto!important;max-height:7.4cm;object-fit:contain}
+  #info{break-before:page;display:grid;grid-template-columns:1.4fr 1fr;gap:12pt;align-items:start}
+  .card{border:.5pt solid var(--line);border-radius:3pt;break-inside:avoid}
+  #info h2{font-size:15pt;break-after:avoid}
+  table{border-collapse:collapse;width:100%}
+  p,li{orphans:3;widows:3}
+  a{color:var(--accent);text-decoration:none}
+  .sitefoot{break-before:page;border-top:1pt solid #000;padding-top:12pt;background:none;font-size:9.5pt}
+  .sitefoot p{break-inside:avoid}
+  .sitefoot a[href^="http"]::after{content:" " attr(href);font:7.5pt 'IBM Plex Mono',monospace;color:#555;word-break:break-all}
+  .relme{display:block;columns:1;font-size:8pt}.relme li{break-inside:avoid;margin-bottom:2pt}
+}
+</style>
 <style>@media (prefers-reduced-motion: reduce){*{animation-duration:0.01ms !important;transition-duration:0.01ms !important;scroll-behavior:auto !important}}</style>
 </head>
 <body>
+<a class="skip" href="#stage">Skip to the picture</a>
+<noscript><p style="padding:16px;margin:0;background:#fff3cd;color:#3d2c00">The geometry lab computes every picture in the browser and needs JavaScript. The <a href="index.html">proof atlas</a> and the <a href="https://github.com/dcondrey/rule30">repository</a> are readable without it.</p></noscript>
 <header class="masthead"><div class="wrap">
   <div class="eyebrow">Rule 30 &middot; geometry lab</div>
   <h1>Rule 30 Geometry Lab</h1>
@@ -117,18 +220,18 @@ table.st th{color:var(--ink-3)}
   <p class="dek"><a href="index.html">Proof atlas</a> &middot; <a href="https://github.com/dcondrey/rule30">Repository</a> &middot; <a href="#" id="aboutLink">What these pictures are and are not</a></p>
 </div></header>
 
-<main class="wrap lab">
-  <aside id="side">
+<main class="wrap lab" id="main">
+  <aside id="side" aria-label="Mappings">
     <input id="q" type="search" placeholder="Filter mappings" aria-label="Filter mappings">
     <div id="list" role="listbox" aria-label="Mappings"></div>
   </aside>
-  <section id="stage">
+  <section id="stage" tabindex="-1" aria-label="Picture and readings">
     <p class="caveat"><b>Every picture is an encoding of the same bits.</b> The update is <span style="font-family:var(--mono);font-size:13px">x(t+1,i) = x(t,i&minus;1) XOR (x(t,i) OR x(t,i+1))</span> from one black cell. The geometry belongs to the encoding, not to Rule 30: a pattern in a picture is a property of the bit stream only if it survives a change of encoding, and none of these views is evidence about the prize problems.</p>
     <div class="card controls" id="controls"></div>
     <p class="hint"><span>Drag to pan a zoomed picture or to turn a 3D one</span><span class="mouse">double-click or Ctrl+scroll to zoom</span><span class="touch">double-tap to zoom, then pinch</span><span class="mouse">arrow keys change the mapping</span><span class="mouse">L C R A pick a view</span><span>run sweeps a control</span><span class="live"><span id="pos"></span>  <span id="perf"></span></span></p>
     <div id="panels" class="single"></div>
     <div id="info">
-      <div class="card"><div class="grp" id="mGroup"></div><h2 id="mName"></h2><p id="mHow"></p>
+      <div class="card"><div class="grp" id="mGroup"></div><h2 id="mName" aria-live="polite"></h2><p id="mHow"></p>
         <div class="lab2">This picture</div><ul id="report"></ul></div>
       <div class="card"><div class="grp">The three streams, <span id="stN"></span></div><div id="stats"></div>
         <p id="stNote" style="font-size:13.5px"></p>
@@ -145,6 +248,14 @@ table.st th{color:var(--ink-3)}
   <p><b>What the names mean here.</b> Each mapping states its construction exactly. Names taken from physics and geometry (spin glass, Loewner evolution, Tonnetz, holography, tensor network, black-hole chart and the rest) name the drawing scheme that the bits drive. They are not simulations of those systems beyond what the construction says, and they make no claim about Rule 30.</p>
   <p><b>Reproducing a picture.</b> The address bar holds the full state of the page, so a link reproduces the picture exactly. Everything is computed in the browser from the rule; there is no data file.</p>
   <p>David L. Condrey, <a href="https://orcid.org/0009-0003-1849-2963">ORCID 0009-0003-1849-2963</a>. Corrections are welcome as <a href="https://github.com/dcondrey/rule30/issues">issues</a>.</p>
+  <ul class="relme" aria-label="Author profiles">
+    <li><a rel="me" href="https://orcid.org/0009-0003-1849-2963">ORCID</a></li>
+    <li><a rel="me" href="https://arxiv.org/a/condrey_d_1">arXiv</a></li>
+    <li><a rel="me" href="https://scholar.google.com/citations?user=0OV_Wr8AAAAJ">Google Scholar</a></li>
+    <li><a rel="me" href="https://www.researchgate.net/profile/David-Condrey">ResearchGate</a></li>
+    <li><a rel="me" href="https://oeis.org/wiki/User:David_L._Condrey">OEIS</a></li>
+    <li><a rel="me" href="https://github.com/dcondrey">GitHub</a></li>
+  </ul>
 </div></footer>
 <pre id="selftest" hidden></pre>
 
@@ -926,7 +1037,7 @@ function render(){
         : [`Left and Right pictures differ on ${(100*diffInto(pd, m, st, P, th)).toFixed(1)}% of pixels`]; }
       if(lastDiff) lastDiff.forEach(x => reports.push(x + (skipDiff ? ' (updates when the control is released)' : ''))); }
   } catch(e){ err = String(e && e.message || e); }
-  $('#mGroup').textContent = m.group; $('#mName').textContent = m.name;
+  $('#mGroup').textContent = m.group; $('#mName').textContent = m.name; document.documentElement.style.setProperty('--print-map', JSON.stringify(m.name));
   $('#mHow').innerHTML = m.how + (m.aka ? ` <span style="color:var(--ink-3)">Also filed under: ${m.aka}.</span>` : '');
   $('#report').innerHTML = (err ? `<li class="err">${err}</li>` : '') + (reports.map(r => `<li>${r}</li>`).join('') || '<li>No numbers reported for this mapping.</li>');
   stats(st.streams); writeHash(); usage(usedS);
