@@ -124,8 +124,14 @@ def build(D):
         killed = sorted((r for r in node_recs
                          if r['s'] == 'refuted' or r.get('ek') == 'counterexample' or _killed_claim(r)),
                         key=lambda r: r.get('dt') or '', reverse=True)
-        killers = collections.Counter(p['id'] for d in tried for p in d['pat'] if tax.get(p['id'], {}).get('kind') == 'failure_mode')
-        methods = collections.Counter(p['id'] for d in tried for p in d['pat'] if tax.get(p['id'], {}).get('kind') == 'method')
+        # Counted per document, not per tagged quote: one results file that names
+        # the same failure six times is one attempt that failed that way, and the
+        # quote count let a single long document dominate a target's tags.
+        def _per_doc(kind):
+            return collections.Counter(pid for d in tried
+                                       for pid in {p['id'] for p in d['pat'] if tax.get(p['id'], {}).get('kind') == kind})
+        killers = _per_doc('failure_mode')
+        methods = _per_doc('method')
         active = [(k, c) for k, c in killers.most_common() if c >= 2][:5]
 
         support_ids = list(rt['support']) if rt else []

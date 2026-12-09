@@ -1464,22 +1464,408 @@
      "quote": "a least-upper-envelope theorem for messages expressed as a minimum of"
     }
    ]
-  }
- ],
- "candidates": [
+  },
   {
    "id": "self-corroborating-check",
-   "name": "self-corroborating-check",
+   "name": "Check derived from the claim it verifies",
    "kind": "failure_mode",
    "definition": "A verification whose pass criterion is derived from the same statement (or the same wrong criterion) it verifies, so it can only confirm and cannot expose an error in the claim. Re-running a claim's identities without re-deriving its argument reproduces the original defect.",
+   "mechanism": "The measurement inherits the claim's own definition or criterion, so agreement carries no independent information; a negative result whose criterion is the claim's definition is not evidence either.",
+   "test": "Ask where the pass criterion came from. If it was written from the claim being tested, or only the identities were re-run and not the argument, the check is not independent.",
+   "evades_or_limits": "Take the criterion from the rule itself, or from an enumeration that does not know the claim; re-derive the argument rather than re-running its identities.",
+   "typical_targets": [
+    "p1",
+    "pt2",
+    "rw"
+   ],
    "examples": [
     {
      "doc": "docs/rule30/REFERENCE/CROSS-ARCHIVE-2026-09-07.md",
-     "ln": 126,
-     "q": "same statement it is checking, it can only confirm.  A negative result whose"
+     "line": 126,
+     "quote": "same statement it is checking, it can only confirm.  A negative result whose"
     }
    ]
   },
+  {
+   "id": "dense-coupling-no-small-parameter",
+   "name": "Dense coupling leaves no small parameter",
+   "kind": "failure_mode",
+   "definition": "A background-plus-defect or perturbative decomposition needs the coupling or defect set to be sparse or isolated so that a small parameter exists. Here the coupled-site density is measured near 1/2 in every region of the light cone, so the background is not a perturbation base and the decomposition cannot decouple.",
+   "mechanism": "Rule 18's kink picture works because its background sublattice is exactly 0 and kinks are isolated; in Rule 30 the autonomous branch has mean run length about 2 and coupling density about one half in every x/t bucket, so there is no background and no defect gas.",
+   "test": "Measure the density of the coupled or defect sites per region of the diagram; a flat density near 1/2 (no sparse regime anywhere) kills a background-plus-defect or perturbative frame.",
+   "evades_or_limits": "A different decomposition whose small parameter is not site density; the measurement kills only the sublattice background-plus-defect reading.",
+   "typical_targets": [
+    "p1",
+    "p3"
+   ],
+   "examples": [
+    {
+     "doc": "docs/rule30/RESULTS-other/RESULTS-spacetime-tiling.md",
+     "line": 78,
+     "quote": "So the sublattices are coupled at half of all sites, everywhere, with no sparse"
+    }
+   ]
+  },
+  {
+   "id": "gauge-classified-variety-obstruction",
+   "name": "Gauge classification excludes a tractable-class algorithm",
+   "kind": "method",
+   "definition": "A tractable-class algorithm (matchgate or Pfaffian) applies only if each local tensor, under some invertible edge basis, satisfies the class's polynomial identities. Classify every basis that makes the equality tensor admissible (forced to Hadamard-phase form) and show the gate tensor then violates parity or a Plucker identity, so no gauge works.",
+   "mechanism": "The admissible bases are classified from two elementary matrix flattenings with no tensor-uniqueness theorem assumed; the Rule 30 gate then fails a necessary identity in every admissible basis, for example its support contains 0000 but not 1111.",
+   "test": "Check that the document classifies all bases making the equality tensor a member of the class, and then evaluates the gate tensor's parity or Plucker identity in each; a Rule 90 control should pass.",
+   "evades_or_limits": "Rules out only the class tested and only when the gate meets uncontracted four-leg equality tensors; coarsened networks, other tractable classes and non-local contractions are untreated.",
+   "typical_targets": [
+    "p3"
+   ],
+   "examples": [
+    {
+     "doc": "docs/rule30/RESULTS-p3/RESULTS-p3-holographic-local-compatibility.md",
+     "line": 100,
+     "quote": "This proves the complete classification under four independent bases."
+    }
+   ]
+  },
+  {
+   "id": "empty-sample-vacuous-pass",
+   "name": "Bound passes because the filter admits no instances",
+   "kind": "failure_mode",
+   "definition": "A bound is reported as held because a filter admits no instances, so the tested statistic stays at its initializer and the check cannot fail. It arises when the generator of candidates never satisfies the filter, and is detectable by the count of instances tested being zero.",
+   "mechanism": "The loop body that would compute the statistic never runs: the generating word recurs a forbidden block at short gap, so the hard-core filter rejects every windowed factor and the maximum stays at its initial value. A comparison count that is too small gives the same vacuous pass.",
+   "test": "Rerun the script and read the number of instances tested and the argmax; a count of 0 or an argmax of None means the reported bound is vacuous.",
+   "evades_or_limits": "Print the tested count with every bound and require it to be positive; fix the generator so that it produces instances that pass the filter.",
+   "typical_targets": [
+    "rw",
+    "p2"
+   ],
+   "examples": [
+    {
+     "doc": "experiments/rule30/p1-period2-invariant/uc/r1-skeptic/FIB-SOURCE-REPRO.md",
+     "line": 11,
+     "quote": "hard-core Fibonacci factors tested: 0; max (run - 0.6n) = 0.0 at None"
+    }
+   ]
+  },
+  {
+   "id": "object-conflation",
+   "name": "Two verdicts conflated over different objects",
+   "kind": "failure_mode",
+   "definition": "Two verdicts are read as conflicting although they quantify different sets: one is emptiness of an omega-language with an existentially quantified unbounded transient, the other is a census of finite words whose continuation is uniquely forced. Emptiness of the second set does not imply emptiness of the first, so no argument may be built on their supposed tension.",
+   "mechanism": "The same name (RW, forced-symbol language, H_r(n)) is attached to different constructions (the psi_kernel H-bit-forced object versus the literal_extension forced continuation), so a result about one is cited as a premise about the other.",
+   "test": "Write down for each verdict the object it quantifies over (language, census, source word, continuation rule) and the quantifier on its transient; if they differ, the verdicts are compatible and nothing needs reconciling.",
+   "evades_or_limits": "Applies only when the objects genuinely differ; rebuild the census on the intended object before citing it as a prerequisite.",
+   "typical_targets": [
+    "rw",
+    "p2",
+    "bwh"
+   ],
+   "examples": [
+    {
+     "doc": "experiments/rule30/r1-zero-set-attack/RESULTS-R7-WITNESS-EXTENSION.md",
+     "line": 23,
+     "quote": "the object-conflation trap of `RESULTS-FIB-ABSENT-M8-M9-M10.md` in a new"
+    },
+    {
+     "doc": "experiments/rule30/p1-period2-invariant/RESULTS-FIB-ABSENT-M8-M9-M10.md",
+     "line": 10,
+     "quote": "H-bit-forced `(BWH+)`/`Psi_n` object, **not** the `literal_extension`-based"
+    }
+   ]
+  },
+  {
+   "id": "full-shift-conjugacy-blindness",
+   "name": "Invariant shared by every full-shift-conjugate system",
+   "kind": "failure_mode",
+   "definition": "A route computes an invariant (topological entropy, natural extension, horseshoe, knot or template data) of the dynamical system (F, config space) after conjugating it to a system whose invariants are shared by every full-shift-conjugate system. The invariant is then identical for all such systems, so all Rule 30 content is confined to the coordinate change and the image of the finite configurations.",
+   "mechanism": "The wall-trace map c conjugates the driven one-sided map to the one-sided full 2-shift (c o F = sigma o c), so entropy, natural extension and horseshoe data are those of sigma and carry no Rule 30 information.",
+   "test": "Identify the conjugacy that carries the system to a full shift; any invariant of the conjugate system alone is rule-independent, and the argument must use the image of the distinguished configurations.",
+   "evades_or_limits": "The distinguished image (finite configurations, the seed) is not an invariant of the conjugacy class; a route that targets that image is not blocked.",
+   "typical_targets": [
+    "p1",
+    "r1"
+   ],
+   "examples": [
+    {
+     "doc": "experiments/rule30/p1-period2-invariant/r-structure/theory-s3/refute-knot-theory.md",
+     "line": 14,
+     "quote": "Every such invariant is an invariant of `sigma`, identical for every system conjugate to the full shift, and so carries no Rule 30 information."
+    }
+   ]
+  },
+  {
+   "id": "target-class-closed-under-the-rule-s-own-nonlinearity",
+   "name": "Target class absorbs the rule's own nonlinearity",
+   "kind": "failure_mode",
+   "definition": "The only nonlinearity of Rule 30 is a coefficientwise (Hadamard) product, and the class of algebraic power series over F_2 is closed under Hadamard product (Sharif-Woodcock). Hence any argument that only exhibits the presence of the nonlinearity cannot place the centre series outside that class; what must fail is uniformity of degree or height under iteration.",
+   "mechanism": "Nonlinearity is the premise that would force transcendence, but the class that the target is argued to leave is stable under exactly that operation; eventually periodic sequences are likewise closed under fixed-lag Hadamard products.",
+   "test": "Name the class the target is claimed to leave and check whether it is closed under the rule's operation (coefficientwise product, shift-and-AND); if so the nonlinearity alone is not an obstruction.",
+   "evades_or_limits": "A proof must control the growth of degree, order or height as a function of t; closure under a supplied Hadamard product does not give closure under the triangular Newton inverse.",
+   "typical_targets": [
+    "p1",
+    "p3"
+   ],
+   "examples": [
+    {
+     "doc": "docs/rule30/early-reports/RESULTS-automaticity.md",
+     "line": 87,
+     "quote": "the coefficientwise product c*r, a Hadamard product, and by Sharif-Woodcock (J. London Math."
+    }
+   ]
+  },
+  {
+   "id": "invariant-reads-a-column-the-periodicity-hypothesis-leaves-f",
+   "name": "Invariant reads a column the hypothesis leaves free",
+   "kind": "failure_mode",
+   "definition": "A proposed invariant of a backward reconstruction (count of OR-saturating steps) is a function of the neighbouring column at centre-zero slots, which any centre-period hypothesis leaves unconstrained. Different period-p-consistent reconstructions then give different invariant values, so the hypothesis cannot force closure.",
+   "mechanism": "At a centre-zero slot the step type depends on right[t], a value at a different spatial column that a period-p statement about the centre says nothing about.",
+   "test": "Write the invariant in terms of the cells it reads and check whether the hypothesis (periodic centre) determines each of them; any free cell lets the value vary across consistent reconstructions.",
+   "evades_or_limits": "Restrict to slots where the centre is 1, or add a coupling from the centre period to the adjacent column (R1) so the read cell is determined.",
+   "typical_targets": [
+    "p1",
+    "two_column",
+    "r1"
+   ],
+   "examples": [
+    {
+     "doc": "docs/rule30/RESULTS-followup/RESULTS-followup2-comma-winding.md",
+     "line": 45,
+     "quote": "**Algebra first.** In one layer, whether time-step `t` is s-type depends on"
+    }
+   ]
+  },
+  {
+   "id": "explicit-boolean-bezout-cofactors-from-a-vanishing-set-indic",
+   "name": "Explicit Boolean Bezout cofactors from an indicator",
+   "kind": "method",
+   "definition": "If a target polynomial t equals one on the common zero set of generators g_i, then H = 1 + prod(1+g_j) is the indicator of the complement of that set and (1+t)(1+H) = 0, which gives the explicit unit-ideal identity 1 = t + sum (1+t)P_i g_i with P_i = prod_{j<i}(1+g_j). The degree and support of the cofactors then measure how much history the contradiction actually uses, with no Groebner search.",
+   "mechanism": "The cofactors are constructed from the generators in order rather than searched for, then lifted through the initial generators, so each certificate is explicit and its size is a measurement.",
+   "test": "The document states the identity, builds the cofactors in the quotient, and verifies the resulting identity exactly for the instance.",
+   "evades_or_limits": "A certificate for a finite instance only; its degree or support growing with n says the contradiction uses unbounded history, not that no short proof exists.",
+   "typical_targets": [
+    "pt2",
+    "rw",
+    "p1"
+   ],
+   "examples": [
+    {
+     "doc": "experiments/rule30/p1-period2-invariant/RESULTS-PLATEAU-BEZOUT.md",
+     "line": 78,
+     "quote": "1 = t + sum_i (1+t)P_i g_i."
+    }
+   ]
+  },
+  {
+   "id": "liveness-lost-under-nested-closed-set-intersection",
+   "name": "Liveness lost in a nested closed-set limit",
+   "kind": "failure_mode",
+   "definition": "A nested family of closed, shift-invariant safety constraints Y_R can each contain a word with infinitely many events (a periodic word (1 0^R)^omega) while the intersection contains none. Hence a finite-depth witness for every R does not yield an infinite witness, and eventual-periodicity or Buchi conditions are not closed under limits.",
+   "mechanism": "Compactness gives a limit point of the witnesses, but infinitely-often (Buchi) acceptance is not preserved when the events thin out as R grows.",
+   "test": "When a step passes from witnesses at every finite depth to an infinite witness by compactness, check whether the property is a safety property or needs events infinitely often; test it on the family of words with at least R zeros between ones.",
+   "evades_or_limits": "An abstract obstruction to the unqualified step, not a Rule 30 counterexample; the step stands when acceptance is a closed (safety) condition.",
+   "typical_targets": [
+    "p1",
+    "pt2"
+   ],
+   "examples": [
+    {
+     "doc": "experiments/rule30/ladder-rung3/logic_audit.md",
+     "line": 213,
+     "quote": "abstract counterexample to an unqualified compactness step is the nested"
+    }
+   ]
+  },
+  {
+   "id": "growth-arithmetic-falsification-artifact",
+   "name": "Falsification forced by length growth",
+   "kind": "failure_mode",
+   "definition": "On an object that gains one symbol per step and lives only a few steps, any extensive count or length-normalised density changes by a fixed +-1 or first-appearance step, so its non-monotonicity is forced by arithmetic and carries no dynamical information. Such candidate potentials are untestable at those orbit lengths and their falsification does not count against a potential of another shape.",
+   "mechanism": "Appending a symbol can only add to most extensive counts, and on orbits this short a normalised statistic is dominated by a single symbol, so the kill condition fires for a reason unrelated to the dynamics.",
+   "test": "Check whether the statistic is extensive in the object whose length strictly increases each step, and whether the orbit is long enough for a normalised version to be meaningful.",
+   "evades_or_limits": "Candidates of another shape (intensive or amortised) are untouched; the six extensive counts and five densities are reported for completeness only.",
+   "typical_targets": [
+    "potential",
+    "rw"
+   ],
+   "examples": [
+    {
+     "doc": "experiments/rule30/p1-period2-invariant/RESULTS-LYAPUNOV-POTENTIAL-SEARCH.md",
+     "line": 91,
+     "quote": "Because the queue length strictly increases every step, any **extensive**"
+    }
+   ]
+  },
+  {
+   "id": "right-half-forgetting-only-for-constant-traces",
+   "name": "Right-half forgetting holds only for constant traces",
+   "kind": "failure_mode",
+   "definition": "A proof of impossibility for a target trace works because the forced left half becomes independent of the right part after a short transient (a checkerboard for the constant traces). For nonconstant periodic targets the forced left half depends on the right part at essentially every depth, so the template has no analogue.",
+   "mechanism": "For the zero target the forced a(-k) for k > W equals 1 iff k is odd for every right part; for nonconstant periodic targets the depth at which forced bits still differ across right parts reaches the full tested range.",
+   "test": "Check the claim at the nonconstant targets: tabulate the deepest position at which the forced bit differs across right parts for W = 4 and 8.",
+   "evades_or_limits": "The constant-trace proof stands; a nonconstant target needs a different argument.",
+   "typical_targets": [
+    "p1",
+    "pt2"
+   ],
+   "examples": [
+    {
+     "doc": "docs/rule30/RESULTS-other/RESULTS-diagonal-periodicity.md",
+     "line": 253,
+     "quote": "That forgetting is special to constant traces."
+    }
+   ]
+  },
+  {
+   "id": "covariate-matched-null-removes-apparent-signal",
+   "name": "Matched nulls remove the apparent signal",
+   "kind": "failure_mode",
+   "definition": "A preregistered statistic beats its naive null by a large margin, but each null matched on one nuisance covariate (forced-row depth, survival length) removes a different part of the excess, so no cell survives both matched nulls. The elevated agreement is then attributed to generic covariates, not to the hypothesised structure.",
+   "mechanism": "The suffix-alignment signal tracks forced-row depth and dies against a row-matched null (0.60 to 0.20); the prefix-alignment signal tracks survival length and dies against a near-extremal null (0.60 to 0.13).",
+   "test": "Rerun the statistic against nulls each matching one candidate covariate; if every cell is killed by at least one, the excess is covariate-driven.",
+   "evades_or_limits": "Each matched null has its own defect in the other alignment; survival of both would be required to credit the structure.",
+   "typical_targets": [
+    "p2",
+    "rw"
+   ],
+   "examples": [
+    {
+     "doc": "experiments/rule30/p2-needle-attack/krow_RESULTS.md",
+     "line": 25,
+     "quote": "**+0.60** \u2014 which looks like the convergence the alignment was designed to"
+    }
+   ]
+  },
+  {
+   "id": "nonuniform-continuity-transfer",
+   "name": "Continuity cannot transfer a violation at growing time",
+   "kind": "failure_mode",
+   "definition": "A configuration y_M agreeing with the seed on [-M,M] is shown to violate a property at a time t_M that grows with M. Continuity of the cellular automaton only gives c_y[t] -> c_seed[t] for each fixed t, so no violation is transferred to the seed.",
+   "mechanism": "With M much smaller than n and t about n the violation's light cone reaches far outside the window where y agrees with the seed; the proved statement is about the neighbourhood of the seed, not the seed.",
+   "test": "Compare the time at which the violation sits with the radius of agreement; if t_M grows with M, continuity at fixed t does not apply.",
+   "evades_or_limits": "A bound on t_M independent of M, or a uniform-in-t continuity statement, would transfer the violation.",
+   "typical_targets": [
+    "p1"
+   ],
+   "examples": [
+    {
+     "doc": "docs/rule30/REFUTATION/REFUTATION-fradkin-rule30-resolved.md",
+     "line": 57,
+     "quote": "`t ~ n`, the violation sits at a time whose light cone reaches far outside the"
+    }
+   ]
+  },
+  {
+   "id": "fixed-input-bound-misapplied",
+   "name": "Worst-case bound applied to one fixed input",
+   "kind": "failure_mode",
+   "definition": "A lower bound quantified over all inputs of a family (worst-case decision-tree or query complexity) is applied to computing the answer on one fixed known input, the lone seed. The worst-case bound says nothing about a single known instance.",
+   "mechanism": "On one fixed input the function is a constant, so circuit size, decision-tree depth, sensitivity and certificate complexity are all 0; an Omega(n) read requirement is compatible with every answer to whether an O(n^2) simulation can be beaten.",
+   "test": "Ask whether the complexity measure is a function of variable inputs; if the input is the lone seed and only n varies, the measure has no content.",
+   "evades_or_limits": "Use a model with a fixed encoding and derivation metric, such as proof complexity (R9), where the object is the instance.",
+   "typical_targets": [
+    "p3"
+   ],
+   "examples": [
+    {
+     "doc": "docs/rule30/REFUTATION/REFUTATION-fradkin-rule30-resolved.md",
+     "line": 74,
+     "quote": "compute `c(n)` on **one fixed known input**. Same quantifier error."
+    },
+    {
+     "doc": "docs/rule30/AUDIT/AUDIT-pasquali-quantized-cage.md",
+     "line": 211,
+     "quote": "an `\u03a9(n)` read requirement is compatible with every possible answer to whether an `O(n^2)` simulation can be beaten."
+    },
+    {
+     "doc": "experiments/rule30/p3_circuit_attack/P3_ASSESSMENT.md",
+     "line": 25,
+     "quote": "Evaluated \"along the single-seed line\" the input is a single fixed point, the function is a constant, and every one of these measures is 0."
+    }
+   ]
+  },
+  {
+   "id": "column-overwrite-insensitivity",
+   "name": "Statistic unchanged by overwriting the centre column",
+   "kind": "method",
+   "definition": "A statistic of the 2D diagram is recomputed after overwriting the centre column by a periodic word; if it changes only by O(1/width), it is determined by the bulk of the diagram and cannot detect a property of the centre column. Passing this gate is necessary for any diagram-window discriminator of P1.",
+   "mechanism": "A single column is about 0.0016 of the columns of a diagram of width 641, so any areal or window-averaged statistic is dominated by the bulk and changes by O(1/W) when that column is replaced.",
+   "test": "Overwrite column 0 with a periodic word, leave all other cells as computed, recompute the statistic and compare relative change against the Rule 90 control.",
+   "evades_or_limits": "Applies only to a function of a window of the actual 2D diagram; objects such as forced-symbol sequences or DFA states need a reduction to a diagram statistic first.",
+   "typical_targets": [
+    "p1",
+    "p2"
+   ],
+   "examples": [
+    {
+     "doc": "docs/rule30/RESULTS-followup/RESULTS-followup3-ball-fission-topology.md",
+     "line": 134,
+     "quote": "column 0 (`x=0`) only, at every `t`, with a periodic word, leaving every"
+    },
+    {
+     "doc": "docs/rule30/RESULTS-other/RESULTS-discriminator-sweep.md",
+     "line": 41,
+     "quote": "for anything the single-column-sensitivity filter kills) against `relAC`"
+    }
+   ]
+  },
+  {
+   "id": "erasure-caps-accumulation",
+   "name": "Erasure caps charge accumulation",
+   "kind": "failure_mode",
+   "definition": "A proposed conserved charge is shown to be annihilated by every occurrence of a symbol (a center 1) that a nonconstant periodic word must contain. Its accumulation is therefore bounded by the word's longest zero-run, independent of time and period, so no global contradiction can be forced.",
+   "mechanism": "The charge kappa at the center site is the term that erases an incoming defect whenever the center bit is 1 and passes it unchanged when it is 0, which caps the leftward defect arc at the period word's own structure.",
+   "test": "Check whether the charge survives a center 1; if the local equation sets it to 0 there, bound its growth by the longest zero-run.",
+   "evades_or_limits": "A charge not annihilated by the symbol, or one carried across the erasing site by another channel.",
+   "typical_targets": [
+    "p1"
+   ],
+   "examples": [
+    {
+     "doc": "docs/rule30/RESULTS-followup/RESULTS-followup3-craquelure-charge.md",
+     "line": 163,
+     "quote": "A \"conserved charge\" ... would require `kappa` to never be annihilated. It is annihilated by construction every time the center hits 1."
+    }
+   ]
+  },
+  {
+   "id": "coupled-parameter-descent-break",
+   "name": "Descent breaks when padding is tied to length",
+   "kind": "failure_mode",
+   "definition": "A minimal-counterexample descent needs a map W to W' with |W'|<|W| that preserves membership in the survivor set. When a length-dependent parameter (padding 0^n) is coupled to |W|, deleting a boundary symbol also changes the padding and the initial condition of the causal recursion, so no shift identity holds beyond a vanishing fraction of words (7 matching words of 377 at n=12).",
+   "mechanism": "Shortening W by one symbol reshapes the padding, and the two changes do not cancel; the matching count plateaus at 7 from n=10 while the Fibonacci-sized denominator grows.",
+   "test": "Check where the construction ties a parameter to the source length and test the proposed shift or truncation identity on all hard-core words at each n.",
+   "evades_or_limits": "A peel operator defined on the pair (word, padding), or a construction with fixed padding.",
+   "typical_targets": [
+    "rw",
+    "p2"
+   ],
+   "examples": [
+    {
+     "doc": "experiments/rule30/p1-period2-invariant/MEMO-RW-DESCENT-EXPLORATION.md",
+     "line": 15,
+     "quote": "so shortening `W` by one symbol necessarily also reshapes the padding, and the two changes do not cancel."
+    }
+   ]
+  },
+  {
+   "id": "derivation-size-mistaken-for-algorithmic-lower-bound",
+   "name": "Derivation size read as algorithmic lower bound",
+   "kind": "failure_mode",
+   "definition": "A bound on the number of terms, sections or constraints used by one particular derivation or unfolding of a_n is presented as a lower bound on the work of every algorithm computing a_n. A fixed derivation existing with size s is compatible with another representation of much smaller cost, so the derivation size is only an upper bound on this formula.",
+   "mechanism": "The claim that any algorithm must materialize Omega(n) Lucas-sections is a statement about one variation-of-constants unfolding, the same certificate-size versus computational-complexity confusion as R9.",
+   "test": "Ask whether the quantity counts the pieces of one chosen derivation or the cost of the best algorithm; a lower bound needs a model that quantifies over all algorithms.",
+   "evades_or_limits": "A lower bound in a fixed model (proof system, circuit class) with a stated adversary.",
+   "typical_targets": [
+    "p3"
+   ],
+   "examples": [
+    {
+     "doc": "docs/rule30/RESULTS-followup/RESULTS-followup-bilinear-rank.md",
+     "line": 11,
+     "quote": "at best it bounds the size of *this particular* variation-of-constants derivation"
+    }
+   ]
+  }
+ ],
+ "candidates": [
   {
    "id": "glue-error-budget",
    "name": "glue-error-budget",
@@ -1490,89 +1876,6 @@
      "doc": "docs/rule30/RESULTS-r1/RESULTS-r1-mismatch-followup.md",
      "ln": 35,
      "q": "For any `T>=T0`, the finite-origin theorem guarantees a left mismatch"
-    }
-   ]
-  },
-  {
-   "id": "dense-coupling-no-small-parameter",
-   "name": "dense-coupling-no-small-parameter",
-   "kind": "failure_mode",
-   "definition": "A background-plus-defect or perturbative decomposition needs the coupling or defect set to be sparse or isolated so that a small parameter exists. Here the coupled-site density is measured near 1/2 in every region of the light cone, so the background is not a perturbation base and the decomposition cannot decouple.",
-   "examples": [
-    {
-     "doc": "docs/rule30/RESULTS-other/RESULTS-spacetime-tiling.md",
-     "ln": 78,
-     "q": "So the sublattices are coupled at half of all sites, everywhere, with no sparse"
-    }
-   ]
-  },
-  {
-   "id": "gauge-classified-variety-obstruction",
-   "name": "gauge-classified-variety-obstruction",
-   "kind": "failure_mode",
-   "definition": "A tractable-class algorithm (matchgate or Pfaffian) applies only if each local tensor, under some invertible edge basis, satisfies the class's polynomial identities. Classify every basis that makes the equality tensor admissible (forced to Hadamard-phase form) and show the gate tensor then violates parity or a Plucker identity, so no gauge works.",
-   "examples": [
-    {
-     "doc": "docs/rule30/RESULTS-p3/RESULTS-p3-holographic-local-compatibility.md",
-     "ln": 100,
-     "q": "This proves the complete classification under four independent bases."
-    }
-   ]
-  },
-  {
-   "id": "empty-sample-vacuous-pass",
-   "name": "empty-sample-vacuous-pass",
-   "kind": "failure_mode",
-   "definition": "A bound is reported as held because a filter admits no instances, so the tested statistic stays at its initializer and the check cannot fail. It arises when the generator of candidates never satisfies the filter, and is detectable by the count of instances tested being zero.",
-   "examples": [
-    {
-     "doc": "experiments/rule30/p1-period2-invariant/uc/r1-skeptic/FIB-SOURCE-REPRO.md",
-     "ln": 11,
-     "q": "hard-core Fibonacci factors tested: 0; max (run - 0.6n) = 0.0 at None"
-    }
-   ]
-  },
-  {
-   "id": "object-conflation",
-   "name": "Verdict or census computed for a different object than the target",
-   "kind": "failure_mode",
-   "definition": "Two verdicts are read as conflicting although they quantify different sets: one is emptiness of an omega-language with an existentially quantified unbounded transient, the other is a census of finite words whose continuation is uniquely forced. Emptiness of the second set does not imply emptiness of the first, so no argument may be built on their supposed tension.",
-   "examples": [
-    {
-     "doc": "experiments/rule30/r1-zero-set-attack/RESULTS-R7-WITNESS-EXTENSION.md",
-     "ln": 23,
-     "q": "the object-conflation trap of `RESULTS-FIB-ABSENT-M8-M9-M10.md` in a new"
-    },
-    {
-     "doc": "experiments/rule30/p1-period2-invariant/RESULTS-FIB-ABSENT-M8-M9-M10.md",
-     "ln": 10,
-     "q": "H-bit-forced `(BWH+)`/`Psi_n` object, **not** the `literal_extension`-based"
-    }
-   ]
-  },
-  {
-   "id": "full-shift-conjugacy-blindness",
-   "name": "full-shift-conjugacy-blindness",
-   "kind": "failure_mode",
-   "definition": "A route computes an invariant (topological entropy, natural extension, horseshoe, knot or template data) of the dynamical system (F, config space) after conjugating it to a system whose invariants are shared by every full-shift-conjugate system. The invariant is then identical for all such systems, so all Rule 30 content is confined to the coordinate change and the image of the finite configurations.",
-   "examples": [
-    {
-     "doc": "experiments/rule30/p1-period2-invariant/r-structure/theory-s3/refute-knot-theory.md",
-     "ln": 14,
-     "q": "Every such invariant is an invariant of `sigma`, identical for every system conjugate to the full shift, and so carries no Rule 30 information."
-    }
-   ]
-  },
-  {
-   "id": "target-class-closed-under-the-rule-s-own-nonlinearity",
-   "name": "Target class closed under the rule's own nonlinearity",
-   "kind": "failure_mode",
-   "definition": "The only nonlinearity of Rule 30 is a coefficientwise (Hadamard) product, and the class of algebraic power series over F_2 is closed under Hadamard product (Sharif-Woodcock). Hence any argument that only exhibits the presence of the nonlinearity cannot place the centre series outside that class; what must fail is uniformity of degree or height under iteration.",
-   "examples": [
-    {
-     "doc": "docs/rule30/early-reports/RESULTS-automaticity.md",
-     "ln": 87,
-     "q": "the coefficientwise product c*r, a Hadamard product, and by Sharif-Woodcock (J. London Math."
     }
    ]
   },
@@ -1603,32 +1906,6 @@
    ]
   },
   {
-   "id": "invariant-reads-a-column-the-periodicity-hypothesis-leaves-f",
-   "name": "Invariant reads a column the periodicity hypothesis leaves free",
-   "kind": "failure_mode",
-   "definition": "A proposed invariant of a backward reconstruction (count of OR-saturating steps) is a function of the neighbouring column at centre-zero slots, which any centre-period hypothesis leaves unconstrained. Different period-p-consistent reconstructions then give different invariant values, so the hypothesis cannot force closure.",
-   "examples": [
-    {
-     "doc": "docs/rule30/RESULTS-followup/RESULTS-followup2-comma-winding.md",
-     "ln": 45,
-     "q": "**Algebra first.** In one layer, whether time-step `t` is s-type depends on"
-    }
-   ]
-  },
-  {
-   "id": "explicit-boolean-bezout-cofactors-from-a-vanishing-set-indic",
-   "name": "Explicit Boolean Bezout cofactors from a vanishing-set indicator",
-   "kind": "failure_mode",
-   "definition": "If a target polynomial t equals one on the common zero set of generators g_i, then H = 1 + prod(1+g_j) is the indicator of the complement of that set and (1+t)(1+H) = 0, which gives the explicit unit-ideal identity 1 = t + sum (1+t)P_i g_i with P_i = prod_{j<i}(1+g_j). The degree and support of the cofactors then measure how much history the contradiction actually uses, with no Groebner search.",
-   "examples": [
-    {
-     "doc": "experiments/rule30/p1-period2-invariant/RESULTS-PLATEAU-BEZOUT.md",
-     "ln": 78,
-     "q": "1 = t + sum_i (1+t)P_i g_i."
-    }
-   ]
-  },
-  {
    "id": "valuation-depth-obstruction-to-affine-conjugacy",
    "name": "Valuation-depth obstruction to affine conjugacy",
    "kind": "failure_mode",
@@ -1638,151 +1915,6 @@
      "doc": "docs/rule30/RESULTS-p3/RESULTS-p3-dyadic-sections.md",
      "ln": 145,
      "q": "For odd a and k>=1, `a^(2^k)=1 mod8`, so `v_2(1+a^(2^k))=1`."
-    }
-   ]
-  },
-  {
-   "id": "liveness-lost-under-nested-closed-set-intersection",
-   "name": "Liveness lost under nested-closed-set intersection",
-   "kind": "failure_mode",
-   "definition": "A nested family of closed, shift-invariant safety constraints Y_R can each contain a word with infinitely many events (a periodic word (1 0^R)^omega) while the intersection contains none. Hence a finite-depth witness for every R does not yield an infinite witness, and eventual-periodicity or Buchi conditions are not closed under limits.",
-   "examples": [
-    {
-     "doc": "experiments/rule30/ladder-rung3/logic_audit.md",
-     "ln": 213,
-     "q": "abstract counterexample to an unqualified compactness step is the nested"
-    }
-   ]
-  },
-  {
-   "id": "growth-arithmetic-falsification-artifact",
-   "name": "Growth-arithmetic falsification artifact",
-   "kind": "failure_mode",
-   "definition": "On an object that gains one symbol per step and lives only a few steps, any extensive count or length-normalised density changes by a fixed +-1 or first-appearance step, so its non-monotonicity is forced by arithmetic and carries no dynamical information. Such candidate potentials are untestable at those orbit lengths and their falsification does not count against a potential of another shape.",
-   "examples": [
-    {
-     "doc": "experiments/rule30/p1-period2-invariant/RESULTS-LYAPUNOV-POTENTIAL-SEARCH.md",
-     "ln": 91,
-     "q": "Because the queue length strictly increases every step, any **extensive**"
-    }
-   ]
-  },
-  {
-   "id": "right-half-forgetting-only-for-constant-traces",
-   "name": "Right-half forgetting only for constant traces",
-   "kind": "failure_mode",
-   "definition": "A proof of impossibility for a target trace works because the forced left half becomes independent of the right part after a short transient (a checkerboard for the constant traces). For nonconstant periodic targets the forced left half depends on the right part at essentially every depth, so the template has no analogue.",
-   "examples": [
-    {
-     "doc": "docs/rule30/RESULTS-other/RESULTS-diagonal-periodicity.md",
-     "ln": 253,
-     "q": "That forgetting is special to constant traces."
-    }
-   ]
-  },
-  {
-   "id": "covariate-matched-null-removes-apparent-signal",
-   "name": "Covariate-matched null removes apparent signal",
-   "kind": "failure_mode",
-   "definition": "A preregistered statistic beats its naive null by a large margin, but each null matched on one nuisance covariate (forced-row depth, survival length) removes a different part of the excess, so no cell survives both matched nulls. The elevated agreement is then attributed to generic covariates, not to the hypothesised structure.",
-   "examples": [
-    {
-     "doc": "experiments/rule30/p2-needle-attack/krow_RESULTS.md",
-     "ln": 25,
-     "q": "**+0.60** \u2014 which looks like the convergence the alignment was designed to"
-    }
-   ]
-  },
-  {
-   "id": "nonuniform-continuity-transfer",
-   "name": "Nonuniform continuity transfer",
-   "kind": "failure_mode",
-   "definition": "A configuration y_M agreeing with the seed on [-M,M] is shown to violate a property at a time t_M that grows with M. Continuity of the cellular automaton only gives c_y[t] -> c_seed[t] for each fixed t, so no violation is transferred to the seed.",
-   "examples": [
-    {
-     "doc": "docs/rule30/REFUTATION/REFUTATION-fradkin-rule30-resolved.md",
-     "ln": 57,
-     "q": "`t ~ n`, the violation sits at a time whose light cone reaches far outside the"
-    }
-   ]
-  },
-  {
-   "id": "fixed-input-bound-misapplied",
-   "name": "Variable-input or worst-case bound applied to the fixed lone seed",
-   "kind": "failure_mode",
-   "definition": "A lower bound quantified over all inputs of a family (worst-case decision-tree or query complexity) is applied to computing the answer on one fixed known input, the lone seed. The worst-case bound says nothing about a single known instance.",
-   "examples": [
-    {
-     "doc": "docs/rule30/REFUTATION/REFUTATION-fradkin-rule30-resolved.md",
-     "ln": 74,
-     "q": "compute `c(n)` on **one fixed known input**. Same quantifier error."
-    },
-    {
-     "doc": "docs/rule30/AUDIT/AUDIT-pasquali-quantized-cage.md",
-     "ln": 211,
-     "q": "an `\u03a9(n)` read requirement is compatible with every possible answer to whether an `O(n^2)` simulation can be beaten."
-    },
-    {
-     "doc": "experiments/rule30/p3_circuit_attack/P3_ASSESSMENT.md",
-     "ln": 25,
-     "q": "Evaluated \"along the single-seed line\" the input is a single fixed point, the function is a constant, and every one of these measures is 0."
-    }
-   ]
-  },
-  {
-   "id": "column-overwrite-insensitivity",
-   "name": "Statistic unchanged when the centre column is overwritten",
-   "kind": "failure_mode",
-   "definition": "A statistic of the 2D diagram is recomputed after overwriting the centre column by a periodic word; if it changes only by O(1/width), it is determined by the bulk of the diagram and cannot detect a property of the centre column. Passing this gate is necessary for any diagram-window discriminator of P1.",
-   "examples": [
-    {
-     "doc": "docs/rule30/RESULTS-followup/RESULTS-followup3-ball-fission-topology.md",
-     "ln": 134,
-     "q": "column 0 (`x=0`) only, at every `t`, with a periodic word, leaving every"
-    },
-    {
-     "doc": "docs/rule30/RESULTS-other/RESULTS-discriminator-sweep.md",
-     "ln": 41,
-     "q": "for anything the single-column-sensitivity filter kills) against `relAC`"
-    }
-   ]
-  },
-  {
-   "id": "erasure-caps-accumulation",
-   "name": "erasure-caps-accumulation",
-   "kind": "failure_mode",
-   "definition": "A proposed conserved charge is shown to be annihilated by every occurrence of a symbol (a center 1) that a nonconstant periodic word must contain. Its accumulation is therefore bounded by the word's longest zero-run, independent of time and period, so no global contradiction can be forced.",
-   "examples": [
-    {
-     "doc": "docs/rule30/RESULTS-followup/RESULTS-followup3-craquelure-charge.md",
-     "ln": 163,
-     "q": "A \"conserved charge\" ... would require `kappa` to never be annihilated. It is annihilated by construction every time the center hits 1."
-    }
-   ]
-  },
-  {
-   "id": "coupled-parameter-descent-break",
-   "name": "coupled-parameter-descent-break",
-   "kind": "failure_mode",
-   "definition": "A minimal-counterexample descent needs a map W to W' with |W'|<|W| that preserves membership in the survivor set. When a length-dependent parameter (padding 0^n) is coupled to |W|, deleting a boundary symbol also changes the padding and the initial condition of the causal recursion, so no shift identity holds beyond a vanishing fraction of words (7 matching words of 377 at n=12).",
-   "examples": [
-    {
-     "doc": "experiments/rule30/p1-period2-invariant/MEMO-RW-DESCENT-EXPLORATION.md",
-     "ln": 15,
-     "q": "so shortening `W` by one symbol necessarily also reshapes the padding, and the two changes do not cancel."
-    }
-   ]
-  },
-  {
-   "id": "derivation-size-mistaken-for-algorithmic-lower-bound",
-   "name": "Derivation size mistaken for algorithmic lower bound",
-   "kind": "failure_mode",
-   "definition": "A bound on the number of terms, sections or constraints used by one particular derivation or unfolding of a_n is presented as a lower bound on the work of every algorithm computing a_n. A fixed derivation existing with size s is compatible with another representation of much smaller cost, so the derivation size is only an upper bound on this formula.",
-   "examples": [
-    {
-     "doc": "docs/rule30/RESULTS-followup/RESULTS-followup-bilinear-rank.md",
-     "ln": 11,
-     "q": "at best it bounds the size of *this particular* variation-of-constants derivation"
     }
    ]
   }
