@@ -105,7 +105,12 @@ button{font:inherit;color:inherit;cursor:pointer}
 
 /* ---------- nav ---------- */
 .navbar{position:sticky;top:0;z-index:30;background:color-mix(in srgb, var(--bg) 88%, transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
-.navbar .wrap{display:flex;gap:2px;align-items:stretch;overflow-x:auto;padding-block:0}
+.navbar .wrap{display:flex;gap:2px;align-items:stretch;overflow-x:auto;padding-block:0;scrollbar-width:none}
+.navbar .wrap::-webkit-scrollbar{display:none}
+.navbar::before,.navbar::after{position:absolute;top:0;bottom:0;width:36px;display:flex;align-items:center;font-size:18px;line-height:1;color:var(--accent);pointer-events:none;opacity:0;transition:opacity .15s}
+.navbar::before{content:'\2039';left:0;justify-content:flex-start;padding-left:6px;background:linear-gradient(to right,var(--bg) 45%,transparent)}
+.navbar::after{content:'\203A';right:0;justify-content:flex-end;padding-right:6px;background:linear-gradient(to left,var(--bg) 45%,transparent)}
+.navbar.more-left::before,.navbar.more-right::after{opacity:1}
 .navbtn{background:none;border:0;border-bottom:2px solid transparent;padding:12px 14px;font-size:13px;font-weight:500;color:var(--ink-3);white-space:nowrap;letter-spacing:.01em}
 .navbtn:hover{color:var(--ink)}
 .navbtn[aria-selected="true"]{color:var(--ink);border-bottom-color:var(--accent);font-weight:600}
@@ -2690,6 +2695,9 @@ body{font-size:clamp(14px,.35vw + 13px,16px)}
     e.preventDefault(); const t=tabs[(j+tabs.length)%tabs.length]; selectView(t.dataset.view); t.focus();
   }
   document.querySelector('.navbar').addEventListener('keydown',tabKeys);
+  {const nav=document.querySelector('.navbar'),w=nav.querySelector('.wrap');
+   const edge=()=>{const m=w.scrollWidth-w.clientWidth;nav.classList.toggle('more-left',w.scrollLeft>2);nav.classList.toggle('more-right',w.scrollLeft<m-2);};
+   w.addEventListener('scroll',edge,{passive:true});addEventListener('resize',edge);edge();}
   document.querySelectorAll('.navbtn[data-view]').forEach(b=>b.addEventListener('click',()=>selectView(b.dataset.view)));
 
   renderProblems();
