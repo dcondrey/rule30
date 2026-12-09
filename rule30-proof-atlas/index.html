@@ -89,6 +89,8 @@
 body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--ui);font-size:15px;line-height:1.5;-webkit-font-smoothing:antialiased}
 .wrap{max-width:1420px;margin:0 auto;padding:0 clamp(16px,3vw,36px)}
 h1,h2,h3,h4{margin:0;text-wrap:balance}
+p,li,dd,figcaption{text-wrap:pretty}
+.dek a{white-space:nowrap}
 button{font:inherit;color:inherit;cursor:pointer}
 :focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-radius:3px}
 @media (prefers-reduced-motion: reduce){*{animation-duration:0.01ms !important;transition-duration:0.01ms !important}}
@@ -143,6 +145,11 @@ section[hidden]{display:none !important}
 /* ---------- generic panel ---------- */
 .panel{background:var(--surface);border:1px solid var(--line);border-radius:10px;box-shadow:var(--shadow)}
 .panel-h{padding:14px 18px;border-bottom:1px solid var(--line-soft);display:flex;gap:12px;align-items:baseline;flex-wrap:wrap}
+.panel>.panel-h{cursor:pointer}
+.panel>.panel-h::after{content:'\25BE';margin-left:auto;color:var(--ink-3);font:16px/1 var(--ui);transition:transform .15s}
+.panel.closed>.panel-h::after{transform:rotate(-90deg)}
+.panel.closed>.panel-h{border-bottom:0}
+@media screen{.panel.closed>:not(.panel-h){display:none!important}}
 .panel-h h3{font-size:16px;font-weight:600}
 .panel-b{padding:18px}
 
@@ -1816,7 +1823,7 @@ body{font-size:clamp(14px,.35vw + 13px,16px)}
   function pinRecord(r){ pinned=r; $('#mapDetail').innerHTML=recordHTML(r); wireJumps($('#mapDetail'), pinRecord); draw();
     $('#mapDetail').scrollTop=0; }
   canvas.addEventListener('mousemove',e=>{
-    if(dragging){ offX+=e.clientX-lastX; offY+=e.clientY-lastY; lastX=e.clientX; lastY=e.clientY; draw(); return; }
+    if(dragging){ offX+=e.clientX-lastX; offY+=e.clientY-lastY; lastX=e.clientX; lastY=e.clientY; clampView(); draw(); return; }
     const b=canvas.getBoundingClientRect(), p=hit(e.clientX-b.left,e.clientY-b.top);
     canvas.style.cursor=p?'pointer':'crosshair';
     if(!pinned && p){ $('#mapDetail').innerHTML=recordHTML(p); wireJumps($('#mapDetail'), pinRecord); }
@@ -1831,7 +1838,9 @@ body{font-size:clamp(14px,.35vw + 13px,16px)}
     draw();
   });
   canvas.addEventListener('wheel',e=>{ e.preventDefault();
-    scale=Math.min(24,Math.max(.35,scale*(1-e.deltaY*0.001))); draw(); },{passive:false});
+    scale=Math.min(24,Math.max(1,scale*(1-e.deltaY*0.001))); clampView(); draw(); },{passive:false});
+  function clampView(){ const mx=(scale-1)*(canvas.clientWidth-padL())/2, my=(scale-1)*(canvas.clientHeight-padT())/2;
+    offX=Math.max(-mx,Math.min(mx,offX)); offY=Math.max(-my,Math.min(my,offY)); }
 
 
   /* ================= LEADS ================= */
@@ -2680,6 +2689,12 @@ body{font-size:clamp(14px,.35vw + 13px,16px)}
     });
   }
   let current='problems';
+  function initCollapse(v){ const s=$('#v-'+v); if(!s) return;
+    [...s.querySelectorAll('.panel')].filter(p=>p.querySelector(':scope>.panel-h')&&!p.dataset.c).forEach((p,i)=>{ p.dataset.c=1; const sh=v==='problems'?i===0:false; if(!sh) p.classList.add('closed');
+      const h=p.querySelector(':scope>.panel-h'); h.setAttribute('aria-expanded',String(!p.classList.contains('closed'))); h.tabIndex=0; }); }
+  document.addEventListener('click',e=>{ const h=e.target.closest('.panel>.panel-h'); if(!h||e.target.closest('a,button,input,select,label')) return;
+    const p=h.parentElement; p.classList.toggle('closed'); h.setAttribute('aria-expanded',String(!p.classList.contains('closed'))); });
+  document.addEventListener('keydown',e=>{ if((e.key==='Enter'||e.key===' ')&&e.target.matches('.panel>.panel-h')){ e.preventDefault(); e.target.click(); } });
   function selectView(v){
     current=v; const tb=document.getElementById('tab-'+v); if(tb) document.documentElement.style.setProperty('--print-view', JSON.stringify(tb.firstChild.textContent.trim())); if(!location.hash.startsWith('#'+v+'/')&&location.hash!=='#'+v) setHash(v);
     document.querySelectorAll('.navbtn[data-view]').forEach(b=>{const on=b.dataset.view===v; b.setAttribute('aria-selected', String(on)); b.tabIndex=on?0:-1;});
@@ -2687,6 +2702,7 @@ body{font-size:clamp(14px,.35vw + 13px,16px)}
     if(v==='map') requestAnimationFrame(draw);
     if(v==='grid') requestAnimationFrame(()=>{ gDraw(); });
     if(v==='timeline') renderTimeline();
+    requestAnimationFrame(()=>initCollapse(v));
     window.scrollTo({top:0,behavior:'auto'});
   }
   function tabKeys(e){
