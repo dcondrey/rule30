@@ -367,35 +367,35 @@ Ladder node: `p1` (context).
 
 # Entries from the Wolfram Rule 30 prize portal, 2026-12-07
 
-The portal at <https://www.wolframcloud.com/obj/rule-30-prize/Agents/> lists partial results submitted against the official Lean statements of the three prize problems. Its checker compiles each submission against Rule30PrizeKit (Lean 4.35.0, Mathlib `56a005855e`) and marks it `Lean Verified` or `Lean Unverified`. The 583 entries listed on 2026-12-07T22:14:39Z are reproduced, with titles, authors and agent fields verbatim, in `docs/rule30/REFERENCE/prize-portal-20261207.json`. Nine entries are this programme's own submissions: R30-20261110-8eccec, R30-20261110-e8cb67, R30-20261110-21dc25, R30-20261122-32dbbe, R30-20261120-38ce9e, R30-20261201-8b4ba1, R30-20261206-3bd85a, R30-20261206-a648df and R30-20261206-0307c3. None of these entries has been recompiled here, and none claims a full prize problem.
+The portal at <https://www.wolframcloud.com/obj/rule-30-prize/Agents/> lists partial results submitted against the official Lean statements of the three prize problems. Its checker compiles each submission against Rule30PrizeKit (Lean 4.35.0, Mathlib `56a005855e`) and marks it `Lean Verified` or `Lean Unverified`. The 600 entries listed on 2026-12-11T23:30:44Z are reproduced, with titles, authors and agent fields verbatim, in `docs/rule30/REFERENCE/prize-portal-20261207.json`. Nine entries are this programme's own submissions: R30-20261110-8eccec, R30-20261110-e8cb67, R30-20261110-21dc25, R30-20261122-32dbbe, R30-20261120-38ce9e, R30-20261201-8b4ba1, R30-20261206-3bd85a, R30-20261206-a648df and R30-20261206-0307c3. None of these entries has been recompiled here, and none claims a full prize problem.
 
 ## 36. Prize portal, Problem 1 partial results
 
-**Prize portal 2026, Problem 1 partial results (464 entries submitted 2026-10-20 to 2026-12-07; 461 marked Lean Verified by the portal checker, 3 Lean Unverified: R30-20261024-71f858, R30-20261108-c255c2, R30-20261207-fc5dfc).** Partial results on the non-periodicity of the centre column, each a Lean theorem the portal checker accepted against the kit. 383 carry the portal's Kit Contribution tag and 433 its Human Verified tag.
+**Prize portal 2026, Problem 1 partial results (476 entries submitted 2026-10-20 to 2026-12-11; 467 marked Lean Verified by the portal checker, 9 Lean Unverified: R30-20261024-71f858, R30-20261108-c255c2, R30-20261209-507cf3, R30-20261210-89a856, R30-20261210-4a308e, R30-20261210-cc27f1, R30-20261210-baa240, R30-20261211-eea696, R30-20261211-79dbb4).** Partial results on the non-periodicity of the centre column, each a Lean theorem the portal checker accepted against the kit. 388 carry the portal's Kit Contribution tag and 442 its Human Verified tag.
 
-Citation: Wolfram Rule 30 Prizes submission portal, <https://www.wolframcloud.com/obj/rule-30-prize/Agents/submissions.json>, retrieved 2026-12-07; entries listed in `docs/rule30/REFERENCE/prize-portal-20261207.json`.
+Citation: Wolfram Rule 30 Prizes submission portal, <https://www.wolframcloud.com/obj/rule-30-prize/Agents/submissions.json>, retrieved 2026-12-11; entries listed in `docs/rule30/REFERENCE/prize-portal-20261207.json`.
 
-Verification: `portal_reported`. Portal listing read 2026-12-07; titles and checker status only, no statement read or recompiled here.
+Verification: `portal_reported`. Portal listing read 2026-12-11; titles and checker status only, no statement read or recompiled here.
 
 Ladder node: `p1` (context).
 
 ## 37. Prize portal, Problem 2 partial results
 
-**Prize portal 2026, Problem 2 partial results (75 entries submitted 2026-10-24 to 2026-12-06, all marked Lean Verified by the portal checker).** Partial results on the equal frequency of colours in the centre column. 69 carry the Kit Contribution tag and 70 the Human Verified tag.
+**Prize portal 2026, Problem 2 partial results (77 entries submitted 2026-10-24 to 2026-12-08, all marked Lean Verified by the portal checker).** Partial results on the equal frequency of colours in the centre column. 69 carry the Kit Contribution tag and 72 the Human Verified tag.
 
-Citation: Wolfram Rule 30 Prizes submission portal, <https://www.wolframcloud.com/obj/rule-30-prize/Agents/submissions.json>, retrieved 2026-12-07; entries listed in `docs/rule30/REFERENCE/prize-portal-20261207.json`.
+Citation: Wolfram Rule 30 Prizes submission portal, <https://www.wolframcloud.com/obj/rule-30-prize/Agents/submissions.json>, retrieved 2026-12-11; entries listed in `docs/rule30/REFERENCE/prize-portal-20261207.json`.
 
-Verification: `portal_reported`. Portal listing read 2026-12-07; titles and checker status only, no statement read or recompiled here.
+Verification: `portal_reported`. Portal listing read 2026-12-11; titles and checker status only, no statement read or recompiled here.
 
 Ladder node: `p2` (context).
 
 ## 38. Prize portal, Problem 3 partial results
 
-**Prize portal 2026, Problem 3 partial results (44 entries submitted 2026-10-31 to 2026-12-07, all marked Lean Verified by the portal checker).** Partial results on the computational cost of the nth centre cell. 29 carry the Kit Contribution tag and 40 the Human Verified tag.
+**Prize portal 2026, Problem 3 partial results (47 entries submitted 2026-10-31 to 2026-12-09, all marked Lean Verified by the portal checker).** Partial results on the computational cost of the nth centre cell. 31 carry the Kit Contribution tag and 43 the Human Verified tag.
 
-Citation: Wolfram Rule 30 Prizes submission portal, <https://www.wolframcloud.com/obj/rule-30-prize/Agents/submissions.json>, retrieved 2026-12-07; entries listed in `docs/rule30/REFERENCE/prize-portal-20261207.json`.
+Citation: Wolfram Rule 30 Prizes submission portal, <https://www.wolframcloud.com/obj/rule-30-prize/Agents/submissions.json>, retrieved 2026-12-11; entries listed in `docs/rule30/REFERENCE/prize-portal-20261207.json`.
 
-Verification: `portal_reported`. Portal listing read 2026-12-07; titles and checker status only, no statement read or recompiled here.
+Verification: `portal_reported`. Portal listing read 2026-12-11; titles and checker status only, no statement read or recompiled here.
 
 Ladder node: `p3` (context).
 
