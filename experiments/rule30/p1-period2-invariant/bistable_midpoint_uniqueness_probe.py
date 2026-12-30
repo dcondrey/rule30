@@ -96,13 +96,6 @@ def main() -> None:
     if args.first_length < 1 or args.last_length < args.first_length:
         parser.error("invalid length interval")
 
-    # Regression counts from RESULTS-PROJECTED-DIAGONAL-HALVING.md.
-    # These are reproduction controls, not held-out evidence.
-    known_survivors = {
-        (21, 2): 52,
-        (23, 2): 5,
-        (23, 3): 4,
-    }
     tested_cases = 0
     empty_cases = 0
     total_cases = 2 * (args.last_length - args.first_length + 1)
