@@ -158,3 +158,31 @@ The following are inherited results, not new results of this note:
 The new contribution here is the explicit formulation (MC), a held-out
 kill-test script, and the precise missing cylinder-to-halving bridge.
 No computation has been run by this note, and no status of P1 or PT2 changes.
+
+
+## 7. Audit correction and next proof-search artifact
+
+The original probe's default range was changed to 21..23, but its module
+docstring still described that range as held out. That description was
+incorrect: the source report already lists nonempty midpoint cylinders at
+(21,2), (23,2), and (23,3). The probe has now been rewritten as a
+**documented-cylinder regression test**. It freezes the three reported
+survivor counts, unique right halves, and unique forced continuations, and
+checks them against a fresh enumeration. Empty cells remain explicitly
+inconclusive. The script has been committed, but its computation has not
+been executed in this session.
+
+A companion note, `RESULTS-MIDPOINT-SEAM-RESEARCH.md`, isolates the
+algebraic candidate for the missing conjugacy. The newest boundary action
+lies in an eight-element affine group parameterized by
+(alpha,beta,gamma) in F_2^3. This gives a finite candidate seam annotation,
+but not yet a finite transducer: no complete transition table has been
+derived, and the triple has not been shown to determine the residual
+legality language.
+
+The next meaningful experiment is therefore to record the full affine
+triple and dependency-edge state at the midpoint, then compare the parent
+residual legality trace with the child tail-2 trace. The test must preserve
+the first illegal index, not merely compare total survival lengths. A
+failure of a fixed translation within one affine mode would refute this
+particular eight-mode conjugacy proposal.
