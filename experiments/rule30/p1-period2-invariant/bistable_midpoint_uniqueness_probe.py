@@ -84,12 +84,25 @@ def check_length(length: int) -> tuple[int, bool]:
 
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--first-length", type=int, default=24)
-    parser.add_argument("--last-length", type=int, default=26)
+    parser.add_argument(
+        "--first-length", type=int, default=21,
+        help="first source length (default: 21; includes documented nonempty cylinders)",
+    )
+    parser.add_argument(
+        "--last-length", type=int, default=23,
+        help="last source length (default: 23; includes documented nonempty cylinders)",
+    )
     args = parser.parse_args()
     if args.first_length < 1 or args.last_length < args.first_length:
         parser.error("invalid length interval")
 
+    # Regression counts from RESULTS-PROJECTED-DIAGONAL-HALVING.md.
+    # These are reproduction controls, not held-out evidence.
+    known_survivors = {
+        (21, 2): 52,
+        (23, 2): 5,
+        (23, 3): 4,
+    }
     tested_cases = 0
     empty_cases = 0
     total_cases = 2 * (args.last_length - args.first_length + 1)
