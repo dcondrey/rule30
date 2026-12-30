@@ -24,10 +24,12 @@ def word_text(word: tuple[int, ...]) -> str:
     return "".join(map(str, word))
 
 
-def check_length(length: int) -> bool:
+def check_length(length: int) -> tuple[int, bool]:
+    """Return (nonempty cases tested, uniqueness failure). Empty cases are inconclusive."""
     cut = length // 2
+    tested = 0
     for tail in (2, 3):
-        # A projection value maps to the first full source witnessing it.
+        # Retain one concrete witness for every distinct projection.
         right_owner: dict[tuple[int, ...], tuple[int, ...]] = {}
         continuation_owner: dict[tuple[int, ...], tuple[int, ...]] = {}
         survivor_count = 0
@@ -39,29 +41,21 @@ def check_length(length: int) -> bool:
             survivor_count += 1
             right = word[cut:]
 
-            prior = right_owner.get(right)
-            if prior is None:
-                right_owner[right] = word
-            elif prior[:cut] != word[:cut]:
-                # Multiple left halves with the same right half are fine.
-                # The conjecture is uniqueness of the right-half VALUE,
-                # not injectivity of the projection.
-                pass
-
-            prior = continuation_owner.get(continuation)
-            if prior is None:
-                continuation_owner[continuation] = word
-            elif continuation != midpoint_trace(prior, tail):
-                raise AssertionError("internal inconsistency in continuation map")
+            right_owner.setdefault(right, word)
+            continuation_owner.setdefault(continuation, word)
 
         # The actual cylinder claim is that each nonempty survivor set has
         # one common right half and one common continuation.
         rights = set(right_owner)
         continuations = set(continuation_owner)
+        status = "INCONCLUSIVE-EMPTY" if survivor_count == 0 else "TESTED"
         print(
-            f"length={length} tail={tail} survivors={survivor_count} "
+            f"length={length} tail={tail} status={status} "
+            f"survivors={survivor_count} "
             f"right_halves={len(rights)} continuations={len(continuations)}"
         )
+        if survivor_count:
+            tested += 1
         if len(rights) > 1 or len(continuations) > 1:
             # Reconstruct concrete witnesses for each distinct projection.
             if len(rights) > 1:
@@ -84,8 +78,8 @@ def check_length(length: int) -> bool:
                     print(
                         f"    W={word_text(owner)} continuation={word_text(trace)}"
                     )
-            return False
-    return True
+            return tested, True
+    return tested, False
 
 
 def main() -> None:
@@ -96,10 +90,29 @@ def main() -> None:
     if args.first_length < 1 or args.last_length < args.first_length:
         parser.error("invalid length interval")
 
+    tested_cases = 0
+    empty_cases = 0
+    total_cases = 2 * (args.last_length - args.first_length + 1)
     for length in range(args.first_length, args.last_length + 1):
-        if not check_length(length):
+        tested, failed = check_length(length)
+        tested_cases += tested
+        if failed:
             raise SystemExit(1)
-    print("PASS: midpoint uniqueness holds on the requested finite range")
+    empty_cases = total_cases - tested_cases
+    print(
+        f"SUMMARY: nonempty_cases_tested={tested_cases} "
+        f"empty_cases_inconclusive={empty_cases}"
+    )
+    if tested_cases == 0:
+        print("INCONCLUSIVE: no nonempty survivor cylinder; uniqueness was not tested")
+        raise SystemExit(2)
+    if empty_cases:
+        print(
+            "PARTIAL PASS: uniqueness held in every nonempty case; "
+            "empty cases remain inconclusive"
+        )
+    else:
+        print("PASS: midpoint uniqueness holds on every requested nonempty case")
 
 
 if __name__ == "__main__":
